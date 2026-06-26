@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <!--
+    Familles pharmacologiques du systeme de psychiatrie. Un ChemicalDef par famille
+    de medoc : chacun a sa propre tolerance / dependance distincte (un antidepresseur
+    et un anxiolytique ne partagent pas de tolerance).
+
+    Ce sont des medicaments MEDICAUX, pas des drogues recreatives :
+      - canBeAddicted=false  -> aucun appareil d'addiction requis. Verifie decompile 1.6.4850 :
+        ChemicalDef.ConfigErrors n'exige addictionHediff QUE si canBeAddicted est vrai.
+        Donc pas de HediffDef d'addiction, pas de NeedDef, pas de tolerance hediff a declarer.
+      - canBinge=false       -> jamais binge en mental break (ce ne sont pas des drogues sociales/dures).
+
+    Le ChemicalDef sert ici de CLE de famille : il est croise par
+    IngestionOutcomeDoer_TraumaModulate contre helpedByChemicals / worsenedByChemicals
+    declares cote condition (ConditionExtension sur chaque HediffDef Trauma_*).
+
+    Tolerance/addiction/overdose restent geres par le CompProperties_Drug vanilla cote
+    ThingDef ; ici on reste volontairement minimal (medocs propres).
+  -->
+
+  <ChemicalDef>
+    <defName>Trauma_Chem_Antidepressant</defName>
+    <toleranceHediff>Trauma_Tolerance_Antidepressant</toleranceHediff>
+    <label>antidepressant</label>
+    <canBeAddicted>false</canBeAddicted>
+    <canBinge>false</canBinge>
+    <generateAddictionGenes>false</generateAddictionGenes>
+  </ChemicalDef>
+
+  <ChemicalDef>
+    <defName>Trauma_Chem_Anxiolytic</defName>
+    <toleranceHediff>Trauma_Tolerance_Anxiolytic</toleranceHediff>
+    <label>anxiolytic</label>
+    <canBeAddicted>false</canBeAddicted>
+    <canBinge>false</canBinge>
+    <generateAddictionGenes>false</generateAddictionGenes>
+  </ChemicalDef>
+
+  <ChemicalDef>
+    <defName>Trauma_Chem_Antipsychotic</defName>
+    <toleranceHediff>Trauma_Tolerance_Antipsychotic</toleranceHediff>
+    <label>antipsychotic</label>
+    <canBeAddicted>false</canBeAddicted>
+    <canBinge>false</canBinge>
+    <generateAddictionGenes>false</generateAddictionGenes>
+  </ChemicalDef>
+
+  <ChemicalDef>
+    <defName>Trauma_Chem_Stabilizer</defName>
+    <toleranceHediff>Trauma_Tolerance_Stabilizer</toleranceHediff>
+    <label>mood stabilizer</label>
+    <canBeAddicted>false</canBeAddicted>
+    <canBinge>false</canBinge>
+    <generateAddictionGenes>false</generateAddictionGenes>
+  </ChemicalDef>
+
+  <!--
+    Famille sedative. Rattachee a la drogue Trauma_Drug_Tranquil deja existante
+    (voir patch ThingDefs_Drugs_Conditions.xml : on lui ajoute le doer de modulation
+    sans toucher a sa definition). Sert de cle pour les conditions aidees par le sedatif
+    (cauchemars, choc de combat, ferveur) ou aggravees par lui en usage solo (depression,
+    survivor's guilt : "masque sans soigner").
+  -->
+  <ChemicalDef>
+    <defName>Trauma_Chem_Sedative</defName>
+    <label>sedative</label>
+    <canBeAddicted>false</canBeAddicted>
+    <canBinge>false</canBinge>
+    <generateAddictionGenes>false</generateAddictionGenes>
+  </ChemicalDef>
+
+</Defs>

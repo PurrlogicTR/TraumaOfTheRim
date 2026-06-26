@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <!--
+    Base abstraite locale au mod (Trauma_*). On NE redefinit PAS l'abstract Core
+    "SurgeryFlesh" : on cree la notre pour rester totalement additif et auto-portant.
+    Reprend les reglages standards d'une chirurgie sur chair 1.6 :
+      - effectWorking / soundWorking : feedback visuel/sonore de chirurgie vanilla
+      - workSpeedStat MedicalOperationSpeed : la vitesse depend du stat de chirurgie
+      - workSkill Medicine : XP de Medecine au travail
+      - surgeryOutcomeEffect SurgeryOutcomeBase : systeme d'outcome def-driven 1.6
+    recipeUsers <li>Human</li> : ajoute ces recettes au pawn Human SANS le redefinir.
+    Couvre vanilla + toutes les races qui heritent de Human. Les races moddees
+    a body record different sont couvertes par Patches/Patch_RecipeUsers.xml.
+  -->
+  <RecipeDef Abstract="True" Name="Trauma_SurgeryBase">
+    <effectWorking>Surgery</effectWorking>
+    <soundWorking>Recipe_Surgery</soundWorking>
+    <workSpeedStat>MedicalOperationSpeed</workSpeedStat>
+    <workSkill>Medicine</workSkill>
+    <workSkillLearnFactor>16</workSkillLearnFactor>
+    <surgeryOutcomeEffect>SurgeryOutcomeBase</surgeryOutcomeEffect>
+    <anesthetize>true</anesthetize>
+    <targetsBodyPart>false</targetsBodyPart>
+    <hideBodyPartNames>true</hideBodyPartNames>
+    <recipeUsers>
+      <li>Human</li>
+    </recipeUsers>
+  </RecipeDef>
+
+  <!--
+    1) Neural implant : pose un implant qui declenche un tirage de trauma.
+       Worker C# = Recipe_NeuralImplant (override ApplyOnPawn). Cible un colon.
+       Cout : 1 medecine industrielle + 1 composant industriel. Skill Medicine 5.
+  -->
+  <RecipeDef ParentName="Trauma_SurgeryBase">
+    <defName>Trauma_Op_NeuralImplant</defName>
+    <uiIconThing>Trauma_Icon_NeuralImplant</uiIconThing>
+    <label>install neural implant</label>
+    <description>Implant a neural device that provokes a controlled trauma response in the subject. The outcome is unpredictable.</description>
+    <jobString>Installing neural implant.</jobString>
+    <workerClass>TraumaOfTheRim.Recipe_NeuralImplant</workerClass>
+    <workAmount>2500</workAmount>
+    <surgerySuccessChanceFactor>0.95</surgerySuccessChanceFactor>
+    <skillRequirements>
+      <Medicine>5</Medicine>
+    </skillRequirements>
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>MedicineIndustrial</li>
+          </thingDefs>
+        </filter>
+        <count>1</count>
+      </li>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>ComponentIndustrial</li>
+          </thingDefs>
+        </filter>
+        <count>1</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>MedicineIndustrial</li>
+        <li>ComponentIndustrial</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+  </RecipeDef>
+
+</Defs>

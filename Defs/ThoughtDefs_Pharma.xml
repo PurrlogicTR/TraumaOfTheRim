@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <!--
+    Effet RESSENTI a la prise d'un medoc psychiatrique. Pose en memoire par
+    TraumaPharma.OnDose, indpendamment de toute condition : meme un colon sain
+    ressent un petit calme. Si la tolerance est haute (abus), c'est l'inverse :
+    sur-medique, brumeux (malus).
+  -->
+  <ThoughtDef>
+    <defName>Trauma_Thought_Medicated</defName>
+    <durationDays>0.35</durationDays>
+    <stackLimit>3</stackLimit>
+    <stackedEffectMultiplier>0.5</stackedEffectMultiplier>
+    <stages>
+      <li>
+        <label>medicated calm</label>
+        <description>The edge is off. A small, chemical steadiness.</description>
+        <baseMoodEffect>4</baseMoodEffect>
+      </li>
+    </stages>
+  </ThoughtDef>
+
+  <ThoughtDef>
+    <defName>Trauma_Thought_OverMedicated</defName>
+    <durationDays>0.5</durationDays>
+    <stackLimit>3</stackLimit>
+    <stackedEffectMultiplier>0.75</stackedEffectMultiplier>
+    <stages>
+      <li>
+        <label>over-medicated</label>
+        <description>Too many pills, too close together. Foggy, flat, dull.</description>
+        <baseMoodEffect>-6</baseMoodEffect>
+      </li>
+    </stages>
+  </ThoughtDef>
+
+</Defs>

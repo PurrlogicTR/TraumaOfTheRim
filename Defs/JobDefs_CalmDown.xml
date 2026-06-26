@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <!-- Job du clic-droit "calmer en crise" (FloatMenuOptionProvider_CalmDown). -->
+  <JobDef>
+    <defName>Trauma_CalmDown</defName>
+    <driverClass>TraumaOfTheRim.JobDriver_CalmDown</driverClass>
+    <reportString>trying to calm TargetA down.</reportString>
+    <casualInterruptible>false</casualInterruptible>
+  </JobDef>
+
+</Defs>

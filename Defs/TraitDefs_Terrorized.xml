@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <!--
+    Module D (Slice 2) : trait du prisonnier/colon CONDITIONNE par la terreur.
+    commonality 0 : jamais a la generation. Cristallise par Recipe_Condition apres 3
+    applications. Trade VOLONTAIRE et net positif pour la colonie, mais avec un vrai cout :
+      - MentalBreakThreshold fortement abaisse : la terreur le fige, il ne craque/fuit quasi plus.
+      - WorkSpeedGlobal -15% : il bosse, mais lent.
+      - Plancher d'humeur permanent (-5) via le thought situationnel Trauma_TerrorizedMood.
+    Un travailleur docile et stable, mais maussade et lent. Pas un cadeau gratuit.
+  -->
+  <TraitDef>
+    <defName>Trauma_Terrorized</defName>
+    <commonality>0</commonality>
+    <degreeDatas>
+      <li>
+        <label>terrorized</label>
+        <description>Something in [PAWN_nameDef] gave way under the fear and never came back up. [PAWN_pronoun] does what [PAWN_pronoun] is told and rarely makes trouble, but the spark is gone and [PAWN_pronoun] moves through the day slow and hollow.</description>
+        <degree>1</degree>
+        <statOffsets>
+          <!-- La terreur le fige : nettement plus dur a faire craquer (ne fuit/panique quasi plus). -->
+          <MentalBreakThreshold>-0.20</MentalBreakThreshold>
+          <!-- Le cout reel : il bosse lentement. -->
+          <WorkSpeedGlobal>-0.15</WorkSpeedGlobal>
+          <SocialImpact>-0.08</SocialImpact>
+        </statOffsets>
+      </li>
+    </degreeDatas>
+  </TraitDef>
+
+</Defs>

@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <!--
+    Module D (Slice 2) : 2 operations (lobotomie, conditionnement). Dispo de base (core mod).
+    Heritent de Trauma_SurgeryBase (RecipeDefs_Trauma.xml). Ciblent colons ET prisonniers
+    (recipeUsers Human, aucune restriction de ciblage). isViolation : claque diplomatique
+    si la cible appartient a une autre faction.
+  -->
+
+  <!--
+    Lobotomie : pose Trauma_Lobotomized (permanent), crase resistance/volonte si prisonnier.
+    Fort taux d'echec/mort (surgerySuccessChanceFactor bas). Sans anesthesie.
+  -->
+  <RecipeDef ParentName="Trauma_SurgeryBase">
+    <defName>Trauma_Op_Lobotomy</defName>
+    <uiIconThing>Trauma_Icon_Lobotomy</uiIconThing>
+    <label>lobotomize</label>
+    <description>Cut away part of the brain to break the will for good. Leaves a docile, slow husk. High chance of death.</description>
+    <jobString>Performing lobotomy.</jobString>
+    <workerClass>TraumaOfTheRim.Recipe_Lobotomy</workerClass>
+    <workAmount>3500</workAmount>
+    <anesthetize>false</anesthetize>
+    <isViolation>true</isViolation>
+    <surgerySuccessChanceFactor>0.5</surgerySuccessChanceFactor>
+    <skillRequirements>
+      <Medicine>4</Medicine>
+    </skillRequirements>
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>MedicineIndustrial</li>
+          </thingDefs>
+        </filter>
+        <count>1</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>MedicineIndustrial</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+  </RecipeDef>
+
+  <!--
+    Conditionnement par la terreur : monte le marqueur Trauma_Conditioning (+0.34).
+    A 3 applications (1.0), cristallise le trait Trauma_Terrorized. Casse resistance/volonte
+    si prisonnier. Sans anesthesie, cout leger.
+  -->
+  <RecipeDef ParentName="Trauma_SurgeryBase">
+    <defName>Trauma_Op_Condition</defName>
+    <uiIconThing>Trauma_Icon_Condition</uiIconThing>
+    <label>condition through terror</label>
+    <description>Break someone down through sustained terror. Repeated sessions leave them permanently cowed and compliant.</description>
+    <jobString>Conditioning through terror.</jobString>
+    <workerClass>TraumaOfTheRim.Recipe_Condition</workerClass>
+    <workAmount>1500</workAmount>
+    <anesthetize>false</anesthetize>
+    <isViolation>true</isViolation>
+    <surgerySuccessChanceFactor>1.2</surgerySuccessChanceFactor>
+    <skillRequirements>
+      <Medicine>2</Medicine>
+    </skillRequirements>
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>MedicineHerbal</li>
+          </thingDefs>
+        </filter>
+        <count>1</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>MedicineHerbal</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+  </RecipeDef>
+
+</Defs>

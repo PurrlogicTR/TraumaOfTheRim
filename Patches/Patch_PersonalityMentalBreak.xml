@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Patch>
+
+  <!--
+    Module B : greffe le StatPart de personnalite sur MentalBreakThreshold.
+    Un Endurci abaisse son seuil de rupture (craque moins), un Fragile/Volcanique
+    le releve (craque plus). Le StatPart lit le profil au runtime (StatPart_Personality).
+
+    Le StatDef vanilla n'a PAS de noeud <parts>. On utilise PatchOperationConditional
+    pour cohabiter avec un autre mod qui aurait deja ajoute un <parts> :
+      - si <parts> existe deja : on AJOUTE notre <li> dedans
+      - sinon : on cree le noeud <parts> avec notre <li>
+  -->
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/StatDef[defName="MentalBreakThreshold"]/parts</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/StatDef[defName="MentalBreakThreshold"]/parts</xpath>
+      <value>
+        <li Class="TraumaOfTheRim.StatPart_Personality" />
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>Defs/StatDef[defName="MentalBreakThreshold"]</xpath>
+      <value>
+        <parts>
+          <li Class="TraumaOfTheRim.StatPart_Personality" />
+        </parts>
+      </value>
+    </nomatch>
+  </Operation>
+
+</Patch>

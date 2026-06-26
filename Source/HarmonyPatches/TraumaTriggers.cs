@@ -1,0 +1,129 @@
+using System.Collections.Generic;
+using System.Linq;
+using HarmonyLib;
+using RimWorld;
+using UnityEngine;
+using Verse;
+using Verse.AI;
+
+namespace TraumaOfTheRim
+{
+    // Declencheurs de conditions mentales, modele CAUSAL (Module A).
+    // Une cause ne tire QUE dans sa famille. Les conditions chroniques (jauge != None)
+    // et innees ne se tirent jamais par evenement. Toute pose de condition passe par
+    // ApplyCondition : eligibilite + periode blanche + notification au joueur.
+    // Harmony POSTFIX uniquement -> additif, compatible.
+    public static class TraumaTriggers
+    {
+        // Point de passage UNIQUE : pose la condition si possible et notifie le joueur.
+        // causeKey = cle Keyed decrivant la cause (ex. "Trauma_Cause_NearDeath").
+        public static bool ApplyCondition(Pawn p, HediffDef def, string causeKey)
+        {
+            if (def == null || !IsEligible(p)) return false;
+            if (p.health.hediffSet.HasHediff(def)) return false;
+
+            GameComponent_TraumaWatcher watcher = GameComponent_TraumaWatcher.Get();
+            if (watcher != null && watcher.IsOnCooldown(p, def)) return false;
+
+            p.health.AddHediff(def);
+            SendEmergenceLetter(p, def, causeKey);
+            watcher?.OnConditionEmerged(p, def);
+            return true;
+        }
+
+        // Tire une condition de la famille donnee (pondere par familyWeight).
+        public static void TryTriggerFamily(Pawn p, TraumaCauseFamily family, float chance, string causeKey)
+        {
+            if (!IsEligible(p)) return;
+            if (chance <= 0f || !Rand.Chance(chance)) return;
+
+            HediffDef pick = PickFromFamily(family, p);
+            ApplyCondition(p, pick, causeKey);
+        }
+
+        // Pose une condition precise (hooks evenementiels cibles, moteur d'accumulation).
+        public static void TryAddSpecific(Pawn p, HediffDef def, string causeKey)
+        {
+            ApplyCondition(p, def, causeKey);
+        }
+
+        // Garde-fou commun : colon humanlike vivant, pas deja sature de conditions.
+        public static bool IsEligible(Pawn p)
+        {
+            if (p == null || p.Dead || p.health == null || p.story == null) return false;
+            if (p.RaceProps == null || !p.RaceProps.Humanlike) return false;
+            // Charnel only : exclut androides/mecanoides humanlike (Android Tiers, VRE Android...).
+            if (!p.RaceProps.IsFlesh) return false;
+            if (!p.IsColonist) return false;
+            // Adulte only : exclut enfants/bebes (Biotech). Sans Biotech, tous adultes.
+            if (!p.DevelopmentalStage.Adult()) return false;
+
+            return CountConditions(p) < 2;
+        }
+
+        public static int CountConditions(Pawn p) =>
+            p.health.hediffSet.hediffs.Count(h => h.def.HasModExtension<ConditionExtension>());
+
+        // Candidats = famille demandee, canal evenementiel (gauge None), pas deja portee,
+        // pas en periode blanche. Tirage pondere par familyWeight.
+        private static HediffDef PickFromFamily(TraumaCauseFamily family, Pawn p)
+        {
+            GameComponent_TraumaWatcher watcher = GameComponent_TraumaWatcher.Get();
+
+            List<HediffDef> candidates = DefDatabase<HediffDef>.AllDefsListForReading
+                .Where(d =>
+                {
+                    ConditionExtension ext = d.GetModExtension<ConditionExtension>();
+                    return ext != null
+                        && ext.causeFamily == family
+                        && ext.gauge == AccumulationGauge.None;
+                })
+                .Where(d => !p.health.hediffSet.HasHediff(d))
+                .Where(d => watcher == null || !watcher.IsOnCooldown(p, d))
+                .ToList();
+
+            if (candidates.Count == 0) return null;
+
+            return candidates.RandomElementByWeight(d =>
+                Mathf.Max(0.01f, d.GetModExtension<ConditionExtension>().familyWeight));
+        }
+
+        private static void SendEmergenceLetter(Pawn p, HediffDef def, string causeKey)
+        {
+            string cause = causeKey.Translate();
+            TaggedString label = "Trauma_Letter_Label".Translate(def.LabelCap);
+            TaggedString text = "Trauma_Letter_Text".Translate(p.LabelShortCap, cause, def.LabelCap);
+            Find.LetterStack.ReceiveLetter(label, text, LetterDefOf.NegativeEvent, new LookTargets(p));
+        }
+    }
+
+    // Froler la mort : choc subi (Famille 1).
+    [HarmonyPatch(typeof(Pawn_HealthTracker), "MakeDowned")]
+    public static class Patch_MakeDowned
+    {
+        public static void Postfix(Pawn ___pawn)
+        {
+            // Mise au sol NON traumatique : anesthesie d'operation. Le pawn est volontairement
+            // endormi (chirurgie), ce n'est pas un "frole la mort" -> on ne declenche rien.
+            if (___pawn?.health?.hediffSet?.HasHediff(HediffDefOf.Anesthetic) == true) return;
+
+            TraumaTriggers.TryTriggerFamily(___pawn, TraumaCauseFamily.AcuteShock,
+                TraumaMod.Settings.nearDeathTraumaChance, "Trauma_Cause_NearDeath");
+        }
+    }
+
+    // Sortir d'une crise mentale vanilla ne donne plus un trauma instantane : ca nourrit
+    // la jauge de stress (les craquages repetes construisent l'anxiete sur la duree).
+    [HarmonyPatch(typeof(MentalState), nameof(MentalState.PostEnd))]
+    public static class Patch_MentalStatePostEnd
+    {
+        public static void Postfix(MentalState __instance)
+        {
+            Pawn p = __instance?.pawn;
+            if (p == null || !p.IsColonist) return;
+            GameComponent_TraumaWatcher watcher = GameComponent_TraumaWatcher.Get();
+            watcher?.BumpStress(p);
+            watcher?.OnMentalBreak(p);
+        }
+    }
+}

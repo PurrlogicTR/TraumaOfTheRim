@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+
+  <Trauma_Tolerance_Anxiolytic.label>tolérance aux anxiolytiques</Trauma_Tolerance_Anxiolytic.label>
+  <Trauma_Tolerance_Anxiolytic.description>Le corps s'est habitué aux anxiolytiques. Chaque dose fait un peu moins d'effet ; il en faut plus pour le même soulagement. Diminue à l'arrêt.</Trauma_Tolerance_Anxiolytic.description>
+
+  <Trauma_Tolerance_Antipsychotic.label>tolérance aux antipsychotiques</Trauma_Tolerance_Antipsychotic.label>
+  <Trauma_Tolerance_Antipsychotic.description>Le corps s'est habitué aux antipsychotiques. Chaque dose fait un peu moins d'effet ; il en faut plus pour le même résultat. Diminue à l'arrêt.</Trauma_Tolerance_Antipsychotic.description>
+
+  <Trauma_Tolerance_Antidepressant.label>tolérance aux antidépresseurs</Trauma_Tolerance_Antidepressant.label>
+  <Trauma_Tolerance_Antidepressant.description>Le corps s'est habitué aux antidépresseurs. Chaque cure fait un peu moins d'effet ; il en faut plus pour le même remontant. Diminue à l'arrêt.</Trauma_Tolerance_Antidepressant.description>
+
+  <Trauma_Tolerance_Stabilizer.label>tolérance aux stabilisateurs d'humeur</Trauma_Tolerance_Stabilizer.label>
+  <Trauma_Tolerance_Stabilizer.description>Le corps s'est habitué aux stabilisateurs. Chaque cure fait un peu moins d'effet ; il en faut plus pour le même nivellement. Diminue à l'arrêt.</Trauma_Tolerance_Stabilizer.description>
+
+</LanguageData>

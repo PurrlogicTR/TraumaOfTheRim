@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <!--
+    Compatibilite de personnalite (Module C) : opinion situationnelle entre deux colons
+    selon leurs dimensions psychologiques. 4 stages alignes sur PersonalityCompat.StageFor :
+      0 forte affinite (+), 1 affinite (+), 2 friction (-), 3 clash fort (-).
+    Force "moderee" : +-14 max, sensible sans dominer les modificateurs vanilla.
+  -->
+  <ThoughtDef>
+    <defName>Trauma_Social_PersonalityCompat</defName>
+    <thoughtClass>Thought_SituationalSocial</thoughtClass>
+    <workerClass>TraumaOfTheRim.ThoughtWorker_PersonalityCompat</workerClass>
+    <stages>
+      <li>
+        <label>kindred spirit</label>
+        <description>We just see the world the same way.</description>
+        <baseOpinionOffset>14</baseOpinionOffset>
+      </li>
+      <li>
+        <label>easy to get along with</label>
+        <description>Our temperaments fit.</description>
+        <baseOpinionOffset>7</baseOpinionOffset>
+      </li>
+      <li>
+        <label>rubs me the wrong way</label>
+        <description>Something about how they are grates on me.</description>
+        <baseOpinionOffset>-7</baseOpinionOffset>
+      </li>
+      <li>
+        <label>can't stand their character</label>
+        <description>Everything about their character clashes with mine.</description>
+        <baseOpinionOffset>-14</baseOpinionOffset>
+      </li>
+    </stages>
+  </ThoughtDef>
+
+</Defs>

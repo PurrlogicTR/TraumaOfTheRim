@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <!--
+    Module D (Slice 2). Deux hediffs :
+      - Trauma_Lobotomized : sequelle permanente de la lobotomie. Conscience effondree,
+        le pawn devient un travailleur lent et docile. Pose par Recipe_Lobotomy.
+      - Trauma_Conditioning : marqueur de progression du conditionnement par la terreur.
+        Monte de 0.34 par application (Recipe_Condition) ; a 1.0, le worker cristallise
+        le trait Trauma_Terrorized et retire ce hediff.
+  -->
+
+  <HediffDef>
+    <defName>Trauma_Lobotomized</defName>
+    <label>lobotomized</label>
+    <description>A piece of this mind was cut away. What remains is slow, blunted, and easy to lead. The damage does not heal.</description>
+    <isBad>true</isBad>
+    <maxSeverity>1.0</maxSeverity>
+    <initialSeverity>1.0</initialSeverity>
+    <stages>
+      <li>
+        <capMods>
+          <li>
+            <capacity>Consciousness</capacity>
+            <offset>-0.45</offset>
+          </li>
+        </capMods>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <HediffDef>
+    <defName>Trauma_ConditioningProgress</defName>
+    <label>conditioned</label>
+    <description>Repeated terror is reshaping how this person responds. Push it far enough and something permanent sets in.</description>
+    <isBad>true</isBad>
+    <maxSeverity>1.0</maxSeverity>
+    <stages>
+      <li>
+        <minSeverity>0</minSeverity>
+        <label>shaken</label>
+      </li>
+      <li>
+        <minSeverity>0.6</minSeverity>
+        <label>breaking</label>
+      </li>
+    </stages>
+  </HediffDef>
+
+</Defs>

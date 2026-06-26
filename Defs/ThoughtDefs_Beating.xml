@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <!--
+    Module D : retombees sociales d'un passage a tabac. Pose en fin de seance (ApplyOutcome).
+    Victime : mood negatif (WasBeaten) + opinion qui plonge envers le tabasseur (BeatenBy, social).
+    Tabasseur : leger malus (BeatSomeone) sauf s'il est endurci par nature (psychopathe/sadique,
+    via nullifyingTraits) ; un sadique prend a la place un petit bonus (EnjoyedBeating).
+  -->
+
+  <!-- Victime : mood. S'empile avec diminution. -->
+  <ThoughtDef>
+    <defName>Trauma_Thought_WasBeaten</defName>
+    <durationDays>4</durationDays>
+    <stackLimit>4</stackLimit>
+    <stackedEffectMultiplier>0.7</stackedEffectMultiplier>
+    <stages>
+      <li>
+        <label>beaten</label>
+        <description>They beat me while I couldn't fight back. Everything hurts.</description>
+        <baseMoodEffect>-8</baseMoodEffect>
+      </li>
+    </stages>
+  </ThoughtDef>
+
+  <!-- Victime -> tabasseur : opinion. Souvenir social, decroit lentement. -->
+  <ThoughtDef>
+    <defName>Trauma_Thought_BeatenBy</defName>
+    <thoughtClass>Thought_MemorySocial</thoughtClass>
+    <durationDays>15</durationDays>
+    <stackLimit>5</stackLimit>
+    <stackedEffectMultiplier>0.5</stackedEffectMultiplier>
+    <stages>
+      <li>
+        <label>beat me</label>
+        <description>This one beat me while I was a helpless prisoner. I won't forget it.</description>
+        <baseOpinionOffset>-40</baseOpinionOffset>
+      </li>
+    </stages>
+  </ThoughtDef>
+
+  <!-- Tabasseur : malus. Annule pour les natures deja endurcies. -->
+  <ThoughtDef>
+    <defName>Trauma_Thought_BeatSomeone</defName>
+    <durationDays>2</durationDays>
+    <stackLimit>3</stackLimit>
+    <stackedEffectMultiplier>0.7</stackedEffectMultiplier>
+    <nullifyingTraits>
+      <li>Psychopath</li>
+      <li>Bloodlust</li>
+    </nullifyingTraits>
+    <stages>
+      <li>
+        <label>beat a prisoner</label>
+        <description>I beat a defenseless prisoner today. It leaves a mark on me too.</description>
+        <baseMoodEffect>-3</baseMoodEffect>
+      </li>
+    </stages>
+  </ThoughtDef>
+
+  <!-- Tabasseur sadique : bonus. -->
+  <ThoughtDef>
+    <defName>Trauma_Thought_EnjoyedBeating</defName>
+    <durationDays>1</durationDays>
+    <stackLimit>3</stackLimit>
+    <stackedEffectMultiplier>0.6</stackedEffectMultiplier>
+    <stages>
+      <li>
+        <label>enjoyed the beating</label>
+        <description>Knocking that prisoner around felt good.</description>
+        <baseMoodEffect>5</baseMoodEffect>
+      </li>
+    </stages>
+  </ThoughtDef>
+
+</Defs>

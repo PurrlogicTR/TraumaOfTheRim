@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <!--
+    Module D : passage a tabac (remplace l'ancienne op chirurgicale).
+    Mode d'interaction prisonnier "Passage a tabac" : un gardien vient le frapper periodiquement.
+    Branche via un WorkGiver sous Warden (additif, sans Harmony).
+  -->
+
+  <PrisonerInteractionModeDef>
+    <defName>Trauma_BeatInteraction</defName>
+    <label>beating</label>
+    <description>Wardens will periodically beat this prisoner, crushing resistance and will at the cost of injuries and trauma. Requires a warden capable of violence.</description>
+    <listOrder>35</listOrder>
+    <allowOnWildMan>false</allowOnWildMan>
+  </PrisonerInteractionModeDef>
+
+  <JobDef>
+    <defName>Trauma_BeatJob</defName>
+    <driverClass>TraumaOfTheRim.JobDriver_BeatPrisoner</driverClass>
+    <reportString>beating TargetA.</reportString>
+    <casualInterruptible>false</casualInterruptible>
+  </JobDef>
+
+  <WorkGiverDef>
+    <defName>Trauma_BeatPrisoner</defName>
+    <label>beat prisoners</label>
+    <giverClass>TraumaOfTheRim.WorkGiver_BeatPrisoner</giverClass>
+    <workType>Warden</workType>
+    <verb>beat</verb>
+    <gerund>beating</gerund>
+    <priorityInType>45</priorityInType>
+    <requiredCapacities>
+      <li>Manipulation</li>
+    </requiredCapacities>
+    <workTags>
+      <li>Violent</li>
+    </workTags>
+  </WorkGiverDef>
+
+  <!-- Cooldown anti-spam : pose apres un tabassage, empeche un gardien de re-tabasser
+       avant ~1 h de jeu. Marqueur inerte, disparait tout seul. -->
+  <HediffDef>
+    <defName>Trauma_RecentlyBeaten</defName>
+    <label>recently beaten</label>
+    <description>Sore and shaken from a recent beating. Wardens will leave them be for a while.</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <isBad>false</isBad>
+    <maxSeverity>1.0</maxSeverity>
+    <comps>
+      <li Class="HediffCompProperties_Disappears">
+        <disappearsAfterTicks>2500</disappearsAfterTicks>
+        <showRemainingTime>true</showRemainingTime>
+      </li>
+    </comps>
+  </HediffDef>
+
+</Defs>

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <!--
+    Trait normal (apparait a la generation). Un empath fait de meilleures seances de
+    therapie et calme mieux les colons en crise (bonus lus dans les JobDrivers), et
+    encaisse un peu mieux la pression (MentalBreakThreshold). Contrairement aux traits
+    de cristallisation (commonality 0), celui-ci est un vrai trait de personnalite.
+  -->
+  <TraitDef>
+    <defName>Trauma_Empath</defName>
+    <commonality>1.0</commonality>
+    <degreeDatas>
+      <li>
+        <label>empath</label>
+        <description>[PAWN_nameDef] reads other people with ease and carries their pain lightly. A natural at mending minds, and a little steadier under pressure.</description>
+        <degree>0</degree>
+        <statOffsets>
+          <MentalBreakThreshold>-0.04</MentalBreakThreshold>
+          <SocialImpact>0.10</SocialImpact>
+        </statOffsets>
+      </li>
+    </degreeDatas>
+  </TraitDef>
+
+</Defs>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <!--
+    La session de therapie. Le JobDriver (C#) gere la duree, l'XP et l'application
+    du thought positif + reduction de severity du trauma.
+    casualInterruptible false : une seance ne se laisse pas couper par n'importe quel aleas.
+  -->
+  <JobDef>
+    <defName>Trauma_TherapySession</defName>
+    <driverClass>TraumaOfTheRim.JobDriver_TherapySession</driverClass>
+    <reportString>doing therapy with TargetA.</reportString>
+    <casualInterruptible>false</casualInterruptible>
+  </JobDef>
+
+</Defs>

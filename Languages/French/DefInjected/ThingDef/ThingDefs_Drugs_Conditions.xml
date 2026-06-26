@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Trauma_Drug_Antidepressant -->
+  <Trauma_Drug_Antidepressant.label>antidépresseur</Trauma_Drug_Antidepressant.label>
+  <Trauma_Drug_Antidepressant.description>Un composé psychiatrique qui soulève progressivement le poids de la dépression et du deuil. Son effet se ressent sur des jours, pas des minutes. Utilisé seul contre les oscillations bipolaires, il peut précipiter un colon dans une phase maniaque.</Trauma_Drug_Antidepressant.description>
+
+  <!-- Trauma_Hediff_AntidepressantActive : déjà dans HediffDefs_Trauma.xml -->
+
+  <!-- Trauma_Drug_Anxiolytic -->
+  <Trauma_Drug_Anxiolytic.label>anxiolytique</Trauma_Drug_Anxiolytic.label>
+  <Trauma_Drug_Anxiolytic.description>Un calmant à action rapide. Il coupe l'anxiété et la panique sur le moment et atténue l'hypervigilance du trauma de combat. De peu d'utilité contre la dépression simple, qu'il peut silencieusement aggraver.</Trauma_Drug_Anxiolytic.description>
+
+  <!-- Trauma_Drug_Antipsychotic -->
+  <Trauma_Drug_Antipsychotic.label>antipsychotique</Trauma_Drug_Antipsychotic.label>
+  <Trauma_Drug_Antipsychotic.description>Un composé qui réancre un esprit fracturé dans le réel. Il émousse la paranoïa, la terreur du vide et la ferveur destructrice. Il fait peu de choses contre la simple tristesse.</Trauma_Drug_Antipsychotic.description>
+
+  <!-- Trauma_Drug_Stabilizer -->
+  <Trauma_Drug_Stabilizer.label>stabilisateur d'humeur</Trauma_Drug_Stabilizer.label>
+  <Trauma_Drug_Stabilizer.description>Un agent à libération lente qui aplanit les pics et les creux du trouble bipolaire. Le levier le plus efficace contre les cycles d'humeur. Son action s'accumule sur plusieurs jours.</Trauma_Drug_Stabilizer.description>
+
+</LanguageData>

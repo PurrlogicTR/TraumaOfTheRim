@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <!--
+    Module D : porte-icones inertes pour les operations (references par uiIconThing sur
+    les RecipeDef). Aucune thingCategory + jamais produits par une recette/un trader =>
+    ils ne spawnent jamais et n'apparaissent pas dans les filtres de stock. Ils existent
+    uniquement pour fournir une icone custom au menu d'operations. Pur XML, pas de C#.
+  -->
+  <ThingDef Name="Trauma_OpIconBase" ParentName="ResourceBase" Abstract="True">
+    <tradeability>None</tradeability>
+    <statBases>
+      <Mass>1</Mass>
+    </statBases>
+    <graphicData>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+  </ThingDef>
+
+  <ThingDef ParentName="Trauma_OpIconBase">
+    <defName>Trauma_Icon_NeuralImplant</defName>
+    <label>neural implant icon</label>
+    <description>Operation icon.</description>
+    <graphicData><texPath>UI/Operations/Trauma_Op_NeuralImplant</texPath></graphicData>
+  </ThingDef>
+
+  <ThingDef ParentName="Trauma_OpIconBase">
+    <defName>Trauma_Icon_Lobotomy</defName>
+    <label>lobotomy icon</label>
+    <description>Operation icon.</description>
+    <graphicData><texPath>UI/Operations/Trauma_Op_Lobotomy</texPath></graphicData>
+  </ThingDef>
+
+  <ThingDef ParentName="Trauma_OpIconBase">
+    <defName>Trauma_Icon_Condition</defName>
+    <label>conditioning icon</label>
+    <description>Operation icon.</description>
+    <graphicData><texPath>UI/Operations/Trauma_Op_Condition</texPath></graphicData>
+  </ThingDef>
+
+  <ThingDef ParentName="Trauma_OpIconBase">
+    <defName>Trauma_Icon_Vivisect</defName>
+    <label>vivisection icon</label>
+    <description>Operation icon.</description>
+    <graphicData><texPath>UI/Operations/Trauma_Op_Vivisect</texPath></graphicData>
+  </ThingDef>
+
+  <ThingDef ParentName="Trauma_OpIconBase">
+    <defName>Trauma_Icon_AcidFace</defName>
+    <label>acid icon</label>
+    <description>Operation icon.</description>
+    <graphicData><texPath>UI/Operations/Trauma_Op_AcidFace</texPath></graphicData>
+  </ThingDef>
+
+  <ThingDef ParentName="Trauma_OpIconBase">
+    <defName>Trauma_Icon_Cripple</defName>
+    <label>cripple icon</label>
+    <description>Operation icon.</description>
+    <graphicData><texPath>UI/Operations/Trauma_Op_Cripple</texPath></graphicData>
+  </ThingDef>
+
+</Defs>

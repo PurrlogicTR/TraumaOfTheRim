@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Trauma_Empath : trait de personnalité normal, meilleur thérapeute -->
+  <Trauma_Empath.degreeDatas.0.label>empathe</Trauma_Empath.degreeDatas.0.label>
+  <Trauma_Empath.degreeDatas.0.description>[PAWN_nameDef] lit les autres avec aisance et porte leur douleur sans se briser. Un don naturel pour réparer les esprits, et un peu plus solide sous pression.</Trauma_Empath.degreeDatas.0.description>
+
+</LanguageData>

@@ -1,0 +1,325 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <!--
+    Le cout de MORAL des 12 conditions mentales. Une pensee SITUATIONNELLE par condition.
+    - thoughtClass Thought_Situational : recalculee tant que le hediff est present.
+    - workerClass ThoughtWorker_Hediff (vanilla) : active la pensee SI le pawn porte
+      le hediff <hediff>, et cale son stage sur le CurStageIndex du hediff.
+    Resultat : stage du hediff (pilote par la severity) -> stage du thought -> baseMoodEffect.
+    Aucun C#. Le malus suit la severity, s'allege quand on soigne, disparait a la guerison.
+    Les 3 stages de chaque thought sont alignes PAR INDEX sur les 3 stages du hediff
+    correspondant (fresh / entrenched / severe). Valeurs severe = catalogue.
+    baseOpinionOffset (penalite sociale) sur Paranoia et VoidTerror (le pawn "a change").
+    Destructive fervor : ATYPIQUE, malus faible voire leger positif (le pawn se sent investi) ;
+    le danger vient des breaks agressifs du hediff, pas du moral.
+  -->
+
+  <!-- 1. PTSD : modere-fort, par a-coups (severe -22). -->
+  <ThoughtDef>
+    <defName>Trauma_PTSD_Mood</defName>
+    <thoughtClass>Thought_Situational</thoughtClass>
+    <workerClass>ThoughtWorker_Hediff</workerClass>
+    <hediff>Trauma_PTSD</hediff>
+    <stages>
+      <li>
+        <label>on edge</label>
+        <description>I cannot relax. Part of me is still back there, waiting for it to happen again.</description>
+        <baseMoodEffect>-7</baseMoodEffect>
+      </li>
+      <li>
+        <label>haunted by it</label>
+        <description>The memories ambush me. A sound, a smell, and I am right back in the worst of it.</description>
+        <baseMoodEffect>-14</baseMoodEffect>
+      </li>
+      <li>
+        <label>never left the fight</label>
+        <description>My body never stood down. I am exhausted, hunted by my own mind, with no way out.</description>
+        <baseMoodEffect>-22</baseMoodEffect>
+      </li>
+    </stages>
+  </ThoughtDef>
+
+  <!-- 2. Major depression : tres fort et durable (severe -28). -->
+  <ThoughtDef>
+    <defName>Trauma_Depression_Mood</defName>
+    <thoughtClass>Thought_Situational</thoughtClass>
+    <workerClass>ThoughtWorker_Hediff</workerClass>
+    <hediff>Trauma_Depression</hediff>
+    <stages>
+      <li>
+        <label>weighed down</label>
+        <description>Everything feels heavier than it should. Getting through the day is a struggle.</description>
+        <baseMoodEffect>-9</baseMoodEffect>
+      </li>
+      <li>
+        <label>the colour gone</label>
+        <description>Nothing reaches me anymore. I go through the motions and feel nothing at all.</description>
+        <baseMoodEffect>-18</baseMoodEffect>
+      </li>
+      <li>
+        <label>drowning</label>
+        <description>There is no bottom to this. I cannot remember the last time anything mattered.</description>
+        <baseMoodEffect>-28</baseMoodEffect>
+      </li>
+    </stages>
+  </ThoughtDef>
+
+  <!-- 3. Generalized anxiety : modere et constant (severe -18). -->
+  <ThoughtDef>
+    <defName>Trauma_Anxiety_Mood</defName>
+    <thoughtClass>Thought_Situational</thoughtClass>
+    <workerClass>ThoughtWorker_Hediff</workerClass>
+    <hediff>Trauma_Anxiety</hediff>
+    <stages>
+      <li>
+        <label>uneasy</label>
+        <description>Something is wrong, I just cannot say what. I can never quite settle.</description>
+        <baseMoodEffect>-6</baseMoodEffect>
+      </li>
+      <li>
+        <label>always bracing</label>
+        <description>My mind keeps racing toward every worst case. There is no off switch.</description>
+        <baseMoodEffect>-12</baseMoodEffect>
+      </li>
+      <li>
+        <label>worn thin</label>
+        <description>The constant dread has hollowed me out. I am tired in a way sleep does not fix.</description>
+        <baseMoodEffect>-18</baseMoodEffect>
+      </li>
+    </stages>
+  </ThoughtDef>
+
+  <!-- 4. Panic disorder : pics brefs et violents (severe -20). -->
+  <ThoughtDef>
+    <defName>Trauma_Panic_Mood</defName>
+    <thoughtClass>Thought_Situational</thoughtClass>
+    <workerClass>ThoughtWorker_Hediff</workerClass>
+    <hediff>Trauma_Panic</hediff>
+    <stages>
+      <li>
+        <label>jumpy</label>
+        <description>My heart keeps lurching for no reason. I never know when the next wave will hit.</description>
+        <baseMoodEffect>-7</baseMoodEffect>
+      </li>
+      <li>
+        <label>dreading the next attack</label>
+        <description>The attacks come out of nowhere and take everything. Now I am afraid of the fear itself.</description>
+        <baseMoodEffect>-13</baseMoodEffect>
+      </li>
+      <li>
+        <label>at the mercy of it</label>
+        <description>The terror owns me. It strikes when it wants and leaves me wrecked every time.</description>
+        <baseMoodEffect>-20</baseMoodEffect>
+      </li>
+    </stages>
+  </ThoughtDef>
+
+  <!-- 5. Paranoia : modere (severe -16) + penalite SOCIALE marquee. -->
+  <ThoughtDef>
+    <defName>Trauma_Paranoia_Mood</defName>
+    <thoughtClass>Thought_Situational</thoughtClass>
+    <workerClass>ThoughtWorker_Hediff</workerClass>
+    <hediff>Trauma_Paranoia</hediff>
+    <stages>
+      <li>
+        <label>wary</label>
+        <description>I cannot quite trust the people around me. They are hiding something, I know it.</description>
+        <baseMoodEffect>-5</baseMoodEffect>
+        <baseOpinionOffset>-8</baseOpinionOffset>
+      </li>
+      <li>
+        <label>watching everyone</label>
+        <description>Every glance, every whisper is about me. I have to stay one step ahead of them.</description>
+        <baseMoodEffect>-10</baseMoodEffect>
+        <baseOpinionOffset>-15</baseOpinionOffset>
+      </li>
+      <li>
+        <label>surrounded by enemies</label>
+        <description>They are all in on it. No one is safe, nothing is what it seems, and I am alone against all of them.</description>
+        <baseMoodEffect>-16</baseMoodEffect>
+        <baseOpinionOffset>-25</baseOpinionOffset>
+      </li>
+    </stages>
+  </ThoughtDef>
+
+  <!-- 6. Bipolar disorder : phase basse forte (severe -24). -->
+  <ThoughtDef>
+    <defName>Trauma_Bipolar_Mood</defName>
+    <thoughtClass>Thought_Situational</thoughtClass>
+    <workerClass>ThoughtWorker_Hediff</workerClass>
+    <hediff>Trauma_Bipolar</hediff>
+    <stages>
+      <li>
+        <label>off balance</label>
+        <description>My moods will not hold still. One day I am soaring, the next I can barely move.</description>
+        <baseMoodEffect>-8</baseMoodEffect>
+      </li>
+      <li>
+        <label>swinging hard</label>
+        <description>The lows drag me under and the highs throw me off cliffs. I never know which way I am falling.</description>
+        <baseMoodEffect>-16</baseMoodEffect>
+      </li>
+      <li>
+        <label>in the depths</label>
+        <description>The crash after the high is the worst of all. Everything I did up there comes due down here.</description>
+        <baseMoodEffect>-24</baseMoodEffect>
+      </li>
+    </stages>
+  </ThoughtDef>
+
+  <!-- 7. Dissociative episodes : faible directement (severe -10), le cout est dans les stats. -->
+  <ThoughtDef>
+    <defName>Trauma_Dissociation_Mood</defName>
+    <thoughtClass>Thought_Situational</thoughtClass>
+    <workerClass>ThoughtWorker_Hediff</workerClass>
+    <hediff>Trauma_Dissociation</hediff>
+    <stages>
+      <li>
+        <label>far away</label>
+        <description>Things feel a little unreal, like I am watching myself from somewhere else.</description>
+        <baseMoodEffect>-4</baseMoodEffect>
+      </li>
+      <li>
+        <label>not quite here</label>
+        <description>The world has gone flat and distant. I do things without ever really being present for them.</description>
+        <baseMoodEffect>-7</baseMoodEffect>
+      </li>
+      <li>
+        <label>cut loose</label>
+        <description>I have lost my grip on what is real. Hours vanish and I cannot say where I went.</description>
+        <baseMoodEffect>-10</baseMoodEffect>
+      </li>
+    </stages>
+  </ThoughtDef>
+
+  <!-- 8. Chronic nightmares : modere (severe -14), le reste est dans le repos. -->
+  <ThoughtDef>
+    <defName>Trauma_Nightmares_Mood</defName>
+    <thoughtClass>Thought_Situational</thoughtClass>
+    <workerClass>ThoughtWorker_Hediff</workerClass>
+    <hediff>Trauma_Nightmares</hediff>
+    <stages>
+      <li>
+        <label>poorly slept</label>
+        <description>The dreams keep waking me. I never feel rested anymore.</description>
+        <baseMoodEffect>-5</baseMoodEffect>
+      </li>
+      <li>
+        <label>dreading sleep</label>
+        <description>Night after night the same horrors come back. I am starting to fear closing my eyes.</description>
+        <baseMoodEffect>-10</baseMoodEffect>
+      </li>
+      <li>
+        <label>running on nothing</label>
+        <description>Real rest is gone. I drag myself through the days, hollow-eyed and frayed.</description>
+        <baseMoodEffect>-14</baseMoodEffect>
+      </li>
+    </stages>
+  </ThoughtDef>
+
+  <!-- 9. Combat shock : fort mais court (frais -20, retombe avec le decay). -->
+  <ThoughtDef>
+    <defName>Trauma_CombatShock_Mood</defName>
+    <thoughtClass>Thought_Situational</thoughtClass>
+    <workerClass>ThoughtWorker_Hediff</workerClass>
+    <hediff>Trauma_CombatShock</hediff>
+    <stages>
+      <li>
+        <label>coming down</label>
+        <description>The fight is over but my body has not caught up. I just need to breathe.</description>
+        <baseMoodEffect>-8</baseMoodEffect>
+      </li>
+      <li>
+        <label>still rattled</label>
+        <description>My hands will not stop shaking. Every sound makes me flinch.</description>
+        <baseMoodEffect>-14</baseMoodEffect>
+      </li>
+      <li>
+        <label>still in it</label>
+        <description>The battle keeps replaying behind my eyes. I cannot tell I am safe yet.</description>
+        <baseMoodEffect>-20</baseMoodEffect>
+      </li>
+    </stages>
+  </ThoughtDef>
+
+  <!-- 10. Void terror : fort et etrange (severe -22) + penalite sociale (le pawn a vu quelque chose). -->
+  <ThoughtDef>
+    <defName>Trauma_VoidTerror_Mood</defName>
+    <thoughtClass>Thought_Situational</thoughtClass>
+    <workerClass>ThoughtWorker_Hediff</workerClass>
+    <hediff>Trauma_VoidTerror</hediff>
+    <stages>
+      <li>
+        <label>shaken by it</label>
+        <description>I saw something out there. I cannot unsee it, and I cannot explain it.</description>
+        <baseMoodEffect>-8</baseMoodEffect>
+        <baseOpinionOffset>-6</baseOpinionOffset>
+      </li>
+      <li>
+        <label>marked by the void</label>
+        <description>The shape of it follows me. The others can tell something came back wrong in me.</description>
+        <baseMoodEffect>-15</baseMoodEffect>
+        <baseOpinionOffset>-12</baseOpinionOffset>
+      </li>
+      <li>
+        <label>it looked back</label>
+        <description>It knows me now. Reason gives me nothing to hold, and no one can follow me where I have been.</description>
+        <baseMoodEffect>-22</baseMoodEffect>
+        <baseOpinionOffset>-18</baseOpinionOffset>
+      </li>
+    </stages>
+  </ThoughtDef>
+
+  <!-- 11. Survivor's guilt : fort et durable (severe -24). -->
+  <ThoughtDef>
+    <defName>Trauma_SurvivorGuilt_Mood</defName>
+    <thoughtClass>Thought_Situational</thoughtClass>
+    <workerClass>ThoughtWorker_Hediff</workerClass>
+    <hediff>Trauma_SurvivorGuilt</hediff>
+    <stages>
+      <li>
+        <label>it should not have been me</label>
+        <description>They are gone and I am still here. I do not understand why I deserved to live.</description>
+        <baseMoodEffect>-9</baseMoodEffect>
+      </li>
+      <li>
+        <label>haunted by the lost</label>
+        <description>I see their faces in the quiet. I keep asking what I could have done differently.</description>
+        <baseMoodEffect>-16</baseMoodEffect>
+      </li>
+      <li>
+        <label>crushed by surviving</label>
+        <description>Living feels like a debt I can never pay. Their deaths sit on me every waking hour.</description>
+        <baseMoodEffect>-24</baseMoodEffect>
+      </li>
+    </stages>
+  </ThoughtDef>
+
+  <!-- 12. Destructive fervor : ATYPIQUE. Le pawn se sent investi : malus faible, -->
+  <!-- puis leger positif au stade haut (l'exaltation). Le danger = les breaks du hediff. -->
+  <ThoughtDef>
+    <defName>Trauma_Fervor_Mood</defName>
+    <thoughtClass>Thought_Situational</thoughtClass>
+    <workerClass>ThoughtWorker_Hediff</workerClass>
+    <hediff>Trauma_Fervor</hediff>
+    <stages>
+      <li>
+        <label>stirred up</label>
+        <description>Something is burning in me. I am not sure it is a good thing, but it feels like purpose.</description>
+        <baseMoodEffect>-2</baseMoodEffect>
+      </li>
+      <li>
+        <label>filled with purpose</label>
+        <description>The doubt is gone. I know exactly what must be done, and nothing will stand in my way.</description>
+        <baseMoodEffect>2</baseMoodEffect>
+      </li>
+      <li>
+        <label>righteous and burning</label>
+        <description>I have never felt so certain, so alive. The fire is mine to spread, and it feels glorious.</description>
+        <baseMoodEffect>5</baseMoodEffect>
+      </li>
+    </stages>
+  </ThoughtDef>
+
+</Defs>

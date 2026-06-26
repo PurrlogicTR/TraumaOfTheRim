@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+
+  <Trauma_Thought_WasInterrogated.stages.0.label>interrogé</Trauma_Thought_WasInterrogated.stages.0.label>
+  <Trauma_Thought_WasInterrogated.stages.0.description>Ils m'ont démonté à coups de questions. Je le sens encore.</Trauma_Thought_WasInterrogated.stages.0.description>
+
+  <Trauma_Thought_GotImplant.stages.0.label>quelque chose dans ma tête</Trauma_Thought_GotImplant.stages.0.label>
+  <Trauma_Thought_GotImplant.stages.0.description>Ils ont mis quelque chose en moi. Je ne me sens plus tout à fait à moi.</Trauma_Thought_GotImplant.stages.0.description>
+
+  <Trauma_Thought_DidInterrogation.stages.0.label>j'ai brisé quelqu'un</Trauma_Thought_DidInterrogation.stages.0.label>
+  <Trauma_Thought_DidInterrogation.stages.0.description>J'ai brisé une personne aujourd'hui, volontairement. Ça me reste en travers.</Trauma_Thought_DidInterrogation.stages.0.description>
+
+  <Trauma_Thought_DidImplant.stages.0.label>j'ai expérimenté sur quelqu'un</Trauma_Thought_DidImplant.stages.0.label>
+  <Trauma_Thought_DidImplant.stages.0.description>J'ai bricolé ce qui fait que quelqu'un est lui-même. C'était malsain.</Trauma_Thought_DidImplant.stages.0.description>
+
+  <Trauma_Thought_DidTherapy.stages.0.label>j'ai aidé quelqu'un à guérir</Trauma_Thought_DidTherapy.stages.0.label>
+  <Trauma_Thought_DidTherapy.stages.0.description>J'ai aidé quelqu'un à revenir du bord aujourd'hui. Ça compte.</Trauma_Thought_DidTherapy.stages.0.description>
+
+</LanguageData>

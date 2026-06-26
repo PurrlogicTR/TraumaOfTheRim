@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Trauma_MoodLoss : malus de moral du trauma aigu -->
+  <Trauma_MoodLoss.stages.0.label>trauma qui ronge</Trauma_MoodLoss.stages.0.label>
+  <Trauma_MoodLoss.stages.0.description>Quelque chose me dévore. Je n'arrive pas à m'en débarrasser.</Trauma_MoodLoss.stages.0.description>
+  <Trauma_MoodLoss.stages.1.label>souvenirs intrusifs</Trauma_MoodLoss.stages.1.label>
+  <Trauma_MoodLoss.stages.1.description>Les images reviennent sans prévenir. Je perds prise.</Trauma_MoodLoss.stages.1.description>
+  <Trauma_MoodLoss.stages.2.label>esprit brisé</Trauma_MoodLoss.stages.2.label>
+  <Trauma_MoodLoss.stages.2.description>Je n'arrive plus à tenir. Tout s'effondre à l'intérieur.</Trauma_MoodLoss.stages.2.description>
+
+</LanguageData>

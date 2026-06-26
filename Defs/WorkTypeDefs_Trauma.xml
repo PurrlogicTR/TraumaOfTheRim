@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <!--
+    WorkType "therapy". Le psy = medical x social : un colon doue en Medecine ET en Social
+    soigne le trauma d'un autre colon. Colonne placee juste sous Warden (1100) et Doctor.
+    Additif : aucun WorkType vanilla touche, naturalPriority suffit a inserer la colonne.
+  -->
+  <WorkTypeDef>
+    <defName>Trauma_Therapy</defName>
+    <labelShort>therapy</labelShort>
+    <pawnLabel>therapist</pawnLabel>
+    <gerundLabel>doing therapy</gerundLabel>
+    <description>Conduct therapy sessions with traumatized colonists to relieve their mental burden. A good therapist needs both medical knowledge and social skill.</description>
+    <verb>do therapy</verb>
+    <naturalPriority>1080</naturalPriority>
+    <requireCapableColonist>true</requireCapableColonist>
+    <relevantSkills>
+      <li>Medicine</li>
+      <li>Social</li>
+    </relevantSkills>
+    <workTags>
+      <li>Social</li>
+      <li>Caring</li>
+    </workTags>
+  </WorkTypeDef>
+
+</Defs>

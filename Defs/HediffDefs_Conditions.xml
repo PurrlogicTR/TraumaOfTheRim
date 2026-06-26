@@ -1,0 +1,1116 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <!--
+    Les 12 conditions mentales du systeme de psychiatrie (Module 1, contenu).
+    Chaque condition partage le pattern commun etabli par Trauma_Acute :
+      - hediffClass HediffWithComps, isBad true, 3 stages (fresh / entrenched / severe)
+        cales sur minSeverity 0 / 0.4 / 0.8.
+      - HediffComp_Trauma (cristallisation en trait, daysToCrystallize par theme).
+      - HediffCompProperties_SeverityPerDay (aggravation passive, ou decay si negatif).
+      - mentalStateGivers sur les stages hauts (breaks thematiques).
+      - statOffsets MentalBreakThreshold positif modere quand la condition fragilise.
+      - ConditionExtension (modExtensions) : classification, cristallisation, pharmaco.
+    Le malus de MORAL vit dans ThoughtDefs_Conditions.xml (un thought par condition,
+    aligne par index sur les 3 stages).
+    Valeurs = points de depart, a equilibrer en jeu.
+    Mapping cristallisation (cote negatif) :
+      PTSD, CombatShock          -> Trauma_Shellshocked
+      Depression, SurvivorGuilt,
+        Dissociation             -> Trauma_Hollowed
+      Paranoia, Bipolar, Fervor,
+        VoidTerror               -> Trauma_Volatile
+      Anxiety, Panic, Nightmares -> Trauma_Disposition (degree -1)
+    Cote positif : toujours Trauma_Disposition degree +1 ("Steeled").
+  -->
+
+  <!-- ============================================================= -->
+  <!-- 1. PTSD / Combat trauma                                       -->
+  <!-- Aggravation lente, s'installe. Hypervigilance, flashbacks.    -->
+  <!-- Cristallise en Trauma_Shellshocked.                           -->
+  <!-- Pharmaco : + anxiolytique, + antidepresseur ; - stimulants, - alcool. -->
+  <!-- ============================================================= -->
+  <HediffDef>
+    <defName>Trauma_PTSD</defName>
+    <label>combat trauma</label>
+    <description>A deep, lasting wound left by surviving the unsurvivable. The mind stays braced for a threat that has already passed. Sudden memories, hypervigilance, and a body that will not stand down.</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <defaultLabelColor>(0.7, 0.45, 0.4)</defaultLabelColor>
+    <scenarioCanAdd>false</scenarioCanAdd>
+    <maxSeverity>1.0</maxSeverity>
+    <initialSeverity>0.15</initialSeverity>
+    <isBad>true</isBad>
+    <modExtensions>
+      <li Class="TraumaOfTheRim.ConditionExtension">
+        <conditionCategory>Trauma</conditionCategory>
+        <iconPath>UI/Conditions/Trauma_PTSD</iconPath>
+        <causeFamily>AcuteShock</causeFamily>
+        <familyWeight>1.0</familyWeight>
+        <canDegenerateToDissociation>true</canDegenerateToDissociation>
+        <drugTags>
+          <li>Anxiolytic</li>
+          <li>Antidepressant</li>
+        </drugTags>
+        <positiveTrait>Trauma_Disposition</positiveTrait>
+        <positiveDegree>1</positiveDegree>
+        <negativeTrait>Trauma_Shellshocked</negativeTrait>
+        <negativeDegree>-1</negativeDegree>
+        <helpedByChemicals>
+          <li>Trauma_Chem_Anxiolytic</li>
+          <li>Trauma_Chem_Antidepressant</li>
+        </helpedByChemicals>
+        <worsenedByChemicals>
+          <li>WakeUp</li>
+          <li>GoJuice</li>
+          <li>Psychite</li>
+          <li>Alcohol</li>
+        </worsenedByChemicals>
+      </li>
+    </modExtensions>
+    <comps>
+      <li Class="TraumaOfTheRim.HediffCompProperties_Trauma">
+        <daysToCrystallize>30</daysToCrystallize>
+      </li>
+      <li Class="HediffCompProperties_SeverityPerDay">
+        <severityPerDay>0.03</severityPerDay>
+      </li>
+    </comps>
+    <stages>
+      <li>
+        <label>fresh</label>
+        <minSeverity>0</minSeverity>
+      </li>
+      <li>
+        <label>entrenched</label>
+        <minSeverity>0.4</minSeverity>
+        <statOffsets>
+          <MentalBreakThreshold>0.04</MentalBreakThreshold>
+        </statOffsets>
+        <mentalStateGivers>
+          <li>
+            <mentalState>Trauma_Flashback</mentalState>
+            <mtbDays>14</mtbDays>
+          </li>
+        </mentalStateGivers>
+      </li>
+      <li>
+        <label>severe</label>
+        <minSeverity>0.8</minSeverity>
+        <statOffsets>
+          <MentalBreakThreshold>0.08</MentalBreakThreshold>
+        </statOffsets>
+        <mentalStateGivers>
+          <li>
+            <mentalState>Trauma_Flashback</mentalState>
+            <mtbDays>7</mtbDays>
+          </li>
+          <li>
+            <mentalState>Berserk</mentalState>
+            <mtbDays>40</mtbDays>
+          </li>
+        </mentalStateGivers>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <!-- ============================================================= -->
+  <!-- 2. Major depression                                           -->
+  <!-- Aggravation moyenne, insidieuse. Le coeur du "pourrit si ignore". -->
+  <!-- Risque suicidaire le plus eleve. Cristallise en Trauma_Hollowed. -->
+  <!-- Pharmaco : + antidepresseur ; - sedatif seul, - drogues dures. -->
+  <!-- ============================================================= -->
+  <HediffDef>
+    <defName>Trauma_Depression</defName>
+    <label>major depression</label>
+    <description>A heavy, durable greyness that smothers everything. Drive, joy, and hope drain away. Left untended it deepens, and at its worst it turns inward in the darkest way.</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <defaultLabelColor>(0.45, 0.45, 0.55)</defaultLabelColor>
+    <scenarioCanAdd>false</scenarioCanAdd>
+    <maxSeverity>1.0</maxSeverity>
+    <initialSeverity>0.15</initialSeverity>
+    <isBad>true</isBad>
+    <modExtensions>
+      <li Class="TraumaOfTheRim.ConditionExtension">
+        <conditionCategory>MoodDisorder</conditionCategory>
+        <iconPath>UI/Conditions/Trauma_Depression</iconPath>
+        <causeFamily>Chronic</causeFamily>
+        <gauge>Misery</gauge>
+        <accumulationThreshold>8</accumulationThreshold>
+        <drugTags>
+          <li>Antidepressant</li>
+        </drugTags>
+        <positiveTrait>Trauma_Disposition</positiveTrait>
+        <positiveDegree>1</positiveDegree>
+        <negativeTrait>Trauma_Hollowed</negativeTrait>
+        <negativeDegree>-1</negativeDegree>
+        <helpedByChemicals>
+          <li>Trauma_Chem_Antidepressant</li>
+        </helpedByChemicals>
+        <worsenedByChemicals>
+          <li>Trauma_Chem_Sedative</li>
+          <li>Psychite</li>
+          <li>GoJuice</li>
+        </worsenedByChemicals>
+      </li>
+    </modExtensions>
+    <comps>
+      <li Class="TraumaOfTheRim.HediffCompProperties_Trauma">
+        <daysToCrystallize>25</daysToCrystallize>
+      </li>
+      <li Class="HediffCompProperties_SeverityPerDay">
+        <severityPerDay>0.05</severityPerDay>
+      </li>
+    </comps>
+    <stages>
+      <li>
+        <label>fresh</label>
+        <minSeverity>0</minSeverity>
+        <mentalStateGivers>
+          <li>
+            <mentalState>Wander_Sad</mentalState>
+            <mtbDays>12</mtbDays>
+          </li>
+        </mentalStateGivers>
+      </li>
+      <li>
+        <label>entrenched</label>
+        <minSeverity>0.4</minSeverity>
+        <statOffsets>
+          <MentalBreakThreshold>0.05</MentalBreakThreshold>
+          <WorkSpeedGlobal>-0.08</WorkSpeedGlobal>
+        </statOffsets>
+        <mentalStateGivers>
+          <li>
+            <mentalState>Wander_Sad</mentalState>
+            <mtbDays>8</mtbDays>
+          </li>
+          <li>
+            <mentalState>Wander_OwnRoom</mentalState>
+            <mtbDays>14</mtbDays>
+          </li>
+        </mentalStateGivers>
+      </li>
+      <li>
+        <label>severe</label>
+        <minSeverity>0.8</minSeverity>
+        <statOffsets>
+          <MentalBreakThreshold>0.10</MentalBreakThreshold>
+          <WorkSpeedGlobal>-0.15</WorkSpeedGlobal>
+        </statOffsets>
+        <mentalStateGivers>
+          <li>
+            <mentalState>GiveUpExit</mentalState>
+            <mtbDays>30</mtbDays>
+          </li>
+          <li>
+            <mentalState>Trauma_SelfHarmCrisis</mentalState>
+            <mtbDays>45</mtbDays>
+          </li>
+        </mentalStateGivers>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <!-- ============================================================= -->
+  <!-- 3. Generalized anxiety                                        -->
+  <!-- Aggravation moyenne, fluctuante. Bruit de fond permanent.     -->
+  <!-- Cristallise en Trauma_Disposition degree -1 ("shaken").       -->
+  <!-- Pharmaco : + anxiolytique, + antidepresseur ; - stimulants.   -->
+  <!-- ============================================================= -->
+  <HediffDef>
+    <defName>Trauma_Anxiety</defName>
+    <label>generalized anxiety</label>
+    <description>A constant low hum of dread with no clear source. The body stays tense, the mind keeps circling worst cases. Exhausting to carry day after day.</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <defaultLabelColor>(0.6, 0.55, 0.35)</defaultLabelColor>
+    <scenarioCanAdd>false</scenarioCanAdd>
+    <maxSeverity>1.0</maxSeverity>
+    <initialSeverity>0.15</initialSeverity>
+    <isBad>true</isBad>
+    <modExtensions>
+      <li Class="TraumaOfTheRim.ConditionExtension">
+        <conditionCategory>AnxietyDisorder</conditionCategory>
+        <iconPath>UI/Conditions/Trauma_Anxiety</iconPath>
+        <causeFamily>Chronic</causeFamily>
+        <gauge>Stress</gauge>
+        <accumulationThreshold>6</accumulationThreshold>
+        <drugTags>
+          <li>Anxiolytic</li>
+          <li>Antidepressant</li>
+        </drugTags>
+        <positiveTrait>Trauma_Disposition</positiveTrait>
+        <positiveDegree>1</positiveDegree>
+        <negativeTrait>Trauma_Disposition</negativeTrait>
+        <negativeDegree>-1</negativeDegree>
+        <helpedByChemicals>
+          <li>Trauma_Chem_Anxiolytic</li>
+          <li>Trauma_Chem_Antidepressant</li>
+        </helpedByChemicals>
+        <worsenedByChemicals>
+          <li>WakeUp</li>
+          <li>Psychite</li>
+          <li>GoJuice</li>
+        </worsenedByChemicals>
+      </li>
+    </modExtensions>
+    <comps>
+      <li Class="TraumaOfTheRim.HediffCompProperties_Trauma">
+        <daysToCrystallize>20</daysToCrystallize>
+      </li>
+      <li Class="HediffCompProperties_SeverityPerDay">
+        <severityPerDay>0.05</severityPerDay>
+      </li>
+    </comps>
+    <stages>
+      <li>
+        <label>fresh</label>
+        <minSeverity>0</minSeverity>
+      </li>
+      <li>
+        <label>entrenched</label>
+        <minSeverity>0.4</minSeverity>
+        <statOffsets>
+          <MentalBreakThreshold>0.04</MentalBreakThreshold>
+        </statOffsets>
+        <mentalStateGivers>
+          <li>
+            <mentalState>Wander_OwnRoom</mentalState>
+            <mtbDays>15</mtbDays>
+          </li>
+        </mentalStateGivers>
+      </li>
+      <li>
+        <label>severe</label>
+        <minSeverity>0.8</minSeverity>
+        <statOffsets>
+          <MentalBreakThreshold>0.08</MentalBreakThreshold>
+        </statOffsets>
+        <mentalStateGivers>
+          <li>
+            <mentalState>Wander_OwnRoom</mentalState>
+            <mtbDays>10</mtbDays>
+          </li>
+          <li>
+            <mentalState>PanicFlee</mentalState>
+            <mtbDays>20</mtbDays>
+          </li>
+        </mentalStateGivers>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <!-- ============================================================= -->
+  <!-- 4. Panic disorder                                             -->
+  <!-- Aggravation rapide par pics, tres fluctuant. Break = fuite.   -->
+  <!-- Cristallise en Trauma_Disposition degree -1.                  -->
+  <!-- Pharmaco : + anxiolytique ; - stimulants.                     -->
+  <!-- ============================================================= -->
+  <HediffDef>
+    <defName>Trauma_Panic</defName>
+    <label>panic disorder</label>
+    <description>Sudden surges of overwhelming terror that strike without warning. The heart races, breath fails, the world narrows to the need to escape. Between attacks, dread of the next one.</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <defaultLabelColor>(0.65, 0.5, 0.3)</defaultLabelColor>
+    <scenarioCanAdd>false</scenarioCanAdd>
+    <maxSeverity>1.0</maxSeverity>
+    <initialSeverity>0.15</initialSeverity>
+    <isBad>true</isBad>
+    <modExtensions>
+      <li Class="TraumaOfTheRim.ConditionExtension">
+        <conditionCategory>AnxietyDisorder</conditionCategory>
+        <iconPath>UI/Conditions/Trauma_Panic</iconPath>
+        <causeFamily>AcuteShock</causeFamily>
+        <familyWeight>0.6</familyWeight>
+        <drugTags>
+          <li>Anxiolytic</li>
+        </drugTags>
+        <positiveTrait>Trauma_Disposition</positiveTrait>
+        <positiveDegree>1</positiveDegree>
+        <negativeTrait>Trauma_Disposition</negativeTrait>
+        <negativeDegree>-1</negativeDegree>
+        <helpedByChemicals>
+          <li>Trauma_Chem_Anxiolytic</li>
+        </helpedByChemicals>
+        <worsenedByChemicals>
+          <li>WakeUp</li>
+          <li>Psychite</li>
+          <li>GoJuice</li>
+        </worsenedByChemicals>
+      </li>
+    </modExtensions>
+    <comps>
+      <li Class="TraumaOfTheRim.HediffCompProperties_Trauma">
+        <daysToCrystallize>20</daysToCrystallize>
+      </li>
+      <li Class="HediffCompProperties_SeverityPerDay">
+        <severityPerDay>0.07</severityPerDay>
+      </li>
+    </comps>
+    <stages>
+      <li>
+        <label>fresh</label>
+        <minSeverity>0</minSeverity>
+      </li>
+      <li>
+        <label>entrenched</label>
+        <minSeverity>0.4</minSeverity>
+        <statOffsets>
+          <MentalBreakThreshold>0.05</MentalBreakThreshold>
+        </statOffsets>
+        <mentalStateGivers>
+          <li>
+            <mentalState>PanicFlee</mentalState>
+            <mtbDays>12</mtbDays>
+          </li>
+        </mentalStateGivers>
+      </li>
+      <li>
+        <label>severe</label>
+        <minSeverity>0.8</minSeverity>
+        <statOffsets>
+          <MentalBreakThreshold>0.09</MentalBreakThreshold>
+        </statOffsets>
+        <mentalStateGivers>
+          <li>
+            <mentalState>PanicFlee</mentalState>
+            <mtbDays>6</mtbDays>
+          </li>
+          <li>
+            <mentalState>Wander_Psychotic</mentalState>
+            <mtbDays>25</mtbDays>
+          </li>
+        </mentalStateGivers>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <!-- ============================================================= -->
+  <!-- 5. Paranoia                                                   -->
+  <!-- Aggravation moyenne. Penalite sociale marquee (thought social). -->
+  <!-- Cristallise en Trauma_Volatile.                               -->
+  <!-- Pharmaco : + antipsychotique ; - stimulants/drogues dures, - alcool. -->
+  <!-- ============================================================= -->
+  <HediffDef>
+    <defName>Trauma_Paranoia</defName>
+    <label>paranoia</label>
+    <description>A corrosive certainty that others mean harm. Trust erodes, every gesture reads as a threat, and the walls close in. Isolation feeds it, and it feeds on isolation.</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <defaultLabelColor>(0.55, 0.4, 0.5)</defaultLabelColor>
+    <scenarioCanAdd>false</scenarioCanAdd>
+    <maxSeverity>1.0</maxSeverity>
+    <initialSeverity>0.15</initialSeverity>
+    <isBad>true</isBad>
+    <modExtensions>
+      <li Class="TraumaOfTheRim.ConditionExtension">
+        <conditionCategory>PsychoticSpectrum</conditionCategory>
+        <iconPath>UI/Conditions/Trauma_Paranoia</iconPath>
+        <causeFamily>SocialLoss</causeFamily>
+        <gauge>Social</gauge>
+        <accumulationThreshold>12</accumulationThreshold>
+        <drugTags>
+          <li>Antipsychotic</li>
+        </drugTags>
+        <positiveTrait>Trauma_Disposition</positiveTrait>
+        <positiveDegree>1</positiveDegree>
+        <negativeTrait>Trauma_Volatile</negativeTrait>
+        <negativeDegree>-1</negativeDegree>
+        <helpedByChemicals>
+          <li>Trauma_Chem_Antipsychotic</li>
+        </helpedByChemicals>
+        <worsenedByChemicals>
+          <li>Psychite</li>
+          <li>GoJuice</li>
+          <li>WakeUp</li>
+          <li>Alcohol</li>
+        </worsenedByChemicals>
+      </li>
+    </modExtensions>
+    <comps>
+      <li Class="TraumaOfTheRim.HediffCompProperties_Trauma">
+        <daysToCrystallize>22</daysToCrystallize>
+      </li>
+      <li Class="HediffCompProperties_SeverityPerDay">
+        <severityPerDay>0.05</severityPerDay>
+      </li>
+    </comps>
+    <stages>
+      <li>
+        <label>fresh</label>
+        <minSeverity>0</minSeverity>
+      </li>
+      <li>
+        <label>entrenched</label>
+        <minSeverity>0.4</minSeverity>
+        <statOffsets>
+          <MentalBreakThreshold>0.04</MentalBreakThreshold>
+        </statOffsets>
+        <mentalStateGivers>
+          <li>
+            <mentalState>InsultingSpree</mentalState>
+            <mtbDays>15</mtbDays>
+          </li>
+          <li>
+            <mentalState>TargetedInsultingSpree</mentalState>
+            <mtbDays>20</mtbDays>
+          </li>
+        </mentalStateGivers>
+      </li>
+      <li>
+        <label>severe</label>
+        <minSeverity>0.8</minSeverity>
+        <statOffsets>
+          <MentalBreakThreshold>0.07</MentalBreakThreshold>
+        </statOffsets>
+        <mentalStateGivers>
+          <li>
+            <mentalState>TargetedInsultingSpree</mentalState>
+            <mtbDays>12</mtbDays>
+          </li>
+          <li>
+            <mentalState>Berserk</mentalState>
+            <mtbDays>35</mtbDays>
+          </li>
+        </mentalStateGivers>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <!-- ============================================================= -->
+  <!-- 6. Bipolar disorder (version simplifiee axe depressif)        -->
+  <!-- Pas de cycle C# : axe depressif data-only + breaks de binge   -->
+  <!-- pour evoquer la phase haute impulsive. Cristallise Trauma_Volatile. -->
+  <!-- Pharmaco : + stabilisateur ; - antidepresseur seul, - stimulants. -->
+  <!-- ============================================================= -->
+  <HediffDef>
+    <defName>Trauma_Bipolar</defName>
+    <label>bipolar disorder</label>
+    <description>Mood swung between crushing lows and reckless, racing highs. The lows hollow out all will; the highs burn bright and dangerous. Stability is the hardest thing to hold.</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <defaultLabelColor>(0.5, 0.45, 0.6)</defaultLabelColor>
+    <scenarioCanAdd>false</scenarioCanAdd>
+    <maxSeverity>1.0</maxSeverity>
+    <initialSeverity>0.15</initialSeverity>
+    <isBad>true</isBad>
+    <modExtensions>
+      <li Class="TraumaOfTheRim.ConditionExtension">
+        <conditionCategory>MoodDisorder</conditionCategory>
+        <iconPath>UI/Conditions/Trauma_Bipolar</iconPath>
+        <causeFamily>Innate</causeFamily>
+        <drugTags>
+          <li>Stabilizer</li>
+        </drugTags>
+        <positiveTrait>Trauma_Disposition</positiveTrait>
+        <positiveDegree>1</positiveDegree>
+        <negativeTrait>Trauma_Volatile</negativeTrait>
+        <negativeDegree>-1</negativeDegree>
+        <helpedByChemicals>
+          <li>Trauma_Chem_Stabilizer</li>
+        </helpedByChemicals>
+        <worsenedByChemicals>
+          <li>Trauma_Chem_Antidepressant</li>
+          <li>WakeUp</li>
+          <li>Psychite</li>
+          <li>GoJuice</li>
+        </worsenedByChemicals>
+      </li>
+    </modExtensions>
+    <comps>
+      <li Class="TraumaOfTheRim.HediffCompProperties_Trauma">
+        <daysToCrystallize>25</daysToCrystallize>
+      </li>
+      <li Class="HediffCompProperties_SeverityPerDay">
+        <severityPerDay>0.05</severityPerDay>
+      </li>
+    </comps>
+    <stages>
+      <li>
+        <label>fresh</label>
+        <minSeverity>0</minSeverity>
+      </li>
+      <li>
+        <label>entrenched</label>
+        <minSeverity>0.4</minSeverity>
+        <statOffsets>
+          <MentalBreakThreshold>0.05</MentalBreakThreshold>
+        </statOffsets>
+        <mentalStateGivers>
+          <li>
+            <mentalState>Wander_Sad</mentalState>
+            <mtbDays>14</mtbDays>
+          </li>
+          <li>
+            <mentalState>Binging_DrugMajor</mentalState>
+            <mtbDays>18</mtbDays>
+          </li>
+        </mentalStateGivers>
+      </li>
+      <li>
+        <label>severe</label>
+        <minSeverity>0.8</minSeverity>
+        <statOffsets>
+          <MentalBreakThreshold>0.09</MentalBreakThreshold>
+        </statOffsets>
+        <mentalStateGivers>
+          <li>
+            <mentalState>GiveUpExit</mentalState>
+            <mtbDays>35</mtbDays>
+          </li>
+          <li>
+            <mentalState>Binging_DrugExtreme</mentalState>
+            <mtbDays>20</mtbDays>
+          </li>
+        </mentalStateGivers>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <!-- ============================================================= -->
+  <!-- 7. Dissociative episodes                                      -->
+  <!-- Aggravation lente. Moral faible direct mais stats reduites.   -->
+  <!-- Peu sensible aux medocs (la therapie est le levier). Cristallise Trauma_Hollowed. -->
+  <!-- ============================================================= -->
+  <HediffDef>
+    <defName>Trauma_Dissociation</defName>
+    <label>dissociative episodes</label>
+    <description>The self drifts loose from the world. Sights and sounds feel distant, unreal, as if happening to someone else. The body keeps moving while the person is somewhere far away.</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <defaultLabelColor>(0.5, 0.55, 0.6)</defaultLabelColor>
+    <scenarioCanAdd>false</scenarioCanAdd>
+    <maxSeverity>1.0</maxSeverity>
+    <initialSeverity>0.15</initialSeverity>
+    <isBad>true</isBad>
+    <modExtensions>
+      <li Class="TraumaOfTheRim.ConditionExtension">
+        <conditionCategory>DissociativeSpectrum</conditionCategory>
+        <iconPath>UI/Conditions/Trauma_Dissociation</iconPath>
+        <causeFamily>Derived</causeFamily>
+        <drugTags>
+          <li>Antipsychotic</li>
+        </drugTags>
+        <positiveTrait>Trauma_Disposition</positiveTrait>
+        <positiveDegree>1</positiveDegree>
+        <negativeTrait>Trauma_Hollowed</negativeTrait>
+        <negativeDegree>-1</negativeDegree>
+        <helpedByChemicals>
+          <li>Trauma_Chem_Antipsychotic</li>
+        </helpedByChemicals>
+        <worsenedByChemicals>
+          <li>Psychite</li>
+          <li>GoJuice</li>
+        </worsenedByChemicals>
+      </li>
+    </modExtensions>
+    <comps>
+      <li Class="TraumaOfTheRim.HediffCompProperties_Trauma">
+        <daysToCrystallize>30</daysToCrystallize>
+      </li>
+      <li Class="HediffCompProperties_SeverityPerDay">
+        <severityPerDay>0.03</severityPerDay>
+      </li>
+    </comps>
+    <stages>
+      <li>
+        <label>fresh</label>
+        <minSeverity>0</minSeverity>
+      </li>
+      <li>
+        <label>entrenched</label>
+        <minSeverity>0.4</minSeverity>
+        <statOffsets>
+          <WorkSpeedGlobal>-0.10</WorkSpeedGlobal>
+        </statOffsets>
+        <capMods>
+          <li>
+            <capacity>Moving</capacity>
+            <offset>-0.08</offset>
+          </li>
+        </capMods>
+        <mentalStateGivers>
+          <li>
+            <mentalState>Wander_Psychotic</mentalState>
+            <mtbDays>16</mtbDays>
+          </li>
+        </mentalStateGivers>
+      </li>
+      <li>
+        <label>severe</label>
+        <minSeverity>0.8</minSeverity>
+        <statOffsets>
+          <MentalBreakThreshold>0.05</MentalBreakThreshold>
+          <WorkSpeedGlobal>-0.20</WorkSpeedGlobal>
+        </statOffsets>
+        <capMods>
+          <li>
+            <capacity>Moving</capacity>
+            <offset>-0.15</offset>
+          </li>
+          <li>
+            <capacity>Consciousness</capacity>
+            <offset>-0.10</offset>
+          </li>
+        </capMods>
+        <mentalStateGivers>
+          <li>
+            <mentalState>Wander_Psychotic</mentalState>
+            <mtbDays>9</mtbDays>
+          </li>
+        </mentalStateGivers>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <!-- ============================================================= -->
+  <!-- 8. Chronic nightmares                                         -->
+  <!-- Aggravation moyenne, entretenue par le manque de repos.       -->
+  <!-- Boucle sommeil/moral. Cristallise Trauma_Disposition degree -1. -->
+  <!-- Pharmaco : + sedatif, + anxiolytique ; - stimulants.          -->
+  <!-- ============================================================= -->
+  <HediffDef>
+    <defName>Trauma_Nightmares</defName>
+    <label>chronic nightmares</label>
+    <description>Sleep brings no rest, only the same terrors replayed night after night. Waking exhausted, dreading the dark, the body never fully recovers. Bad sleep feeds bad days feeds worse sleep.</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <defaultLabelColor>(0.45, 0.45, 0.55)</defaultLabelColor>
+    <scenarioCanAdd>false</scenarioCanAdd>
+    <maxSeverity>1.0</maxSeverity>
+    <initialSeverity>0.15</initialSeverity>
+    <isBad>true</isBad>
+    <modExtensions>
+      <li Class="TraumaOfTheRim.ConditionExtension">
+        <conditionCategory>SleepDisorder</conditionCategory>
+        <iconPath>UI/Conditions/Trauma_Nightmares</iconPath>
+        <causeFamily>AcuteShock</causeFamily>
+        <familyWeight>0.5</familyWeight>
+        <canDegenerateToDissociation>true</canDegenerateToDissociation>
+        <drugTags>
+          <li>Sedative</li>
+          <li>Anxiolytic</li>
+        </drugTags>
+        <positiveTrait>Trauma_Disposition</positiveTrait>
+        <positiveDegree>1</positiveDegree>
+        <negativeTrait>Trauma_Disposition</negativeTrait>
+        <negativeDegree>-1</negativeDegree>
+        <helpedByChemicals>
+          <li>Trauma_Chem_Sedative</li>
+          <li>Trauma_Chem_Anxiolytic</li>
+        </helpedByChemicals>
+        <worsenedByChemicals>
+          <li>WakeUp</li>
+          <li>Psychite</li>
+          <li>GoJuice</li>
+        </worsenedByChemicals>
+      </li>
+    </modExtensions>
+    <comps>
+      <li Class="TraumaOfTheRim.HediffCompProperties_Trauma">
+        <daysToCrystallize>22</daysToCrystallize>
+      </li>
+      <li Class="HediffCompProperties_SeverityPerDay">
+        <severityPerDay>0.05</severityPerDay>
+      </li>
+    </comps>
+    <stages>
+      <li>
+        <label>fresh</label>
+        <minSeverity>0</minSeverity>
+      </li>
+      <li>
+        <label>entrenched</label>
+        <minSeverity>0.4</minSeverity>
+        <statOffsets>
+          <MentalBreakThreshold>0.04</MentalBreakThreshold>
+          <RestFallRateFactor>1.15</RestFallRateFactor>
+        </statOffsets>
+        <mentalStateGivers>
+          <li>
+            <mentalState>Wander_Sad</mentalState>
+            <mtbDays>16</mtbDays>
+          </li>
+        </mentalStateGivers>
+      </li>
+      <li>
+        <label>severe</label>
+        <minSeverity>0.8</minSeverity>
+        <statOffsets>
+          <MentalBreakThreshold>0.07</MentalBreakThreshold>
+          <RestFallRateFactor>1.30</RestFallRateFactor>
+        </statOffsets>
+        <mentalStateGivers>
+          <li>
+            <mentalState>Wander_Psychotic</mentalState>
+            <mtbDays>14</mtbDays>
+          </li>
+          <li>
+            <mentalState>Wander_Sad</mentalState>
+            <mtbDays>10</mtbDays>
+          </li>
+        </mentalStateGivers>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <!-- ============================================================= -->
+  <!-- 9. Combat shock (aigu, post-bataille)                         -->
+  <!-- DECAY naturel : severityPerDay NEGATIF (guerit seul sauf rechute). -->
+  <!-- Cristallise Trauma_Shellshocked (si repete).                  -->
+  <!-- Pharmaco : + sedatif, + anxiolytique ; - stimulants.          -->
+  <!-- ============================================================= -->
+  <HediffDef>
+    <defName>Trauma_CombatShock</defName>
+    <label>combat shock</label>
+    <description>The raw aftermath of violence still coursing through the body. Hands shake, the ears ring, the mind keeps fighting a battle that is already over. It fades with rest and safety, unless the fighting starts again.</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <defaultLabelColor>(0.75, 0.4, 0.35)</defaultLabelColor>
+    <scenarioCanAdd>false</scenarioCanAdd>
+    <maxSeverity>1.0</maxSeverity>
+    <initialSeverity>0.5</initialSeverity>
+    <isBad>true</isBad>
+    <modExtensions>
+      <li Class="TraumaOfTheRim.ConditionExtension">
+        <conditionCategory>Trauma</conditionCategory>
+        <iconPath>UI/Conditions/Trauma_CombatShock</iconPath>
+        <causeFamily>AcuteShock</causeFamily>
+        <familyWeight>1.0</familyWeight>
+        <canDegenerateToDissociation>true</canDegenerateToDissociation>
+        <drugTags>
+          <li>Sedative</li>
+          <li>Anxiolytic</li>
+        </drugTags>
+        <positiveTrait>Trauma_Disposition</positiveTrait>
+        <positiveDegree>1</positiveDegree>
+        <negativeTrait>Trauma_Shellshocked</negativeTrait>
+        <negativeDegree>-1</negativeDegree>
+        <helpedByChemicals>
+          <li>Trauma_Chem_Sedative</li>
+          <li>Trauma_Chem_Anxiolytic</li>
+        </helpedByChemicals>
+        <worsenedByChemicals>
+          <li>WakeUp</li>
+          <li>GoJuice</li>
+          <li>Psychite</li>
+        </worsenedByChemicals>
+      </li>
+    </modExtensions>
+    <comps>
+      <!-- Combat shock guerit seul : pas de cristallisation par defaut sauf rechute repetee. -->
+      <li Class="TraumaOfTheRim.HediffCompProperties_Trauma">
+        <daysToCrystallize>40</daysToCrystallize>
+      </li>
+      <!-- severityPerDay NEGATIF : decay naturel ~ -0.04/jour. -->
+      <li Class="HediffCompProperties_SeverityPerDay">
+        <severityPerDay>-0.04</severityPerDay>
+      </li>
+    </comps>
+    <stages>
+      <li>
+        <label>settling</label>
+        <minSeverity>0</minSeverity>
+      </li>
+      <li>
+        <label>rattled</label>
+        <minSeverity>0.4</minSeverity>
+        <statOffsets>
+          <MentalBreakThreshold>0.05</MentalBreakThreshold>
+        </statOffsets>
+        <mentalStateGivers>
+          <li>
+            <mentalState>PanicFlee</mentalState>
+            <mtbDays>10</mtbDays>
+          </li>
+        </mentalStateGivers>
+      </li>
+      <li>
+        <label>shaking</label>
+        <minSeverity>0.8</minSeverity>
+        <statOffsets>
+          <MentalBreakThreshold>0.10</MentalBreakThreshold>
+        </statOffsets>
+        <mentalStateGivers>
+          <li>
+            <mentalState>Trauma_Flashback</mentalState>
+            <mtbDays>5</mtbDays>
+          </li>
+          <li>
+            <mentalState>PanicFlee</mentalState>
+            <mtbDays>6</mtbDays>
+          </li>
+          <li>
+            <mentalState>Berserk</mentalState>
+            <mtbDays>20</mtbDays>
+          </li>
+        </mentalStateGivers>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <!-- ============================================================= -->
+  <!-- 10. Void terror (fantaisie, flavor Anomaly/espace)            -->
+  <!-- Aggravation rapide sous exposition. Resiste a la pharmaco classique. -->
+  <!-- Cristallise Trauma_Volatile.                                  -->
+  <!-- Pharmaco : + antipsychotique ; - drogues dures.               -->
+  <!-- ============================================================= -->
+  <HediffDef>
+    <defName>Trauma_VoidTerror</defName>
+    <label>void terror</label>
+    <description>A wound left by glimpsing something the mind was never meant to hold. The shape of it lingers behind the eyes. Reason offers no shelter, and ordinary medicine barely touches it.</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <defaultLabelColor>(0.4, 0.4, 0.5)</defaultLabelColor>
+    <scenarioCanAdd>false</scenarioCanAdd>
+    <maxSeverity>1.0</maxSeverity>
+    <initialSeverity>0.15</initialSeverity>
+    <isBad>true</isBad>
+    <modExtensions>
+      <li Class="TraumaOfTheRim.ConditionExtension">
+        <conditionCategory>VoidSpectrum</conditionCategory>
+        <iconPath>UI/Conditions/Trauma_VoidTerror</iconPath>
+        <causeFamily>AcuteShock</causeFamily>
+        <familyWeight>0.4</familyWeight>
+        <canDegenerateToDissociation>true</canDegenerateToDissociation>
+        <drugTags>
+          <li>Antipsychotic</li>
+        </drugTags>
+        <positiveTrait>Trauma_Disposition</positiveTrait>
+        <positiveDegree>1</positiveDegree>
+        <negativeTrait>Trauma_Volatile</negativeTrait>
+        <negativeDegree>-1</negativeDegree>
+        <helpedByChemicals>
+          <li>Trauma_Chem_Antipsychotic</li>
+        </helpedByChemicals>
+        <worsenedByChemicals>
+          <li>Psychite</li>
+          <li>GoJuice</li>
+        </worsenedByChemicals>
+      </li>
+    </modExtensions>
+    <comps>
+      <li Class="TraumaOfTheRim.HediffCompProperties_Trauma">
+        <daysToCrystallize>18</daysToCrystallize>
+      </li>
+      <li Class="HediffCompProperties_SeverityPerDay">
+        <severityPerDay>0.07</severityPerDay>
+      </li>
+    </comps>
+    <stages>
+      <li>
+        <label>haunted</label>
+        <minSeverity>0</minSeverity>
+      </li>
+      <li>
+        <label>unraveling</label>
+        <minSeverity>0.4</minSeverity>
+        <statOffsets>
+          <MentalBreakThreshold>0.05</MentalBreakThreshold>
+        </statOffsets>
+        <mentalStateGivers>
+          <li>
+            <mentalState>Wander_Psychotic</mentalState>
+            <mtbDays>13</mtbDays>
+          </li>
+        </mentalStateGivers>
+      </li>
+      <li>
+        <label>shattered</label>
+        <minSeverity>0.8</minSeverity>
+        <statOffsets>
+          <MentalBreakThreshold>0.09</MentalBreakThreshold>
+        </statOffsets>
+        <mentalStateGivers>
+          <li>
+            <mentalState>Wander_Psychotic</mentalState>
+            <mtbDays>8</mtbDays>
+          </li>
+          <li>
+            <mentalState>FireStartingSpree</mentalState>
+            <mtbDays>25</mtbDays>
+          </li>
+          <li>
+            <mentalState>Berserk</mentalState>
+            <mtbDays>30</mtbDays>
+          </li>
+        </mentalStateGivers>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <!-- ============================================================= -->
+  <!-- 11. Survivor's guilt                                          -->
+  <!-- Aggravation lente, s'allege avec le temps et le lien social.  -->
+  <!-- Proche depression mais ancre dans la culpabilite. Cristallise Trauma_Hollowed. -->
+  <!-- Pharmaco : + antidepresseur ; - sedatif seul.                 -->
+  <!-- ============================================================= -->
+  <HediffDef>
+    <defName>Trauma_SurvivorGuilt</defName>
+    <label>survivor's guilt</label>
+    <description>The unbearable weight of having lived when others did not. Their faces return in quiet moments, asking a question with no answer. It dulls slowly, with time and the care of others.</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <defaultLabelColor>(0.5, 0.5, 0.55)</defaultLabelColor>
+    <scenarioCanAdd>false</scenarioCanAdd>
+    <maxSeverity>1.0</maxSeverity>
+    <initialSeverity>0.15</initialSeverity>
+    <isBad>true</isBad>
+    <modExtensions>
+      <li Class="TraumaOfTheRim.ConditionExtension">
+        <conditionCategory>MoodDisorder</conditionCategory>
+        <iconPath>UI/Conditions/Trauma_SurvivorGuilt</iconPath>
+        <causeFamily>SocialLoss</causeFamily>
+        <familyWeight>1.0</familyWeight>
+        <drugTags>
+          <li>Antidepressant</li>
+        </drugTags>
+        <positiveTrait>Trauma_Disposition</positiveTrait>
+        <positiveDegree>1</positiveDegree>
+        <negativeTrait>Trauma_Hollowed</negativeTrait>
+        <negativeDegree>-1</negativeDegree>
+        <helpedByChemicals>
+          <li>Trauma_Chem_Antidepressant</li>
+        </helpedByChemicals>
+        <worsenedByChemicals>
+          <li>Trauma_Chem_Sedative</li>
+        </worsenedByChemicals>
+      </li>
+    </modExtensions>
+    <comps>
+      <li Class="TraumaOfTheRim.HediffCompProperties_Trauma">
+        <daysToCrystallize>28</daysToCrystallize>
+      </li>
+      <li Class="HediffCompProperties_SeverityPerDay">
+        <severityPerDay>0.03</severityPerDay>
+      </li>
+    </comps>
+    <stages>
+      <li>
+        <label>fresh</label>
+        <minSeverity>0</minSeverity>
+        <mentalStateGivers>
+          <li>
+            <mentalState>Wander_Sad</mentalState>
+            <mtbDays>14</mtbDays>
+          </li>
+        </mentalStateGivers>
+      </li>
+      <li>
+        <label>entrenched</label>
+        <minSeverity>0.4</minSeverity>
+        <statOffsets>
+          <MentalBreakThreshold>0.04</MentalBreakThreshold>
+        </statOffsets>
+        <mentalStateGivers>
+          <li>
+            <mentalState>Wander_Sad</mentalState>
+            <mtbDays>10</mtbDays>
+          </li>
+        </mentalStateGivers>
+      </li>
+      <li>
+        <label>severe</label>
+        <minSeverity>0.8</minSeverity>
+        <statOffsets>
+          <MentalBreakThreshold>0.08</MentalBreakThreshold>
+        </statOffsets>
+        <mentalStateGivers>
+          <li>
+            <mentalState>GiveUpExit</mentalState>
+            <mtbDays>32</mtbDays>
+          </li>
+          <li>
+            <mentalState>Trauma_SelfHarmCrisis</mentalState>
+            <mtbDays>60</mtbDays>
+          </li>
+        </mentalStateGivers>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <!-- ============================================================= -->
+  <!-- 12. Destructive fervor (fantaisie, flavor culte/ideologie)    -->
+  <!-- ATYPIQUE : moral faible/positif (thought), breaks agressifs   -->
+  <!-- frequents via mentalStateGivers (independants du moral).      -->
+  <!-- Cristallise Trauma_Volatile.                                  -->
+  <!-- Pharmaco : + antipsychotique, + sedatif ; - stimulants.       -->
+  <!-- ============================================================= -->
+  <HediffDef>
+    <defName>Trauma_Fervor</defName>
+    <label>destructive fervor</label>
+    <description>A blazing conviction that has slipped its bounds. The mind feels clear, righteous, and unstoppable, while the hands reach for ruin. It does not feel like suffering from the inside, which is what makes it dangerous.</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <defaultLabelColor>(0.7, 0.4, 0.3)</defaultLabelColor>
+    <scenarioCanAdd>false</scenarioCanAdd>
+    <maxSeverity>1.0</maxSeverity>
+    <initialSeverity>0.15</initialSeverity>
+    <isBad>true</isBad>
+    <modExtensions>
+      <li Class="TraumaOfTheRim.ConditionExtension">
+        <conditionCategory>VoidSpectrum</conditionCategory>
+        <iconPath>UI/Conditions/Trauma_Fervor</iconPath>
+        <causeFamily>AcuteShock</causeFamily>
+        <familyWeight>0.15</familyWeight>
+        <drugTags>
+          <li>Antipsychotic</li>
+          <li>Sedative</li>
+        </drugTags>
+        <positiveTrait>Trauma_Disposition</positiveTrait>
+        <positiveDegree>1</positiveDegree>
+        <negativeTrait>Trauma_Volatile</negativeTrait>
+        <negativeDegree>-1</negativeDegree>
+        <helpedByChemicals>
+          <li>Trauma_Chem_Antipsychotic</li>
+          <li>Trauma_Chem_Sedative</li>
+        </helpedByChemicals>
+        <worsenedByChemicals>
+          <li>WakeUp</li>
+          <li>GoJuice</li>
+          <li>Psychite</li>
+        </worsenedByChemicals>
+      </li>
+    </modExtensions>
+    <comps>
+      <li Class="TraumaOfTheRim.HediffCompProperties_Trauma">
+        <daysToCrystallize>20</daysToCrystallize>
+      </li>
+      <li Class="HediffCompProperties_SeverityPerDay">
+        <severityPerDay>0.06</severityPerDay>
+      </li>
+    </comps>
+    <stages>
+      <li>
+        <label>kindling</label>
+        <minSeverity>0</minSeverity>
+      </li>
+      <li>
+        <label>burning</label>
+        <minSeverity>0.4</minSeverity>
+        <statOffsets>
+          <MentalBreakThreshold>0.04</MentalBreakThreshold>
+        </statOffsets>
+        <mentalStateGivers>
+          <li>
+            <mentalState>Tantrum</mentalState>
+            <mtbDays>12</mtbDays>
+          </li>
+          <li>
+            <mentalState>FireStartingSpree</mentalState>
+            <mtbDays>20</mtbDays>
+          </li>
+        </mentalStateGivers>
+      </li>
+      <li>
+        <label>blazing</label>
+        <minSeverity>0.8</minSeverity>
+        <statOffsets>
+          <MentalBreakThreshold>0.07</MentalBreakThreshold>
+        </statOffsets>
+        <mentalStateGivers>
+          <li>
+            <mentalState>FireStartingSpree</mentalState>
+            <mtbDays>10</mtbDays>
+          </li>
+          <li>
+            <mentalState>Berserk</mentalState>
+            <mtbDays>15</mtbDays>
+          </li>
+        </mentalStateGivers>
+      </li>
+    </stages>
+  </HediffDef>
+
+</Defs>

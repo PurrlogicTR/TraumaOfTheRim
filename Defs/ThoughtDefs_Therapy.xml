@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <!--
+    Vecteur MOOD de la therapie : une memoire positive gagnee par le PATIENT a la fin
+    d'une seance. La therapie remonte le moral, pas seulement la severity du trauma.
+    Thought_Memory : duree fixe, decroit toute seule. Applique cote C# via TryGainMemory.
+  -->
+  <ThoughtDef>
+    <defName>Trauma_HadTherapy</defName>
+    <thoughtClass>Thought_Memory</thoughtClass>
+    <durationDays>3</durationDays>
+    <stages>
+      <li>
+        <label>had a therapy session</label>
+        <description>Someone sat with me and helped me carry it. I feel lighter.</description>
+        <baseMoodEffect>6</baseMoodEffect>
+      </li>
+    </stages>
+  </ThoughtDef>
+
+</Defs>

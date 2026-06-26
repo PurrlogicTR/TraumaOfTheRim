@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <!--
+    Tolerance pharmaco CUSTOM, sans addiction (canBeAddicted reste false cote ChemicalDef).
+    Bumpee a chaque dose cote C# (TraumaPharma.OnDose), decroit lentement a l'arret.
+    Plus la severity monte, plus l'effet therapeutique du medoc faiblit (TraumaPharma.EffectScale) :
+    il en faut donc plus pour le meme resultat, comme dans la vraie vie. Referencee par
+    chaque ChemicalDef via <toleranceHediff>.
+  -->
+  <HediffDef Name="Trauma_ToleranceBase" Abstract="True">
+    <!-- HediffWithComps requis des qu'on a des <comps> (sinon "has comps but hediffClass
+         is not HediffWithComps"). -->
+    <hediffClass>HediffWithComps</hediffClass>
+    <defaultLabelColor>(0.75, 0.70, 0.45)</defaultLabelColor>
+    <scenarioCanAdd>false</scenarioCanAdd>
+    <maxSeverity>1.0</maxSeverity>
+    <isBad>true</isBad>
+    <comps>
+      <li Class="HediffCompProperties_SeverityPerDay">
+        <severityPerDay>-0.15</severityPerDay>
+        <showHoursToRecover>false</showHoursToRecover>
+      </li>
+    </comps>
+  </HediffDef>
+
+  <HediffDef ParentName="Trauma_ToleranceBase">
+    <defName>Trauma_Tolerance_Anxiolytic</defName>
+    <label>anxiolytic tolerance</label>
+    <description>The body has adapted to anxiolytics. Each dose does a little less; more is needed for the same relief. Fades with abstinence.</description>
+  </HediffDef>
+
+  <HediffDef ParentName="Trauma_ToleranceBase">
+    <defName>Trauma_Tolerance_Antipsychotic</defName>
+    <label>antipsychotic tolerance</label>
+    <description>The body has adapted to antipsychotics. Each dose does a little less; more is needed for the same effect. Fades with abstinence.</description>
+  </HediffDef>
+
+  <HediffDef ParentName="Trauma_ToleranceBase">
+    <defName>Trauma_Tolerance_Antidepressant</defName>
+    <label>antidepressant tolerance</label>
+    <description>The body has adapted to antidepressants. Each course does a little less; more is needed for the same lift. Fades with abstinence.</description>
+  </HediffDef>
+
+  <HediffDef ParentName="Trauma_ToleranceBase">
+    <defName>Trauma_Tolerance_Stabilizer</defName>
+    <label>mood stabilizer tolerance</label>
+    <description>The body has adapted to mood stabilizers. Each course does a little less; more is needed for the same evening-out. Fades with abstinence.</description>
+  </HediffDef>
+
+</Defs>

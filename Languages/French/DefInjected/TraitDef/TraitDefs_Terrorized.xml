@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+
+  <Trauma_Terrorized.degreeDatas.0.label>terrorisé</Trauma_Terrorized.degreeDatas.0.label>
+  <Trauma_Terrorized.degreeDatas.0.description>Quelque chose en [PAWN_nameDef] a cédé sous la peur et n'est jamais remonté. [PAWN_pronoun] fait ce qu'on lui dit et ne pose presque plus de problèmes, mais l'étincelle est partie : [PAWN_pronoun] traverse ses journées au ralenti, le regard vide.</Trauma_Terrorized.degreeDatas.0.description>
+
+</LanguageData>

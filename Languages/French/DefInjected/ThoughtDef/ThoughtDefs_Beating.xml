@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <Trauma_Thought_WasBeaten.stages.0.label>tabassé</Trauma_Thought_WasBeaten.stages.0.label>
+  <Trauma_Thought_WasBeaten.stages.0.description>Ils m'ont tabassé alors que je ne pouvais pas me défendre. J'ai mal partout.</Trauma_Thought_WasBeaten.stages.0.description>
+
+  <Trauma_Thought_BeatenBy.stages.0.label>m'a tabassé</Trauma_Thought_BeatenBy.stages.0.label>
+  <Trauma_Thought_BeatenBy.stages.0.description>Celui-là m'a tabassé alors que j'étais un prisonnier sans défense. Je ne l'oublierai pas.</Trauma_Thought_BeatenBy.stages.0.description>
+
+  <Trauma_Thought_BeatSomeone.stages.0.label>j'ai tabassé un prisonnier</Trauma_Thought_BeatSomeone.stages.0.label>
+  <Trauma_Thought_BeatSomeone.stages.0.description>J'ai tabassé un prisonnier sans défense aujourd'hui. Ça me marque aussi.</Trauma_Thought_BeatSomeone.stages.0.description>
+
+  <Trauma_Thought_EnjoyedBeating.stages.0.label>j'ai aimé le tabasser</Trauma_Thought_EnjoyedBeating.stages.0.label>
+  <Trauma_Thought_EnjoyedBeating.stages.0.description>Cogner ce prisonnier, ça faisait du bien.</Trauma_Thought_EnjoyedBeating.stages.0.description>
+
+</LanguageData>

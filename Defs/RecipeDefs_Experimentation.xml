@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <!--
+    Module D (Slice 3) : vivisection, mutilations (acide/estropier), experimentation. Dispo de
+    base (core mod). Heritent de Trauma_SurgeryBase. Ciblent colons ET prisonniers. isViolation :
+    claque faction si la cible appartient a une autre faction.
+  -->
+
+  <!-- Vivisection : recupere neutroamine + chemfuel (products), pose Trauma_Vivisected, fort risque
+       de mort (surgerySuccessChanceFactor bas), enseigne beaucoup (workSkillLearnFactor haut). -->
+  <RecipeDef ParentName="Trauma_SurgeryBase">
+    <defName>Trauma_Op_Vivisect</defName>
+    <uiIconThing>Trauma_Icon_Vivisect</uiIconThing>
+    <label>perform vivisection</label>
+    <description>Cut a living subject open to harvest usable material. Maims or kills, and yields neutroamine and chemfuel. The work teaches a great deal.</description>
+    <jobString>Performing vivisection.</jobString>
+    <workerClass>TraumaOfTheRim.Recipe_Vivisect</workerClass>
+    <workAmount>2800</workAmount>
+    <workSkillLearnFactor>40</workSkillLearnFactor>
+    <anesthetize>false</anesthetize>
+    <isViolation>true</isViolation>
+    <surgerySuccessChanceFactor>0.6</surgerySuccessChanceFactor>
+    <skillRequirements>
+      <Medicine>5</Medicine>
+    </skillRequirements>
+    <products>
+      <Neutroamine>5</Neutroamine>
+      <Chemfuel>8</Chemfuel>
+    </products>
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>MedicineHerbal</li>
+          </thingDefs>
+        </filter>
+        <count>1</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>MedicineHerbal</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+  </RecipeDef>
+
+  <!-- Acide au visage : pose Trauma_AcidScars (via MutilationExtension). Crude, sans ingredient. -->
+  <RecipeDef ParentName="Trauma_SurgeryBase">
+    <defName>Trauma_Op_AcidFace</defName>
+    <uiIconThing>Trauma_Icon_AcidFace</uiIconThing>
+    <label>mutilate face with acid</label>
+    <description>Burn the subject's face with acid. Permanent scarring and lasting trauma.</description>
+    <jobString>Burning face with acid.</jobString>
+    <workerClass>TraumaOfTheRim.Recipe_Mutilation</workerClass>
+    <workAmount>1200</workAmount>
+    <anesthetize>false</anesthetize>
+    <isViolation>true</isViolation>
+    <skillRequirements>
+      <Medicine>1</Medicine>
+    </skillRequirements>
+    <modExtensions>
+      <li Class="TraumaOfTheRim.MutilationExtension">
+        <hediff>Trauma_AcidScars</hediff>
+      </li>
+    </modExtensions>
+  </RecipeDef>
+
+  <!-- Estropier : pose Trauma_Crippled (via MutilationExtension). -->
+  <RecipeDef ParentName="Trauma_SurgeryBase">
+    <defName>Trauma_Op_Cripple</defName>
+    <uiIconThing>Trauma_Icon_Cripple</uiIconThing>
+    <label>cripple</label>
+    <description>Break the subject's legs and let them set wrong. Lasting loss of movement and trauma.</description>
+    <jobString>Crippling subject.</jobString>
+    <workerClass>TraumaOfTheRim.Recipe_Mutilation</workerClass>
+    <workAmount>1200</workAmount>
+    <anesthetize>false</anesthetize>
+    <isViolation>true</isViolation>
+    <skillRequirements>
+      <Medicine>1</Medicine>
+    </skillRequirements>
+    <modExtensions>
+      <li Class="TraumaOfTheRim.MutilationExtension">
+        <hediff>Trauma_Crippled</hediff>
+      </li>
+    </modExtensions>
+  </RecipeDef>
+
+  <!-- Experimentation : "sac a XP". Grosse XP Medecine, blesse sans tuer, repetable.
+       surgerySuccessChanceFactor haut (echec rare). Op sur table = logique. -->
+  <RecipeDef ParentName="Trauma_SurgeryBase">
+    <defName>Trauma_Op_Experiment</defName>
+    <label>medical experimentation</label>
+    <description>Run crude experiments on a captive body. Teaches the surgeon a great deal and leaves the subject hurt but alive. Repeatable.</description>
+    <jobString>Experimenting on subject.</jobString>
+    <workerClass>TraumaOfTheRim.Recipe_Experiment</workerClass>
+    <workAmount>2000</workAmount>
+    <workSkillLearnFactor>25</workSkillLearnFactor>
+    <anesthetize>false</anesthetize>
+    <isViolation>true</isViolation>
+    <surgerySuccessChanceFactor>2.0</surgerySuccessChanceFactor>
+    <skillRequirements>
+      <Medicine>3</Medicine>
+    </skillRequirements>
+  </RecipeDef>
+
+</Defs>

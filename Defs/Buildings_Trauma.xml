@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <!--
+    Bureau de therapie. Le colon-therapeute s'y installe pour conduire une seance.
+    Expose Trauma_TherapyEffectivenessFactor (lu par le JobDriver via GetStatValue),
+    module par la qualite du meuble (StatPart_Quality cote StatDef).
+    Texture custom du mod : Things/Building/Furniture/Trauma_PsychDesk (Graphic_Multi, 4 facings
+    identiques, meuble carre symetrique).
+  -->
+  <ThingDef ParentName="BuildingBase">
+    <defName>Trauma_PsychDesk</defName>
+    <label>therapy desk</label>
+    <description>A calm desk for counseling sessions. A skilled therapist works faster and reaches deeper relief here. Better craftsmanship improves the outcome.</description>
+    <thingClass>Building</thingClass>
+    <graphicData>
+      <texPath>Things/Building/Furniture/Trauma_PsychDesk</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <drawSize>(1,1)</drawSize>
+    </graphicData>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <fillPercent>0.4</fillPercent>
+    <pathCost>50</pathCost>
+    <size>(1,1)</size>
+    <hasInteractionCell>true</hasInteractionCell>
+    <interactionCellOffset>(0,0,-1)</interactionCellOffset>
+    <designationCategory>Misc</designationCategory>
+    <statBases>
+      <MaxHitPoints>120</MaxHitPoints>
+      <WorkToBuild>3500</WorkToBuild>
+      <Mass>15</Mass>
+      <Flammability>1.0</Flammability>
+      <Beauty>4</Beauty>
+      <Trauma_TherapyEffectivenessFactor>1.15</Trauma_TherapyEffectivenessFactor>
+    </statBases>
+    <costList>
+      <WoodLog>80</WoodLog>
+      <Steel>20</Steel>
+    </costList>
+    <comps>
+      <li>
+        <compClass>CompQuality</compClass>
+      </li>
+    </comps>
+  </ThingDef>
+
+</Defs>

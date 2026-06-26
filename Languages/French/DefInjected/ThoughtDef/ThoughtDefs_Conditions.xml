@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- 1. PTSD -->
+  <Trauma_PTSD_Mood.stages.0.label>sur le qui-vive</Trauma_PTSD_Mood.stages.0.label>
+  <Trauma_PTSD_Mood.stages.0.description>Je n'arrive pas à me détendre. Une partie de moi est encore là-bas, à attendre que ça recommence.</Trauma_PTSD_Mood.stages.0.description>
+  <Trauma_PTSD_Mood.stages.1.label>hanté par ça</Trauma_PTSD_Mood.stages.1.label>
+  <Trauma_PTSD_Mood.stages.1.description>Les souvenirs me prennent par surprise. Un bruit, une odeur, et je suis de retour dans le pire.</Trauma_PTSD_Mood.stages.1.description>
+  <Trauma_PTSD_Mood.stages.2.label>jamais sorti du combat</Trauma_PTSD_Mood.stages.2.label>
+  <Trauma_PTSD_Mood.stages.2.description>Mon corps n'a jamais rendu les armes. Je suis épuisé, chassé par mon propre esprit, sans issue.</Trauma_PTSD_Mood.stages.2.description>
+
+  <!-- 2. Dépression majeure -->
+  <Trauma_Depression_Mood.stages.0.label>alourdi</Trauma_Depression_Mood.stages.0.label>
+  <Trauma_Depression_Mood.stages.0.description>Tout pèse plus qu'il ne devrait. Passer la journée est une lutte.</Trauma_Depression_Mood.stages.0.description>
+  <Trauma_Depression_Mood.stages.1.label>les couleurs parties</Trauma_Depression_Mood.stages.1.label>
+  <Trauma_Depression_Mood.stages.1.description>Rien ne m'atteint plus. Je fais les gestes et ne ressens rien du tout.</Trauma_Depression_Mood.stages.1.description>
+  <Trauma_Depression_Mood.stages.2.label>qui se noie</Trauma_Depression_Mood.stages.2.label>
+  <Trauma_Depression_Mood.stages.2.description>Il n'y a pas de fond. Je n'arrive plus à me souvenir de la dernière fois que quelque chose comptait.</Trauma_Depression_Mood.stages.2.description>
+
+  <!-- 3. Anxiété généralisée -->
+  <Trauma_Anxiety_Mood.stages.0.label>mal à l'aise</Trauma_Anxiety_Mood.stages.0.label>
+  <Trauma_Anxiety_Mood.stages.0.description>Quelque chose ne va pas, je ne saurais pas dire quoi. Je n'arrive jamais à me poser.</Trauma_Anxiety_Mood.stages.0.description>
+  <Trauma_Anxiety_Mood.stages.1.label>toujours aux aguets</Trauma_Anxiety_Mood.stages.1.label>
+  <Trauma_Anxiety_Mood.stages.1.description>Mon esprit file vers tous les pires scénarios. Il n'y a pas d'interrupteur.</Trauma_Anxiety_Mood.stages.1.description>
+  <Trauma_Anxiety_Mood.stages.2.label>à bout de nerfs</Trauma_Anxiety_Mood.stages.2.label>
+  <Trauma_Anxiety_Mood.stages.2.description>La peur constante m'a vidé. Je suis fatigué d'une façon que le sommeil ne répare pas.</Trauma_Anxiety_Mood.stages.2.description>
+
+  <!-- 4. Trouble panique -->
+  <Trauma_Panic_Mood.stages.0.label>nerveux</Trauma_Panic_Mood.stages.0.label>
+  <Trauma_Panic_Mood.stages.0.description>Mon cœur s'emballe sans raison. Je ne sais jamais quand la prochaine vague va frapper.</Trauma_Panic_Mood.stages.0.description>
+  <Trauma_Panic_Mood.stages.1.label>redoutant la prochaine crise</Trauma_Panic_Mood.stages.1.label>
+  <Trauma_Panic_Mood.stages.1.description>Les crises arrivent de nulle part et prennent tout. Maintenant j'ai peur de la peur elle-même.</Trauma_Panic_Mood.stages.1.description>
+  <Trauma_Panic_Mood.stages.2.label>à sa merci</Trauma_Panic_Mood.stages.2.label>
+  <Trauma_Panic_Mood.stages.2.description>La terreur me possède. Elle frappe quand elle veut et me laisse à chaque fois à plat.</Trauma_Panic_Mood.stages.2.description>
+
+  <!-- 5. Paranoïa -->
+  <Trauma_Paranoia_Mood.stages.0.label>méfiant</Trauma_Paranoia_Mood.stages.0.label>
+  <Trauma_Paranoia_Mood.stages.0.description>Je n'arrive pas vraiment à faire confiance aux gens autour de moi. Ils cachent quelque chose, j'en suis sûr.</Trauma_Paranoia_Mood.stages.0.description>
+  <Trauma_Paranoia_Mood.stages.1.label>qui surveille tout le monde</Trauma_Paranoia_Mood.stages.1.label>
+  <Trauma_Paranoia_Mood.stages.1.description>Chaque regard, chaque murmure me vise. Il faut que je garde une longueur d'avance sur eux.</Trauma_Paranoia_Mood.stages.1.description>
+  <Trauma_Paranoia_Mood.stages.2.label>entouré d'ennemis</Trauma_Paranoia_Mood.stages.2.label>
+  <Trauma_Paranoia_Mood.stages.2.description>Ils sont tous de connivence. Personne n'est sûr, rien n'est ce qu'il paraît, et je suis seul contre tous.</Trauma_Paranoia_Mood.stages.2.description>
+
+  <!-- 6. Trouble bipolaire -->
+  <Trauma_Bipolar_Mood.stages.0.label>déséquilibré</Trauma_Bipolar_Mood.stages.0.label>
+  <Trauma_Bipolar_Mood.stages.0.description>Mon humeur ne veut pas rester en place. Un jour je touche les étoiles, le lendemain je peux à peine bouger.</Trauma_Bipolar_Mood.stages.0.description>
+  <Trauma_Bipolar_Mood.stages.1.label>qui oscille fort</Trauma_Bipolar_Mood.stages.1.label>
+  <Trauma_Bipolar_Mood.stages.1.description>Les bas me tirent vers le fond et les hauts me jettent du bord des falaises. Je ne sais jamais de quel côté je tombe.</Trauma_Bipolar_Mood.stages.1.description>
+  <Trauma_Bipolar_Mood.stages.2.label>dans les profondeurs</Trauma_Bipolar_Mood.stages.2.label>
+  <Trauma_Bipolar_Mood.stages.2.description>L'écrasement après le sommet est le pire. Tout ce que j'ai fait là-haut est dû ici-bas.</Trauma_Bipolar_Mood.stages.2.description>
+
+  <!-- 7. Épisodes dissociatifs -->
+  <Trauma_Dissociation_Mood.stages.0.label>loin</Trauma_Dissociation_Mood.stages.0.label>
+  <Trauma_Dissociation_Mood.stages.0.description>Les choses semblent un peu irréelles, comme si je me regardais de quelque part d'autre.</Trauma_Dissociation_Mood.stages.0.description>
+  <Trauma_Dissociation_Mood.stages.1.label>pas vraiment là</Trauma_Dissociation_Mood.stages.1.label>
+  <Trauma_Dissociation_Mood.stages.1.description>Le monde est devenu plat et distant. Je fais les choses sans jamais être vraiment présent pour elles.</Trauma_Dissociation_Mood.stages.1.description>
+  <Trauma_Dissociation_Mood.stages.2.label>décroché</Trauma_Dissociation_Mood.stages.2.label>
+  <Trauma_Dissociation_Mood.stages.2.description>J'ai perdu prise sur ce qui est réel. Des heures disparaissent et je ne sais pas où je suis allé.</Trauma_Dissociation_Mood.stages.2.description>
+
+  <!-- 8. Cauchemars chroniques -->
+  <Trauma_Nightmares_Mood.stages.0.label>mal dormi</Trauma_Nightmares_Mood.stages.0.label>
+  <Trauma_Nightmares_Mood.stages.0.description>Les rêves continuent de me réveiller. Je ne me sens plus jamais reposé.</Trauma_Nightmares_Mood.stages.0.description>
+  <Trauma_Nightmares_Mood.stages.1.label>redoutant le sommeil</Trauma_Nightmares_Mood.stages.1.label>
+  <Trauma_Nightmares_Mood.stages.1.description>Nuit après nuit les mêmes horreurs reviennent. Je commence à avoir peur de fermer les yeux.</Trauma_Nightmares_Mood.stages.1.description>
+  <Trauma_Nightmares_Mood.stages.2.label>tournant à vide</Trauma_Nightmares_Mood.stages.2.label>
+  <Trauma_Nightmares_Mood.stages.2.description>Le vrai repos a disparu. Je me traîne dans les journées, creux et usé.</Trauma_Nightmares_Mood.stages.2.description>
+
+  <!-- 9. Choc de combat -->
+  <Trauma_CombatShock_Mood.stages.0.label>en train de redescendre</Trauma_CombatShock_Mood.stages.0.label>
+  <Trauma_CombatShock_Mood.stages.0.description>Le combat est fini mais mon corps n'a pas suivi. J'ai juste besoin de respirer.</Trauma_CombatShock_Mood.stages.0.description>
+  <Trauma_CombatShock_Mood.stages.1.label>encore secoué</Trauma_CombatShock_Mood.stages.1.label>
+  <Trauma_CombatShock_Mood.stages.1.description>Mes mains ne s'arrêtent pas de trembler. Chaque bruit me fait sursauter.</Trauma_CombatShock_Mood.stages.1.description>
+  <Trauma_CombatShock_Mood.stages.2.label>encore dedans</Trauma_CombatShock_Mood.stages.2.label>
+  <Trauma_CombatShock_Mood.stages.2.description>La bataille continue de se rejouer derrière mes yeux. Je n'arrive pas à me dire que je suis en sécurité.</Trauma_CombatShock_Mood.stages.2.description>
+
+  <!-- 10. Terreur du vide -->
+  <Trauma_VoidTerror_Mood.stages.0.label>ébranlé par ça</Trauma_VoidTerror_Mood.stages.0.label>
+  <Trauma_VoidTerror_Mood.stages.0.description>J'ai vu quelque chose là-bas. Je ne peux pas l'effacer, et je ne peux pas l'expliquer.</Trauma_VoidTerror_Mood.stages.0.description>
+  <Trauma_VoidTerror_Mood.stages.1.label>marqué par le vide</Trauma_VoidTerror_Mood.stages.1.label>
+  <Trauma_VoidTerror_Mood.stages.1.description>La forme en demeure. Les autres peuvent voir que quelque chose est revenu cassé en moi.</Trauma_VoidTerror_Mood.stages.1.description>
+  <Trauma_VoidTerror_Mood.stages.2.label>ça a regardé en retour</Trauma_VoidTerror_Mood.stages.2.label>
+  <Trauma_VoidTerror_Mood.stages.2.description>Ça me connaît maintenant. La raison ne me donne rien à tenir, et personne ne peut me suivre là où j'ai été.</Trauma_VoidTerror_Mood.stages.2.description>
+
+  <!-- 11. Culpabilité du survivant -->
+  <Trauma_SurvivorGuilt_Mood.stages.0.label>ça n'aurait pas dû être moi</Trauma_SurvivorGuilt_Mood.stages.0.label>
+  <Trauma_SurvivorGuilt_Mood.stages.0.description>Ils sont partis et je suis encore là. Je ne comprends pas pourquoi j'ai mérité de vivre.</Trauma_SurvivorGuilt_Mood.stages.0.description>
+  <Trauma_SurvivorGuilt_Mood.stages.1.label>hanté par les disparus</Trauma_SurvivorGuilt_Mood.stages.1.label>
+  <Trauma_SurvivorGuilt_Mood.stages.1.description>Je vois leurs visages dans le silence. Je continue à me demander ce que j'aurais pu faire différemment.</Trauma_SurvivorGuilt_Mood.stages.1.description>
+  <Trauma_SurvivorGuilt_Mood.stages.2.label>écrasé d'avoir survécu</Trauma_SurvivorGuilt_Mood.stages.2.label>
+  <Trauma_SurvivorGuilt_Mood.stages.2.description>Vivre ressemble à une dette que je ne pourrai jamais rembourser. Leurs morts pèsent sur moi chaque heure de veille.</Trauma_SurvivorGuilt_Mood.stages.2.description>
+
+  <!-- 12. Ferveur destructrice (atypique : malus faible puis positif) -->
+  <Trauma_Fervor_Mood.stages.0.label>agité</Trauma_Fervor_Mood.stages.0.label>
+  <Trauma_Fervor_Mood.stages.0.description>Quelque chose brûle en moi. Je ne suis pas sûr que ce soit une bonne chose, mais ça ressemble à un but.</Trauma_Fervor_Mood.stages.0.description>
+  <Trauma_Fervor_Mood.stages.1.label>rempli de conviction</Trauma_Fervor_Mood.stages.1.label>
+  <Trauma_Fervor_Mood.stages.1.description>Le doute a disparu. Je sais exactement ce qui doit être fait, et rien ne se mettra en travers de ma route.</Trauma_Fervor_Mood.stages.1.description>
+  <Trauma_Fervor_Mood.stages.2.label>juste et embrasé</Trauma_Fervor_Mood.stages.2.label>
+  <Trauma_Fervor_Mood.stages.2.description>Je n'ai jamais été si certain, si vivant. Le feu est mien à répandre, et c'est glorieux.</Trauma_Fervor_Mood.stages.2.description>
+
+</LanguageData>

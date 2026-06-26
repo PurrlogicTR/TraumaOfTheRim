@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <!--
+    Fournisseur de job pour la therapie. Cible = un autre colon porteur d'un trauma actif.
+    Le scanner C# (WorkGiver_DoTherapy) choisit le patient. Talking+Hearing requis :
+    pas de therapie sans pouvoir parler ni entendre.
+  -->
+  <WorkGiverDef>
+    <defName>Trauma_DoTherapy</defName>
+    <giverClass>TraumaOfTheRim.WorkGiver_DoTherapy</giverClass>
+    <workType>Trauma_Therapy</workType>
+    <verb>do therapy with</verb>
+    <gerund>doing therapy with</gerund>
+    <priorityInType>100</priorityInType>
+    <requiredCapacities>
+      <li>Talking</li>
+      <li>Hearing</li>
+    </requiredCapacities>
+  </WorkGiverDef>
+
+</Defs>

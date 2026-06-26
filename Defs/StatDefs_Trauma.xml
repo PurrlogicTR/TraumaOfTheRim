@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <!--
+    Stats de building lues par le C# via GetStatValue, sur le modele vanilla de
+    SurgerySuccessChanceFactor ("the chance ... when performed here").
+    La qualite du building module la stat finale via StatPart_Quality : c'est le
+    mecanisme vanilla reel. Le brief demandait <statFactors><li>Quality</li></statFactors>,
+    mais "Quality" n'est PAS un StatDef vanilla (c'est un TransferableSorterDef) : un
+    <statFactors> pointant dessus echouerait au chargement. StatPart_Quality donne
+    exactement l'effet voulu (un meuble Masterwork rend la stat plus haute, sans code).
+  -->
+
+  <StatDef>
+    <defName>Trauma_TherapyEffectivenessFactor</defName>
+    <label>therapy effectiveness factor</label>
+    <description>A multiplier to therapy speed and relief for sessions conducted at this building. Higher quality work improves the outcome.</description>
+    <category>Building</category>
+    <defaultBaseValue>1</defaultBaseValue>
+    <minValue>0</minValue>
+    <toStringStyle>PercentZero</toStringStyle>
+    <parts>
+      <li Class="StatPart_Quality">
+        <factorAwful>0.85</factorAwful>
+        <factorPoor>0.95</factorPoor>
+        <factorNormal>1.00</factorNormal>
+        <factorGood>1.10</factorGood>
+        <factorExcellent>1.20</factorExcellent>
+        <factorMasterwork>1.35</factorMasterwork>
+        <factorLegendary>1.50</factorLegendary>
+      </li>
+    </parts>
+  </StatDef>
+
+</Defs>

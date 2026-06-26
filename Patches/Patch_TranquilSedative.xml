@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Patch>
+
+  <!--
+    Rattache la drogue Trauma_Drug_Tranquil (deja definie dans
+    Defs/ThingDefs_Drugs_Trauma.xml) a la famille pharmaco "sedative".
+
+    On NE redefinit PAS Tranquil. On AJOUTE un doer de modulation a sa liste
+    <outcomeDoers> existante. A l'ingestion, en plus de son hediff calmant
+    (Trauma_Hediff_Tranquil, conserve intact), le sedatif module desormais la
+    severity des conditions selon leur ConditionExtension :
+      - aide   : cauchemars, choc de combat, ferveur (sedative dans helpedByChemicals)
+      - aggrave : depression, survivor's guilt en usage solo (sedative dans
+                  worsenedByChemicals : "masque sans soigner")
+
+    Le sens est porte par la condition, pas par ce patch : ici on declare juste
+    le <chemical> du sedatif.
+
+    PatchOperationAdd sur .../outcomeDoers ajoute notre <li> a la liste existante
+    sans toucher au doer GiveHediff deja present.
+  -->
+  <Operation Class="PatchOperationAdd">
+    <xpath>/Defs/ThingDef[defName="Trauma_Drug_Tranquil"]/ingestible/outcomeDoers</xpath>
+    <value>
+      <li Class="TraumaOfTheRim.IngestionOutcomeDoer_TraumaModulate">
+        <chemical>Trauma_Chem_Sedative</chemical>
+        <helpSeverityPerDose>0.18</helpSeverityPerDose>
+        <worsenSeverityPerDose>0.08</worsenSeverityPerDose>
+      </li>
+    </value>
+  </Operation>
+
+</Patch>

@@ -1,0 +1,272 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <!--
+    Medocs psychiatriques. 4 drogues MEDICALES craftables au DrugLab. Calquees sur le
+    pattern vanilla Penoxycyline / WakeUp (ParentName MakeableDrugPillBase).
+
+    Deux voies d'effet, selon que l'action du medoc est rapide ou progressive :
+      - Effet A LA PRISE (anxiolytique, antipsychotique) : un seul
+        IngestionOutcomeDoer_TraumaModulate qui module la severity a l'ingestion.
+      - Effet PROLONGE (antidepresseur, stabilisateur) : la drogue pose un hediff "actif"
+        (Hediff_High, transitoire) qui porte HediffComp_TraumaModulate et pousse la
+        severity un peu chaque tick tant qu'il dure. Plus realiste (un antidepresseur
+        agit sur plusieurs jours).
+
+    Dans les deux cas le SENS de l'effet (allege ou aggrave) vient de la condition :
+    chaque HediffDef Trauma_* declare helpedByChemicals / worsenedByChemicals via sa
+    ConditionExtension. Le medoc ne fait que fournir son <chemical> ; c'est la condition
+    portee par le pawn qui decide du signe. Un meme cachet calme l'anxiete ET peut creuser
+    la depression si le pawn porte les deux, sans une ligne de C# de plus.
+
+    Tolerance / addiction / overdose : geres par CompProperties_Drug vanilla. On reste
+    minimal (medocs propres, addiction nulle), overdose legere conservee pour le risque
+    d'abus. texPath : textures custom du mod (Things/Item/Drug/Trauma_*, Graphic_StackCount).
+    techLevel Industrial, cout Neutroamine, recette au DrugLab.
+  -->
+
+  <!-- ============================ ANTIDEPRESSANT (effet prolonge) ============================ -->
+
+  <ThingDef ParentName="MakeableDrugPillBase">
+    <defName>Trauma_Drug_Antidepressant</defName>
+    <label>antidepressant</label>
+    <description>A psychiatric compound that slowly lifts the weight of depression and grief. It works over days, not minutes. Used alone against bipolar swings it can tip a colonist into a manic high.</description>
+    <possessionCount>5</possessionCount>
+    <descriptionHyperlinks>
+      <HediffDef>Trauma_Hediff_AntidepressantActive</HediffDef>
+    </descriptionHyperlinks>
+    <graphicData>
+      <texPath>Things/Item/Drug/Trauma_Antidepressant</texPath>
+      <graphicClass>Graphic_StackCount</graphicClass>
+    </graphicData>
+    <socialPropernessMatters>false</socialPropernessMatters>
+    <rotatable>false</rotatable>
+    <statBases>
+      <WorkToMake>900</WorkToMake>
+      <MarketValue>26</MarketValue>
+      <Mass>0.005</Mass>
+      <Flammability>0.7</Flammability>
+    </statBases>
+    <techLevel>Industrial</techLevel>
+    <ingestible>
+      <drugCategory>Medical</drugCategory>
+      <outcomeDoers>
+        <!-- Pose le hediff actif : c'est LUI qui module la severity dans la duree. -->
+        <li Class="IngestionOutcomeDoer_GiveHediff">
+          <hediffDef>Trauma_Hediff_AntidepressantActive</hediffDef>
+          <severity>1.0</severity>
+        </li>
+      </outcomeDoers>
+    </ingestible>
+    <costList>
+      <Neutroamine>2</Neutroamine>
+    </costList>
+    <recipeMaker>
+      <recipeUsers>
+        <li>DrugLab</li>
+      </recipeUsers>
+      <displayPriority>2210</displayPriority>
+    </recipeMaker>
+    <comps>
+      <li Class="CompProperties_Drug">
+        <listOrder>1020</listOrder>
+        <overdoseSeverityOffset>0.06~0.14</overdoseSeverityOffset>
+        <largeOverdoseChance>0.01</largeOverdoseChance>
+      </li>
+    </comps>
+  </ThingDef>
+
+  <HediffDef>
+    <defName>Trauma_Hediff_AntidepressantActive</defName>
+    <hediffClass>Hediff_High</hediffClass>
+    <label>antidepressant</label>
+    <description>Antidepressant in the bloodstream. While it lasts, it gradually eases depressive conditions.</description>
+    <defaultLabelColor>(0.5, 0.7, 0.85)</defaultLabelColor>
+    <scenarioCanAdd>false</scenarioCanAdd>
+    <maxSeverity>1.0</maxSeverity>
+    <isBad>false</isBad>
+    <comps>
+      <!-- Decay lent : l'effet s'etale sur environ deux jours. -->
+      <li Class="HediffCompProperties_SeverityPerDay">
+        <severityPerDay>-0.5</severityPerDay>
+        <showHoursToRecover>true</showHoursToRecover>
+      </li>
+      <!-- Moteur de modulation prolongee. chemical = la famille antidepresseur. -->
+      <li Class="TraumaOfTheRim.HediffCompProperties_TraumaModulate">
+        <chemical>Trauma_Chem_Antidepressant</chemical>
+        <helpSeverityPerDay>0.35</helpSeverityPerDay>
+        <worsenSeverityPerDay>0.25</worsenSeverityPerDay>
+      </li>
+    </comps>
+  </HediffDef>
+
+  <!-- ============================ ANXIOLYTIC (effet a la prise) ============================ -->
+
+  <ThingDef ParentName="MakeableDrugPillBase">
+    <defName>Trauma_Drug_Anxiolytic</defName>
+    <label>anxiolytic</label>
+    <description>A fast-acting calming agent. It cuts through anxiety and panic on the spot and softens the hypervigilance of combat trauma. Of little use against depression, which it can quietly deepen.</description>
+    <possessionCount>5</possessionCount>
+    <graphicData>
+      <!-- Asset custom du mod. Graphic_StackCount charge _a/_b/_c (1 / quelques / vrac). -->
+      <texPath>Things/Item/Drug/Trauma_Anxiolytic</texPath>
+      <graphicClass>Graphic_StackCount</graphicClass>
+    </graphicData>
+    <socialPropernessMatters>false</socialPropernessMatters>
+    <rotatable>false</rotatable>
+    <statBases>
+      <WorkToMake>800</WorkToMake>
+      <MarketValue>22</MarketValue>
+      <Mass>0.005</Mass>
+      <Flammability>0.7</Flammability>
+    </statBases>
+    <techLevel>Industrial</techLevel>
+    <ingestible>
+      <drugCategory>Medical</drugCategory>
+      <outcomeDoers>
+        <li Class="TraumaOfTheRim.IngestionOutcomeDoer_TraumaModulate">
+          <chemical>Trauma_Chem_Anxiolytic</chemical>
+          <helpSeverityPerDose>0.20</helpSeverityPerDose>
+          <worsenSeverityPerDose>0.08</worsenSeverityPerDose>
+        </li>
+      </outcomeDoers>
+    </ingestible>
+    <costList>
+      <Neutroamine>2</Neutroamine>
+    </costList>
+    <recipeMaker>
+      <recipeUsers>
+        <li>DrugLab</li>
+      </recipeUsers>
+      <displayPriority>2220</displayPriority>
+    </recipeMaker>
+    <comps>
+      <li Class="CompProperties_Drug">
+        <listOrder>1030</listOrder>
+        <overdoseSeverityOffset>0.06~0.16</overdoseSeverityOffset>
+        <largeOverdoseChance>0.02</largeOverdoseChance>
+      </li>
+    </comps>
+  </ThingDef>
+
+  <!-- ============================ ANTIPSYCHOTIC (effet a la prise) ============================ -->
+
+  <ThingDef ParentName="MakeableDrugPillBase">
+    <defName>Trauma_Drug_Antipsychotic</defName>
+    <label>antipsychotic</label>
+    <description>A compound that anchors a fractured mind back in the real. It blunts paranoia, void terror and destructive fervor. It does little for plain sadness.</description>
+    <possessionCount>5</possessionCount>
+    <graphicData>
+      <texPath>Things/Item/Drug/Trauma_Antipsychotic</texPath>
+      <graphicClass>Graphic_StackCount</graphicClass>
+    </graphicData>
+    <socialPropernessMatters>false</socialPropernessMatters>
+    <rotatable>false</rotatable>
+    <statBases>
+      <WorkToMake>950</WorkToMake>
+      <MarketValue>30</MarketValue>
+      <Mass>0.005</Mass>
+      <Flammability>0.7</Flammability>
+    </statBases>
+    <techLevel>Industrial</techLevel>
+    <ingestible>
+      <drugCategory>Medical</drugCategory>
+      <outcomeDoers>
+        <li Class="TraumaOfTheRim.IngestionOutcomeDoer_TraumaModulate">
+          <chemical>Trauma_Chem_Antipsychotic</chemical>
+          <helpSeverityPerDose>0.18</helpSeverityPerDose>
+          <worsenSeverityPerDose>0.10</worsenSeverityPerDose>
+        </li>
+      </outcomeDoers>
+    </ingestible>
+    <costList>
+      <Neutroamine>3</Neutroamine>
+    </costList>
+    <recipeMaker>
+      <recipeUsers>
+        <li>DrugLab</li>
+      </recipeUsers>
+      <displayPriority>2230</displayPriority>
+    </recipeMaker>
+    <comps>
+      <li Class="CompProperties_Drug">
+        <listOrder>1040</listOrder>
+        <overdoseSeverityOffset>0.08~0.18</overdoseSeverityOffset>
+        <largeOverdoseChance>0.02</largeOverdoseChance>
+      </li>
+    </comps>
+  </ThingDef>
+
+  <!-- ============================ MOOD STABILIZER (effet prolonge) ============================ -->
+
+  <ThingDef ParentName="MakeableDrugPillBase">
+    <defName>Trauma_Drug_Stabilizer</defName>
+    <label>mood stabilizer</label>
+    <description>A slow-release agent that flattens the peaks and troughs of bipolar disorder. The single most effective lever against mood cycling. It builds up over days.</description>
+    <possessionCount>5</possessionCount>
+    <descriptionHyperlinks>
+      <HediffDef>Trauma_Hediff_StabilizerActive</HediffDef>
+    </descriptionHyperlinks>
+    <graphicData>
+      <texPath>Things/Item/Drug/Trauma_Stabilizer</texPath>
+      <graphicClass>Graphic_StackCount</graphicClass>
+    </graphicData>
+    <socialPropernessMatters>false</socialPropernessMatters>
+    <rotatable>false</rotatable>
+    <statBases>
+      <WorkToMake>1000</WorkToMake>
+      <MarketValue>32</MarketValue>
+      <Mass>0.005</Mass>
+      <Flammability>0.7</Flammability>
+    </statBases>
+    <techLevel>Industrial</techLevel>
+    <ingestible>
+      <drugCategory>Medical</drugCategory>
+      <outcomeDoers>
+        <li Class="IngestionOutcomeDoer_GiveHediff">
+          <hediffDef>Trauma_Hediff_StabilizerActive</hediffDef>
+          <severity>1.0</severity>
+        </li>
+      </outcomeDoers>
+    </ingestible>
+    <costList>
+      <Neutroamine>3</Neutroamine>
+    </costList>
+    <recipeMaker>
+      <recipeUsers>
+        <li>DrugLab</li>
+      </recipeUsers>
+      <displayPriority>2240</displayPriority>
+    </recipeMaker>
+    <comps>
+      <li Class="CompProperties_Drug">
+        <listOrder>1050</listOrder>
+        <overdoseSeverityOffset>0.06~0.14</overdoseSeverityOffset>
+        <largeOverdoseChance>0.01</largeOverdoseChance>
+      </li>
+    </comps>
+  </ThingDef>
+
+  <HediffDef>
+    <defName>Trauma_Hediff_StabilizerActive</defName>
+    <hediffClass>Hediff_High</hediffClass>
+    <label>mood stabilizer</label>
+    <description>Mood stabilizer in the bloodstream. While it lasts, it gradually evens out mood cycling.</description>
+    <defaultLabelColor>(0.5, 0.7, 0.85)</defaultLabelColor>
+    <scenarioCanAdd>false</scenarioCanAdd>
+    <maxSeverity>1.0</maxSeverity>
+    <isBad>false</isBad>
+    <comps>
+      <li Class="HediffCompProperties_SeverityPerDay">
+        <severityPerDay>-0.5</severityPerDay>
+        <showHoursToRecover>true</showHoursToRecover>
+      </li>
+      <li Class="TraumaOfTheRim.HediffCompProperties_TraumaModulate">
+        <chemical>Trauma_Chem_Stabilizer</chemical>
+        <helpSeverityPerDay>0.40</helpSeverityPerDay>
+        <worsenSeverityPerDay>0.20</worsenSeverityPerDay>
+      </li>
+    </comps>
+  </HediffDef>
+
+</Defs>

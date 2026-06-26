@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <!--
+    Module D : le versant RECOMPENSANT de l'arc mad scientist. Pensee SITUATIONNELLE
+    (workerClass) active tant que le colon porte le trait Trauma_MadScience ; le stage
+    suit le degre (1/2/3 -> stage 0/1/2). Il est "en paix" avec le sale boulot : plus
+    il est avance, plus ca le pose. Equilibre le malus social du trait.
+  -->
+  <ThoughtDef>
+    <defName>Trauma_Thought_MadScience</defName>
+    <workerClass>TraumaOfTheRim.ThoughtWorker_MadScience</workerClass>
+    <stages>
+      <li>
+        <label>clinical detachment</label>
+        <description>The work is just work now. It steadies me.</description>
+        <baseMoodEffect>1</baseMoodEffect>
+      </li>
+      <li>
+        <label>cold focus</label>
+        <description>Nothing on that table reaches me anymore. It's almost peaceful.</description>
+        <baseMoodEffect>4</baseMoodEffect>
+      </li>
+      <li>
+        <label>at peace with the work</label>
+        <description>This is the one thing that still feels right. I was made for it.</description>
+        <baseMoodEffect>7</baseMoodEffect>
+      </li>
+    </stages>
+  </ThoughtDef>
+
+</Defs>

@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Patch>
+
+  <!--
+    Compatibilite races moddees.
+
+    Les recettes de Defs/RecipeDefs_Trauma.xml declarent deja
+    <recipeUsers><li>Human</li></recipeUsers>. Cela couvre :
+      - le pawn Human vanilla
+      - toutes les races moddees qui heritent (ParentName) du ThingDef Human
+
+    Certaines races custom (notamment via Humanoid Alien Races) ne derivent PAS
+    de Human et ont leur propre ThingDef + body record. Pour leur ajouter nos
+    operations SANS redefinir leur Def, on AJOUTE nos recipes a leur liste
+    <recipes> via PatchOperationAdd, conditionne par MayRequire : l'operation ne
+    s'execute QUE si le mod cible est present. Aucun hard-crash si le mod est absent.
+
+    Pattern a dupliquer pour chaque race moddee a couvrir : viser le ThingDef de la
+    race et ajouter un noeud <recipes> (cree s'il n'existe pas) listant nos defNames.
+  -->
+
+  <!--
+    EXEMPLE (commente) : Humanoid Alien Races - race generique "Alien".
+    Decommenter et remplacer "Alien" par le defName reel du ThingDef de la race
+    a couvrir. Repeter le bloc par race. PatchOperationAddModExtension n'est pas
+    requis ici : on ajoute juste des recipes.
+
+  <Operation Class="PatchOperationAdd" MayRequire="erdelf.humanoidalienraces">
+    <xpath>/Defs/ThingDef[defName="Alien"]</xpath>
+    <value>
+      <recipes>
+        <li>Trauma_Op_NeuralImplant</li>
+        <li>Trauma_Op_Vivisect</li>
+        <li>Trauma_Op_Experiment</li>
+      </recipes>
+    </value>
+  </Operation>
+  -->
+
+  <!--
+    Note : si la race possede deja un noeud <recipes>, PatchOperationAdd sur le
+    ThingDef cree un SECOND noeud <recipes> -> RimWorld fusionne les listes a la
+    lecture, c'est sans danger. Pour cibler precisement un <recipes> existant,
+    on peut viser .../recipes et ajouter directement les <li>. Les deux marchent.
+    Exemple ciblant une liste existante :
+
+  <Operation Class="PatchOperationAdd" MayRequire="some.modded.race">
+    <xpath>/Defs/ThingDef[defName="SomeModdedRace"]/recipes</xpath>
+    <value>
+      <li>Trauma_Op_NeuralImplant</li>
+      <li>Trauma_Op_Vivisect</li>
+      <li>Trauma_Op_Experiment</li>
+    </value>
+  </Operation>
+  -->
+
+</Patch>

@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <!--
+    Le VRAI cout d'un trauma : le moral. Pensee SITUATIONNELLE pilotee par le hediff.
+    - thoughtClass Thought_Situational : recalculee en continu tant que la condition tient.
+    - workerClass ThoughtWorker_Hediff (vanilla) : active la pensee SI le pawn porte
+      le hediff <hediff>, et cale son stage sur le CurStageIndex du hediff.
+    Resultat : stage du hediff (pilote par la severity) -> stage du thought -> baseMoodEffect.
+    Aucun C#. Quand le trauma est soigne (severity qui baisse, hediff retire), le malus
+    s'allege puis disparait tout seul.
+    Les 3 stages doivent rester alignes (par index) sur les 3 stages de Trauma_Acute.
+  -->
+  <ThoughtDef>
+    <defName>Trauma_MoodLoss</defName>
+    <thoughtClass>Thought_Situational</thoughtClass>
+    <workerClass>ThoughtWorker_Hediff</workerClass>
+    <hediff>Trauma_Acute</hediff>
+    <stages>
+      <!-- Index 0 = stage "fresh" du hediff -->
+      <li>
+        <label>nagging trauma</label>
+        <description>Something is eating at me. I cannot shake it off.</description>
+        <baseMoodEffect>-6</baseMoodEffect>
+      </li>
+      <!-- Index 1 = stage "entrenched" du hediff -->
+      <li>
+        <label>intrusive memories</label>
+        <description>The images come back unbidden. I am losing my grip.</description>
+        <baseMoodEffect>-14</baseMoodEffect>
+      </li>
+      <!-- Index 2 = stage "severe" du hediff -->
+      <li>
+        <label>shattered mind</label>
+        <description>I cannot hold it together anymore. Everything is collapsing inside.</description>
+        <baseMoodEffect>-25</baseMoodEffect>
+      </li>
+    </stages>
+  </ThoughtDef>
+
+</Defs>

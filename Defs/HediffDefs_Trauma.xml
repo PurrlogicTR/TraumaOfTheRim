@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <!--
+    Trauma aigu transitoire. C'est le coeur du systeme (slice MVP).
+    Un seul Hediff, deux polarites portees par la severity :
+      - basse severity  -> stage "settling" (effet quasi nul, le trauma se resorbe)
+      - haute severity   -> stage "acute trauma" (leger malus temporaire)
+    Le HediffComp_Trauma (C#) gere : tirage jackpot-rare a la naissance, timer,
+    cristallisation en TraitDef si non traite. La CHANCE et la DUREE ne sont PAS
+    declarees ici : le comp les lit depuis les ModSettings.
+
+    hediffClass = HediffWithComps (requis pour porter des comps).
+    isBad : laisse a true (un trauma est presque toujours un cout).
+  -->
+  <HediffDef>
+    <defName>Trauma_Acute</defName>
+    <label>acute trauma</label>
+    <description>A fresh psychological wound. Still raw and unsettled. Left untreated it may harden into something permanent; tended in time, it fades.</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <defaultLabelColor>(0.75, 0.55, 0.4)</defaultLabelColor>
+    <scenarioCanAdd>false</scenarioCanAdd>
+    <maxSeverity>1.0</maxSeverity>
+    <!-- Le trauma nait "frais" (stage bas) et empire avec le temps s'il n'est pas traite. -->
+    <initialSeverity>0.15</initialSeverity>
+    <isBad>true</isBad>
+    <!-- Classification framework : cristallise en Trauma_Disposition (+1 vertu / -1 affliction).
+         Comportement identique a avant la generalisation. -->
+    <modExtensions>
+      <li Class="TraumaOfTheRim.ConditionExtension">
+        <conditionCategory>Trauma</conditionCategory>
+        <drugTags>
+          <li>Sedative</li>
+        </drugTags>
+        <positiveTrait>Trauma_Disposition</positiveTrait>
+        <positiveDegree>1</positiveDegree>
+        <negativeTrait>Trauma_Disposition</negativeTrait>
+        <negativeDegree>-1</negativeDegree>
+      </li>
+    </modExtensions>
+    <comps>
+      <!-- Comp custom : tirage de polarite, timer, cristallisation. -->
+      <li Class="TraumaOfTheRim.HediffCompProperties_Trauma"></li>
+      <!-- Aggravation passive : ~0.08 severity/jour sans soin. La severity monte,
+           le stage grimpe, et le moral plonge via le thought Trauma_MoodLoss.
+           La therapie / la drogue Tranquil appliquent une severity negative pour inverser. -->
+      <li Class="HediffCompProperties_SeverityPerDay">
+        <severityPerDay>0.08</severityPerDay>
+      </li>
+    </comps>
+    <stages>
+      <!-- Stage 0 (severity < 0.4) : trauma frais. Cout surtout moral (thought -6). -->
+      <li>
+        <label>fresh</label>
+        <minSeverity>0</minSeverity>
+      </li>
+      <!-- Stage 1 (0.4 - 0.8) : trauma installe. Moral plus lourd (-14) + leger trouble de concentration. -->
+      <li>
+        <label>entrenched</label>
+        <minSeverity>0.4</minSeverity>
+        <capMods>
+          <li>
+            <capacity>Consciousness</capacity>
+            <offset>-0.05</offset>
+          </li>
+        </capMods>
+      </li>
+      <!-- Stage 2 (>= 0.8) : trauma severe non traite. Le moral s'effondre (-25), au bord du break. -->
+      <li>
+        <label>severe</label>
+        <minSeverity>0.8</minSeverity>
+        <capMods>
+          <li>
+            <capacity>Consciousness</capacity>
+            <offset>-0.10</offset>
+          </li>
+        </capMods>
+        <statOffsets>
+          <SocialImpact>-0.15</SocialImpact>
+        </statOffsets>
+      </li>
+    </stages>
+  </HediffDef>
+
+</Defs>

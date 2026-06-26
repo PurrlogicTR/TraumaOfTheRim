@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Patch>
+
+  <!--
+    Module D : greffe le StatPart de maitrise du chirurgien sur MedicalSurgerySuccessChance.
+    Plus le colon realise nos operations sombres, meilleur est son taux de reussite
+    (bonus lisse, plafonne a +12%, lu au runtime par StatPart_SurgeonMastery).
+
+    PatchOperationConditional pour cohabiter avec un mod qui aurait deja ajoute un <parts> :
+      - si <parts> existe : on AJOUTE notre <li>
+      - sinon : on cree le noeud <parts>
+  -->
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/StatDef[defName="MedicalSurgerySuccessChance"]/parts</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/StatDef[defName="MedicalSurgerySuccessChance"]/parts</xpath>
+      <value>
+        <li Class="TraumaOfTheRim.StatPart_SurgeonMastery" />
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>Defs/StatDef[defName="MedicalSurgerySuccessChance"]</xpath>
+      <value>
+        <parts>
+          <li Class="TraumaOfTheRim.StatPart_SurgeonMastery" />
+        </parts>
+      </value>
+    </nomatch>
+  </Operation>
+
+</Patch>

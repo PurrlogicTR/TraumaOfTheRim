@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <!--
+    Pensees situationnelles PERMANENTES liees aux traits de cristallisation.
+    Modele vanilla canonique (cf. trait NaturalMood / Pessimist) :
+      - thoughtClass Thought_Situational : recalculee en continu.
+      - workerClass ThoughtWorker_AlwaysActive : la pensee est active par defaut...
+      - requiredTraits : ...mais SEULEMENT si le pawn porte le trait liste.
+    Resultat : tant que le pawn a le trait, il porte ce malus de moral de fond.
+    Le trait porte aussi des statOffsets surs (TraitDefs_Conditions.xml) : si ce
+    mecanisme de thought-par-trait devait poser souci, le trait reste fonctionnel
+    sans ce thought. Voir l'incertitude signalee en sortie.
+
+    A VERIFIER EN JEU : le couple ThoughtWorker_AlwaysActive + requiredTraits comme
+    source d'un malus de moral permanent lie a un trait (mecanisme vanilla standard,
+    non reverifie verbatim dans cette passe contre le decompile local, absent).
+  -->
+  <ThoughtDef>
+    <defName>Trauma_HollowedMood</defName>
+    <thoughtClass>Thought_Situational</thoughtClass>
+    <workerClass>ThoughtWorker_AlwaysActive</workerClass>
+    <requiredTraits>
+      <li>Trauma_Hollowed</li>
+    </requiredTraits>
+    <stages>
+      <li>
+        <label>hollowed out</label>
+        <description>Nothing reaches all the way in anymore. The colors are there, but they do not land.</description>
+        <baseMoodEffect>-8</baseMoodEffect>
+      </li>
+    </stages>
+  </ThoughtDef>
+
+</Defs>

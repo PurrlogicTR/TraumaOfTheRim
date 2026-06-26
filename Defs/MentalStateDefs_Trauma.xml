@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <!--
+    Etats mentaux custom du systeme de psychiatrie.
+    ADDITIF strict : defNames prefixes Trauma_, aucune redefinition d'un Def vanilla.
+    Les etats vanilla reutilises (Wander_Sad, Tantrum, Berserk, PanicFlee, etc.) ne
+    sont PAS redeclares ici : les conditions les referencent par leur defName vanilla
+    dans leurs mentalStateGivers.
+  -->
+
+  <!--
+    Trauma_Flashback : le pawn "revit la scene" et s'en prend a un objet.
+    XML pur : stateClass / workerClass vanilla (TargetedTantrum). Pas de ParentName
+    (l'abstract parent Core des tantrums n'est pas garanti stable), tous les champs
+    sont declares explicitement pour zero dependance de chargement.
+    category Aggro : un flashback violent profite du facteur de selection des genes
+    agressifs/dead-calm, coherent avec un episode de rage revecue.
+    Pose par l'agent conditions via mentalStateGivers sur les stades concernes
+    (PTSD, CombatShock notamment) et/ou via le couplage moral du trait cristallise.
+  -->
+  <MentalStateDef>
+    <defName>Trauma_Flashback</defName>
+    <label>flashback</label>
+    <stateClass>Verse.AI.MentalState_TargetedTantrum</stateClass>
+    <workerClass>Verse.AI.MentalStateWorker_TargetedTantrum</workerClass>
+    <category>Aggro</category>
+    <colonistsOnly>true</colonistsOnly>
+    <blockNormalThoughts>true</blockNormalThoughts>
+    <recoveryMtbDays>0.12</recoveryMtbDays>
+    <minTicksBeforeRecovery>2500</minTicksBeforeRecovery>
+    <maxTicksBeforeRecovery>9000</maxTicksBeforeRecovery>
+    <nameColor>(0.65, 0.20, 0.20)</nameColor>
+    <beginLetterLabel>Flashback</beginLetterLabel>
+    <beginLetter>{0} is reliving the scene. Caught in a flashback, they lash out at {1}.</beginLetter>
+    <beginLetterDef>NegativeEvent</beginLetterDef>
+    <baseInspectLine>Mental state: reliving the scene</baseInspectLine>
+  </MentalStateDef>
+
+  <!--
+    Trauma_SelfHarmCrisis : crise aigue d'automutilation.
+    CADRE MATURE, RARE, NON LETAL PAR CONSTRUCTION.
+      - stateClass custom : blessures bornees, parties non vitales, cap dur (3),
+        jamais DamageUntilDead / SimulateKilled. Voir MentalState_SelfHarmCrisis.cs.
+      - workerClass custom : gate moral effondre + respect du toggle joueur.
+        Le gate "stade extreme" est assure par le placement du MentalStateGiver
+        (sur le stage severe des conditions a risque, cote agent conditions).
+      - recoverFromDowned / recoverFromSleep a true : une mise a terre, une
+        arrestation ou le sommeil stoppent la crise. Le joueur garde l'agentivite.
+      - requiredCapacities Manipulation : le pawn doit pouvoir agir.
+      - intensity portee par le MentalBreakDef associe (Extreme), pas ici.
+    Le toggle settings (enableSelfHarm) neutralise entierement ce palier sans
+    casser le reste du systeme.
+  -->
+  <MentalStateDef>
+    <defName>Trauma_SelfHarmCrisis</defName>
+    <label>crisis</label>
+    <stateClass>TraumaOfTheRim.MentalState_SelfHarmCrisis</stateClass>
+    <workerClass>TraumaOfTheRim.MentalStateWorker_SelfHarmCrisis</workerClass>
+    <category>Misc</category>
+    <colonistsOnly>true</colonistsOnly>
+    <blockNormalThoughts>true</blockNormalThoughts>
+    <stopsJobs>true</stopsJobs>
+    <recoveryMtbDays>0.25</recoveryMtbDays>
+    <minTicksBeforeRecovery>1250</minTicksBeforeRecovery>
+    <maxTicksBeforeRecovery>15000</maxTicksBeforeRecovery>
+    <recoverFromSleep>true</recoverFromSleep>
+    <recoverFromDowned>true</recoverFromDowned>
+    <requiredCapacities>
+      <li>Manipulation</li>
+    </requiredCapacities>
+    <nameColor>(0.90, 0.20, 0.20)</nameColor>
+    <beginLetterLabel>Mental break: crisis</beginLetterLabel>
+    <beginLetter>{0} is in acute distress and is harming themselves. Intervene now: arrest or down them to stop it.</beginLetter>
+    <beginLetterDef>ThreatSmall</beginLetterDef>
+    <baseInspectLine>Mental state: crisis</baseInspectLine>
+  </MentalStateDef>
+
+</Defs>

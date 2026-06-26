@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+  <!-- Nom affiche dans la liste des mods -->
+  <name>Trauma of the Rim</name>
+
+  <!-- Auteur(s). Plusieurs: separer par des virgules -->
+  <author>Fandeline</author>
+
+  <!-- Identifiant unique GLOBAL, en minuscules, format author.modname.
+       Ne jamais changer apres publication: tout le monde reference ce packageId.
+       Doit correspondre a l'id Harmony et au RootNamespace du projet C#. -->
+  <packageId>fandeline.traumaoftherim</packageId>
+
+  <!-- Versions majeures du jeu supportees. 1.6 = RimWorld 1.6 / Odyssey -->
+  <supportedVersions>
+    <li>1.6</li>
+  </supportedVersions>
+
+  <!-- Description affichee dans le jeu et sur le Workshop. Le HTML basique passe. -->
+  <description>A causal mental-health layer for your colonists, Darkest Dungeon style.
+
+A colonist who lives through something terrible can develop a trauma. Left untreated in time, it crystallizes into a permanent trait (usually an affliction, sometimes a virtue). 12 distinct mental conditions, each triggered by a coherent cause (a near-death blow, the loss of a loved one, grinding misery, an inborn predisposition) rather than at random.
+
+Heal them with therapy (build a therapy desk, your colonists treat each other) and dedicated drugs, or lean into the dark side: coercion. Beat prisoners to crush their resistance, or run surgical operations (lobotomy, terror conditioning, vivisection for materials, medical experimentation for XP, crude mutilations). Every dark act marks the people involved: the victim hates their tormentor, the surgeon hardens over time into a Mad Scientist.
+
+Includes a hidden personality system that quietly shapes how colonists feel about each other.
+
+This is a core mod: everything is available from the start, no research walls.
+
+Built purely on vanilla, fully additive (Harmony Postfix only), broad compatibility with pawn mods. Requires Harmony.</description>
+
+  <modDependencies>
+    <li>
+      <packageId>brrainz.harmony</packageId>
+      <displayName>Harmony</displayName>
+      <steamWorkshopUrl>steam://url/CommunityFilePage/2009463077</steamWorkshopUrl>
+      <downloadUrl>https://github.com/pardeike/HarmonyRimWorld/releases/latest</downloadUrl>
+    </li>
+  </modDependencies>
+
+  <!-- Ordre de chargement. Harmony doit charger AVANT ton mod. -->
+  <loadAfter>
+    <li>brrainz.harmony</li>
+  </loadAfter>
+
+  <!--
+  <loadBefore>
+    <li>some.other.mod</li>
+  </loadBefore>
+
+  <incompatibleWith>
+    <li>conflicting.mod</li>
+  </incompatibleWith>
+  -->
+</ModMetaData>

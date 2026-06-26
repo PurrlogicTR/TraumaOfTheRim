@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <!--
+    Besoin d'affichage de la stabilite psychique, visible dans l'onglet Besoins des
+    colons. Alimente par GameComponent_TraumaWatcher (1 - pression la plus haute).
+    Champs confirmes presents sur NeedDef en 1.6 (colonistsOnly, listPriority, showOnNeedList).
+    Pas un vrai besoin a satisfaire : juste un indicateur de risque lisible.
+  -->
+  <NeedDef>
+    <defName>Trauma_Need_Stability</defName>
+    <needClass>TraumaOfTheRim.Need_Stability</needClass>
+    <label>psychic stability</label>
+    <description>How steady this colonist's mind is. It falls as despair, strain or mistrust build up. If it bottoms out, a mental condition can set in.</description>
+    <colonistsOnly>true</colonistsOnly>
+    <showOnNeedList>true</showOnNeedList>
+    <listPriority>25</listPriority>
+  </NeedDef>
+
+</Defs>

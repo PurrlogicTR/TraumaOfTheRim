@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <!--
+    Cachet supplementaire, volontairement SIMPLE a produire (1 medecine de brousse).
+    Alternative bon marche et accessible tot : pose le meme effet sedatif que le Tranquil
+    (Trauma_Hediff_Tranquil), donc profite directement du systeme pharmaco +/- existant.
+  -->
+  <ThingDef ParentName="MakeableDrugPillBase">
+    <defName>Trauma_Drug_HerbalCalm</defName>
+    <label>herbal calmative</label>
+    <description>A crude herbal sedative. Calms frayed nerves and dulls intrusive thoughts. Cheap and easy to brew from medicinal herbs, if a little rough.</description>
+    <possessionCount>5</possessionCount>
+    <graphicData>
+      <texPath>Things/Item/Drug/Trauma_HerbalCalm</texPath>
+      <graphicClass>Graphic_StackCount</graphicClass>
+    </graphicData>
+    <socialPropernessMatters>false</socialPropernessMatters>
+    <rotatable>false</rotatable>
+    <statBases>
+      <WorkToMake>500</WorkToMake>
+      <MarketValue>9</MarketValue>
+      <Mass>0.005</Mass>
+      <Flammability>0.7</Flammability>
+    </statBases>
+    <techLevel>Industrial</techLevel>
+    <ingestible>
+      <drugCategory>Medical</drugCategory>
+      <outcomeDoers>
+        <li Class="IngestionOutcomeDoer_GiveHediff">
+          <hediffDef>Trauma_Hediff_Tranquil</hediffDef>
+          <severity>0.8</severity>
+        </li>
+      </outcomeDoers>
+    </ingestible>
+    <costList>
+      <MedicineHerbal>1</MedicineHerbal>
+    </costList>
+    <recipeMaker>
+      <recipeUsers>
+        <li>DrugLab</li>
+      </recipeUsers>
+      <displayPriority>2205</displayPriority>
+    </recipeMaker>
+    <comps>
+      <li Class="CompProperties_Drug">
+        <listOrder>1015</listOrder>
+        <overdoseSeverityOffset>0.04~0.10</overdoseSeverityOffset>
+      </li>
+    </comps>
+  </ThingDef>
+
+</Defs>

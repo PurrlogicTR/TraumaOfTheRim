@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <!--
+    Traits de CRISTALLISATION (cote negatif) ajoutes au runtime par HediffComp_Trauma (C#)
+    quand une condition mentale s'ancre durablement. Pendant cote POSITIF de chaque
+    cristallisation = Trauma_Disposition degree +1 ("steeled"), defini ailleurs (NE PAS toucher).
+
+    Mapping condition -> trait negatif (couplage avec les ConditionExtension des HediffDef) :
+      PTSD, CombatShock                          -> Trauma_Shellshocked
+      Depression, SurvivorGuilt, Dissociation    -> Trauma_Hollowed
+      Paranoia, Bipolar, Fervor, VoidTerror      -> Trauma_Volatile
+      Anxiety, Panic, Nightmares                 -> Trauma_Disposition (degree -1, "shaken")
+
+    commonality 0 : ces traits n'apparaissent JAMAIS a la generation aleatoire de pawn.
+    Ils sont uniquement ajoutes au runtime via
+      pawn.story.traits.GainTrait(new Trait(def, degree, forced: ...)).
+    Un seul degree negatif par trait. Valeurs MODEREES (points de depart, equilibrage en jeu).
+    Effets surs portes par statOffsets/statFactors (toujours actifs des que le trait est present).
+  -->
+
+  <!--
+    Trauma_Shellshocked : sequelle de PTSD / choc de combat.
+    Le pawn reste a cran. Plus fragile face au stress, leger retrait social et un
+    voile sur la lucidite. Reste MODERE : c'est une cicatrice, pas une infirmite.
+  -->
+  <TraitDef>
+    <defName>Trauma_Shellshocked</defName>
+    <commonality>0</commonality>
+    <degreeDatas>
+      <li>
+        <label>shell-shocked</label>
+        <description>[PAWN_nameDef] carries the war home. Loud moments and sudden movement still put [PAWN_objective] on edge, and [PAWN_pronoun] breaks a little sooner than most.</description>
+        <degree>-1</degree>
+        <statOffsets>
+          <!-- Fragilite marquee : craque plus vite. C'est l'effet signature de la sequelle. -->
+          <MentalBreakThreshold>0.10</MentalBreakThreshold>
+          <!-- Leger retrait social : reste sur ses gardes. -->
+          <SocialImpact>-0.06</SocialImpact>
+        </statOffsets>
+        <statFactors>
+          <!-- Un voile leger sur la conscience (sursaut, distraction). -->
+          <PsychicSensitivity>1.05</PsychicSensitivity>
+        </statFactors>
+      </li>
+    </degreeDatas>
+  </TraitDef>
+
+  <!--
+    Trauma_Hollowed : sequelle de depression / deuil / dissociation.
+    Le pawn est vide. Moral de fond plombe durablement, travail ralenti, fragilite accrue.
+    Le malus de moral de fond passe par le ThoughtDef situationnel Trauma_HollowedMood
+    (ThoughtDefs_Traits.xml, requiredTraits = ce trait). statOffsets en filet de securite.
+  -->
+  <TraitDef>
+    <defName>Trauma_Hollowed</defName>
+    <commonality>0</commonality>
+    <degreeDatas>
+      <li>
+        <label>hollowed</label>
+        <description>Something went out of [PAWN_nameDef] and never came back. [PAWN_pronoun] moves through the days at a distance, like watching [PAWN_objective] own life from the far end of a long hall.</description>
+        <degree>-1</degree>
+        <statOffsets>
+          <!-- Apathie : tout est plus lent quand on ne ressent plus rien. -->
+          <WorkSpeedGlobal>-0.08</WorkSpeedGlobal>
+          <!-- Fragilite de fond. -->
+          <MentalBreakThreshold>0.08</MentalBreakThreshold>
+        </statOffsets>
+      </li>
+    </degreeDatas>
+  </TraitDef>
+
+  <!--
+    Trauma_Volatile : sequelle de paranoia / bipolaire / ferveur / terreur du vide.
+    Le pawn est instable et imprevisible. Casse beaucoup plus vite et abime ses liens.
+    MentalBreakThreshold fort (le plus instable des trois), SocialImpact net negatif.
+  -->
+  <TraitDef>
+    <defName>Trauma_Volatile</defName>
+    <commonality>0</commonality>
+    <degreeDatas>
+      <li>
+        <label>volatile</label>
+        <description>[PAWN_nameDef] runs hot. The line between calm and crisis is thin now, and the people around [PAWN_objective] have learned to read the air before they speak.</description>
+        <degree>-1</degree>
+        <statOffsets>
+          <!-- Le plus instable : craque nettement plus vite. -->
+          <MentalBreakThreshold>0.15</MentalBreakThreshold>
+          <!-- Abime les relations : on marche sur des oeufs autour de lui. -->
+          <SocialImpact>-0.10</SocialImpact>
+        </statOffsets>
+        <statFactors>
+          <!-- Reactivite accrue. -->
+          <PsychicSensitivity>1.08</PsychicSensitivity>
+        </statFactors>
+      </li>
+    </degreeDatas>
+  </TraitDef>
+
+</Defs>

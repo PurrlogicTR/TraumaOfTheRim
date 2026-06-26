@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Onglet "Psyche" de la fiche du colon (labelKey de l'ITab). -->
+  <Trauma_TabPsyche>Psyche</Trauma_TabPsyche>
+
+  <!-- Pharmacologie : libelles de l'infobulle de stats des medocs psychiatriques. -->
+  <Trauma_PsychiatricAction>Psychiatric action</Trauma_PsychiatricAction>
+  <Trauma_PsychiatricActionDesc>This medication acts on psychiatric conditions. Its effect depends on what the patient is suffering from: it eases some conditions and can worsen others. See each condition for which drugs help or harm it.</Trauma_PsychiatricActionDesc>
+
+  <!-- Alerte break imminent + incident crise. Cles consommees par le C# (Alert, IncidentWorker). -->
+  <Trauma_AlertBreakImminent>Mental break imminent</Trauma_AlertBreakImminent>
+  <Trauma_AlertBreakImminentDesc>{0} is on the verge of a trauma-driven breakdown.</Trauma_AlertBreakImminentDesc>
+  <Trauma_CrisisReason>{0}'s trauma resurfaces violently.</Trauma_CrisisReason>
+  <Trauma_CalmAttempt>Try to calm down</Trauma_CalmAttempt>
+  <Trauma_HadTherapyLabel>had a therapy session</Trauma_HadTherapyLabel>
+
+  <!-- Strings UI de l'onglet Psyche (TraumaCardUtility) -->
+  <Trauma_UI_NoConditions>No active mental conditions.</Trauma_UI_NoConditions>
+  <Trauma_UI_MoreInfo>More info</Trauma_UI_MoreInfo>
+  <Trauma_UI_Severity>Severity </Trauma_UI_Severity>
+  <Trauma_UI_HardensIn>  -  hardens in ~</Trauma_UI_HardensIn>
+  <Trauma_UI_Days>d</Trauma_UI_Days>
+  <Trauma_UI_HelpedBy>Helped by</Trauma_UI_HelpedBy>
+  <Trauma_UI_WorsenedBy>Worsened by</Trauma_UI_WorsenedBy>
+  <Trauma_UI_DetailSeverity>Severity: </Trauma_UI_DetailSeverity>
+  <Trauma_UI_DetailHardensIn>Hardens into a permanent trait in ~</Trauma_UI_DetailHardensIn>
+  <Trauma_UI_DetailHardensSuffix> days if untreated.</Trauma_UI_DetailHardensSuffix>
+
+  <!-- Lettres d'emergence d'une condition (modele causal) -->
+  <Trauma_Letter_Label>Psychic trauma: {0}</Trauma_Letter_Label>
+  <Trauma_Letter_Text>{0} {1}. {2} is setting in.</Trauma_Letter_Text>
+  <Trauma_Cause_NearDeath>brushed against death</Trauma_Cause_NearDeath>
+  <Trauma_Cause_Loss>cannot get over the loss of someone close</Trauma_Cause_Loss>
+  <Trauma_Cause_Misery>is sinking after days of despair</Trauma_Cause_Misery>
+  <Trauma_Cause_Stress>is cracking under lasting strain</Trauma_Cause_Stress>
+  <Trauma_Cause_Social>is closing off in mistrust</Trauma_Cause_Social>
+
+  <!-- Need de stabilite psychique (onglet Besoins) -->
+  <Trauma_Need_Stability_Breakdown>Building pressure - despair {0}, strain {1}, mistrust {2}</Trauma_Need_Stability_Breakdown>
+
+  <!-- Personnalite (Module B) : axes, poles, bloc de l'onglet Psyche, notification de bascule -->
+  <Trauma_Pers_Header>Personality</Trauma_Pers_Header>
+  <Trauma_Pers_Balanced>balanced</Trauma_Pers_Balanced>
+  <Trauma_Pers_Pending>Reading personality...</Trauma_Pers_Pending>
+
+  <Trauma_Pers_Resilience>Resilience</Trauma_Pers_Resilience>
+  <Trauma_Pers_Resilience_Neg>Fragile</Trauma_Pers_Resilience_Neg>
+  <Trauma_Pers_Resilience_Pos>Hardened</Trauma_Pers_Resilience_Pos>
+
+  <Trauma_Pers_Temperament>Temperament</Trauma_Pers_Temperament>
+  <Trauma_Pers_Temperament_Neg>Calm</Trauma_Pers_Temperament_Neg>
+  <Trauma_Pers_Temperament_Pos>Hot-tempered</Trauma_Pers_Temperament_Pos>
+
+  <Trauma_Pers_Sociability>Sociability</Trauma_Pers_Sociability>
+  <Trauma_Pers_Sociability_Neg>Solitary</Trauma_Pers_Sociability_Neg>
+  <Trauma_Pers_Sociability_Pos>Sociable</Trauma_Pers_Sociability_Pos>
+
+  <Trauma_Pers_Optimism>Optimism</Trauma_Pers_Optimism>
+  <Trauma_Pers_Optimism_Neg>Pessimistic</Trauma_Pers_Optimism_Neg>
+  <Trauma_Pers_Optimism_Pos>Optimistic</Trauma_Pers_Optimism_Pos>
+
+  <Trauma_Personality_Shift>{0} has changed: {1}.</Trauma_Personality_Shift>
+
+  <!-- Dimensions psychologiques (Module C) : tags + récap compatibilité -->
+  <Trauma_Psy_Empathy>Empathy</Trauma_Psy_Empathy>
+  <Trauma_Psy_Honesty>Honesty</Trauma_Psy_Honesty>
+  <Trauma_Psy_Ambition>Ambition</Trauma_Psy_Ambition>
+  <Trauma_Psy_Empathy_Pos>Compassionate</Trauma_Psy_Empathy_Pos>
+  <Trauma_Psy_Empathy_Neg>Brutal</Trauma_Psy_Empathy_Neg>
+  <Trauma_Psy_Honesty_Pos>Honest</Trauma_Psy_Honesty_Pos>
+  <Trauma_Psy_Honesty_Neg>Manipulative</Trauma_Psy_Honesty_Neg>
+  <Trauma_Psy_Ambition_Pos>Ambitious</Trauma_Psy_Ambition_Pos>
+  <Trauma_Psy_Ambition_Neg>Easygoing</Trauma_Psy_Ambition_Neg>
+  <Trauma_Psy_Tags>Psyche:</Trauma_Psy_Tags>
+  <Trauma_Psy_Affinity>Clicks with {0}</Trauma_Psy_Affinity>
+  <Trauma_Psy_Clash>Clashes with {0}</Trauma_Psy_Clash>
+
+  <!-- Module D : Mad Scientist surgeon arc -->
+  <Trauma_MadScience_LetterLabel>{0} has changed</Trauma_MadScience_LetterLabel>
+  <Trauma_MadScience_LetterText>The operations are leaving their mark on {0}. Steadier hands, and a colder heart.</Trauma_MadScience_LetterText>
+  <Trauma_MadScience_BreakReason>{0} unravels for a moment.</Trauma_MadScience_BreakReason>
+  <Trauma_MadScience_Mastery>Surgeon's mastery</Trauma_MadScience_Mastery>
+  <Trauma_MadScience_OpsLine>Operations: {0}</Trauma_MadScience_OpsLine>
+  <Trauma_MadScience_Tier1>Clinical</Trauma_MadScience_Tier1>
+  <Trauma_MadScience_Tier2>Cold-blooded</Trauma_MadScience_Tier2>
+  <Trauma_MadScience_Tier3>Unhinged</Trauma_MadScience_Tier3>
+
+  <!-- Module D (Slice 2) : conditionnement -->
+  <Trauma_Terrorized_LetterLabel>{0} is terrorized</Trauma_Terrorized_LetterLabel>
+  <Trauma_Terrorized_LetterText>{0} has been broken by sustained terror. Compliant now, and slow, and never quite present.</Trauma_Terrorized_LetterText>
+
+</LanguageData>

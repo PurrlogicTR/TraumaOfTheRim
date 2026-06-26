@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+
+  <Trauma_Aura_Optimist.stages.0.label>près de quelqu'un d'optimiste</Trauma_Aura_Optimist.stages.0.label>
+  <Trauma_Aura_Optimist.stages.0.description>Côtoyer un colon ouvertement optimiste remonte le moral.</Trauma_Aura_Optimist.stages.0.description>
+
+  <Trauma_Aura_Pessimist.stages.0.label>près de quelqu'un de pessimiste</Trauma_Aura_Pessimist.stages.0.label>
+  <Trauma_Aura_Pessimist.stages.0.description>Côtoyer un colon constamment pessimiste plombe le moral.</Trauma_Aura_Pessimist.stages.0.description>
+
+</LanguageData>

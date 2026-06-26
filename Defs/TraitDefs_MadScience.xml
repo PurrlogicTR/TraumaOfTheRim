@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <!--
+    Module D : trait du chirurgien "mad scientist". commonality 0 : jamais a la
+    generation aleatoire. Pose / monte au runtime via
+      pawn.story.traits.GainTrait(new Trait(def, degree, forced: true))
+    aux paliers d'operations (5 / 12 / 25), gere par GameComponent_TraumaWatcher.
+
+    Volontairement NET RECOMPENSANT : bonus de vitesse de travail + (via thought
+    situationnel) bonus d'humeur, et la maitrise du succes chirurgical monte a part
+    (StatPart_SurgeonMastery). Le cout reste du social, plus de rares micro-crises
+    legeres au degre 3 (cote C#). On ne punit pas le joueur qui joue l'arc.
+  -->
+  <TraitDef>
+    <defName>Trauma_MadScience</defName>
+    <commonality>0</commonality>
+    <degreeDatas>
+
+      <!-- Degre 1 (5 ops) : "Clinical". Detachement naissant, mains sures. -->
+      <li>
+        <label>clinical</label>
+        <description>[PAWN_nameDef] has done enough cutting to stop flinching at it. The work goes a little smoother, the small talk a little colder.</description>
+        <degree>1</degree>
+        <statOffsets>
+          <WorkSpeedGlobal>0.03</WorkSpeedGlobal>
+        </statOffsets>
+        <statFactors>
+          <SocialImpact>0.92</SocialImpact>
+        </statFactors>
+      </li>
+
+      <!-- Degre 2 (12 ops) : "Cold-blooded". Sang-froid, plus stable, moins liant. -->
+      <li>
+        <label>cold-blooded</label>
+        <description>[PAWN_nameDef] no longer sees a person on the table, just a problem to solve. Steady hands, steadier nerves, and a chill that others can feel.</description>
+        <degree>2</degree>
+        <statOffsets>
+          <WorkSpeedGlobal>0.05</WorkSpeedGlobal>
+          <MentalBreakThreshold>-0.03</MentalBreakThreshold>
+        </statOffsets>
+        <statFactors>
+          <SocialImpact>0.82</SocialImpact>
+        </statFactors>
+      </li>
+
+      <!-- Degre 3 (25 ops) : "Unhinged". Au sommet de son art, et un peu parti.
+           Tres efficace, tres stable au quotidien, mais de rares coups de fievre (C#). -->
+      <li>
+        <label>unhinged</label>
+        <description>[PAWN_nameDef] is brilliant with a scalpel and not entirely here anymore. The work is the only thing that still makes sense to [PAWN_objective].</description>
+        <degree>3</degree>
+        <statOffsets>
+          <WorkSpeedGlobal>0.07</WorkSpeedGlobal>
+          <MentalBreakThreshold>-0.03</MentalBreakThreshold>
+        </statOffsets>
+        <statFactors>
+          <SocialImpact>0.72</SocialImpact>
+        </statFactors>
+      </li>
+
+    </degreeDatas>
+  </TraitDef>
+
+</Defs>

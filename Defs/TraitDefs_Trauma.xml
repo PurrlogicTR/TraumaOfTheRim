@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <!--
+    Forme PERMANENTE du trauma, une fois cristallise par le HediffComp_Trauma (C#).
+    Spectre signe : degree negatif = affliction, degree positif = vertu.
+
+    commonality 0 : ce trait n'apparait JAMAIS a la generation aleatoire de pawn.
+    Il est uniquement ajoute au runtime via
+      pawn.story.traits.GainTrait(new Trait(def, degree, forced: true))
+    Valeurs MODEREES et symetriques : -1 et +1 se repondent.
+  -->
+  <TraitDef>
+    <defName>Trauma_Disposition</defName>
+    <commonality>0</commonality>
+    <degreeDatas>
+      <!--
+        Vertu (degree +1) : "Steeled". Le pawn est sorti grandi de l'epreuve.
+        Leger bonus : plus dur a faire craquer + petit plus social.
+      -->
+      <li>
+        <label>steeled</label>
+        <description>[PAWN_nameDef] came through something that should have broken [PAWN_objective]. It left [PAWN_objective] harder to rattle.</description>
+        <degree>1</degree>
+        <statOffsets>
+          <!-- Nettement plus dur a faire craquer : le pawn a encaisse le pire. -->
+          <MentalBreakThreshold>-0.12</MentalBreakThreshold>
+          <SocialImpact>0.05</SocialImpact>
+        </statOffsets>
+      </li>
+      <!--
+        Affliction (degree -1) : "Shaken". L'epreuve a laisse une fragilite.
+        Leger malus : craque un peu plus vite + recuperation d'humeur plus lente.
+      -->
+      <li>
+        <label>shaken</label>
+        <description>[PAWN_nameDef] never quite shook off what happened. [PAWN_pronoun] cracks a little sooner than [PAWN_pronoun] used to.</description>
+        <degree>-1</degree>
+        <statOffsets>
+          <!-- Craque nettement plus vite, et un peu renferme socialement. -->
+          <MentalBreakThreshold>0.12</MentalBreakThreshold>
+          <SocialImpact>-0.05</SocialImpact>
+        </statOffsets>
+        <statFactors>
+          <PsychicSensitivity>1.05</PsychicSensitivity>
+        </statFactors>
+      </li>
+    </degreeDatas>
+  </TraitDef>
+
+</Defs>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <!--
+    Crise psychologique : un colon traumatise craque violemment. L'IncidentWorker (C#)
+    filtre les candidats (colons porteurs d'un trauma actif, eligibles au break) et
+    declenche un mental state. category ThreatSmall (incident interne, ne passe pas par
+    le filtre big-threats). letterDef ThreatSmall : LetterDef vanilla confirmee.
+    Le {PAWN_labelShort} est resolu par le NamedArgument "PAWN" passe a SendStandardLetter.
+  -->
+  <IncidentDef>
+    <defName>Trauma_PsychCrisis</defName>
+    <label>psychological crisis</label>
+    <category>ThreatSmall</category>
+    <targetTags>
+      <li>Map_PlayerHome</li>
+    </targetTags>
+    <workerClass>TraumaOfTheRim.IncidentWorker_PsychCrisis</workerClass>
+    <letterDef>ThreatSmall</letterDef>
+    <letterLabel>Psychological crisis</letterLabel>
+    <letterText>The weight of the past catches up with {PAWN_labelShort}. A crisis breaks out in the colony.</letterText>
+    <baseChance>1.0</baseChance>
+    <minRefireDays>15</minRefireDays>
+    <pointsScaleable>false</pointsScaleable>
+    <minPopulation>2</minPopulation>
+  </IncidentDef>
+
+</Defs>

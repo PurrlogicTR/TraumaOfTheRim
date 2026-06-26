@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+
+  <!-- Trauma_MadScience : arc du chirurgien. degreeDatas dans l'ordre du XML (1/2/3). -->
+  <Trauma_MadScience.degreeDatas.0.label>clinique</Trauma_MadScience.degreeDatas.0.label>
+  <Trauma_MadScience.degreeDatas.0.description>[PAWN_nameDef] a assez charcuté pour ne plus broncher. Le travail va un peu plus vite, les échanges deviennent un peu plus froids.</Trauma_MadScience.degreeDatas.0.description>
+
+  <Trauma_MadScience.degreeDatas.1.label>de sang-froid</Trauma_MadScience.degreeDatas.1.label>
+  <Trauma_MadScience.degreeDatas.1.description>[PAWN_nameDef] ne voit plus une personne sur la table, juste un problème à résoudre. Mains sûres, nerfs solides, et une froideur que les autres ressentent.</Trauma_MadScience.degreeDatas.1.description>
+
+  <Trauma_MadScience.degreeDatas.2.label>détraqué</Trauma_MadScience.degreeDatas.2.label>
+  <Trauma_MadScience.degreeDatas.2.description>[PAWN_nameDef] est brillant au bistouri, et plus tout à fait là. Le travail est la seule chose qui ait encore du sens pour [PAWN_objective].</Trauma_MadScience.degreeDatas.2.description>
+
+</LanguageData>

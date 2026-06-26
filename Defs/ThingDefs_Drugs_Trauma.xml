@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <!--
+    Drogue anti-trauma "tranquil". Calquee sur le pattern vanilla
+    de Penoxycyline (Core/Defs/Drugs/Penoxycyline.xml) :
+      - ParentName MakeableDrugPillBase : pilule medicale craftable au DrugLab
+      - texPath : texture custom du mod (Things/Item/Drug/Trauma_Tranquil, Graphic_StackCount)
+      - ingestible.drugCategory Medical
+      - outcomeDoers : IngestionOutcomeDoer_GiveHediff applique un Hediff a l'ingestion
+    Le Hediff applique (Trauma_Hediff_Tranquil, defini plus bas) porte un effet
+    anti-trauma sobre et temporaire. Le branchement runtime fin (interaction reelle
+    avec la severity du trauma) sera complete cote C#. Le Def est ici declare
+    proprement et de facon structurellement valide.
+  -->
+  <ThingDef ParentName="MakeableDrugPillBase">
+    <defName>Trauma_Drug_Tranquil</defName>
+    <label>tranquil</label>
+    <description>A sedative compound that steadies the mind. Eases the grip of a recent trauma and lowers the odds it sets in.</description>
+    <possessionCount>5</possessionCount>
+    <descriptionHyperlinks>
+      <HediffDef>Trauma_Hediff_Tranquil</HediffDef>
+    </descriptionHyperlinks>
+    <graphicData>
+      <texPath>Things/Item/Drug/Trauma_Tranquil</texPath>
+      <graphicClass>Graphic_StackCount</graphicClass>
+    </graphicData>
+    <socialPropernessMatters>false</socialPropernessMatters>
+    <rotatable>false</rotatable>
+    <statBases>
+      <WorkToMake>800</WorkToMake>
+      <MarketValue>22</MarketValue>
+      <Mass>0.005</Mass>
+      <Flammability>0.7</Flammability>
+    </statBases>
+    <techLevel>Industrial</techLevel>
+    <ingestible>
+      <drugCategory>Medical</drugCategory>
+      <outcomeDoers>
+        <li Class="IngestionOutcomeDoer_GiveHediff">
+          <hediffDef>Trauma_Hediff_Tranquil</hediffDef>
+          <severity>1.0</severity>
+        </li>
+      </outcomeDoers>
+    </ingestible>
+    <costList>
+      <Neutroamine>2</Neutroamine>
+    </costList>
+    <recipeMaker>
+      <recipeUsers>
+        <li>DrugLab</li>
+      </recipeUsers>
+      <displayPriority>2200</displayPriority>
+    </recipeMaker>
+    <comps>
+      <li Class="CompProperties_Drug">
+        <listOrder>1010</listOrder>
+        <overdoseSeverityOffset>0.08~0.14</overdoseSeverityOffset>
+      </li>
+    </comps>
+  </ThingDef>
+
+  <!--
+    Effet temporaire pose par la drogue. hediffClass Hediff_High (comme les drogues
+    vanilla : permet l'overdose/tolerance via le systeme de drug). isBad false :
+    c'est un buff calmant. Severity descend seule (SeverityPerDay) -> effet transitoire.
+    Effet sobre : leger renfort de stabilite mentale pendant que la drogue agit.
+  -->
+  <HediffDef>
+    <defName>Trauma_Hediff_Tranquil</defName>
+    <hediffClass>Hediff_High</hediffClass>
+    <label>tranquil</label>
+    <description>A calm, steadying haze. The mind is harder to shake while it lasts.</description>
+    <defaultLabelColor>(0.5, 0.7, 0.85)</defaultLabelColor>
+    <scenarioCanAdd>false</scenarioCanAdd>
+    <maxSeverity>1.0</maxSeverity>
+    <isBad>false</isBad>
+    <comps>
+      <li Class="HediffCompProperties_SeverityPerDay">
+        <severityPerDay>-1.0</severityPerDay>
+        <showHoursToRecover>true</showHoursToRecover>
+      </li>
+    </comps>
+    <stages>
+      <li>
+        <statOffsets>
+          <MentalBreakThreshold>-0.05</MentalBreakThreshold>
+        </statOffsets>
+      </li>
+    </stages>
+  </HediffDef>
+
+</Defs>

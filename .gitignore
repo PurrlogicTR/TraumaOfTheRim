@@ -1,0 +1,25 @@
+# Build C#
+[Bb]in/
+[Oo]bj/
+*.user
+*.suo
+.vs/
+.idea/
+
+# DLL compilee (gardee dans Assemblies/ si tu versionnes le mod final;
+# decommente pour ne PAS committer les binaires)
+# Assemblies/*.dll
+
+# OS
+Thumbs.db
+.DS_Store
+
+# NuGet
+*.nupkg
+packages/
+
+# Scratch generation assets (non charges par RimWorld, hors scope du mod)
+_asset-gen/
+
+# Doc de reference interne (gardee en local, pas dans le repo public)
+MOD_REFERENCE.md

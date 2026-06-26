@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <!--
+    Aura de personnalite (Module B) : un colon a l'extreme d'optimisme rayonne sur ses
+    voisins proches. Pensees SITUATIONNELLES (workerClass) : actives tant qu'un colon
+    Optimiste / Pessimiste marque est a portee, s'effacent seules quand il s'eloigne.
+    C'est le levier POSITIF de la couche personnalite (un colon devient un atout pour
+    la colonie, pas juste un porteur de malus).
+  -->
+  <ThoughtDef>
+    <defName>Trauma_Aura_Optimist</defName>
+    <workerClass>TraumaOfTheRim.ThoughtWorker_OptimistAura</workerClass>
+    <stages>
+      <li>
+        <label>near an optimist</label>
+        <description>Being around an openly optimistic colonist lifts the mood.</description>
+        <baseMoodEffect>3</baseMoodEffect>
+      </li>
+    </stages>
+  </ThoughtDef>
+
+  <ThoughtDef>
+    <defName>Trauma_Aura_Pessimist</defName>
+    <workerClass>TraumaOfTheRim.ThoughtWorker_PessimistAura</workerClass>
+    <stages>
+      <li>
+        <label>near a pessimist</label>
+        <description>Being around a relentlessly pessimistic colonist drags the mood down.</description>
+        <baseMoodEffect>-3</baseMoodEffect>
+      </li>
+    </stages>
+  </ThoughtDef>
+
+</Defs>

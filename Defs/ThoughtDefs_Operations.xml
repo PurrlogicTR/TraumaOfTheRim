@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <!--
+    Module D : chaque operation laisse un souvenir (memory thought) sur les DEUX pawns.
+    Cote patient toujours ; cote chirurgien, la culpabilite des ops sombres ne s'applique
+    que s'il n'est pas deja trop endurci (empathie > seuil, gere en C#). La therapie
+    recompense les deux. Le souvenir du patient soigne reutilise Trauma_HadTherapy.
+  -->
+
+  <!-- Patient interroge : choc fort, s'empile avec diminution. -->
+  <ThoughtDef>
+    <defName>Trauma_Thought_WasInterrogated</defName>
+    <durationDays>6</durationDays>
+    <stackLimit>3</stackLimit>
+    <stackedEffectMultiplier>0.75</stackedEffectMultiplier>
+    <stages>
+      <li>
+        <label>interrogated</label>
+        <description>They took me apart with questions. I can still feel it.</description>
+        <baseMoodEffect>-12</baseMoodEffect>
+      </li>
+    </stages>
+  </ThoughtDef>
+
+  <!-- Patient implante : malaise durable. -->
+  <ThoughtDef>
+    <defName>Trauma_Thought_GotImplant</defName>
+    <durationDays>8</durationDays>
+    <stackLimit>2</stackLimit>
+    <stages>
+      <li>
+        <label>something in my head</label>
+        <description>They put something inside me. I don't feel entirely my own anymore.</description>
+        <baseMoodEffect>-6</baseMoodEffect>
+      </li>
+    </stages>
+  </ThoughtDef>
+
+  <!-- Chirurgien : a mene un interrogatoire. Remords tant qu'il n'est pas endurci. -->
+  <ThoughtDef>
+    <defName>Trauma_Thought_DidInterrogation</defName>
+    <durationDays>3</durationDays>
+    <stackLimit>3</stackLimit>
+    <stackedEffectMultiplier>0.7</stackedEffectMultiplier>
+    <stages>
+      <li>
+        <label>broke someone</label>
+        <description>I broke a person today, on purpose. It sits badly with me.</description>
+        <baseMoodEffect>-4</baseMoodEffect>
+      </li>
+    </stages>
+  </ThoughtDef>
+
+  <!-- Chirurgien : a pose un implant experimental. -->
+  <ThoughtDef>
+    <defName>Trauma_Thought_DidImplant</defName>
+    <durationDays>2</durationDays>
+    <stackLimit>2</stackLimit>
+    <stages>
+      <li>
+        <label>experimented on someone</label>
+        <description>I tinkered with what makes someone themselves. It felt wrong.</description>
+        <baseMoodEffect>-2</baseMoodEffect>
+      </li>
+    </stages>
+  </ThoughtDef>
+
+  <!-- Chirurgien : a mene une seance de therapie. Le bon chemin recompense. -->
+  <ThoughtDef>
+    <defName>Trauma_Thought_DidTherapy</defName>
+    <durationDays>2</durationDays>
+    <stackLimit>3</stackLimit>
+    <stackedEffectMultiplier>0.8</stackedEffectMultiplier>
+    <stages>
+      <li>
+        <label>helped someone heal</label>
+        <description>I helped pull someone back from the edge today. That matters.</description>
+        <baseMoodEffect>4</baseMoodEffect>
+      </li>
+    </stages>
+  </ThoughtDef>
+
+</Defs>

@@ -1,0 +1,48 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <!-- RimWorld 1.6 tourne sur .NET Framework 4.7.2. Ne pas changer. -->
+    <TargetFramework>net472</TargetFramework>
+    <LangVersion>latest</LangVersion>
+
+    <!-- Nom de la DLL finale -->
+    <AssemblyName>TraumaOfTheRim</AssemblyName>
+    <RootNamespace>TraumaOfTheRim</RootNamespace>
+
+    <!-- Le jeu charge les DLL depuis le dossier Assemblies du mod.
+         Le .csproj est dans Source/, on remonte d'un cran. -->
+    <OutputPath>..\Assemblies\</OutputPath>
+    <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+    <AppendRuntimeIdentifierToOutputPath>false</AppendRuntimeIdentifierToOutputPath>
+
+    <!-- PDB portable embarque dans la DLL : stacktraces avec fichiers et lignes -->
+    <DebugType>embedded</DebugType>
+    <DebugSymbols>true</DebugSymbols>
+    <Deterministic>true</Deterministic>
+
+    <!-- Pas de .deps.json ni de refs copiees a cote de la DLL -->
+    <GenerateDependencyFile>false</GenerateDependencyFile>
+    <CopyLocalLockFileAssemblies>false</CopyLocalLockFileAssemblies>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- Reference assemblies de RimWorld 1.6 (signatures seules, code strippe).
+         Verifie la derniere 1.6.x stable sur nuget.org avant de figer la version. -->
+    <PackageReference Include="Krafs.Rimworld.Ref" Version="1.6.4850">
+      <PrivateAssets>all</PrivateAssets>
+    </PackageReference>
+
+    <!-- Harmony : on compile contre, mais on n'embarque PAS 0Harmony.dll.
+         Le mod Harmony du Workshop (id 2009463077, declare en dependance dans
+         About.xml) la fournit au runtime. Embarquer une copie casse les autres mods. -->
+    <PackageReference Include="Lib.Harmony" Version="2.4.2" ExcludeAssets="runtime">
+      <Private>false</Private>
+    </PackageReference>
+
+    <!-- Permet a un SDK .NET recent de builder net472 sans .NET Framework installe. -->
+    <PackageReference Include="Microsoft.NETFramework.ReferenceAssemblies" Version="1.0.3">
+      <PrivateAssets>all</PrivateAssets>
+    </PackageReference>
+  </ItemGroup>
+
+</Project>
