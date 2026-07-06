@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+
+  <!-- Psyche Core - die 35 Nodes (Phase 5: DE). label + Pole niedrig/hoch. -->
+
+  <Psyche_Node_Talkativeness.label>Redseligkeit</Psyche_Node_Talkativeness.label>
+  <Psyche_Node_Talkativeness.lowLabel>Wortkarg</Psyche_Node_Talkativeness.lowLabel>
+  <Psyche_Node_Talkativeness.highLabel>Redselig</Psyche_Node_Talkativeness.highLabel>
+
+  <Psyche_Node_Tact.label>Takt</Psyche_Node_Tact.label>
+  <Psyche_Node_Tact.lowLabel>Schroff</Psyche_Node_Tact.lowLabel>
+  <Psyche_Node_Tact.highLabel>Diplomatisch</Psyche_Node_Tact.highLabel>
+
+  <Psyche_Node_Presence.label>Präsenz</Psyche_Node_Presence.label>
+  <Psyche_Node_Presence.lowLabel>Unscheinbar</Psyche_Node_Presence.lowLabel>
+  <Psyche_Node_Presence.highLabel>Charismatisch</Psyche_Node_Presence.highLabel>
+
+  <Psyche_Node_Dominance.label>Dominanz</Psyche_Node_Dominance.label>
+  <Psyche_Node_Dominance.lowLabel>Unterwürfig</Psyche_Node_Dominance.lowLabel>
+  <Psyche_Node_Dominance.highLabel>Herrisch</Psyche_Node_Dominance.highLabel>
+
+  <Psyche_Node_Warmth.label>Wärme</Psyche_Node_Warmth.label>
+  <Psyche_Node_Warmth.lowLabel>Distanziert</Psyche_Node_Warmth.lowLabel>
+  <Psyche_Node_Warmth.highLabel>Herzlich</Psyche_Node_Warmth.highLabel>
+
+  <Psyche_Node_Loyalty.label>Loyalität</Psyche_Node_Loyalty.label>
+  <Psyche_Node_Loyalty.lowLabel>Wankelmütig</Psyche_Node_Loyalty.lowLabel>
+  <Psyche_Node_Loyalty.highLabel>Treu</Psyche_Node_Loyalty.highLabel>
+
+  <Psyche_Node_Industriousness.label>Fleiß</Psyche_Node_Industriousness.label>
+  <Psyche_Node_Industriousness.lowLabel>Träge</Psyche_Node_Industriousness.lowLabel>
+  <Psyche_Node_Industriousness.highLabel>Verbissen</Psyche_Node_Industriousness.highLabel>
+
+  <Psyche_Node_Organization.label>Organisation</Psyche_Node_Organization.label>
+  <Psyche_Node_Organization.lowLabel>Chaotisch</Psyche_Node_Organization.lowLabel>
+  <Psyche_Node_Organization.highLabel>Methodisch</Psyche_Node_Organization.highLabel>
+
+  <Psyche_Node_Focus.label>Konzentration</Psyche_Node_Focus.label>
+  <Psyche_Node_Focus.lowLabel>Zerstreut</Psyche_Node_Focus.lowLabel>
+  <Psyche_Node_Focus.highLabel>Fokussiert</Psyche_Node_Focus.highLabel>
+
+  <Psyche_Node_Perseverance.label>Ausdauer</Psyche_Node_Perseverance.label>
+  <Psyche_Node_Perseverance.lowLabel>Abbrecher</Psyche_Node_Perseverance.lowLabel>
+  <Psyche_Node_Perseverance.highLabel>Beharrlich</Psyche_Node_Perseverance.highLabel>
+
+  <Psyche_Node_Ambition.label>Ehrgeiz</Psyche_Node_Ambition.label>
+  <Psyche_Node_Ambition.lowLabel>Genügsam</Psyche_Node_Ambition.lowLabel>
+  <Psyche_Node_Ambition.highLabel>Ehrgeizig</Psyche_Node_Ambition.highLabel>
+
+  <Psyche_Node_Boldness.label>Kühnheit</Psyche_Node_Boldness.label>
+  <Psyche_Node_Boldness.lowLabel>Vorsichtig</Psyche_Node_Boldness.lowLabel>
+  <Psyche_Node_Boldness.highLabel>Kühn</Psyche_Node_Boldness.highLabel>
+
+  <Psyche_Node_Inventiveness.label>Erfindungsreichtum</Psyche_Node_Inventiveness.label>
+  <Psyche_Node_Inventiveness.lowLabel>Pragmatisch</Psyche_Node_Inventiveness.lowLabel>
+  <Psyche_Node_Inventiveness.highLabel>Erfinderisch</Psyche_Node_Inventiveness.highLabel>
+
+  <Psyche_Node_Deliberation.label>Bedachtsamkeit</Psyche_Node_Deliberation.label>
+  <Psyche_Node_Deliberation.lowLabel>Impulsiv</Psyche_Node_Deliberation.lowLabel>
+  <Psyche_Node_Deliberation.highLabel>Besonnen</Psyche_Node_Deliberation.highLabel>
+
+  <Psyche_Node_Optimism.label>Optimismus</Psyche_Node_Optimism.label>
+  <Psyche_Node_Optimism.lowLabel>Düster</Psyche_Node_Optimism.lowLabel>
+  <Psyche_Node_Optimism.highLabel>Strahlend</Psyche_Node_Optimism.highLabel>
+
+  <Psyche_Node_Stability.label>Stabilität</Psyche_Node_Stability.label>
+  <Psyche_Node_Stability.lowLabel>Labil</Psyche_Node_Stability.lowLabel>
+  <Psyche_Node_Stability.highLabel>Gefestigt</Psyche_Node_Stability.highLabel>
+
+  <Psyche_Node_Tension.label>Anspannung</Psyche_Node_Tension.label>
+  <Psyche_Node_Tension.lowLabel>Entspannt</Psyche_Node_Tension.lowLabel>
+  <Psyche_Node_Tension.highLabel>Angespannt</Psyche_Node_Tension.highLabel>
+
+  <Psyche_Node_Irritability.label>Reizbarkeit</Psyche_Node_Irritability.label>
+  <Psyche_Node_Irritability.lowLabel>Ruhig</Psyche_Node_Irritability.lowLabel>
+  <Psyche_Node_Irritability.highLabel>Leicht erregbar</Psyche_Node_Irritability.highLabel>
+
+  <Psyche_Node_Spontaneity.label>Spontaneität</Psyche_Node_Spontaneity.label>
+  <Psyche_Node_Spontaneity.lowLabel>Gehemmt</Psyche_Node_Spontaneity.lowLabel>
+  <Psyche_Node_Spontaneity.highLabel>Spontan</Psyche_Node_Spontaneity.highLabel>
+
+  <Psyche_Node_Compassion.label>Mitgefühl</Psyche_Node_Compassion.label>
+  <Psyche_Node_Compassion.lowLabel>Brutal</Psyche_Node_Compassion.lowLabel>
+  <Psyche_Node_Compassion.highLabel>Mitfühlend</Psyche_Node_Compassion.highLabel>
+
+  <Psyche_Node_Morality.label>Moral</Psyche_Node_Morality.label>
+  <Psyche_Node_Morality.lowLabel>Skrupellos</Psyche_Node_Morality.lowLabel>
+  <Psyche_Node_Morality.highLabel>Rechtschaffen</Psyche_Node_Morality.highLabel>
+
+  <Psyche_Node_Honesty.label>Ehrlichkeit</Psyche_Node_Honesty.label>
+  <Psyche_Node_Honesty.lowLabel>Manipulativ</Psyche_Node_Honesty.lowLabel>
+  <Psyche_Node_Honesty.highLabel>Aufrichtig</Psyche_Node_Honesty.highLabel>
+
+  <Psyche_Node_Selfishness.label>Egoismus</Psyche_Node_Selfishness.label>
+  <Psyche_Node_Selfishness.lowLabel>Selbstlos</Psyche_Node_Selfishness.lowLabel>
+  <Psyche_Node_Selfishness.highLabel>Egoistisch</Psyche_Node_Selfishness.highLabel>
+
+  <Psyche_Node_Bravery.label>Tapferkeit</Psyche_Node_Bravery.label>
+  <Psyche_Node_Bravery.lowLabel>Furchtsam</Psyche_Node_Bravery.lowLabel>
+  <Psyche_Node_Bravery.highLabel>Tapfer</Psyche_Node_Bravery.highLabel>
+
+  <Psyche_Node_Aggression.label>Aggressivität</Psyche_Node_Aggression.label>
+  <Psyche_Node_Aggression.lowLabel>Friedfertig</Psyche_Node_Aggression.lowLabel>
+  <Psyche_Node_Aggression.highLabel>Aggressiv</Psyche_Node_Aggression.highLabel>
+
+  <Psyche_Node_Composure.label>Fassung</Psyche_Node_Composure.label>
+  <Psyche_Node_Composure.lowLabel>Panisch</Psyche_Node_Composure.lowLabel>
+  <Psyche_Node_Composure.highLabel>Unerschütterlich</Psyche_Node_Composure.highLabel>
+
+  <Psyche_Node_Distrust.label>Misstrauen</Psyche_Node_Distrust.label>
+  <Psyche_Node_Distrust.lowLabel>Naiv</Psyche_Node_Distrust.lowLabel>
+  <Psyche_Node_Distrust.highLabel>Paranoid</Psyche_Node_Distrust.highLabel>
+
+  <Psyche_Node_SelfWorth.label>Selbstwert</Psyche_Node_SelfWorth.label>
+  <Psyche_Node_SelfWorth.lowLabel>Zerbrochen</Psyche_Node_SelfWorth.lowLabel>
+  <Psyche_Node_SelfWorth.highLabel>Selbstsicher</Psyche_Node_SelfWorth.highLabel>
+
+  <Psyche_Node_Detachment.label>Loslösung</Psyche_Node_Detachment.label>
+  <Psyche_Node_Detachment.lowLabel>Präsent</Psyche_Node_Detachment.lowLabel>
+  <Psyche_Node_Detachment.highLabel>Dissoziiert</Psyche_Node_Detachment.highLabel>
+
+  <Psyche_Node_GuiltProneness.label>Schuldgefühl</Psyche_Node_GuiltProneness.label>
+  <Psyche_Node_GuiltProneness.lowLabel>Unberührbar</Psyche_Node_GuiltProneness.lowLabel>
+  <Psyche_Node_GuiltProneness.highLabel>Zerfressen</Psyche_Node_GuiltProneness.highLabel>
+
+  <Psyche_Node_ShockVulnerability.label>Schockanfälligkeit</Psyche_Node_ShockVulnerability.label>
+  <Psyche_Node_ShockVulnerability.lowLabel>Abgestumpft</Psyche_Node_ShockVulnerability.lowLabel>
+  <Psyche_Node_ShockVulnerability.highLabel>Wund</Psyche_Node_ShockVulnerability.highLabel>
+
+  <Psyche_Node_ShockResistance.label>Schockresistenz</Psyche_Node_ShockResistance.label>
+  <Psyche_Node_ShockResistance.lowLabel>Zerbrechlich</Psyche_Node_ShockResistance.lowLabel>
+  <Psyche_Node_ShockResistance.highLabel>Abgehärtet</Psyche_Node_ShockResistance.highLabel>
+
+  <Psyche_Node_Repression.label>Verdrängung</Psyche_Node_Repression.label>
+  <Psyche_Node_Repression.lowLabel>Offenherzig</Psyche_Node_Repression.lowLabel>
+  <Psyche_Node_Repression.highLabel>Verdrängend</Psyche_Node_Repression.highLabel>
+
+  <Psyche_Node_FightOrFlight.label>Kampf oder Flucht</Psyche_Node_FightOrFlight.label>
+  <Psyche_Node_FightOrFlight.lowLabel>Flucht</Psyche_Node_FightOrFlight.lowLabel>
+  <Psyche_Node_FightOrFlight.highLabel>Kampf</Psyche_Node_FightOrFlight.highLabel>
+
+  <Psyche_Node_Rumination.label>Grübeln</Psyche_Node_Rumination.label>
+  <Psyche_Node_Rumination.lowLabel>Nach vorn gewandt</Psyche_Node_Rumination.lowLabel>
+  <Psyche_Node_Rumination.highLabel>Grüblerisch</Psyche_Node_Rumination.highLabel>
+
+</LanguageData>

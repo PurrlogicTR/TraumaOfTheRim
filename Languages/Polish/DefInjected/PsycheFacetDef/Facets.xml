@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+
+  <!-- Psyche Core - 18 aspektów (Faza 5: PL). label + bieguny niski/wysoki. -->
+
+  <!-- Otwartość -->
+  <Psyche_Facet_Imagination.label>wyobraźnia</Psyche_Facet_Imagination.label>
+  <Psyche_Facet_Imagination.lowLabel>Przyziemny</Psyche_Facet_Imagination.lowLabel>
+  <Psyche_Facet_Imagination.highLabel>Marzyciel</Psyche_Facet_Imagination.highLabel>
+
+  <Psyche_Facet_Curiosity.label>ciekawość</Psyche_Facet_Curiosity.label>
+  <Psyche_Facet_Curiosity.lowLabel>Rutyniarz</Psyche_Facet_Curiosity.lowLabel>
+  <Psyche_Facet_Curiosity.highLabel>Ciekawski</Psyche_Facet_Curiosity.highLabel>
+
+  <Psyche_Facet_Intellect.label>intelekt</Psyche_Facet_Intellect.label>
+  <Psyche_Facet_Intellect.lowLabel>Konkretny</Psyche_Facet_Intellect.lowLabel>
+  <Psyche_Facet_Intellect.highLabel>Umysłowy</Psyche_Facet_Intellect.highLabel>
+
+  <!-- Sumienność -->
+  <Psyche_Facet_Diligence.label>pracowitość</Psyche_Facet_Diligence.label>
+  <Psyche_Facet_Diligence.lowLabel>Ospały</Psyche_Facet_Diligence.lowLabel>
+  <Psyche_Facet_Diligence.highLabel>Pracowity</Psyche_Facet_Diligence.highLabel>
+
+  <Psyche_Facet_Order.label>porządek</Psyche_Facet_Order.label>
+  <Psyche_Facet_Order.lowLabel>Bałaganiarz</Psyche_Facet_Order.lowLabel>
+  <Psyche_Facet_Order.highLabel>Metodyczny</Psyche_Facet_Order.highLabel>
+
+  <Psyche_Facet_Integrity.label>rzetelność</Psyche_Facet_Integrity.label>
+  <Psyche_Facet_Integrity.lowLabel>Niezdecydowany</Psyche_Facet_Integrity.lowLabel>
+  <Psyche_Facet_Integrity.highLabel>Zdyscyplinowany</Psyche_Facet_Integrity.highLabel>
+
+  <!-- Ekstrawersja -->
+  <Psyche_Facet_Sociability.label>towarzyskość</Psyche_Facet_Sociability.label>
+  <Psyche_Facet_Sociability.lowLabel>Samotnik</Psyche_Facet_Sociability.lowLabel>
+  <Psyche_Facet_Sociability.highLabel>Towarzyski</Psyche_Facet_Sociability.highLabel>
+
+  <Psyche_Facet_Assertiveness.label>pewność siebie</Psyche_Facet_Assertiveness.label>
+  <Psyche_Facet_Assertiveness.lowLabel>Powściągliwy</Psyche_Facet_Assertiveness.lowLabel>
+  <Psyche_Facet_Assertiveness.highLabel>Stanowczy</Psyche_Facet_Assertiveness.highLabel>
+
+  <Psyche_Facet_Enthusiasm.label>zapał</Psyche_Facet_Enthusiasm.label>
+  <Psyche_Facet_Enthusiasm.lowLabel>Opanowany</Psyche_Facet_Enthusiasm.lowLabel>
+  <Psyche_Facet_Enthusiasm.highLabel>Wylewny</Psyche_Facet_Enthusiasm.highLabel>
+
+  <!-- Ugodowość -->
+  <Psyche_Facet_Compassion.label>współczucie</Psyche_Facet_Compassion.label>
+  <Psyche_Facet_Compassion.lowLabel>Chłodny</Psyche_Facet_Compassion.lowLabel>
+  <Psyche_Facet_Compassion.highLabel>Współczujący</Psyche_Facet_Compassion.highLabel>
+
+  <Psyche_Facet_Cooperation.label>współpraca</Psyche_Facet_Cooperation.label>
+  <Psyche_Facet_Cooperation.lowLabel>Rywalizujący</Psyche_Facet_Cooperation.lowLabel>
+  <Psyche_Facet_Cooperation.highLabel>Ustępliwy</Psyche_Facet_Cooperation.highLabel>
+
+  <Psyche_Facet_Humility.label>pokora</Psyche_Facet_Humility.label>
+  <Psyche_Facet_Humility.lowLabel>Zarozumiały</Psyche_Facet_Humility.lowLabel>
+  <Psyche_Facet_Humility.highLabel>Pokorny</Psyche_Facet_Humility.highLabel>
+
+  <!-- Neurotyczność -->
+  <Psyche_Facet_Anxiety.label>lęk</Psyche_Facet_Anxiety.label>
+  <Psyche_Facet_Anxiety.lowLabel>Spokojny</Psyche_Facet_Anxiety.lowLabel>
+  <Psyche_Facet_Anxiety.highLabel>Lękliwy</Psyche_Facet_Anxiety.highLabel>
+
+  <Psyche_Facet_Volatility.label>chwiejność</Psyche_Facet_Volatility.label>
+  <Psyche_Facet_Volatility.lowLabel>Zrównoważony</Psyche_Facet_Volatility.lowLabel>
+  <Psyche_Facet_Volatility.highLabel>Porywczy</Psyche_Facet_Volatility.highLabel>
+
+  <Psyche_Facet_Pessimism.label>pesymizm</Psyche_Facet_Pessimism.label>
+  <Psyche_Facet_Pessimism.lowLabel>Optymista</Psyche_Facet_Pessimism.lowLabel>
+  <Psyche_Facet_Pessimism.highLabel>Pesymista</Psyche_Facet_Pessimism.highLabel>
+
+  <!-- Rana -->
+  <Psyche_Facet_Trust.label>zaufanie</Psyche_Facet_Trust.label>
+  <Psyche_Facet_Trust.lowLabel>Nieufny</Psyche_Facet_Trust.lowLabel>
+  <Psyche_Facet_Trust.highLabel>Ufny</Psyche_Facet_Trust.highLabel>
+
+  <Psyche_Facet_SelfEsteem.label>poczucie własnej wartości</Psyche_Facet_SelfEsteem.label>
+  <Psyche_Facet_SelfEsteem.lowLabel>Zdołowany</Psyche_Facet_SelfEsteem.lowLabel>
+  <Psyche_Facet_SelfEsteem.highLabel>Pewny siebie</Psyche_Facet_SelfEsteem.highLabel>
+
+  <Psyche_Facet_Grounding.label>zakorzenienie</Psyche_Facet_Grounding.label>
+  <Psyche_Facet_Grounding.lowLabel>Oderwany</Psyche_Facet_Grounding.lowLabel>
+  <Psyche_Facet_Grounding.highLabel>Obecny</Psyche_Facet_Grounding.highLabel>
+
+</LanguageData>

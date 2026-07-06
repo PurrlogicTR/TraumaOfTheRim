@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+
+  <!-- Psyche Core - les 6 dimensions (Phase 5 : KO). -->
+
+  <Psyche_Dimension_Openness.label>개방성</Psyche_Dimension_Openness.label>
+  <Psyche_Dimension_Openness.description>경험에 대한 개방성: 상상력, 호기심, 그리고 추상적 사고에 대한 취향.</Psyche_Dimension_Openness.description>
+
+  <Psyche_Dimension_Conscientiousness.label>성실성</Psyche_Dimension_Conscientiousness.label>
+  <Psyche_Dimension_Conscientiousness.description>성실성: 근면함, 질서, 그리고 자기 절제.</Psyche_Dimension_Conscientiousness.description>
+
+  <Psyche_Dimension_Extraversion.label>외향성</Psyche_Dimension_Extraversion.label>
+  <Psyche_Dimension_Extraversion.description>외향성: 사교성, 자신감, 그리고 타인을 향한 활기.</Psyche_Dimension_Extraversion.description>
+
+  <Psyche_Dimension_Agreeableness.label>친화성</Psyche_Dimension_Agreeableness.label>
+  <Psyche_Dimension_Agreeableness.description>친화성: 연민, 협력, 그리고 겸손.</Psyche_Dimension_Agreeableness.description>
+
+  <Psyche_Dimension_Neuroticism.label>신경성</Psyche_Dimension_Neuroticism.label>
+  <Psyche_Dimension_Neuroticism.description>신경성: 불안, 변덕, 그리고 비관.</Psyche_Dimension_Neuroticism.description>
+
+  <Psyche_Dimension_Wound.label>상처</Psyche_Dimension_Wound.label>
+  <Psyche_Dimension_Wound.description>상처: 신뢰, 자존감, 그리고 안정감. 트라우마 엔진이 빚어내고 읽어 들이는 차원.</Psyche_Dimension_Wound.description>
+
+</LanguageData>

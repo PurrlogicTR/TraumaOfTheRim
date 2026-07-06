@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+
+  <!-- Psyche Core - les 35 nodes (Phase 5 : KO). label + pôles bas/haut. -->
+
+  <Psyche_Node_Talkativeness.label>수다스러움</Psyche_Node_Talkativeness.label>
+  <Psyche_Node_Talkativeness.lowLabel>과묵한</Psyche_Node_Talkativeness.lowLabel>
+  <Psyche_Node_Talkativeness.highLabel>말 많은</Psyche_Node_Talkativeness.highLabel>
+
+  <Psyche_Node_Tact.label>재치</Psyche_Node_Tact.label>
+  <Psyche_Node_Tact.lowLabel>퉁명스러운</Psyche_Node_Tact.lowLabel>
+  <Psyche_Node_Tact.highLabel>능란한</Psyche_Node_Tact.highLabel>
+
+  <Psyche_Node_Presence.label>존재감</Psyche_Node_Presence.label>
+  <Psyche_Node_Presence.lowLabel>있는 듯 없는</Psyche_Node_Presence.lowLabel>
+  <Psyche_Node_Presence.highLabel>카리스마 있는</Psyche_Node_Presence.highLabel>
+
+  <Psyche_Node_Dominance.label>지배성</Psyche_Node_Dominance.label>
+  <Psyche_Node_Dominance.lowLabel>순종적인</Psyche_Node_Dominance.lowLabel>
+  <Psyche_Node_Dominance.highLabel>지배적인</Psyche_Node_Dominance.highLabel>
+
+  <Psyche_Node_Warmth.label>온화함</Psyche_Node_Warmth.label>
+  <Psyche_Node_Warmth.lowLabel>쌀쌀한</Psyche_Node_Warmth.lowLabel>
+  <Psyche_Node_Warmth.highLabel>따뜻한</Psyche_Node_Warmth.highLabel>
+
+  <Psyche_Node_Loyalty.label>충성심</Psyche_Node_Loyalty.label>
+  <Psyche_Node_Loyalty.lowLabel>변덕스러운</Psyche_Node_Loyalty.lowLabel>
+  <Psyche_Node_Loyalty.highLabel>충직한</Psyche_Node_Loyalty.highLabel>
+
+  <Psyche_Node_Industriousness.label>근면</Psyche_Node_Industriousness.label>
+  <Psyche_Node_Industriousness.lowLabel>나태한</Psyche_Node_Industriousness.lowLabel>
+  <Psyche_Node_Industriousness.highLabel>일에 매달리는</Psyche_Node_Industriousness.highLabel>
+
+  <Psyche_Node_Organization.label>정돈</Psyche_Node_Organization.label>
+  <Psyche_Node_Organization.lowLabel>어수선한</Psyche_Node_Organization.lowLabel>
+  <Psyche_Node_Organization.highLabel>체계적인</Psyche_Node_Organization.highLabel>
+
+  <Psyche_Node_Focus.label>집중력</Psyche_Node_Focus.label>
+  <Psyche_Node_Focus.lowLabel>산만한</Psyche_Node_Focus.lowLabel>
+  <Psyche_Node_Focus.highLabel>집중하는</Psyche_Node_Focus.highLabel>
+
+  <Psyche_Node_Perseverance.label>끈기</Psyche_Node_Perseverance.label>
+  <Psyche_Node_Perseverance.lowLabel>쉽게 포기하는</Psyche_Node_Perseverance.lowLabel>
+  <Psyche_Node_Perseverance.highLabel>끈질긴</Psyche_Node_Perseverance.highLabel>
+
+  <Psyche_Node_Ambition.label>야망</Psyche_Node_Ambition.label>
+  <Psyche_Node_Ambition.lowLabel>무심한</Psyche_Node_Ambition.lowLabel>
+  <Psyche_Node_Ambition.highLabel>야심찬</Psyche_Node_Ambition.highLabel>
+
+  <Psyche_Node_Boldness.label>대담함</Psyche_Node_Boldness.label>
+  <Psyche_Node_Boldness.lowLabel>신중한</Psyche_Node_Boldness.lowLabel>
+  <Psyche_Node_Boldness.highLabel>대담한</Psyche_Node_Boldness.highLabel>
+
+  <Psyche_Node_Inventiveness.label>독창성</Psyche_Node_Inventiveness.label>
+  <Psyche_Node_Inventiveness.lowLabel>실용적인</Psyche_Node_Inventiveness.lowLabel>
+  <Psyche_Node_Inventiveness.highLabel>창의적인</Psyche_Node_Inventiveness.highLabel>
+
+  <Psyche_Node_Deliberation.label>숙고</Psyche_Node_Deliberation.label>
+  <Psyche_Node_Deliberation.lowLabel>충동적인</Psyche_Node_Deliberation.lowLabel>
+  <Psyche_Node_Deliberation.highLabel>사려 깊은</Psyche_Node_Deliberation.highLabel>
+
+  <Psyche_Node_Optimism.label>낙관</Psyche_Node_Optimism.label>
+  <Psyche_Node_Optimism.lowLabel>어두운</Psyche_Node_Optimism.lowLabel>
+  <Psyche_Node_Optimism.highLabel>밝은</Psyche_Node_Optimism.highLabel>
+
+  <Psyche_Node_Stability.label>안정성</Psyche_Node_Stability.label>
+  <Psyche_Node_Stability.lowLabel>불안정한</Psyche_Node_Stability.lowLabel>
+  <Psyche_Node_Stability.highLabel>안정된</Psyche_Node_Stability.highLabel>
+
+  <Psyche_Node_Tension.label>긴장</Psyche_Node_Tension.label>
+  <Psyche_Node_Tension.lowLabel>느긋한</Psyche_Node_Tension.lowLabel>
+  <Psyche_Node_Tension.highLabel>긴장한</Psyche_Node_Tension.highLabel>
+
+  <Psyche_Node_Irritability.label>짜증</Psyche_Node_Irritability.label>
+  <Psyche_Node_Irritability.lowLabel>차분한</Psyche_Node_Irritability.lowLabel>
+  <Psyche_Node_Irritability.highLabel>발끈하는</Psyche_Node_Irritability.highLabel>
+
+  <Psyche_Node_Spontaneity.label>즉흥성</Psyche_Node_Spontaneity.label>
+  <Psyche_Node_Spontaneity.lowLabel>억눌린</Psyche_Node_Spontaneity.lowLabel>
+  <Psyche_Node_Spontaneity.highLabel>즉흥적인</Psyche_Node_Spontaneity.highLabel>
+
+  <Psyche_Node_Compassion.label>연민</Psyche_Node_Compassion.label>
+  <Psyche_Node_Compassion.lowLabel>무자비한</Psyche_Node_Compassion.lowLabel>
+  <Psyche_Node_Compassion.highLabel>인정 많은</Psyche_Node_Compassion.highLabel>
+
+  <Psyche_Node_Morality.label>도덕성</Psyche_Node_Morality.label>
+  <Psyche_Node_Morality.lowLabel>양심 없는</Psyche_Node_Morality.lowLabel>
+  <Psyche_Node_Morality.highLabel>올곧은</Psyche_Node_Morality.highLabel>
+
+  <Psyche_Node_Honesty.label>정직</Psyche_Node_Honesty.label>
+  <Psyche_Node_Honesty.lowLabel>교활한</Psyche_Node_Honesty.lowLabel>
+  <Psyche_Node_Honesty.highLabel>솔직한</Psyche_Node_Honesty.highLabel>
+
+  <Psyche_Node_Selfishness.label>이기심</Psyche_Node_Selfishness.label>
+  <Psyche_Node_Selfishness.lowLabel>이타적인</Psyche_Node_Selfishness.lowLabel>
+  <Psyche_Node_Selfishness.highLabel>이기적인</Psyche_Node_Selfishness.highLabel>
+
+  <Psyche_Node_Bravery.label>용기</Psyche_Node_Bravery.label>
+  <Psyche_Node_Bravery.lowLabel>겁 많은</Psyche_Node_Bravery.lowLabel>
+  <Psyche_Node_Bravery.highLabel>용감한</Psyche_Node_Bravery.highLabel>
+
+  <Psyche_Node_Aggression.label>공격성</Psyche_Node_Aggression.label>
+  <Psyche_Node_Aggression.lowLabel>온순한</Psyche_Node_Aggression.lowLabel>
+  <Psyche_Node_Aggression.highLabel>공격적인</Psyche_Node_Aggression.highLabel>
+
+  <Psyche_Node_Composure.label>침착함</Psyche_Node_Composure.label>
+  <Psyche_Node_Composure.lowLabel>허둥대는</Psyche_Node_Composure.lowLabel>
+  <Psyche_Node_Composure.highLabel>흔들림 없는</Psyche_Node_Composure.highLabel>
+
+  <Psyche_Node_Distrust.label>불신</Psyche_Node_Distrust.label>
+  <Psyche_Node_Distrust.lowLabel>순진한</Psyche_Node_Distrust.lowLabel>
+  <Psyche_Node_Distrust.highLabel>편집증적인</Psyche_Node_Distrust.highLabel>
+
+  <Psyche_Node_SelfWorth.label>자존감</Psyche_Node_SelfWorth.label>
+  <Psyche_Node_SelfWorth.lowLabel>무너진</Psyche_Node_SelfWorth.lowLabel>
+  <Psyche_Node_SelfWorth.highLabel>자신 있는</Psyche_Node_SelfWorth.highLabel>
+
+  <Psyche_Node_Detachment.label>단절</Psyche_Node_Detachment.label>
+  <Psyche_Node_Detachment.lowLabel>현재에 충실한</Psyche_Node_Detachment.lowLabel>
+  <Psyche_Node_Detachment.highLabel>해리된</Psyche_Node_Detachment.highLabel>
+
+  <Psyche_Node_GuiltProneness.label>죄책감</Psyche_Node_GuiltProneness.label>
+  <Psyche_Node_GuiltProneness.lowLabel>무덤덤한</Psyche_Node_GuiltProneness.lowLabel>
+  <Psyche_Node_GuiltProneness.highLabel>자책하는</Psyche_Node_GuiltProneness.highLabel>
+
+  <Psyche_Node_ShockVulnerability.label>충격 취약성</Psyche_Node_ShockVulnerability.label>
+  <Psyche_Node_ShockVulnerability.lowLabel>무장된</Psyche_Node_ShockVulnerability.lowLabel>
+  <Psyche_Node_ShockVulnerability.highLabel>신경이 곤두선</Psyche_Node_ShockVulnerability.highLabel>
+
+  <Psyche_Node_ShockResistance.label>충격 저항성</Psyche_Node_ShockResistance.label>
+  <Psyche_Node_ShockResistance.lowLabel>연약한</Psyche_Node_ShockResistance.lowLabel>
+  <Psyche_Node_ShockResistance.highLabel>단련된</Psyche_Node_ShockResistance.highLabel>
+
+  <Psyche_Node_Repression.label>억압</Psyche_Node_Repression.label>
+  <Psyche_Node_Repression.lowLabel>솔직한</Psyche_Node_Repression.lowLabel>
+  <Psyche_Node_Repression.highLabel>억눌린</Psyche_Node_Repression.highLabel>
+
+  <Psyche_Node_FightOrFlight.label>투쟁-도피</Psyche_Node_FightOrFlight.label>
+  <Psyche_Node_FightOrFlight.lowLabel>도피</Psyche_Node_FightOrFlight.lowLabel>
+  <Psyche_Node_FightOrFlight.highLabel>투쟁</Psyche_Node_FightOrFlight.highLabel>
+
+  <Psyche_Node_Rumination.label>곱씹기</Psyche_Node_Rumination.label>
+  <Psyche_Node_Rumination.lowLabel>앞을 보는</Psyche_Node_Rumination.lowLabel>
+  <Psyche_Node_Rumination.highLabel>곱씹는</Psyche_Node_Rumination.highLabel>
+
+</LanguageData>

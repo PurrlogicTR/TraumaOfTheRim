@@ -90,4 +90,18 @@
   <Trauma_Terrorized_LetterLabel>{0} 陷入了恐惧</Trauma_Terrorized_LetterLabel>
   <Trauma_Terrorized_LetterText>{0} 被持续的恐怖摧垮了。如今变得顺从、迟钝，神思永远飘忽不定。</Trauma_Terrorized_LetterText>
 
+  <!-- Onglets et alertes du systeme de personnalite Psyche -->
+  <Trauma_Tab_Personality>性格</Trauma_Tab_Personality>
+  <Trauma_Tab_Conditions>症状</Trauma_Tab_Conditions>
+  <Trauma_AlertRimpsyche>两套性格系统</Trauma_AlertRimpsyche>
+  <Trauma_AlertRimpsycheDesc>Rimpsyche 正与《边缘创伤》的性格层同时运行。两套系统会一起塑造你的殖民者，可能显得重复。若想避免重叠，请在《边缘创伤》的模组设置中关闭其性格层。</Trauma_AlertRimpsycheDesc>
+
+  <!-- Strings UI de lecture de la personnalite -->
+  <Psyche_UI_NotableTraits>显著特质</Psyche_UI_NotableTraits>
+  <Psyche_UI_Balanced>均衡</Psyche_UI_Balanced>
+  <Psyche_UI_Int_Slight>略微</Psyche_UI_Int_Slight>
+  <Psyche_UI_Int_Moderate>颇为</Psyche_UI_Int_Moderate>
+  <Psyche_UI_Int_Marked>非常</Psyche_UI_Int_Marked>
+  <Psyche_UI_Int_Extreme>极其</Psyche_UI_Int_Extreme>
+
 </LanguageData>

@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+
+  <!-- Psyche Core - 18 граней (Фаза 5: RU). label + нижний/верхний полюса. -->
+
+  <!-- Открытость -->
+  <Psyche_Facet_Imagination.label>воображение</Psyche_Facet_Imagination.label>
+  <Psyche_Facet_Imagination.lowLabel>Приземлённый</Psyche_Facet_Imagination.lowLabel>
+  <Psyche_Facet_Imagination.highLabel>Мечтатель</Psyche_Facet_Imagination.highLabel>
+
+  <Psyche_Facet_Curiosity.label>любознательность</Psyche_Facet_Curiosity.label>
+  <Psyche_Facet_Curiosity.lowLabel>Приверженец рутины</Psyche_Facet_Curiosity.lowLabel>
+  <Psyche_Facet_Curiosity.highLabel>Любопытный</Psyche_Facet_Curiosity.highLabel>
+
+  <Psyche_Facet_Intellect.label>интеллект</Psyche_Facet_Intellect.label>
+  <Psyche_Facet_Intellect.lowLabel>Практичный</Psyche_Facet_Intellect.lowLabel>
+  <Psyche_Facet_Intellect.highLabel>Мыслитель</Psyche_Facet_Intellect.highLabel>
+
+  <!-- Добросовестность -->
+  <Psyche_Facet_Diligence.label>усердие</Psyche_Facet_Diligence.label>
+  <Psyche_Facet_Diligence.lowLabel>Ленивый</Psyche_Facet_Diligence.lowLabel>
+  <Psyche_Facet_Diligence.highLabel>Работящий</Psyche_Facet_Diligence.highLabel>
+
+  <Psyche_Facet_Order.label>порядок</Psyche_Facet_Order.label>
+  <Psyche_Facet_Order.lowLabel>Неряшливый</Psyche_Facet_Order.lowLabel>
+  <Psyche_Facet_Order.highLabel>Методичный</Psyche_Facet_Order.highLabel>
+
+  <Psyche_Facet_Integrity.label>цельность</Psyche_Facet_Integrity.label>
+  <Psyche_Facet_Integrity.lowLabel>Непостоянный</Psyche_Facet_Integrity.lowLabel>
+  <Psyche_Facet_Integrity.highLabel>Принципиальный</Psyche_Facet_Integrity.highLabel>
+
+  <!-- Экстраверсия -->
+  <Psyche_Facet_Sociability.label>общительность</Psyche_Facet_Sociability.label>
+  <Psyche_Facet_Sociability.lowLabel>Одиночка</Psyche_Facet_Sociability.lowLabel>
+  <Psyche_Facet_Sociability.highLabel>Общительный</Psyche_Facet_Sociability.highLabel>
+
+  <Psyche_Facet_Assertiveness.label>напористость</Psyche_Facet_Assertiveness.label>
+  <Psyche_Facet_Assertiveness.lowLabel>Сдержанный</Psyche_Facet_Assertiveness.lowLabel>
+  <Psyche_Facet_Assertiveness.highLabel>Напористый</Psyche_Facet_Assertiveness.highLabel>
+
+  <Psyche_Facet_Enthusiasm.label>запал</Psyche_Facet_Enthusiasm.label>
+  <Psyche_Facet_Enthusiasm.lowLabel>Сдержанный</Psyche_Facet_Enthusiasm.lowLabel>
+  <Psyche_Facet_Enthusiasm.highLabel>Кипучий</Psyche_Facet_Enthusiasm.highLabel>
+
+  <!-- Доброжелательность -->
+  <Psyche_Facet_Compassion.label>сострадание</Psyche_Facet_Compassion.label>
+  <Psyche_Facet_Compassion.lowLabel>Холодный</Psyche_Facet_Compassion.lowLabel>
+  <Psyche_Facet_Compassion.highLabel>Сострадательный</Psyche_Facet_Compassion.highLabel>
+
+  <Psyche_Facet_Cooperation.label>сотрудничество</Psyche_Facet_Cooperation.label>
+  <Psyche_Facet_Cooperation.lowLabel>Соперничающий</Psyche_Facet_Cooperation.lowLabel>
+  <Psyche_Facet_Cooperation.highLabel>Уступчивый</Psyche_Facet_Cooperation.highLabel>
+
+  <Psyche_Facet_Humility.label>скромность</Psyche_Facet_Humility.label>
+  <Psyche_Facet_Humility.lowLabel>Гордец</Psyche_Facet_Humility.lowLabel>
+  <Psyche_Facet_Humility.highLabel>Скромный</Psyche_Facet_Humility.highLabel>
+
+  <!-- Нейротизм -->
+  <Psyche_Facet_Anxiety.label>тревожность</Psyche_Facet_Anxiety.label>
+  <Psyche_Facet_Anxiety.lowLabel>Безмятежный</Psyche_Facet_Anxiety.lowLabel>
+  <Psyche_Facet_Anxiety.highLabel>Тревожный</Psyche_Facet_Anxiety.highLabel>
+
+  <Psyche_Facet_Volatility.label>вспыльчивость</Psyche_Facet_Volatility.label>
+  <Psyche_Facet_Volatility.lowLabel>Невозмутимый</Psyche_Facet_Volatility.lowLabel>
+  <Psyche_Facet_Volatility.highLabel>Вспыльчивый</Psyche_Facet_Volatility.highLabel>
+
+  <Psyche_Facet_Pessimism.label>пессимизм</Psyche_Facet_Pessimism.label>
+  <Psyche_Facet_Pessimism.lowLabel>Оптимист</Psyche_Facet_Pessimism.lowLabel>
+  <Psyche_Facet_Pessimism.highLabel>Пессимист</Psyche_Facet_Pessimism.highLabel>
+
+  <!-- Рана -->
+  <Psyche_Facet_Trust.label>доверие</Psyche_Facet_Trust.label>
+  <Psyche_Facet_Trust.lowLabel>Настороженный</Psyche_Facet_Trust.lowLabel>
+  <Psyche_Facet_Trust.highLabel>Доверчивый</Psyche_Facet_Trust.highLabel>
+
+  <Psyche_Facet_SelfEsteem.label>самооценка</Psyche_Facet_SelfEsteem.label>
+  <Psyche_Facet_SelfEsteem.lowLabel>Обесцененный</Psyche_Facet_SelfEsteem.lowLabel>
+  <Psyche_Facet_SelfEsteem.highLabel>Уверенный в себе</Psyche_Facet_SelfEsteem.highLabel>
+
+  <Psyche_Facet_Grounding.label>заземлённость</Psyche_Facet_Grounding.label>
+  <Psyche_Facet_Grounding.lowLabel>Отстранённый</Psyche_Facet_Grounding.lowLabel>
+  <Psyche_Facet_Grounding.highLabel>Присутствующий</Psyche_Facet_Grounding.highLabel>
+
+</LanguageData>

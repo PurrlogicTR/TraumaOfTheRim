@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+
+  <!-- Psyche Core - 35のノード (Phase 5 : JP)。 label + 低極/高極。 -->
+
+  <Psyche_Node_Talkativeness.label>おしゃべり</Psyche_Node_Talkativeness.label>
+  <Psyche_Node_Talkativeness.lowLabel>無口</Psyche_Node_Talkativeness.lowLabel>
+  <Psyche_Node_Talkativeness.highLabel>饒舌</Psyche_Node_Talkativeness.highLabel>
+
+  <Psyche_Node_Tact.label>如才なさ</Psyche_Node_Tact.label>
+  <Psyche_Node_Tact.lowLabel>無遠慮</Psyche_Node_Tact.lowLabel>
+  <Psyche_Node_Tact.highLabel>如才ない</Psyche_Node_Tact.highLabel>
+
+  <Psyche_Node_Presence.label>存在感</Psyche_Node_Presence.label>
+  <Psyche_Node_Presence.lowLabel>目立たない</Psyche_Node_Presence.lowLabel>
+  <Psyche_Node_Presence.highLabel>カリスマ的</Psyche_Node_Presence.highLabel>
+
+  <Psyche_Node_Dominance.label>支配性</Psyche_Node_Dominance.label>
+  <Psyche_Node_Dominance.lowLabel>従順</Psyche_Node_Dominance.lowLabel>
+  <Psyche_Node_Dominance.highLabel>高圧的</Psyche_Node_Dominance.highLabel>
+
+  <Psyche_Node_Warmth.label>温かさ</Psyche_Node_Warmth.label>
+  <Psyche_Node_Warmth.lowLabel>よそよそしい</Psyche_Node_Warmth.lowLabel>
+  <Psyche_Node_Warmth.highLabel>温かい</Psyche_Node_Warmth.highLabel>
+
+  <Psyche_Node_Loyalty.label>忠誠</Psyche_Node_Loyalty.label>
+  <Psyche_Node_Loyalty.lowLabel>移り気</Psyche_Node_Loyalty.lowLabel>
+  <Psyche_Node_Loyalty.highLabel>忠実</Psyche_Node_Loyalty.highLabel>
+
+  <Psyche_Node_Industriousness.label>勤勉</Psyche_Node_Industriousness.label>
+  <Psyche_Node_Industriousness.lowLabel>怠惰</Psyche_Node_Industriousness.lowLabel>
+  <Psyche_Node_Industriousness.highLabel>がむしゃら</Psyche_Node_Industriousness.highLabel>
+
+  <Psyche_Node_Organization.label>整理整頓</Psyche_Node_Organization.label>
+  <Psyche_Node_Organization.lowLabel>無秩序</Psyche_Node_Organization.lowLabel>
+  <Psyche_Node_Organization.highLabel>几帳面</Psyche_Node_Organization.highLabel>
+
+  <Psyche_Node_Focus.label>集中力</Psyche_Node_Focus.label>
+  <Psyche_Node_Focus.lowLabel>散漫</Psyche_Node_Focus.lowLabel>
+  <Psyche_Node_Focus.highLabel>集中</Psyche_Node_Focus.highLabel>
+
+  <Psyche_Node_Perseverance.label>忍耐</Psyche_Node_Perseverance.label>
+  <Psyche_Node_Perseverance.lowLabel>投げ出し屋</Psyche_Node_Perseverance.lowLabel>
+  <Psyche_Node_Perseverance.highLabel>粘り強い</Psyche_Node_Perseverance.highLabel>
+
+  <Psyche_Node_Ambition.label>野心</Psyche_Node_Ambition.label>
+  <Psyche_Node_Ambition.lowLabel>無欲</Psyche_Node_Ambition.lowLabel>
+  <Psyche_Node_Ambition.highLabel>野心的</Psyche_Node_Ambition.highLabel>
+
+  <Psyche_Node_Boldness.label>大胆さ</Psyche_Node_Boldness.label>
+  <Psyche_Node_Boldness.lowLabel>慎重</Psyche_Node_Boldness.lowLabel>
+  <Psyche_Node_Boldness.highLabel>大胆</Psyche_Node_Boldness.highLabel>
+
+  <Psyche_Node_Inventiveness.label>創意</Psyche_Node_Inventiveness.label>
+  <Psyche_Node_Inventiveness.lowLabel>実利的</Psyche_Node_Inventiveness.lowLabel>
+  <Psyche_Node_Inventiveness.highLabel>独創的</Psyche_Node_Inventiveness.highLabel>
+
+  <Psyche_Node_Deliberation.label>熟慮</Psyche_Node_Deliberation.label>
+  <Psyche_Node_Deliberation.lowLabel>衝動的</Psyche_Node_Deliberation.lowLabel>
+  <Psyche_Node_Deliberation.highLabel>思慮深い</Psyche_Node_Deliberation.highLabel>
+
+  <Psyche_Node_Optimism.label>楽観</Psyche_Node_Optimism.label>
+  <Psyche_Node_Optimism.lowLabel>暗い</Psyche_Node_Optimism.lowLabel>
+  <Psyche_Node_Optimism.highLabel>明るい</Psyche_Node_Optimism.highLabel>
+
+  <Psyche_Node_Stability.label>安定</Psyche_Node_Stability.label>
+  <Psyche_Node_Stability.lowLabel>不安定</Psyche_Node_Stability.lowLabel>
+  <Psyche_Node_Stability.highLabel>安定</Psyche_Node_Stability.highLabel>
+
+  <Psyche_Node_Tension.label>緊張</Psyche_Node_Tension.label>
+  <Psyche_Node_Tension.lowLabel>リラックス</Psyche_Node_Tension.lowLabel>
+  <Psyche_Node_Tension.highLabel>張り詰めている</Psyche_Node_Tension.highLabel>
+
+  <Psyche_Node_Irritability.label>短気</Psyche_Node_Irritability.label>
+  <Psyche_Node_Irritability.lowLabel>冷静</Psyche_Node_Irritability.lowLabel>
+  <Psyche_Node_Irritability.highLabel>癇癪持ち</Psyche_Node_Irritability.highLabel>
+
+  <Psyche_Node_Spontaneity.label>自発性</Psyche_Node_Spontaneity.label>
+  <Psyche_Node_Spontaneity.lowLabel>抑制的</Psyche_Node_Spontaneity.lowLabel>
+  <Psyche_Node_Spontaneity.highLabel>自発的</Psyche_Node_Spontaneity.highLabel>
+
+  <Psyche_Node_Compassion.label>思いやり</Psyche_Node_Compassion.label>
+  <Psyche_Node_Compassion.lowLabel>残忍</Psyche_Node_Compassion.lowLabel>
+  <Psyche_Node_Compassion.highLabel>情け深い</Psyche_Node_Compassion.highLabel>
+
+  <Psyche_Node_Morality.label>道徳心</Psyche_Node_Morality.label>
+  <Psyche_Node_Morality.lowLabel>非道</Psyche_Node_Morality.lowLabel>
+  <Psyche_Node_Morality.highLabel>高潔</Psyche_Node_Morality.highLabel>
+
+  <Psyche_Node_Honesty.label>正直さ</Psyche_Node_Honesty.label>
+  <Psyche_Node_Honesty.lowLabel>狡猾</Psyche_Node_Honesty.lowLabel>
+  <Psyche_Node_Honesty.highLabel>率直</Psyche_Node_Honesty.highLabel>
+
+  <Psyche_Node_Selfishness.label>利己心</Psyche_Node_Selfishness.label>
+  <Psyche_Node_Selfishness.lowLabel>利他的</Psyche_Node_Selfishness.lowLabel>
+  <Psyche_Node_Selfishness.highLabel>利己的</Psyche_Node_Selfishness.highLabel>
+
+  <Psyche_Node_Bravery.label>勇敢さ</Psyche_Node_Bravery.label>
+  <Psyche_Node_Bravery.lowLabel>臆病</Psyche_Node_Bravery.lowLabel>
+  <Psyche_Node_Bravery.highLabel>勇敢</Psyche_Node_Bravery.highLabel>
+
+  <Psyche_Node_Aggression.label>攻撃性</Psyche_Node_Aggression.label>
+  <Psyche_Node_Aggression.lowLabel>穏健</Psyche_Node_Aggression.lowLabel>
+  <Psyche_Node_Aggression.highLabel>攻撃的</Psyche_Node_Aggression.highLabel>
+
+  <Psyche_Node_Composure.label>沈着</Psyche_Node_Composure.label>
+  <Psyche_Node_Composure.lowLabel>取り乱しがち</Psyche_Node_Composure.lowLabel>
+  <Psyche_Node_Composure.highLabel>動じない</Psyche_Node_Composure.highLabel>
+
+  <Psyche_Node_Distrust.label>不信</Psyche_Node_Distrust.label>
+  <Psyche_Node_Distrust.lowLabel>お人好し</Psyche_Node_Distrust.lowLabel>
+  <Psyche_Node_Distrust.highLabel>疑心暗鬼</Psyche_Node_Distrust.highLabel>
+
+  <Psyche_Node_SelfWorth.label>自尊心</Psyche_Node_SelfWorth.label>
+  <Psyche_Node_SelfWorth.lowLabel>打ちひしがれている</Psyche_Node_SelfWorth.lowLabel>
+  <Psyche_Node_SelfWorth.highLabel>自信家</Psyche_Node_SelfWorth.highLabel>
+
+  <Psyche_Node_Detachment.label>離脱</Psyche_Node_Detachment.label>
+  <Psyche_Node_Detachment.lowLabel>今を生きる</Psyche_Node_Detachment.lowLabel>
+  <Psyche_Node_Detachment.highLabel>解離</Psyche_Node_Detachment.highLabel>
+
+  <Psyche_Node_GuiltProneness.label>罪悪感の抱えやすさ</Psyche_Node_GuiltProneness.label>
+  <Psyche_Node_GuiltProneness.lowLabel>無頓着</Psyche_Node_GuiltProneness.lowLabel>
+  <Psyche_Node_GuiltProneness.highLabel>罪の意識に苛まれる</Psyche_Node_GuiltProneness.highLabel>
+
+  <Psyche_Node_ShockVulnerability.label>衝撃への脆弱さ</Psyche_Node_ShockVulnerability.label>
+  <Psyche_Node_ShockVulnerability.lowLabel>鎧う心</Psyche_Node_ShockVulnerability.lowLabel>
+  <Psyche_Node_ShockVulnerability.highLabel>むき出し</Psyche_Node_ShockVulnerability.highLabel>
+
+  <Psyche_Node_ShockResistance.label>衝撃への耐性</Psyche_Node_ShockResistance.label>
+  <Psyche_Node_ShockResistance.lowLabel>脆い</Psyche_Node_ShockResistance.lowLabel>
+  <Psyche_Node_ShockResistance.highLabel>鍛えられた</Psyche_Node_ShockResistance.highLabel>
+
+  <Psyche_Node_Repression.label>抑圧</Psyche_Node_Repression.label>
+  <Psyche_Node_Repression.lowLabel>表に出す</Psyche_Node_Repression.lowLabel>
+  <Psyche_Node_Repression.highLabel>抑圧的</Psyche_Node_Repression.highLabel>
+
+  <Psyche_Node_FightOrFlight.label>闘争か逃走か</Psyche_Node_FightOrFlight.label>
+  <Psyche_Node_FightOrFlight.lowLabel>逃走</Psyche_Node_FightOrFlight.lowLabel>
+  <Psyche_Node_FightOrFlight.highLabel>闘争</Psyche_Node_FightOrFlight.highLabel>
+
+  <Psyche_Node_Rumination.label>反芻</Psyche_Node_Rumination.label>
+  <Psyche_Node_Rumination.lowLabel>前を向く</Psyche_Node_Rumination.lowLabel>
+  <Psyche_Node_Rumination.highLabel>思い悩む</Psyche_Node_Rumination.highLabel>
+
+</LanguageData>

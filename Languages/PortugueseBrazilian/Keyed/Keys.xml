@@ -90,4 +90,16 @@
   <Trauma_Terrorized_LetterLabel>{0} está aterrorizado</Trauma_Terrorized_LetterLabel>
   <Trauma_Terrorized_LetterText>{0} foi quebrado por um terror prolongado. Submisso agora, e lento, e nunca de todo presente.</Trauma_Terrorized_LetterText>
 
+  <!-- Camada de personalidade (Psique): abas, alerta de sobreposicao com o Rimpsyche, strings de UI -->
+  <Trauma_Tab_Personality>Personalidade</Trauma_Tab_Personality>
+  <Trauma_Tab_Conditions>Condições</Trauma_Tab_Conditions>
+  <Trauma_AlertRimpsyche>Dois sistemas de personalidade</Trauma_AlertRimpsyche>
+  <Trauma_AlertRimpsycheDesc>O Rimpsyche está ativo junto com a camada de personalidade do Trauma of the Rim. Os dois sistemas moldam seus colonos ao mesmo tempo, o que pode parecer redundante. Para evitar a sobreposição, desative a camada de personalidade do Trauma of the Rim nas opções do mod.</Trauma_AlertRimpsycheDesc>
+  <Psyche_UI_NotableTraits>Traços marcantes</Psyche_UI_NotableTraits>
+  <Psyche_UI_Balanced>equilibrado</Psyche_UI_Balanced>
+  <Psyche_UI_Int_Slight>um pouco</Psyche_UI_Int_Slight>
+  <Psyche_UI_Int_Moderate>moderadamente</Psyche_UI_Int_Moderate>
+  <Psyche_UI_Int_Marked>muito</Psyche_UI_Int_Marked>
+  <Psyche_UI_Int_Extreme>extremamente</Psyche_UI_Int_Extreme>
+
 </LanguageData>

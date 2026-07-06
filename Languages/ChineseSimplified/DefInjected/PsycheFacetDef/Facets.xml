@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+
+  <!-- Psyche Core - 18 个层面 (Phase 5：简体中文)。label + 低/高两极。 -->
+
+  <!-- 开放性 -->
+  <Psyche_Facet_Imagination.label>想象力</Psyche_Facet_Imagination.label>
+  <Psyche_Facet_Imagination.lowLabel>脚踏实地</Psyche_Facet_Imagination.lowLabel>
+  <Psyche_Facet_Imagination.highLabel>耽于幻想</Psyche_Facet_Imagination.highLabel>
+
+  <Psyche_Facet_Curiosity.label>好奇心</Psyche_Facet_Curiosity.label>
+  <Psyche_Facet_Curiosity.lowLabel>因循守旧</Psyche_Facet_Curiosity.lowLabel>
+  <Psyche_Facet_Curiosity.highLabel>充满好奇</Psyche_Facet_Curiosity.highLabel>
+
+  <Psyche_Facet_Intellect.label>思辨</Psyche_Facet_Intellect.label>
+  <Psyche_Facet_Intellect.lowLabel>务实</Psyche_Facet_Intellect.lowLabel>
+  <Psyche_Facet_Intellect.highLabel>好思</Psyche_Facet_Intellect.highLabel>
+
+  <!-- 尽责性 -->
+  <Psyche_Facet_Diligence.label>勤勉</Psyche_Facet_Diligence.label>
+  <Psyche_Facet_Diligence.lowLabel>懒散</Psyche_Facet_Diligence.lowLabel>
+  <Psyche_Facet_Diligence.highLabel>勤劳</Psyche_Facet_Diligence.highLabel>
+
+  <Psyche_Facet_Order.label>条理</Psyche_Facet_Order.label>
+  <Psyche_Facet_Order.lowLabel>杂乱</Psyche_Facet_Order.lowLabel>
+  <Psyche_Facet_Order.highLabel>井井有条</Psyche_Facet_Order.highLabel>
+
+  <Psyche_Facet_Integrity.label>操守</Psyche_Facet_Integrity.label>
+  <Psyche_Facet_Integrity.lowLabel>意志不坚</Psyche_Facet_Integrity.lowLabel>
+  <Psyche_Facet_Integrity.highLabel>自律</Psyche_Facet_Integrity.highLabel>
+
+  <!-- 外向性 -->
+  <Psyche_Facet_Sociability.label>社交性</Psyche_Facet_Sociability.label>
+  <Psyche_Facet_Sociability.lowLabel>孤僻</Psyche_Facet_Sociability.lowLabel>
+  <Psyche_Facet_Sociability.highLabel>合群</Psyche_Facet_Sociability.highLabel>
+
+  <Psyche_Facet_Assertiveness.label>进取心</Psyche_Facet_Assertiveness.label>
+  <Psyche_Facet_Assertiveness.lowLabel>拘谨</Psyche_Facet_Assertiveness.lowLabel>
+  <Psyche_Facet_Assertiveness.highLabel>果决</Psyche_Facet_Assertiveness.highLabel>
+
+  <Psyche_Facet_Enthusiasm.label>热情</Psyche_Facet_Enthusiasm.label>
+  <Psyche_Facet_Enthusiasm.lowLabel>沉静</Psyche_Facet_Enthusiasm.lowLabel>
+  <Psyche_Facet_Enthusiasm.highLabel>奔放</Psyche_Facet_Enthusiasm.highLabel>
+
+  <!-- 宜人性 -->
+  <Psyche_Facet_Compassion.label>同情心</Psyche_Facet_Compassion.label>
+  <Psyche_Facet_Compassion.lowLabel>冷漠</Psyche_Facet_Compassion.lowLabel>
+  <Psyche_Facet_Compassion.highLabel>富有同情</Psyche_Facet_Compassion.highLabel>
+
+  <Psyche_Facet_Cooperation.label>协作</Psyche_Facet_Cooperation.label>
+  <Psyche_Facet_Cooperation.lowLabel>好胜</Psyche_Facet_Cooperation.lowLabel>
+  <Psyche_Facet_Cooperation.highLabel>随和</Psyche_Facet_Cooperation.highLabel>
+
+  <Psyche_Facet_Humility.label>谦逊</Psyche_Facet_Humility.label>
+  <Psyche_Facet_Humility.lowLabel>高傲</Psyche_Facet_Humility.lowLabel>
+  <Psyche_Facet_Humility.highLabel>谦逊</Psyche_Facet_Humility.highLabel>
+
+  <!-- 神经质 -->
+  <Psyche_Facet_Anxiety.label>焦虑</Psyche_Facet_Anxiety.label>
+  <Psyche_Facet_Anxiety.lowLabel>安宁</Psyche_Facet_Anxiety.lowLabel>
+  <Psyche_Facet_Anxiety.highLabel>焦虑</Psyche_Facet_Anxiety.highLabel>
+
+  <Psyche_Facet_Volatility.label>情绪波动</Psyche_Facet_Volatility.label>
+  <Psyche_Facet_Volatility.lowLabel>平和</Psyche_Facet_Volatility.lowLabel>
+  <Psyche_Facet_Volatility.highLabel>易怒</Psyche_Facet_Volatility.highLabel>
+
+  <Psyche_Facet_Pessimism.label>悲观</Psyche_Facet_Pessimism.label>
+  <Psyche_Facet_Pessimism.lowLabel>乐观</Psyche_Facet_Pessimism.lowLabel>
+  <Psyche_Facet_Pessimism.highLabel>悲观</Psyche_Facet_Pessimism.highLabel>
+
+  <!-- 创痕 -->
+  <Psyche_Facet_Trust.label>信任</Psyche_Facet_Trust.label>
+  <Psyche_Facet_Trust.lowLabel>戒备</Psyche_Facet_Trust.lowLabel>
+  <Psyche_Facet_Trust.highLabel>信赖</Psyche_Facet_Trust.highLabel>
+
+  <Psyche_Facet_SelfEsteem.label>自尊</Psyche_Facet_SelfEsteem.label>
+  <Psyche_Facet_SelfEsteem.lowLabel>自我贬低</Psyche_Facet_SelfEsteem.lowLabel>
+  <Psyche_Facet_SelfEsteem.highLabel>自信笃定</Psyche_Facet_SelfEsteem.highLabel>
+
+  <Psyche_Facet_Grounding.label>扎根感</Psyche_Facet_Grounding.label>
+  <Psyche_Facet_Grounding.lowLabel>抽离</Psyche_Facet_Grounding.lowLabel>
+  <Psyche_Facet_Grounding.highLabel>临在</Psyche_Facet_Grounding.highLabel>
+
+</LanguageData>

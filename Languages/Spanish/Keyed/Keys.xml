@@ -90,4 +90,18 @@
   <Trauma_Terrorized_LetterLabel>{0} está aterrorizado</Trauma_Terrorized_LetterLabel>
   <Trauma_Terrorized_LetterText>{0} ha sido quebrado por un terror prolongado. Ahora dócil, y lento, y nunca del todo presente.</Trauma_Terrorized_LetterText>
 
+  <!-- Onglets de la fiche du colon + alerte double systeme de personnalite -->
+  <Trauma_Tab_Personality>Personalidad</Trauma_Tab_Personality>
+  <Trauma_Tab_Conditions>Trastornos</Trauma_Tab_Conditions>
+  <Trauma_AlertRimpsyche>Dos sistemas de personalidad</Trauma_AlertRimpsyche>
+  <Trauma_AlertRimpsycheDesc>Rimpsyche está activo junto con la capa de personalidad de Trauma of the Rim. Ambos sistemas moldean a tus colonos a la vez, lo que puede resultar redundante. Para evitar el solapamiento, desactiva la capa de personalidad de Trauma of the Rim en sus opciones del mod.</Trauma_AlertRimpsycheDesc>
+
+  <!-- Strings UI de l'onglet Psyche (lecture de personnalite) -->
+  <Psyche_UI_NotableTraits>Rasgos destacados</Psyche_UI_NotableTraits>
+  <Psyche_UI_Balanced>equilibrado</Psyche_UI_Balanced>
+  <Psyche_UI_Int_Slight>ligeramente</Psyche_UI_Int_Slight>
+  <Psyche_UI_Int_Moderate>bastante</Psyche_UI_Int_Moderate>
+  <Psyche_UI_Int_Marked>muy</Psyche_UI_Int_Marked>
+  <Psyche_UI_Int_Extreme>extremadamente</Psyche_UI_Int_Extreme>
+
 </LanguageData>

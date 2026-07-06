@@ -90,4 +90,16 @@
   <Trauma_Terrorized_LetterLabel>{0}이(가) 공포에 질렸습니다</Trauma_Terrorized_LetterLabel>
   <Trauma_Terrorized_LetterText>{0}이(가) 지속된 공포에 무너졌습니다. 이제는 순종적이고, 굼뜨며, 결코 온전히 현재에 있지 않습니다.</Trauma_Terrorized_LetterText>
 
+  <!-- Psyche : onglets, alerte Rimpsyche, et strings de lecture de la personnalite -->
+  <Trauma_Tab_Personality>성격</Trauma_Tab_Personality>
+  <Trauma_Tab_Conditions>증상</Trauma_Tab_Conditions>
+  <Trauma_AlertRimpsyche>성격 시스템이 두 개입니다</Trauma_AlertRimpsyche>
+  <Trauma_AlertRimpsycheDesc>Rimpsyche가 Trauma of the Rim의 성격 계층과 함께 작동하고 있습니다. 두 시스템이 동시에 정착민을 형성하므로 중복되게 느껴질 수 있습니다. 겹침을 피하려면 Trauma of the Rim의 모드 설정에서 성격 계층을 비활성화하세요.</Trauma_AlertRimpsycheDesc>
+  <Psyche_UI_NotableTraits>두드러진 특성</Psyche_UI_NotableTraits>
+  <Psyche_UI_Balanced>균형 잡힘</Psyche_UI_Balanced>
+  <Psyche_UI_Int_Slight>약간</Psyche_UI_Int_Slight>
+  <Psyche_UI_Int_Moderate>제법</Psyche_UI_Int_Moderate>
+  <Psyche_UI_Int_Marked>매우</Psyche_UI_Int_Marked>
+  <Psyche_UI_Int_Extreme>극도로</Psyche_UI_Int_Extreme>
+
 </LanguageData>

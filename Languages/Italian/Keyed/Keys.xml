@@ -90,4 +90,16 @@
   <Trauma_Terrorized_LetterLabel>{0} è terrorizzato</Trauma_Terrorized_LetterLabel>
   <Trauma_Terrorized_LetterText>{0} è stato spezzato da un terrore prolungato. Ora docile, e lento, mai del tutto presente.</Trauma_Terrorized_LetterText>
 
+  <!-- Strato personalità Psiche: schede, allarme Rimpsyche, lettura tratti UI -->
+  <Trauma_Tab_Personality>Personalità</Trauma_Tab_Personality>
+  <Trauma_Tab_Conditions>Condizioni</Trauma_Tab_Conditions>
+  <Trauma_AlertRimpsyche>Due sistemi di personalità</Trauma_AlertRimpsyche>
+  <Trauma_AlertRimpsycheDesc>Rimpsyche è attivo insieme allo strato di personalità di Trauma of the Rim. Entrambi i sistemi plasmano i tuoi coloni in parallelo, cosa che può risultare ridondante. Per evitare la sovrapposizione, disattiva lo strato di personalità di Trauma of the Rim nelle sue opzioni del mod.</Trauma_AlertRimpsycheDesc>
+  <Psyche_UI_NotableTraits>Tratti salienti</Psyche_UI_NotableTraits>
+  <Psyche_UI_Balanced>equilibrato</Psyche_UI_Balanced>
+  <Psyche_UI_Int_Slight>un po'</Psyche_UI_Int_Slight>
+  <Psyche_UI_Int_Moderate>piuttosto</Psyche_UI_Int_Moderate>
+  <Psyche_UI_Int_Marked>molto</Psyche_UI_Int_Marked>
+  <Psyche_UI_Int_Extreme>estremamente</Psyche_UI_Int_Extreme>
+
 </LanguageData>

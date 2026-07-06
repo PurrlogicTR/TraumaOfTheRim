@@ -90,4 +90,16 @@
   <Trauma_Terrorized_LetterLabel>{0} dehşete düştü</Trauma_Terrorized_LetterLabel>
   <Trauma_Terrorized_LetterText>{0} uzun süren bir dehşetle kırıldı. Artık itaatkâr, yavaş ve hiçbir zaman tam olarak orada değil.</Trauma_Terrorized_LetterText>
 
+  <!-- Psyche katmanı: sekmeler, uyarı ve kişilik okuması UI dizeleri -->
+  <Trauma_Tab_Personality>Kişilik</Trauma_Tab_Personality>
+  <Trauma_Tab_Conditions>Rahatsızlıklar</Trauma_Tab_Conditions>
+  <Trauma_AlertRimpsyche>İki kişilik sistemi</Trauma_AlertRimpsyche>
+  <Trauma_AlertRimpsycheDesc>Rimpsyche, Trauma of the Rim'in kişilik katmanıyla aynı anda çalışıyor. İki sistem de kolonicilerinizi eşzamanlı olarak şekillendiriyor; bu da tekrara yol açabilir. Bu çakışmayı önlemek için Trauma of the Rim'in kişilik katmanını mod ayarlarından kapatın.</Trauma_AlertRimpsycheDesc>
+  <Psyche_UI_NotableTraits>Belirgin özellikler</Psyche_UI_NotableTraits>
+  <Psyche_UI_Balanced>dengeli</Psyche_UI_Balanced>
+  <Psyche_UI_Int_Slight>hafifçe</Psyche_UI_Int_Slight>
+  <Psyche_UI_Int_Moderate>oldukça</Psyche_UI_Int_Moderate>
+  <Psyche_UI_Int_Marked>çok</Psyche_UI_Int_Marked>
+  <Psyche_UI_Int_Extreme>aşırı</Psyche_UI_Int_Extreme>
+
 </LanguageData>

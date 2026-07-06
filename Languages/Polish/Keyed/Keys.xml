@@ -90,4 +90,16 @@
   <Trauma_Terrorized_LetterLabel>{0} jest steroryzowany(a)</Trauma_Terrorized_LetterLabel>
   <Trauma_Terrorized_LetterText>{0} został(a) złamany(a) przez nieustanny terror. Teraz uległy, powolny i nigdy do końca obecny.</Trauma_Terrorized_LetterText>
 
+  <!-- Psyche (warstwa osobowości): zakładki i UI odczytu -->
+  <Trauma_Tab_Personality>Osobowość</Trauma_Tab_Personality>
+  <Trauma_Tab_Conditions>Zaburzenia</Trauma_Tab_Conditions>
+  <Trauma_AlertRimpsyche>Dwa systemy osobowości</Trauma_AlertRimpsyche>
+  <Trauma_AlertRimpsycheDesc>Rimpsyche działa równolegle z warstwą osobowości z Trauma of the Rim. Oba systemy kształtują twoich osadników jednocześnie, co może się dublować. Aby uniknąć nakładania się, wyłącz warstwę osobowości Trauma of the Rim w ustawieniach moda.</Trauma_AlertRimpsycheDesc>
+  <Psyche_UI_NotableTraits>Wyraziste cechy</Psyche_UI_NotableTraits>
+  <Psyche_UI_Balanced>zrównoważony</Psyche_UI_Balanced>
+  <Psyche_UI_Int_Slight>lekko</Psyche_UI_Int_Slight>
+  <Psyche_UI_Int_Moderate>dość</Psyche_UI_Int_Moderate>
+  <Psyche_UI_Int_Marked>bardzo</Psyche_UI_Int_Marked>
+  <Psyche_UI_Int_Extreme>skrajnie</Psyche_UI_Int_Extreme>
+
 </LanguageData>

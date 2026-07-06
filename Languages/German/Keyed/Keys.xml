@@ -90,4 +90,16 @@
   <Trauma_Terrorized_LetterLabel>{0} ist von Angst zerfressen</Trauma_Terrorized_LetterLabel>
   <Trauma_Terrorized_LetterText>{0} wurde durch anhaltenden Terror gebrochen. Jetzt fügsam, und langsam, und nie ganz da.</Trauma_Terrorized_LetterText>
 
+  <!-- Psyche-Ebene: Karteireiter, Rimpsyche-Warnung und Persönlichkeits-Auslesung -->
+  <Trauma_Tab_Personality>Persönlichkeit</Trauma_Tab_Personality>
+  <Trauma_Tab_Conditions>Zustände</Trauma_Tab_Conditions>
+  <Trauma_AlertRimpsyche>Zwei Persönlichkeitssysteme</Trauma_AlertRimpsyche>
+  <Trauma_AlertRimpsycheDesc>Rimpsyche läuft parallel zur Persönlichkeitsebene von Trauma of the Rim. Beide Systeme formen deine Kolonisten gleichzeitig, was sich doppelt anfühlen kann. Um die Überschneidung zu vermeiden, deaktiviere die Persönlichkeitsebene von Trauma of the Rim in dessen Mod-Einstellungen.</Trauma_AlertRimpsycheDesc>
+  <Psyche_UI_NotableTraits>Auffällige Merkmale</Psyche_UI_NotableTraits>
+  <Psyche_UI_Balanced>ausgeglichen</Psyche_UI_Balanced>
+  <Psyche_UI_Int_Slight>etwas</Psyche_UI_Int_Slight>
+  <Psyche_UI_Int_Moderate>ziemlich</Psyche_UI_Int_Moderate>
+  <Psyche_UI_Int_Marked>sehr</Psyche_UI_Int_Marked>
+  <Psyche_UI_Int_Extreme>äußerst</Psyche_UI_Int_Extreme>
+
 </LanguageData>

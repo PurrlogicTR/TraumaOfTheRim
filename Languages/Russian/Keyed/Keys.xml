@@ -90,4 +90,16 @@
   <Trauma_Terrorized_LetterLabel>{0} в ужасе</Trauma_Terrorized_LetterLabel>
   <Trauma_Terrorized_LetterText>{0} был сломлен затяжным ужасом. Теперь покорный, медлительный и будто не вполне здесь.</Trauma_Terrorized_LetterText>
 
+  <!-- Psyche (Phase 5) : onglets, alerte Rimpsyche, lecture de personnalite -->
+  <Trauma_Tab_Personality>Личность</Trauma_Tab_Personality>
+  <Trauma_Tab_Conditions>Состояния</Trauma_Tab_Conditions>
+  <Trauma_AlertRimpsyche>Две системы личности</Trauma_AlertRimpsyche>
+  <Trauma_AlertRimpsycheDesc>Rimpsyche работает одновременно со слоем личности Trauma of the Rim. Обе системы формируют ваших колонистов параллельно, из-за чего может возникать дублирование. Чтобы избежать наложения, отключите слой личности Trauma of the Rim в настройках мода.</Trauma_AlertRimpsycheDesc>
+  <Psyche_UI_NotableTraits>Заметные черты</Psyche_UI_NotableTraits>
+  <Psyche_UI_Balanced>уравновешенный</Psyche_UI_Balanced>
+  <Psyche_UI_Int_Slight>слегка</Psyche_UI_Int_Slight>
+  <Psyche_UI_Int_Moderate>довольно</Psyche_UI_Int_Moderate>
+  <Psyche_UI_Int_Marked>очень</Psyche_UI_Int_Marked>
+  <Psyche_UI_Int_Extreme>крайне</Psyche_UI_Int_Extreme>
+
 </LanguageData>

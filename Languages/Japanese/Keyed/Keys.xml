@@ -90,4 +90,16 @@
   <Trauma_Terrorized_LetterLabel>{0}は恐怖に支配された</Trauma_Terrorized_LetterLabel>
   <Trauma_Terrorized_LetterText>{0}は長く続く恐怖によって壊された。今や従順で、鈍く、決して本当にそこにはいない。</Trauma_Terrorized_LetterText>
 
+  <!-- Onglets de la fiche du colon + alerte double systeme + strings du recap Psyche -->
+  <Trauma_Tab_Personality>性格</Trauma_Tab_Personality>
+  <Trauma_Tab_Conditions>症状</Trauma_Tab_Conditions>
+  <Trauma_AlertRimpsyche>2つの性格システム</Trauma_AlertRimpsyche>
+  <Trauma_AlertRimpsycheDesc>Rimpsycheが、Trauma of the Rimの性格レイヤーと同時に動作している。両方のシステムが並行して入植者を形づくるため、機能が重複しているように感じられることがある。重複を避けるには、Trauma of the RimのMOD設定で性格レイヤーを無効にすること。</Trauma_AlertRimpsycheDesc>
+  <Psyche_UI_NotableTraits>際立った特徴</Psyche_UI_NotableTraits>
+  <Psyche_UI_Balanced>均衡</Psyche_UI_Balanced>
+  <Psyche_UI_Int_Slight>やや</Psyche_UI_Int_Slight>
+  <Psyche_UI_Int_Moderate>かなり</Psyche_UI_Int_Moderate>
+  <Psyche_UI_Int_Marked>非常に</Psyche_UI_Int_Marked>
+  <Psyche_UI_Int_Extreme>極めて</Psyche_UI_Int_Extreme>
+
 </LanguageData>
