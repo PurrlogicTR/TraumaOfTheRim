@@ -10,8 +10,5 @@
 <loadFolders>
   <v1.6>
     <li>/</li>
-    <li>1.6</li>
-    <!-- Charge un dossier de compat seulement si un autre mod est present -->
-    <li IfModActive="ceteam.combatextended">Compat/CombatExtended</li>
   </v1.6>
 </loadFolders>

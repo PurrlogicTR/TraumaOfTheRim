@@ -15,12 +15,9 @@ namespace TraumaOfTheRim
         {
             if (!TraumaMod.Settings.enablePersonality || __result <= 0f) return;
 
-            GameComponent_TraumaWatcher watcher = GameComponent_TraumaWatcher.Get();
-            PersonalityProfile a = watcher?.GetProfile(initiator);
-            PersonalityProfile b = watcher?.GetProfile(recipient);
-            if (a == null || b == null) return;
+            if (!PersonalityModulation.IsSubject(initiator) || !PersonalityModulation.IsSubject(recipient)) return;
 
-            float score = PersonalityCompat.Score(a, b);
+            float score = PersonalityCompat.Score(initiator, recipient);
             __result *= Mathf.Clamp(1f + score * 0.6f, 0.2f, 1.8f);
         }
     }

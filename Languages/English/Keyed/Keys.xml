@@ -3,6 +3,8 @@
 
   <!-- Onglet "Psyche" de la fiche du colon (labelKey de l'ITab). -->
   <Trauma_TabPsyche>Psyche</Trauma_TabPsyche>
+  <Trauma_Tab_Personality>Personality</Trauma_Tab_Personality>
+  <Trauma_Tab_Conditions>Conditions</Trauma_Tab_Conditions>
 
   <!-- Pharmacologie : libelles de l'infobulle de stats des medocs psychiatriques. -->
   <Trauma_PsychiatricAction>Psychiatric action</Trauma_PsychiatricAction>
@@ -14,6 +16,10 @@
   <Trauma_CrisisReason>{0}'s trauma resurfaces violently.</Trauma_CrisisReason>
   <Trauma_CalmAttempt>Try to calm down</Trauma_CalmAttempt>
   <Trauma_HadTherapyLabel>had a therapy session</Trauma_HadTherapyLabel>
+
+  <!-- Coexistence Rimpsyche : alerte + note dans les options (cles consommees par le C#). -->
+  <Trauma_AlertRimpsyche>Two personality systems</Trauma_AlertRimpsyche>
+  <Trauma_AlertRimpsycheDesc>Rimpsyche is active alongside Trauma of the Rim's personality layer. Both systems shape your colonists at once, which can feel redundant. To avoid the overlap, disable Trauma of the Rim's personality layer in its mod settings.</Trauma_AlertRimpsycheDesc>
 
   <!-- Strings UI de l'onglet Psyche (TraumaCardUtility) -->
   <Trauma_UI_NoConditions>No active mental conditions.</Trauma_UI_NoConditions>
@@ -89,5 +95,14 @@
   <!-- Module D (Slice 2) : conditionnement -->
   <Trauma_Terrorized_LetterLabel>{0} is terrorized</Trauma_Terrorized_LetterLabel>
   <Trauma_Terrorized_LetterText>{0} has been broken by sustained terror. Compliant now, and slow, and never quite present.</Trauma_Terrorized_LetterText>
+
+  <!-- Rich personality card (Phase 4): Psyche tab chrome. Facet/node pole labels come
+       from the Defs (English now; French via DefInjected in Phase 5). -->
+  <Psyche_UI_NotableTraits>Notable traits</Psyche_UI_NotableTraits>
+  <Psyche_UI_Balanced>balanced</Psyche_UI_Balanced>
+  <Psyche_UI_Int_Slight>slightly</Psyche_UI_Int_Slight>
+  <Psyche_UI_Int_Moderate>moderately</Psyche_UI_Int_Moderate>
+  <Psyche_UI_Int_Marked>markedly</Psyche_UI_Int_Marked>
+  <Psyche_UI_Int_Extreme>extremely</Psyche_UI_Int_Extreme>
 
 </LanguageData>

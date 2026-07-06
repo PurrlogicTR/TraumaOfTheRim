@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Trauma_Drug_Antidepressant -->
+  <Trauma_Drug_Antidepressant.label>抗うつ薬</Trauma_Drug_Antidepressant.label>
+  <Trauma_Drug_Antidepressant.description>うつや悲嘆の重みを徐々に持ち上げる精神科用化合物。その効果は分単位ではなく日単位で感じられる。双極性の振れに対して単独で用いると、入植者を躁の局面へと突き落としかねない。</Trauma_Drug_Antidepressant.description>
+
+  <!-- Trauma_Hediff_AntidepressantActive : déjà dans HediffDefs_Trauma.xml -->
+
+  <!-- Trauma_Drug_Anxiolytic -->
+  <Trauma_Drug_Anxiolytic.label>抗不安薬</Trauma_Drug_Anxiolytic.label>
+  <Trauma_Drug_Anxiolytic.description>即効性の鎮静剤。その場の不安とパニックを断ち切り、戦闘トラウマの過度の警戒を和らげる。単なるうつにはほとんど役立たず、それを密かに悪化させることもある。</Trauma_Drug_Anxiolytic.description>
+
+  <!-- Trauma_Drug_Antipsychotic -->
+  <Trauma_Drug_Antipsychotic.label>抗精神病薬</Trauma_Drug_Antipsychotic.label>
+  <Trauma_Drug_Antipsychotic.description>砕けた心を現実へと再び繋ぎとめる化合物。偏執、虚無の恐怖、破壊的な熱狂を鈍らせる。ただの悲しみにはほとんど効かない。</Trauma_Drug_Antipsychotic.description>
+
+  <!-- Trauma_Drug_Stabilizer -->
+  <Trauma_Drug_Stabilizer.label>気分安定薬</Trauma_Drug_Stabilizer.label>
+  <Trauma_Drug_Stabilizer.description>双極性障害の山と谷を平らに均す、緩やかに作用する薬剤。気分の循環に対して最も効果的な手立て。その作用は数日かけて積み重なる。</Trauma_Drug_Stabilizer.description>
+
+</LanguageData>

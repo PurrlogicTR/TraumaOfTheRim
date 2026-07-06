@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Trauma_Op_NeuralImplant -->
+  <Trauma_Op_NeuralImplant.label>установить нейроимплант</Trauma_Op_NeuralImplant.label>
+  <Trauma_Op_NeuralImplant.description>Вживить нейроустройство, вызывающее у объекта управляемую травматическую реакцию. Результат непредсказуем.</Trauma_Op_NeuralImplant.description>
+  <Trauma_Op_NeuralImplant.jobString>Установка нейроимпланта.</Trauma_Op_NeuralImplant.jobString>
+
+</LanguageData>

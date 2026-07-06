@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Trauma_HollowedMood : malus de fond permanent lié au trait Hollowed -->
+  <Trauma_HollowedMood.stages.0.label>空洞</Trauma_HollowedMood.stages.0.label>
+  <Trauma_HollowedMood.stages.0.description>再没有什么能真正触到心底。色彩还在，却落不进心里。</Trauma_HollowedMood.stages.0.description>
+
+</LanguageData>

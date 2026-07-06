@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Trauma_Shellshocked : séquelle de PTSD / choc de combat -->
+  <Trauma_Shellshocked.degreeDatas.0.label>戦闘で打ちのめされた</Trauma_Shellshocked.degreeDatas.0.label>
+  <Trauma_Shellshocked.degreeDatas.0.description>[PAWN_nameDef]は戦争を引きずって帰ってきた。大きな物音や突然の動きに今も身構え、崩壊は人より早く訪れる。</Trauma_Shellshocked.degreeDatas.0.description>
+
+  <!-- Trauma_Hollowed : séquelle de dépression / deuil / dissociation -->
+  <Trauma_Hollowed.degreeDatas.0.label>うつろ</Trauma_Hollowed.degreeDatas.0.label>
+  <Trauma_Hollowed.degreeDatas.0.description>[PAWN_nameDef]の中の何かが消え、二度と戻らなかった。日々は距離を置いて過ぎていく。まるで長い廊下の果てから自分自身の人生を眺めているかのように。</Trauma_Hollowed.degreeDatas.0.description>
+
+  <!-- Trauma_Volatile : séquelle de paranoïa / bipolaire / ferveur / terreur du vide -->
+  <Trauma_Volatile.degreeDatas.0.label>不安定</Trauma_Volatile.degreeDatas.0.label>
+  <Trauma_Volatile.degreeDatas.0.description>[PAWN_nameDef]はすぐに燃え上がる。今や平静と危機を隔てる境はわずかで、周りの者は口を開く前に空気を読むようになった。</Trauma_Volatile.degreeDatas.0.description>
+
+</LanguageData>

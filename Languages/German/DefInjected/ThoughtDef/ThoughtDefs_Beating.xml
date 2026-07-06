@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <Trauma_Thought_WasBeaten.stages.0.label>verprügelt</Trauma_Thought_WasBeaten.stages.0.label>
+  <Trauma_Thought_WasBeaten.stages.0.description>Sie haben mich verprügelt, als ich mich nicht wehren konnte. Mir tut alles weh.</Trauma_Thought_WasBeaten.stages.0.description>
+
+  <Trauma_Thought_BeatenBy.stages.0.label>hat mich verprügelt</Trauma_Thought_BeatenBy.stages.0.label>
+  <Trauma_Thought_BeatenBy.stages.0.description>Der da hat mich verprügelt, als ich ein wehrloser Gefangener war. Das vergesse ich nicht.</Trauma_Thought_BeatenBy.stages.0.description>
+
+  <Trauma_Thought_BeatSomeone.stages.0.label>ich habe einen Gefangenen verprügelt</Trauma_Thought_BeatSomeone.stages.0.label>
+  <Trauma_Thought_BeatSomeone.stages.0.description>Ich habe heute einen wehrlosen Gefangenen verprügelt. Das prägt mich auch.</Trauma_Thought_BeatSomeone.stages.0.description>
+
+  <Trauma_Thought_EnjoyedBeating.stages.0.label>ich habe es genossen, ihn zu verprügeln</Trauma_Thought_EnjoyedBeating.stages.0.label>
+  <Trauma_Thought_EnjoyedBeating.stages.0.description>Diesen Gefangenen zu schlagen, das hat gutgetan.</Trauma_Thought_EnjoyedBeating.stages.0.description>
+
+</LanguageData>

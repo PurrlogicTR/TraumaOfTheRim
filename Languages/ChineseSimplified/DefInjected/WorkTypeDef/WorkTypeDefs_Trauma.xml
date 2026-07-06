@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Trauma_Therapy : métier de thérapeute -->
+  <Trauma_Therapy.labelShort>心理治疗</Trauma_Therapy.labelShort>
+  <Trauma_Therapy.pawnLabel>治疗师</Trauma_Therapy.pawnLabel>
+  <Trauma_Therapy.gerundLabel>进行心理治疗</Trauma_Therapy.gerundLabel>
+  <Trauma_Therapy.description>与受创伤的殖民者进行心理治疗，以减轻他们的精神负担。一名优秀的治疗师既需要医疗知识，也需要社交技能。</Trauma_Therapy.description>
+  <Trauma_Therapy.verb>进行心理治疗</Trauma_Therapy.verb>
+
+</LanguageData>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Trauma_Empath : trait de personnalité normal, meilleur thérapeute -->
+  <Trauma_Empath.degreeDatas.0.label>共情者</Trauma_Empath.degreeDatas.0.label>
+  <Trauma_Empath.degreeDatas.0.description>[PAWN_nameDef] 能轻易读懂他人，承载着别人的痛苦却不会因此崩溃。天生擅长修复破碎的心智，在压力下也更为坚韧。</Trauma_Empath.degreeDatas.0.description>
+
+</LanguageData>

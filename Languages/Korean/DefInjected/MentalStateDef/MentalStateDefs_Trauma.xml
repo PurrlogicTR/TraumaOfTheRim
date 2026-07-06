@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Trauma_Flashback -->
+  <Trauma_Flashback.label>플래시백</Trauma_Flashback.label>
+  <Trauma_Flashback.beginLetterLabel>플래시백</Trauma_Flashback.beginLetterLabel>
+  <Trauma_Flashback.beginLetter>플래시백이 {0}을(를) 사로잡습니다. 그 장면을 다시 겪으며, {0}이(가) {1}에게 격렬하게 달려듭니다.</Trauma_Flashback.beginLetter>
+  <Trauma_Flashback.baseInspectLine>정신 상태: 그 장면을 다시 겪는 중</Trauma_Flashback.baseInspectLine>
+
+  <!-- Trauma_SelfHarmCrisis -->
+  <Trauma_SelfHarmCrisis.label>위기</Trauma_SelfHarmCrisis.label>
+  <Trauma_SelfHarmCrisis.beginLetterLabel>정신 붕괴: 위기</Trauma_SelfHarmCrisis.beginLetterLabel>
+  <Trauma_SelfHarmCrisis.beginLetter>{0}이(가) 극심한 고통 속에서 스스로를 해치고 있습니다. 지금 개입하세요. 제압하거나 쓰러뜨려 이를 멈추세요.</Trauma_SelfHarmCrisis.beginLetter>
+  <Trauma_SelfHarmCrisis.baseInspectLine>정신 상태: 위기</Trauma_SelfHarmCrisis.baseInspectLine>
+
+</LanguageData>

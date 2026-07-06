@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Trauma_Drug_Antidepressant -->
+  <Trauma_Drug_Antidepressant.label>抗抑郁药</Trauma_Drug_Antidepressant.label>
+  <Trauma_Drug_Antidepressant.description>一种精神药物，能逐步卸下抑郁与哀伤的重负。其效果以天计，而非以分钟计。若单独用于双相情绪的波动，可能会把殖民者推入躁狂相。</Trauma_Drug_Antidepressant.description>
+
+  <!-- Trauma_Hediff_AntidepressantActive : déjà dans HediffDefs_Trauma.xml -->
+
+  <!-- Trauma_Drug_Anxiolytic -->
+  <Trauma_Drug_Anxiolytic.label>抗焦虑药</Trauma_Drug_Anxiolytic.label>
+  <Trauma_Drug_Anxiolytic.description>一种速效镇定剂。能当场切断焦虑与惊恐，并缓解战斗创伤的过度警觉。对单纯的抑郁几乎无用，反而可能在无声中加重它。</Trauma_Drug_Anxiolytic.description>
+
+  <!-- Trauma_Drug_Antipsychotic -->
+  <Trauma_Drug_Antipsychotic.label>抗精神病药</Trauma_Drug_Antipsychotic.label>
+  <Trauma_Drug_Antipsychotic.description>一种能把破碎的心智重新锚回现实的药物。可钝化偏执、虚空恐惧与毁灭性狂热。对单纯的悲伤几乎无能为力。</Trauma_Drug_Antipsychotic.description>
+
+  <!-- Trauma_Drug_Stabilizer -->
+  <Trauma_Drug_Stabilizer.label>情绪稳定剂</Trauma_Drug_Stabilizer.label>
+  <Trauma_Drug_Stabilizer.description>一种缓释制剂，能抚平双相障碍的波峰与波谷。是对抗情绪起伏循环最有效的手段。其作用会在数日内逐渐累积。</Trauma_Drug_Stabilizer.description>
+
+</LanguageData>

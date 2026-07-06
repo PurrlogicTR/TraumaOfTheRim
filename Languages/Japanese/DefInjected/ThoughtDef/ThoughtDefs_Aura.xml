@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+
+  <Trauma_Aura_Optimist.stages.0.label>楽観的な者のそばにいる</Trauma_Aura_Optimist.stages.0.label>
+  <Trauma_Aura_Optimist.stages.0.description>あけすけに楽観的な入植者と過ごすと気分が上向く。</Trauma_Aura_Optimist.stages.0.description>
+
+  <Trauma_Aura_Pessimist.stages.0.label>悲観的な者のそばにいる</Trauma_Aura_Pessimist.stages.0.label>
+  <Trauma_Aura_Pessimist.stages.0.description>始終悲観的な入植者と過ごすと気分が沈む。</Trauma_Aura_Pessimist.stages.0.description>
+
+</LanguageData>

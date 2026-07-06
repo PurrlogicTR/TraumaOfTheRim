@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <Trauma_Thought_WasBeaten.stages.0.label>被殴打</Trauma_Thought_WasBeaten.stages.0.label>
+  <Trauma_Thought_WasBeaten.stages.0.description>他们在我无力反抗时殴打我。我浑身都疼。</Trauma_Thought_WasBeaten.stages.0.description>
+
+  <Trauma_Thought_BeatenBy.stages.0.label>殴打过我</Trauma_Thought_BeatenBy.stages.0.label>
+  <Trauma_Thought_BeatenBy.stages.0.description>就是这家伙，在我还是个毫无防备的囚犯时殴打了我。我不会忘记的。</Trauma_Thought_BeatenBy.stages.0.description>
+
+  <Trauma_Thought_BeatSomeone.stages.0.label>我殴打了一名囚犯</Trauma_Thought_BeatSomeone.stages.0.label>
+  <Trauma_Thought_BeatSomeone.stages.0.description>今天我殴打了一名毫无防备的囚犯。这也在我心里留下了印记。</Trauma_Thought_BeatSomeone.stages.0.description>
+
+  <Trauma_Thought_EnjoyedBeating.stages.0.label>我享受殴打他</Trauma_Thought_EnjoyedBeating.stages.0.label>
+  <Trauma_Thought_EnjoyedBeating.stages.0.description>痛揍那名囚犯，感觉真不错。</Trauma_Thought_EnjoyedBeating.stages.0.description>
+
+</LanguageData>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Trauma_HollowedMood : malus de fond permanent lié au trait Hollowed -->
+  <Trauma_HollowedMood.stages.0.label>うつろ</Trauma_HollowedMood.stages.0.label>
+  <Trauma_HollowedMood.stages.0.description>もう何も本当には奥まで届かない。色はそこにあるのに、心に落ちてこない。</Trauma_HollowedMood.stages.0.description>
+
+</LanguageData>

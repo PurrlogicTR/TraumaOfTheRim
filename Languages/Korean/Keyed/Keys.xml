@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Onglet "Psyche" de la fiche du colon (labelKey de l'ITab). -->
+  <Trauma_TabPsyche>정신</Trauma_TabPsyche>
+
+  <!-- Pharmacologie : libelles de l'infobulle de stats des medocs psychiatriques. -->
+  <Trauma_PsychiatricAction>정신과적 작용</Trauma_PsychiatricAction>
+  <Trauma_PsychiatricActionDesc>이 약물은 정신과적 증상에 작용합니다. 그 효과는 환자가 무엇을 앓고 있는지에 따라 달라집니다. 어떤 증상은 완화시키고 어떤 증상은 악화시킬 수 있습니다. 각 증상마다 어떤 약물이 도움이 되고 해가 되는지 확인하세요.</Trauma_PsychiatricActionDesc>
+
+  <!-- Alerte break imminent + incident crise. Cles consommees par le C# (Alert, IncidentWorker). -->
+  <Trauma_AlertBreakImminent>정신 붕괴 임박</Trauma_AlertBreakImminent>
+  <Trauma_AlertBreakImminentDesc>{0}이(가) 트라우마로 인한 붕괴 직전에 있습니다.</Trauma_AlertBreakImminentDesc>
+  <Trauma_CrisisReason>{0}의 트라우마가 격렬하게 되살아납니다.</Trauma_CrisisReason>
+  <Trauma_CalmAttempt>진정시키기 시도</Trauma_CalmAttempt>
+  <Trauma_HadTherapyLabel>상담 치료를 받음</Trauma_HadTherapyLabel>
+
+  <!-- Strings UI de l'onglet Psyche (TraumaCardUtility) -->
+  <Trauma_UI_NoConditions>활성화된 정신 증상이 없습니다.</Trauma_UI_NoConditions>
+  <Trauma_UI_MoreInfo>자세히</Trauma_UI_MoreInfo>
+  <Trauma_UI_Severity>심각도 </Trauma_UI_Severity>
+  <Trauma_UI_HardensIn>  -  고착화까지 ~</Trauma_UI_HardensIn>
+  <Trauma_UI_Days>일</Trauma_UI_Days>
+  <Trauma_UI_HelpedBy>완화 약물</Trauma_UI_HelpedBy>
+  <Trauma_UI_WorsenedBy>악화 약물</Trauma_UI_WorsenedBy>
+  <Trauma_UI_DetailSeverity>심각도: </Trauma_UI_DetailSeverity>
+  <Trauma_UI_DetailHardensIn>치료하지 않으면 약 </Trauma_UI_DetailHardensIn>
+  <Trauma_UI_DetailHardensSuffix>일 후 영구적인 특성으로 고착됩니다.</Trauma_UI_DetailHardensSuffix>
+
+  <!-- Lettres d'emergence d'une condition (modele causal) -->
+  <Trauma_Letter_Label>정신적 트라우마: {0}</Trauma_Letter_Label>
+  <Trauma_Letter_Text>{0}이(가) {1}. {2}이(가) 자리 잡고 있습니다.</Trauma_Letter_Text>
+  <Trauma_Cause_NearDeath>죽음을 스쳐 지나갔습니다</Trauma_Cause_NearDeath>
+  <Trauma_Cause_Loss>가까운 사람의 상실을 극복하지 못하고 있습니다</Trauma_Cause_Loss>
+  <Trauma_Cause_Misery>며칠간의 절망 끝에 가라앉고 있습니다</Trauma_Cause_Misery>
+  <Trauma_Cause_Stress>지속되는 압박에 무너지고 있습니다</Trauma_Cause_Stress>
+  <Trauma_Cause_Social>불신 속으로 움츠러들고 있습니다</Trauma_Cause_Social>
+
+  <!-- Need de stabilite psychique (onglet Besoins) -->
+  <Trauma_Need_Stability_Breakdown>쌓여가는 압박 - 절망 {0}, 압박 {1}, 불신 {2}</Trauma_Need_Stability_Breakdown>
+
+  <!-- Personnalite (Module B) : axes, poles, bloc de l'onglet Psyche, notification de bascule -->
+  <Trauma_Pers_Header>성격</Trauma_Pers_Header>
+  <Trauma_Pers_Balanced>균형 잡힌</Trauma_Pers_Balanced>
+  <Trauma_Pers_Pending>성격을 파악하는 중...</Trauma_Pers_Pending>
+
+  <Trauma_Pers_Resilience>회복력</Trauma_Pers_Resilience>
+  <Trauma_Pers_Resilience_Neg>연약함</Trauma_Pers_Resilience_Neg>
+  <Trauma_Pers_Resilience_Pos>단단함</Trauma_Pers_Resilience_Pos>
+
+  <Trauma_Pers_Temperament>기질</Trauma_Pers_Temperament>
+  <Trauma_Pers_Temperament_Neg>차분함</Trauma_Pers_Temperament_Neg>
+  <Trauma_Pers_Temperament_Pos>다혈질</Trauma_Pers_Temperament_Pos>
+
+  <Trauma_Pers_Sociability>사교성</Trauma_Pers_Sociability>
+  <Trauma_Pers_Sociability_Neg>고독함</Trauma_Pers_Sociability_Neg>
+  <Trauma_Pers_Sociability_Pos>사교적</Trauma_Pers_Sociability_Pos>
+
+  <Trauma_Pers_Optimism>낙관성</Trauma_Pers_Optimism>
+  <Trauma_Pers_Optimism_Neg>비관적</Trauma_Pers_Optimism_Neg>
+  <Trauma_Pers_Optimism_Pos>낙관적</Trauma_Pers_Optimism_Pos>
+
+  <Trauma_Personality_Shift>{0}이(가) 변했습니다: {1}.</Trauma_Personality_Shift>
+
+  <!-- Dimensions psychologiques (Module C) : tags + récap compatibilité -->
+  <Trauma_Psy_Empathy>공감</Trauma_Psy_Empathy>
+  <Trauma_Psy_Honesty>정직</Trauma_Psy_Honesty>
+  <Trauma_Psy_Ambition>야망</Trauma_Psy_Ambition>
+  <Trauma_Psy_Empathy_Pos>인정 많음</Trauma_Psy_Empathy_Pos>
+  <Trauma_Psy_Empathy_Neg>잔혹함</Trauma_Psy_Empathy_Neg>
+  <Trauma_Psy_Honesty_Pos>정직함</Trauma_Psy_Honesty_Pos>
+  <Trauma_Psy_Honesty_Neg>교활함</Trauma_Psy_Honesty_Neg>
+  <Trauma_Psy_Ambition_Pos>야심참</Trauma_Psy_Ambition_Pos>
+  <Trauma_Psy_Ambition_Neg>느긋함</Trauma_Psy_Ambition_Neg>
+  <Trauma_Psy_Tags>정신:</Trauma_Psy_Tags>
+  <Trauma_Psy_Affinity>{0}와(과) 잘 맞음</Trauma_Psy_Affinity>
+  <Trauma_Psy_Clash>{0}와(과) 충돌함</Trauma_Psy_Clash>
+
+  <!-- Module D : Mad Scientist surgeon arc -->
+  <Trauma_MadScience_LetterLabel>{0}이(가) 변했습니다</Trauma_MadScience_LetterLabel>
+  <Trauma_MadScience_LetterText>수술들이 {0}에게 흔적을 남기고 있습니다. 더 안정된 손, 그리고 더 차가워진 마음.</Trauma_MadScience_LetterText>
+  <Trauma_MadScience_BreakReason>{0}이(가) 잠시 무너집니다.</Trauma_MadScience_BreakReason>
+  <Trauma_MadScience_Mastery>외과의의 숙련도</Trauma_MadScience_Mastery>
+  <Trauma_MadScience_OpsLine>수술 횟수: {0}</Trauma_MadScience_OpsLine>
+  <Trauma_MadScience_Tier1>임상적</Trauma_MadScience_Tier1>
+  <Trauma_MadScience_Tier2>냉혈한</Trauma_MadScience_Tier2>
+  <Trauma_MadScience_Tier3>광기 어린</Trauma_MadScience_Tier3>
+
+  <!-- Module D (Slice 2) : conditionnement -->
+  <Trauma_Terrorized_LetterLabel>{0}이(가) 공포에 질렸습니다</Trauma_Terrorized_LetterLabel>
+  <Trauma_Terrorized_LetterText>{0}이(가) 지속된 공포에 무너졌습니다. 이제는 순종적이고, 굼뜨며, 결코 온전히 현재에 있지 않습니다.</Trauma_Terrorized_LetterText>
+
+</LanguageData>

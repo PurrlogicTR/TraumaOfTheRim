@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Onglet "Psyche" de la fiche du colon (labelKey de l'ITab). -->
+  <Trauma_TabPsyche>Ruh</Trauma_TabPsyche>
+
+  <!-- Pharmacologie : libelles de l'infobulle de stats des medocs psychiatriques. -->
+  <Trauma_PsychiatricAction>Psikiyatrik etki</Trauma_PsychiatricAction>
+  <Trauma_PsychiatricActionDesc>Bu ilaç psikiyatrik rahatsızlıklara etki eder. Etkisi hastanın neyden mustarip olduğuna bağlıdır: bazı durumları hafifletir, bazılarını ise kötüleştirebilir. Hangi ilacın hangi rahatsızlığa yararı ya da zararı olduğunu görmek için her duruma bakın.</Trauma_PsychiatricActionDesc>
+
+  <!-- Alerte break imminent + incident crise. Cles consommees par le C# (Alert, IncidentWorker). -->
+  <Trauma_AlertBreakImminent>Ruhsal çöküş yaklaşıyor</Trauma_AlertBreakImminent>
+  <Trauma_AlertBreakImminentDesc>{0} travma kaynaklı bir çöküşün eşiğinde.</Trauma_AlertBreakImminentDesc>
+  <Trauma_CrisisReason>{0} adlı kişinin travması şiddetle yeniden su yüzüne çıkıyor.</Trauma_CrisisReason>
+  <Trauma_CalmAttempt>Sakinleştirmeyi dene</Trauma_CalmAttempt>
+  <Trauma_HadTherapyLabel>bir terapi seansı gördü</Trauma_HadTherapyLabel>
+
+  <!-- Strings UI de l'onglet Psyche (TraumaCardUtility) -->
+  <Trauma_UI_NoConditions>Aktif ruhsal rahatsızlık yok.</Trauma_UI_NoConditions>
+  <Trauma_UI_MoreInfo>Daha fazla bilgi</Trauma_UI_MoreInfo>
+  <Trauma_UI_Severity>Şiddet </Trauma_UI_Severity>
+  <Trauma_UI_HardensIn>  -  şu sürede kalıcılaşır ~</Trauma_UI_HardensIn>
+  <Trauma_UI_Days>g</Trauma_UI_Days>
+  <Trauma_UI_HelpedBy>İyileştiren</Trauma_UI_HelpedBy>
+  <Trauma_UI_WorsenedBy>Kötüleştiren</Trauma_UI_WorsenedBy>
+  <Trauma_UI_DetailSeverity>Şiddet: </Trauma_UI_DetailSeverity>
+  <Trauma_UI_DetailHardensIn>Tedavi edilmezse kalıcı bir özelliğe dönüşür: ~</Trauma_UI_DetailHardensIn>
+  <Trauma_UI_DetailHardensSuffix> gün içinde.</Trauma_UI_DetailHardensSuffix>
+
+  <!-- Lettres d'emergence d'une condition (modele causal) -->
+  <Trauma_Letter_Label>Ruhsal travma: {0}</Trauma_Letter_Label>
+  <Trauma_Letter_Text>{0} {1}. {2} yerleşmeye başlıyor.</Trauma_Letter_Text>
+  <Trauma_Cause_NearDeath>ölümle burun buruna geldi</Trauma_Cause_NearDeath>
+  <Trauma_Cause_Loss>yakınını kaybetmenin üstesinden gelemiyor</Trauma_Cause_Loss>
+  <Trauma_Cause_Misery>günlerce süren umutsuzluğun ardından batıyor</Trauma_Cause_Misery>
+  <Trauma_Cause_Stress>sürekli bir baskının altında çatlıyor</Trauma_Cause_Stress>
+  <Trauma_Cause_Social>güvensizlik içinde kabuğuna çekiliyor</Trauma_Cause_Social>
+
+  <!-- Need de stabilite psychique (onglet Besoins) -->
+  <Trauma_Need_Stability_Breakdown>Yükselen baskı - umutsuzluk {0}, gerilim {1}, güvensizlik {2}</Trauma_Need_Stability_Breakdown>
+
+  <!-- Personnalite (Module B) : axes, poles, bloc de l'onglet Psyche, notification de bascule -->
+  <Trauma_Pers_Header>Kişilik</Trauma_Pers_Header>
+  <Trauma_Pers_Balanced>dengeli</Trauma_Pers_Balanced>
+  <Trauma_Pers_Pending>Kişilik okunuyor...</Trauma_Pers_Pending>
+
+  <Trauma_Pers_Resilience>Dayanıklılık</Trauma_Pers_Resilience>
+  <Trauma_Pers_Resilience_Neg>Kırılgan</Trauma_Pers_Resilience_Neg>
+  <Trauma_Pers_Resilience_Pos>Sertleşmiş</Trauma_Pers_Resilience_Pos>
+
+  <Trauma_Pers_Temperament>Mizaç</Trauma_Pers_Temperament>
+  <Trauma_Pers_Temperament_Neg>Sakin</Trauma_Pers_Temperament_Neg>
+  <Trauma_Pers_Temperament_Pos>Öfkeli</Trauma_Pers_Temperament_Pos>
+
+  <Trauma_Pers_Sociability>Sosyallik</Trauma_Pers_Sociability>
+  <Trauma_Pers_Sociability_Neg>Yalnız</Trauma_Pers_Sociability_Neg>
+  <Trauma_Pers_Sociability_Pos>Girişken</Trauma_Pers_Sociability_Pos>
+
+  <Trauma_Pers_Optimism>İyimserlik</Trauma_Pers_Optimism>
+  <Trauma_Pers_Optimism_Neg>Karamsar</Trauma_Pers_Optimism_Neg>
+  <Trauma_Pers_Optimism_Pos>İyimser</Trauma_Pers_Optimism_Pos>
+
+  <Trauma_Personality_Shift>{0} değişti: {1}.</Trauma_Personality_Shift>
+
+  <!-- Dimensions psychologiques (Module C) : tags + récap compatibilité -->
+  <Trauma_Psy_Empathy>Empati</Trauma_Psy_Empathy>
+  <Trauma_Psy_Honesty>Dürüstlük</Trauma_Psy_Honesty>
+  <Trauma_Psy_Ambition>Hırs</Trauma_Psy_Ambition>
+  <Trauma_Psy_Empathy_Pos>Şefkatli</Trauma_Psy_Empathy_Pos>
+  <Trauma_Psy_Empathy_Neg>Acımasız</Trauma_Psy_Empathy_Neg>
+  <Trauma_Psy_Honesty_Pos>Dürüst</Trauma_Psy_Honesty_Pos>
+  <Trauma_Psy_Honesty_Neg>Manipülatif</Trauma_Psy_Honesty_Neg>
+  <Trauma_Psy_Ambition_Pos>Hırslı</Trauma_Psy_Ambition_Pos>
+  <Trauma_Psy_Ambition_Neg>Rahat</Trauma_Psy_Ambition_Neg>
+  <Trauma_Psy_Tags>Ruh:</Trauma_Psy_Tags>
+  <Trauma_Psy_Affinity>{0} ile uyumlu</Trauma_Psy_Affinity>
+  <Trauma_Psy_Clash>{0} ile çatışıyor</Trauma_Psy_Clash>
+
+  <!-- Module D : Mad Scientist surgeon arc -->
+  <Trauma_MadScience_LetterLabel>{0} değişti</Trauma_MadScience_LetterLabel>
+  <Trauma_MadScience_LetterText>Ameliyatlar {0} üzerinde izini bırakıyor. Daha sağlam eller, daha soğuk bir yürek.</Trauma_MadScience_LetterText>
+  <Trauma_MadScience_BreakReason>{0} bir an için dağılıyor.</Trauma_MadScience_BreakReason>
+  <Trauma_MadScience_Mastery>Cerrah ustalığı</Trauma_MadScience_Mastery>
+  <Trauma_MadScience_OpsLine>Ameliyatlar: {0}</Trauma_MadScience_OpsLine>
+  <Trauma_MadScience_Tier1>Klinik</Trauma_MadScience_Tier1>
+  <Trauma_MadScience_Tier2>Soğukkanlı</Trauma_MadScience_Tier2>
+  <Trauma_MadScience_Tier3>Çığırından çıkmış</Trauma_MadScience_Tier3>
+
+  <!-- Module D (Slice 2) : conditionnement -->
+  <Trauma_Terrorized_LetterLabel>{0} dehşete düştü</Trauma_Terrorized_LetterLabel>
+  <Trauma_Terrorized_LetterText>{0} uzun süren bir dehşetle kırıldı. Artık itaatkâr, yavaş ve hiçbir zaman tam olarak orada değil.</Trauma_Terrorized_LetterText>
+
+</LanguageData>

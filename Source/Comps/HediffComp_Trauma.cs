@@ -40,11 +40,10 @@ namespace TraumaOfTheRim
         {
             base.CompPostMake();
 
-            // Biais de personnalite (Module B) : un colon solide et lumineux a de
-            // vraies chances de cristalliser en vertu. Null-safe (pas de game/profil
-            // pendant la generation du monde -> chance de base).
-            PersonalityProfile prof = GameComponent_TraumaWatcher.Get()?.GetProfile(Pawn);
-            float virtueChance = PersonalityModulation.VirtueChance(prof, TraumaMod.Settings.virtueChance);
+            // Biais de personnalite : un colon endurci et lumineux a de vraies chances de
+            // cristalliser en vertu. Null-safe (pas de psyche pendant la generation du
+            // monde -> chance de base).
+            float virtueChance = PersonalityModulation.VirtueChance(Pawn, TraumaMod.Settings.virtueChance);
             polarity = TraumaRoll.Resolve(virtueChance, new RimRandomSource());
             // Rythme par condition (props) sinon reglage global.
             float days = Props.daysToCrystallize > 0f ? Props.daysToCrystallize : TraumaMod.Settings.crystallizeDays;

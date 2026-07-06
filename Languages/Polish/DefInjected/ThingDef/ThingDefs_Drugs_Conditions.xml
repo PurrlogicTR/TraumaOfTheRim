@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Trauma_Drug_Antidepressant -->
+  <Trauma_Drug_Antidepressant.label>lek przeciwdepresyjny</Trauma_Drug_Antidepressant.label>
+  <Trauma_Drug_Antidepressant.description>Związek psychiatryczny, który stopniowo zdejmuje ciężar depresji i żałoby. Jego efekt odczuwa się w skali dni, nie minut. Stosowany samodzielnie przeciw wahaniom dwubiegunowym, może wepchnąć kolonistę w fazę maniakalną.</Trauma_Drug_Antidepressant.description>
+
+  <!-- Trauma_Hediff_AntidepressantActive : déjà dans HediffDefs_Trauma.xml -->
+
+  <!-- Trauma_Drug_Anxiolytic -->
+  <Trauma_Drug_Anxiolytic.label>lek przeciwlękowy</Trauma_Drug_Anxiolytic.label>
+  <Trauma_Drug_Anxiolytic.description>Szybko działający środek uspokajający. Tnie lęk i panikę na bieżąco oraz łagodzi nadmierną czujność traumy bojowej. Mało przydatny przy zwykłej depresji, którą może cicho pogłębiać.</Trauma_Drug_Anxiolytic.description>
+
+  <!-- Trauma_Drug_Antipsychotic -->
+  <Trauma_Drug_Antipsychotic.label>lek przeciwpsychotyczny</Trauma_Drug_Antipsychotic.label>
+  <Trauma_Drug_Antipsychotic.description>Związek, który na nowo zakotwicza pęknięty umysł w rzeczywistości. Stępia paranoję, grozę otchłani i niszczycielski zapał. Niewiele zdziała przeciw zwykłemu smutkowi.</Trauma_Drug_Antipsychotic.description>
+
+  <!-- Trauma_Drug_Stabilizer -->
+  <Trauma_Drug_Stabilizer.label>stabilizator nastroju</Trauma_Drug_Stabilizer.label>
+  <Trauma_Drug_Stabilizer.description>Środek o powolnym uwalnianiu, który wygładza szczyty i doliny zaburzenia dwubiegunowego. Najskuteczniejsza dźwignia przeciw wahaniom nastroju. Jego działanie kumuluje się przez kilka dni.</Trauma_Drug_Stabilizer.description>
+
+</LanguageData>

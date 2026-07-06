@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Trauma_PsychCrisis : événement storyteller -->
+  <Trauma_PsychCrisis.label>crisis psicológica</Trauma_PsychCrisis.label>
+  <Trauma_PsychCrisis.letterLabel>Crisis psicológica</Trauma_PsychCrisis.letterLabel>
+  <Trauma_PsychCrisis.letterText>El peso del pasado alcanza a {PAWN_labelShort}. Estalla una crisis en la colonia.</Trauma_PsychCrisis.letterText>
+
+</LanguageData>

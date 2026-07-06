@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+
+  <Trauma_Op_Vivisect.label>canlı kesim yap</Trauma_Op_Vivisect.label>
+  <Trauma_Op_Vivisect.description>Kullanılabilir madde toplamak için canlı bir denek açmak. Sakat bırakır ya da öldürür ve nörotoamin ile kimyasal yakıt sağlar. İş çok şey öğretir.</Trauma_Op_Vivisect.description>
+  <Trauma_Op_Vivisect.jobString>Canlı kesim yapılıyor.</Trauma_Op_Vivisect.jobString>
+
+  <Trauma_Op_Experiment.label>tıbbi deney</Trauma_Op_Experiment.label>
+  <Trauma_Op_Experiment.description>Tutsak bir beden üzerinde kaba deneyler yürütmek. Cerraha çok şey öğretir ve deneği yaralı ama canlı bırakır. Tekrarlanabilir.</Trauma_Op_Experiment.description>
+  <Trauma_Op_Experiment.jobString>Denek üzerinde deney yapılıyor.</Trauma_Op_Experiment.jobString>
+
+  <Trauma_Op_AcidFace.label>yüzü asitle parçala</Trauma_Op_AcidFace.label>
+  <Trauma_Op_AcidFace.description>Deneğin yüzünü asitle yakmak. Kalıcı yaralar ve uzun süren travma.</Trauma_Op_AcidFace.description>
+  <Trauma_Op_AcidFace.jobString>Yüz asitle yakılıyor.</Trauma_Op_AcidFace.jobString>
+
+  <Trauma_Op_Cripple.label>sakat bırak</Trauma_Op_Cripple.label>
+  <Trauma_Op_Cripple.description>Deneğin bacaklarını kırıp yamuk kaynamaya bırakmak. Kalıcı hareket kaybı ve travma.</Trauma_Op_Cripple.description>
+  <Trauma_Op_Cripple.jobString>Bacaklar sakat bırakılıyor.</Trauma_Op_Cripple.jobString>
+
+</LanguageData>

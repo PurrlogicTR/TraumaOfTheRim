@@ -27,9 +27,9 @@ namespace TraumaOfTheRim
             if (!TraumaMod.Settings.enablePersonality) return 0f;
             if (!req.HasThing || !(req.Thing is Pawn p)) return 0f;
 
-            PersonalityProfile prof = GameComponent_TraumaWatcher.Get()?.GetProfile(p);
-            if (prof == null || prof.opsDone <= 0) return 0f;
-            return MadScience.SurgeryMasteryBonus(prof.opsDone);
+            int ops = GameComponent_TraumaWatcher.Get()?.GetSurgeonOps(p) ?? 0;
+            if (ops <= 0) return 0f;
+            return MadScience.SurgeryMasteryBonus(ops);
         }
     }
 }

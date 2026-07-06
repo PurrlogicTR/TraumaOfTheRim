@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+
+  <Trauma_Op_Lobotomy.label>전두엽 절제하기</Trauma_Op_Lobotomy.label>
+  <Trauma_Op_Lobotomy.description>뇌의 일부를 절단하여 의지를 영구히 부숩니다. 순종적이고 굼뜬 껍데기만 남깁니다. 사망 확률이 높습니다.</Trauma_Op_Lobotomy.description>
+  <Trauma_Op_Lobotomy.jobString>전두엽 절제술 진행 중.</Trauma_Op_Lobotomy.jobString>
+
+  <Trauma_Op_Condition.label>공포로 조건화하기</Trauma_Op_Condition.label>
+  <Trauma_Op_Condition.description>지속된 공포로 누군가를 부숩니다. 반복되는 시술은 그를 오래도록 복종적이고 순종적으로 만듭니다.</Trauma_Op_Condition.description>
+  <Trauma_Op_Condition.jobString>공포에 의한 조건화 진행 중.</Trauma_Op_Condition.jobString>
+
+</LanguageData>

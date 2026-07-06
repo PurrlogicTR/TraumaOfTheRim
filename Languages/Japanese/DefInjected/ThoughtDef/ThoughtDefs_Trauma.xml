@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Trauma_MoodLoss : malus de moral du trauma aigu -->
+  <Trauma_MoodLoss.stages.0.label>蝕むトラウマ</Trauma_MoodLoss.stages.0.label>
+  <Trauma_MoodLoss.stages.0.description>何かが私を食い荒らしている。どうしても振り払えない。</Trauma_MoodLoss.stages.0.description>
+  <Trauma_MoodLoss.stages.1.label>侵入してくる記憶</Trauma_MoodLoss.stages.1.label>
+  <Trauma_MoodLoss.stages.1.description>映像が前触れもなく戻ってくる。自分を保てなくなっていく。</Trauma_MoodLoss.stages.1.description>
+  <Trauma_MoodLoss.stages.2.label>砕けた心</Trauma_MoodLoss.stages.2.label>
+  <Trauma_MoodLoss.stages.2.description>もう持ちこたえられない。内側ですべてが崩れていく。</Trauma_MoodLoss.stages.2.description>
+
+</LanguageData>

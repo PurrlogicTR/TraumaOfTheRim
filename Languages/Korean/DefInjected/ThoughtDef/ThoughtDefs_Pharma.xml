@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+
+  <Trauma_Thought_Medicated.stages.0.label>약으로 인한 평온</Trauma_Thought_Medicated.stages.0.label>
+  <Trauma_Thought_Medicated.stages.0.description>긴장이 가라앉았다. 작은 화학적 평온.</Trauma_Thought_Medicated.stages.0.description>
+
+  <Trauma_Thought_OverMedicated.stages.0.label>과다 투약됨</Trauma_Thought_OverMedicated.stages.0.label>
+  <Trauma_Thought_OverMedicated.stages.0.description>너무 많은 약을, 너무 짧은 간격으로. 흐릿하고, 꺼진 듯하고, 무기력하다.</Trauma_Thought_OverMedicated.stages.0.description>
+
+</LanguageData>

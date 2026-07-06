@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Trauma_MoodLoss : malus de moral du trauma aigu -->
+  <Trauma_MoodLoss.stages.0.label>гложущая травма</Trauma_MoodLoss.stages.0.label>
+  <Trauma_MoodLoss.stages.0.description>Что-то меня грызёт. Я не могу от этого избавиться.</Trauma_MoodLoss.stages.0.description>
+  <Trauma_MoodLoss.stages.1.label>навязчивые воспоминания</Trauma_MoodLoss.stages.1.label>
+  <Trauma_MoodLoss.stages.1.description>Образы возвращаются без предупреждения. Я теряю хватку.</Trauma_MoodLoss.stages.1.description>
+  <Trauma_MoodLoss.stages.2.label>сломленный разум</Trauma_MoodLoss.stages.2.label>
+  <Trauma_MoodLoss.stages.2.description>Я больше не могу держаться. Внутри всё рушится.</Trauma_MoodLoss.stages.2.description>
+
+</LanguageData>

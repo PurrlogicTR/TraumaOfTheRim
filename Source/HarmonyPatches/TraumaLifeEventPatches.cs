@@ -1,4 +1,5 @@
 using HarmonyLib;
+using Psyche;
 using RimWorld;
 using UnityEngine;
 using Verse;
@@ -75,11 +76,11 @@ namespace TraumaOfTheRim
 
             GameComponent_TraumaWatcher watcher = GameComponent_TraumaWatcher.Get();
 
-            // Lien A->C : tuer un humanlike endurcit le tueur (Empathie -> Brutalite).
+            // Lien acte->caractere : tuer un humanlike endurcit le tueur (Compassion -> Brutalite).
             if (watcher != null && dinfo.HasValue && dinfo.Value.Instigator is Pawn killer
                 && killer != dead && killer.IsColonist)
             {
-                watcher.NudgeDim(killer, PsychDimension.Empathy, -0.05f);
+                watcher.DriftFacet(killer, TraumaPsycheDefOf.Psyche_Facet_Compassion, -0.05f);
             }
 
             HediffDef guilt = TraumaDefOf.Trauma_SurvivorGuilt;
@@ -90,9 +91,9 @@ namespace TraumaOfTheRim
                 if (observer == dead) continue;
                 if (!HadStrongBond(observer, dead)) continue;
 
-                // Lien C->A : l'empathie module la vulnerabilite a la culpabilite du survivant.
-                // Un Compatissant y plonge plus, un Brutal y echappe largement.
-                float empathy = watcher?.DimLevel(observer, PsychDimension.Empathy) ?? 0f;
+                // Lien caractere->trauma : la compassion module la vulnerabilite a la
+                // culpabilite du survivant. Un Compatissant y plonge plus, un Brutal y echappe.
+                float empathy = observer.Node(TraumaPsycheDefOf.Psyche_Node_Compassion);
                 float chance = SurvivorGuiltChance * Mathf.Clamp(1f + empathy * 0.8f, 0.15f, 1.6f);
                 if (!Rand.Chance(chance)) continue;
 

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Trauma_TherapyEffectivenessFactor -->
+  <Trauma_TherapyEffectivenessFactor.label>治疗效果系数</Trauma_TherapyEffectivenessFactor.label>
+  <Trauma_TherapyEffectivenessFactor.description>在此建筑内进行的治疗，其速度与缓解效果的倍率。品质越好，效果越佳。</Trauma_TherapyEffectivenessFactor.description>
+
+</LanguageData>

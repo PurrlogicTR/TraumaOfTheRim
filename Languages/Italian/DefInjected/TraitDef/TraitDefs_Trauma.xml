@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Trauma_Disposition : virtù (degree +1) e afflizione (degree -1) -->
+  <!-- degreeDatas.0 = primo nell'XML = degree +1 "steeled" -->
+  <Trauma_Disposition.degreeDatas.0.label>temprato</Trauma_Disposition.degreeDatas.0.label>
+  <Trauma_Disposition.degreeDatas.0.description>[PAWN_nameDef] ha attraversato qualcosa che avrebbe dovuto spezzare chiunque. Quella prova ha forgiato una resistenza interiore che pochi conoscono.</Trauma_Disposition.degreeDatas.0.description>
+  <!-- degreeDatas.1 = secondo nell'XML = degree -1 "shaken" -->
+  <Trauma_Disposition.degreeDatas.1.label>scosso</Trauma_Disposition.degreeDatas.1.label>
+  <Trauma_Disposition.degreeDatas.1.description>[PAWN_nameDef] non ha mai davvero digerito ciò che è successo. Una nuova fragilità ha preso il posto della certezza di un tempo.</Trauma_Disposition.degreeDatas.1.description>
+
+</LanguageData>

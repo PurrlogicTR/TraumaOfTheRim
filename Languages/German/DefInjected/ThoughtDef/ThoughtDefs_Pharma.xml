@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+
+  <Trauma_Thought_Medicated.stages.0.label>medikamentöse Ruhe</Trauma_Thought_Medicated.stages.0.label>
+  <Trauma_Thought_Medicated.stages.0.description>Die Anspannung ist abgefallen. Eine kleine chemische Ruhe.</Trauma_Thought_Medicated.stages.0.description>
+
+  <Trauma_Thought_OverMedicated.stages.0.label>übermedikamentiert</Trauma_Thought_OverMedicated.stages.0.label>
+  <Trauma_Thought_OverMedicated.stages.0.description>Zu viele Pillen, zu kurz hintereinander. Benebelt, abgeschaltet, teilnahmslos.</Trauma_Thought_OverMedicated.stages.0.description>
+
+</LanguageData>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Trauma_Shellshocked : séquelle de PTSD / choc de combat -->
+  <Trauma_Shellshocked.degreeDatas.0.label>контуженный боями</Trauma_Shellshocked.degreeDatas.0.label>
+  <Trauma_Shellshocked.degreeDatas.0.description>[PAWN_nameDef] приносит войну с собой. Громкие звуки и резкие движения всё ещё держат начеку, а срыв приходит быстрее, чем у большинства.</Trauma_Shellshocked.degreeDatas.0.description>
+
+  <!-- Trauma_Hollowed : séquelle de dépression / deuil / dissociation -->
+  <Trauma_Hollowed.degreeDatas.0.label>опустошённый</Trauma_Hollowed.degreeDatas.0.label>
+  <Trauma_Hollowed.degreeDatas.0.description>Что-то угасло в [PAWN_nameDef] и так и не вернулось. Дни проходят на расстоянии, будто наблюдаешь за собственной жизнью с конца длинного коридора.</Trauma_Hollowed.degreeDatas.0.description>
+
+  <!-- Trauma_Volatile : séquelle de paranoïa / bipolaire / ferveur / terreur du vide -->
+  <Trauma_Volatile.degreeDatas.0.label>неустойчивый</Trauma_Volatile.degreeDatas.0.label>
+  <Trauma_Volatile.degreeDatas.0.description>[PAWN_nameDef] вспыхивает быстро. Грань между спокойствием и срывом теперь тонка, и окружающие научились читать обстановку, прежде чем заговорить.</Trauma_Volatile.degreeDatas.0.description>
+
+</LanguageData>

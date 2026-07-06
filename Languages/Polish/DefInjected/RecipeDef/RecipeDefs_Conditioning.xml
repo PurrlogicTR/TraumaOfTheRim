@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+
+  <Trauma_Op_Lobotomy.label>lobotomizuj</Trauma_Op_Lobotomy.label>
+  <Trauma_Op_Lobotomy.description>Przeciąć część mózgu, by ostatecznie złamać wolę. Pozostawia uległą i powolną wydmuszkę. Wysokie ryzyko śmierci.</Trauma_Op_Lobotomy.description>
+  <Trauma_Op_Lobotomy.jobString>Trwa lobotomia.</Trauma_Op_Lobotomy.jobString>
+
+  <Trauma_Op_Condition.label>warunkuj terrorem</Trauma_Op_Condition.label>
+  <Trauma_Op_Condition.description>Złamać kogoś przez przedłużony terror. Powtarzane sesje czynią go trwale uległym i potulnym.</Trauma_Op_Condition.description>
+  <Trauma_Op_Condition.jobString>Warunkowanie terrorem.</Trauma_Op_Condition.jobString>
+
+</LanguageData>

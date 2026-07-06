@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+
+  <Trauma_Lobotomized.label>lobotomi geçirmiş</Trauma_Lobotomized.label>
+  <Trauma_Lobotomized.description>Bu zihnin bir parçası söküldü. Geriye kalan yavaş, körelmiş ve kolayca yönlendirilebilir. Hasar iyileşmiyor.</Trauma_Lobotomized.description>
+
+  <Trauma_ConditioningProgress.label>koşullandırılmış</Trauma_ConditioningProgress.label>
+  <Trauma_ConditioningProgress.description>Tekrarlanan dehşet onun tepkilerini yeniden biçimlendiriyor. Yeterince ileri götürülürse kalıcı bir şey yerleşir.</Trauma_ConditioningProgress.description>
+  <Trauma_ConditioningProgress.stages.0.label>sarsılmış</Trauma_ConditioningProgress.stages.0.label>
+  <Trauma_ConditioningProgress.stages.1.label>çözülmekte</Trauma_ConditioningProgress.stages.1.label>
+
+</LanguageData>

@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Onglet "Psyche" de la fiche du colon (labelKey de l'ITab). -->
+  <Trauma_TabPsyche>心理</Trauma_TabPsyche>
+
+  <!-- Pharmacologie : libelles de l'infobulle de stats des medocs psychiatriques. -->
+  <Trauma_PsychiatricAction>精神药物作用</Trauma_PsychiatricAction>
+  <Trauma_PsychiatricActionDesc>这种药物作用于精神疾患。其效果取决于患者所患的症状：它能缓解某些症状，也可能加重另一些。请查看每种症状以了解哪些药物对其有益或有害。</Trauma_PsychiatricActionDesc>
+
+  <!-- Alerte break imminent + incident crise. Cles consommees par le C# (Alert, IncidentWorker). -->
+  <Trauma_AlertBreakImminent>精神崩溃迫近</Trauma_AlertBreakImminent>
+  <Trauma_AlertBreakImminentDesc>{0} 正处于创伤引发崩溃的边缘。</Trauma_AlertBreakImminentDesc>
+  <Trauma_CrisisReason>{0} 的创伤猛烈地重新浮现。</Trauma_CrisisReason>
+  <Trauma_CalmAttempt>尝试安抚</Trauma_CalmAttempt>
+  <Trauma_HadTherapyLabel>接受了一次心理治疗</Trauma_HadTherapyLabel>
+
+  <!-- Strings UI de l'onglet Psyche (TraumaCardUtility) -->
+  <Trauma_UI_NoConditions>没有活跃的精神症状。</Trauma_UI_NoConditions>
+  <Trauma_UI_MoreInfo>更多信息</Trauma_UI_MoreInfo>
+  <Trauma_UI_Severity>严重度 </Trauma_UI_Severity>
+  <Trauma_UI_HardensIn>  -  固化于约</Trauma_UI_HardensIn>
+  <Trauma_UI_Days>天</Trauma_UI_Days>
+  <Trauma_UI_HelpedBy>有益于</Trauma_UI_HelpedBy>
+  <Trauma_UI_WorsenedBy>加重于</Trauma_UI_WorsenedBy>
+  <Trauma_UI_DetailSeverity>严重度：</Trauma_UI_DetailSeverity>
+  <Trauma_UI_DetailHardensIn>若不治疗，将在约</Trauma_UI_DetailHardensIn>
+  <Trauma_UI_DetailHardensSuffix> 天后固化为永久特性。</Trauma_UI_DetailHardensSuffix>
+
+  <!-- Lettres d'emergence d'une condition (modele causal) -->
+  <Trauma_Letter_Label>精神创伤：{0}</Trauma_Letter_Label>
+  <Trauma_Letter_Text>{0} {1}。{2} 正在生根。</Trauma_Letter_Text>
+  <Trauma_Cause_NearDeath>与死亡擦肩而过</Trauma_Cause_NearDeath>
+  <Trauma_Cause_Loss>无法从失去亲近之人的痛苦中走出</Trauma_Cause_Loss>
+  <Trauma_Cause_Misery>在连日的绝望后逐渐沉沦</Trauma_Cause_Misery>
+  <Trauma_Cause_Stress>在持续的压力下濒临崩溃</Trauma_Cause_Stress>
+  <Trauma_Cause_Social>在猜疑中封闭自我</Trauma_Cause_Social>
+
+  <!-- Need de stabilite psychique (onglet Besoins) -->
+  <Trauma_Need_Stability_Breakdown>压力累积 - 绝望 {0}，紧张 {1}，猜疑 {2}</Trauma_Need_Stability_Breakdown>
+
+  <!-- Personnalite (Module B) : axes, poles, bloc de l'onglet Psyche, notification de bascule -->
+  <Trauma_Pers_Header>性格</Trauma_Pers_Header>
+  <Trauma_Pers_Balanced>平衡</Trauma_Pers_Balanced>
+  <Trauma_Pers_Pending>正在解读性格……</Trauma_Pers_Pending>
+
+  <Trauma_Pers_Resilience>韧性</Trauma_Pers_Resilience>
+  <Trauma_Pers_Resilience_Neg>脆弱</Trauma_Pers_Resilience_Neg>
+  <Trauma_Pers_Resilience_Pos>坚韧</Trauma_Pers_Resilience_Pos>
+
+  <Trauma_Pers_Temperament>性情</Trauma_Pers_Temperament>
+  <Trauma_Pers_Temperament_Neg>冷静</Trauma_Pers_Temperament_Neg>
+  <Trauma_Pers_Temperament_Pos>暴躁</Trauma_Pers_Temperament_Pos>
+
+  <Trauma_Pers_Sociability>社交性</Trauma_Pers_Sociability>
+  <Trauma_Pers_Sociability_Neg>孤僻</Trauma_Pers_Sociability_Neg>
+  <Trauma_Pers_Sociability_Pos>合群</Trauma_Pers_Sociability_Pos>
+
+  <Trauma_Pers_Optimism>乐观度</Trauma_Pers_Optimism>
+  <Trauma_Pers_Optimism_Neg>悲观</Trauma_Pers_Optimism_Neg>
+  <Trauma_Pers_Optimism_Pos>乐观</Trauma_Pers_Optimism_Pos>
+
+  <Trauma_Personality_Shift>{0} 发生了变化：{1}。</Trauma_Personality_Shift>
+
+  <!-- Dimensions psychologiques (Module C) : tags + récap compatibilité -->
+  <Trauma_Psy_Empathy>共情</Trauma_Psy_Empathy>
+  <Trauma_Psy_Honesty>诚实</Trauma_Psy_Honesty>
+  <Trauma_Psy_Ambition>野心</Trauma_Psy_Ambition>
+  <Trauma_Psy_Empathy_Pos>富有同情心</Trauma_Psy_Empathy_Pos>
+  <Trauma_Psy_Empathy_Neg>冷酷</Trauma_Psy_Empathy_Neg>
+  <Trauma_Psy_Honesty_Pos>诚实</Trauma_Psy_Honesty_Pos>
+  <Trauma_Psy_Honesty_Neg>善于操纵</Trauma_Psy_Honesty_Neg>
+  <Trauma_Psy_Ambition_Pos>雄心勃勃</Trauma_Psy_Ambition_Pos>
+  <Trauma_Psy_Ambition_Neg>随遇而安</Trauma_Psy_Ambition_Neg>
+  <Trauma_Psy_Tags>心理：</Trauma_Psy_Tags>
+  <Trauma_Psy_Affinity>与 {0} 合得来</Trauma_Psy_Affinity>
+  <Trauma_Psy_Clash>与 {0} 合不来</Trauma_Psy_Clash>
+
+  <!-- Module D : Mad Scientist surgeon arc -->
+  <Trauma_MadScience_LetterLabel>{0} 发生了变化</Trauma_MadScience_LetterLabel>
+  <Trauma_MadScience_LetterText>一台台手术在 {0} 身上留下了印记。双手更稳了，心也更冷了。</Trauma_MadScience_LetterText>
+  <Trauma_MadScience_BreakReason>{0} 一时间精神失控。</Trauma_MadScience_BreakReason>
+  <Trauma_MadScience_Mastery>外科精通</Trauma_MadScience_Mastery>
+  <Trauma_MadScience_OpsLine>手术次数：{0}</Trauma_MadScience_OpsLine>
+  <Trauma_MadScience_Tier1>冷静熟练</Trauma_MadScience_Tier1>
+  <Trauma_MadScience_Tier2>冷血</Trauma_MadScience_Tier2>
+  <Trauma_MadScience_Tier3>癫狂</Trauma_MadScience_Tier3>
+
+  <!-- Module D (Slice 2) : conditionnement -->
+  <Trauma_Terrorized_LetterLabel>{0} 陷入了恐惧</Trauma_Terrorized_LetterLabel>
+  <Trauma_Terrorized_LetterText>{0} 被持续的恐怖摧垮了。如今变得顺从、迟钝，神思永远飘忽不定。</Trauma_Terrorized_LetterText>
+
+</LanguageData>

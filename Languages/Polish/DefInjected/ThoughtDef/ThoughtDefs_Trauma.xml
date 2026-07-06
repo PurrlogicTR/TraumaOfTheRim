@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Trauma_MoodLoss : malus de moral du trauma aigu -->
+  <Trauma_MoodLoss.stages.0.label>trauma, która drąży</Trauma_MoodLoss.stages.0.label>
+  <Trauma_MoodLoss.stages.0.description>Coś mnie pożera. Nie potrafię się tego pozbyć.</Trauma_MoodLoss.stages.0.description>
+  <Trauma_MoodLoss.stages.1.label>natrętne wspomnienia</Trauma_MoodLoss.stages.1.label>
+  <Trauma_MoodLoss.stages.1.description>Obrazy wracają bez ostrzeżenia. Tracę uchwyt.</Trauma_MoodLoss.stages.1.description>
+  <Trauma_MoodLoss.stages.2.label>złamany umysł</Trauma_MoodLoss.stages.2.label>
+  <Trauma_MoodLoss.stages.2.description>Już nie potrafię się trzymać. Wszystko wali się w środku.</Trauma_MoodLoss.stages.2.description>
+
+</LanguageData>

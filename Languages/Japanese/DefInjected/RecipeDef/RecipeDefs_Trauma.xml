@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Trauma_Op_NeuralImplant -->
+  <Trauma_Op_NeuralImplant.label>神経インプラントを装着する</Trauma_Op_NeuralImplant.label>
+  <Trauma_Op_NeuralImplant.description>被験者に制御されたトラウマ反応を引き起こす神経デバイスを埋め込む。結果は予測できない。</Trauma_Op_NeuralImplant.description>
+  <Trauma_Op_NeuralImplant.jobString>神経インプラントの装着。</Trauma_Op_NeuralImplant.jobString>
+
+</LanguageData>

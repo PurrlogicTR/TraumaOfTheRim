@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+
+  <Trauma_Op_Lobotomy.label>lobotomieren</Trauma_Op_Lobotomy.label>
+  <Trauma_Op_Lobotomy.description>Einen Teil des Gehirns durchtrennen, um den Willen endgültig zu brechen. Zurück bleibt eine fügsame, langsame Hülle. Hohe Todeswahrscheinlichkeit.</Trauma_Op_Lobotomy.description>
+  <Trauma_Op_Lobotomy.jobString>Lobotomie läuft.</Trauma_Op_Lobotomy.jobString>
+
+  <Trauma_Op_Condition.label>durch Terror konditionieren</Trauma_Op_Condition.label>
+  <Trauma_Op_Condition.description>Jemanden durch anhaltenden Terror brechen. Wiederholte Sitzungen machen ihn dauerhaft unterwürfig und fügsam.</Trauma_Op_Condition.description>
+  <Trauma_Op_Condition.jobString>Konditionierung durch Terror.</Trauma_Op_Condition.jobString>
+
+</LanguageData>

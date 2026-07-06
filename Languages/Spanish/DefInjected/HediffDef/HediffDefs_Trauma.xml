@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Trauma_Acute : trauma aigu transitoire -->
+  <Trauma_Acute.label>trauma agudo</Trauma_Acute.label>
+  <Trauma_Acute.description>Una herida psicológica reciente. Aún viva e inestable. Sin tratamiento, puede endurecerse en algo permanente; tratada a tiempo, se desvanece.</Trauma_Acute.description>
+  <Trauma_Acute.stages.0.label>reciente</Trauma_Acute.stages.0.label>
+  <Trauma_Acute.stages.1.label>arraigado</Trauma_Acute.stages.1.label>
+  <Trauma_Acute.stages.2.label>grave</Trauma_Acute.stages.2.label>
+
+  <!-- Trauma_Hediff_Tranquil : effet drogue sédatif -->
+  <Trauma_Hediff_Tranquil.label>tranquil</Trauma_Hediff_Tranquil.label>
+  <Trauma_Hediff_Tranquil.description>Un leve velo calmante. La mente es más difícil de alterar mientras dura el efecto.</Trauma_Hediff_Tranquil.description>
+
+  <!-- Trauma_Hediff_AntidepressantActive : effet prolongé antidépresseur -->
+  <Trauma_Hediff_AntidepressantActive.label>antidepresivo</Trauma_Hediff_AntidepressantActive.label>
+  <Trauma_Hediff_AntidepressantActive.description>Antidepresivo en sangre. Mientras persiste, alivia progresivamente los estados depresivos.</Trauma_Hediff_AntidepressantActive.description>
+
+  <!-- Trauma_Hediff_StabilizerActive : effet prolongé stabilisateur -->
+  <Trauma_Hediff_StabilizerActive.label>estabilizador del ánimo</Trauma_Hediff_StabilizerActive.label>
+  <Trauma_Hediff_StabilizerActive.description>Estabilizador del ánimo en sangre. Mientras persiste, suaviza progresivamente los ciclos de ánimo.</Trauma_Hediff_StabilizerActive.description>
+
+</LanguageData>

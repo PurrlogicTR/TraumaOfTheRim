@@ -96,8 +96,8 @@ namespace TraumaOfTheRim
             // Une seance reussie reconsolide un peu le patient (Module B).
             GameComponent_TraumaWatcher.Get()?.OnTherapy(Patient);
 
-            // Soigner rachete un peu l'empathie du therapeute (lien Module C / Mad Scientist).
-            GameComponent_TraumaWatcher.Get()?.NudgeDim(pawn, PsychDimension.Empathy, 0.01f);
+            // Soigner rachete un peu la compassion du therapeute (lien Mad Scientist).
+            GameComponent_TraumaWatcher.Get()?.DriftFacet(pawn, TraumaPsycheDefOf.Psyche_Facet_Compassion, 0.01f);
 
             // Le therapeute tire une vraie satisfaction d'avoir aide quelqu'un.
             pawn.needs?.mood?.thoughts?.memories?.TryGainMemory(TraumaDefOf.Trauma_Thought_DidTherapy);

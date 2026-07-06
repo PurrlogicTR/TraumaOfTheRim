@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Trauma_Flashback -->
+  <Trauma_Flashback.label>flashback</Trauma_Flashback.label>
+  <Trauma_Flashback.beginLetterLabel>Flashback</Trauma_Flashback.beginLetterLabel>
+  <Trauma_Flashback.beginLetter>Un flashback si impossessa di {0}. Rivivendo la scena, {0} si scaglia violentemente contro {1}.</Trauma_Flashback.beginLetter>
+  <Trauma_Flashback.baseInspectLine>Stato mentale: rivive la scena</Trauma_Flashback.baseInspectLine>
+
+  <!-- Trauma_SelfHarmCrisis -->
+  <Trauma_SelfHarmCrisis.label>crisi</Trauma_SelfHarmCrisis.label>
+  <Trauma_SelfHarmCrisis.beginLetterLabel>Crollo mentale: crisi</Trauma_SelfHarmCrisis.beginLetterLabel>
+  <Trauma_SelfHarmCrisis.beginLetter>{0} è in grave sofferenza e si ferisce. Intervieni subito: fermalo o mettilo a terra per arrestare tutto questo.</Trauma_SelfHarmCrisis.beginLetter>
+  <Trauma_SelfHarmCrisis.baseInspectLine>Stato mentale: crisi</Trauma_SelfHarmCrisis.baseInspectLine>
+
+</LanguageData>

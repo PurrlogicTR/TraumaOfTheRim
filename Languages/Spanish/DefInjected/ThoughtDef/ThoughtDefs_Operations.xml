@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+
+  <Trauma_Thought_WasInterrogated.stages.0.label>interrogado</Trauma_Thought_WasInterrogated.stages.0.label>
+  <Trauma_Thought_WasInterrogated.stages.0.description>Me desmontaron a base de preguntas. Aún lo siento.</Trauma_Thought_WasInterrogated.stages.0.description>
+
+  <Trauma_Thought_GotImplant.stages.0.label>algo en mi cabeza</Trauma_Thought_GotImplant.stages.0.label>
+  <Trauma_Thought_GotImplant.stages.0.description>Me pusieron algo dentro. Ya no me siento del todo yo.</Trauma_Thought_GotImplant.stages.0.description>
+
+  <Trauma_Thought_DidInterrogation.stages.0.label>quebré a alguien</Trauma_Thought_DidInterrogation.stages.0.label>
+  <Trauma_Thought_DidInterrogation.stages.0.description>Hoy quebré a una persona, a propósito. Se me queda atravesado.</Trauma_Thought_DidInterrogation.stages.0.description>
+
+  <Trauma_Thought_DidImplant.stages.0.label>experimenté con alguien</Trauma_Thought_DidImplant.stages.0.label>
+  <Trauma_Thought_DidImplant.stages.0.description>Manipulé eso que hace que alguien sea quien es. Fue perturbador.</Trauma_Thought_DidImplant.stages.0.description>
+
+  <Trauma_Thought_DidTherapy.stages.0.label>ayudé a alguien a sanar</Trauma_Thought_DidTherapy.stages.0.label>
+  <Trauma_Thought_DidTherapy.stages.0.description>Hoy ayudé a alguien a volver del borde. Eso cuenta.</Trauma_Thought_DidTherapy.stages.0.description>
+
+</LanguageData>

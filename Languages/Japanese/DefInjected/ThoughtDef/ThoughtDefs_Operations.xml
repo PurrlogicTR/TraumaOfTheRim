@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+
+  <Trauma_Thought_WasInterrogated.stages.0.label>尋問された</Trauma_Thought_WasInterrogated.stages.0.label>
+  <Trauma_Thought_WasInterrogated.stages.0.description>連中は質問で私を解体していった。まだその感覚が残っている。</Trauma_Thought_WasInterrogated.stages.0.description>
+
+  <Trauma_Thought_GotImplant.stages.0.label>頭の中に何かがある</Trauma_Thought_GotImplant.stages.0.label>
+  <Trauma_Thought_GotImplant.stages.0.description>連中は私の中に何かを入れた。もう完全には自分が自分のものだと感じられない。</Trauma_Thought_GotImplant.stages.0.description>
+
+  <Trauma_Thought_DidInterrogation.stages.0.label>誰かを壊した</Trauma_Thought_DidInterrogation.stages.0.label>
+  <Trauma_Thought_DidInterrogation.stages.0.description>今日、一人の人間を意図的に壊した。それが胸につかえる。</Trauma_Thought_DidInterrogation.stages.0.description>
+
+  <Trauma_Thought_DidImplant.stages.0.label>誰かを実験台にした</Trauma_Thought_DidImplant.stages.0.label>
+  <Trauma_Thought_DidImplant.stages.0.description>その人がその人である所以をいじくり回した。気味の悪いことだった。</Trauma_Thought_DidImplant.stages.0.description>
+
+  <Trauma_Thought_DidTherapy.stages.0.label>誰かの回復を助けた</Trauma_Thought_DidTherapy.stages.0.label>
+  <Trauma_Thought_DidTherapy.stages.0.description>今日、誰かを瀬戸際から連れ戻すのを助けた。これには意味がある。</Trauma_Thought_DidTherapy.stages.0.description>
+
+</LanguageData>

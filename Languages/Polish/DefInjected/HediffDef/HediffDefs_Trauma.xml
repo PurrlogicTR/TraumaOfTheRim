@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Trauma_Acute : trauma aigu transitoire -->
+  <Trauma_Acute.label>ostra trauma</Trauma_Acute.label>
+  <Trauma_Acute.description>Świeża rana psychiczna. Wciąż żywa i niestabilna. Bez leczenia może utrwalić się w coś trwałego; zaleczona w porę, zanika.</Trauma_Acute.description>
+  <Trauma_Acute.stages.0.label>świeża</Trauma_Acute.stages.0.label>
+  <Trauma_Acute.stages.1.label>zakorzeniona</Trauma_Acute.stages.1.label>
+  <Trauma_Acute.stages.2.label>ciężka</Trauma_Acute.stages.2.label>
+
+  <!-- Trauma_Hediff_Tranquil : effet drogue sédatif -->
+  <Trauma_Hediff_Tranquil.label>tranquil</Trauma_Hediff_Tranquil.label>
+  <Trauma_Hediff_Tranquil.description>Lekka, kojąca mgła. Umysł trudniej zachwiać, dopóki działanie trwa.</Trauma_Hediff_Tranquil.description>
+
+  <!-- Trauma_Hediff_AntidepressantActive : effet prolongé antidépresseur -->
+  <Trauma_Hediff_AntidepressantActive.label>lek przeciwdepresyjny</Trauma_Hediff_AntidepressantActive.label>
+  <Trauma_Hediff_AntidepressantActive.description>Lek przeciwdepresyjny we krwi. Dopóki się utrzymuje, stopniowo łagodzi stany depresyjne.</Trauma_Hediff_AntidepressantActive.description>
+
+  <!-- Trauma_Hediff_StabilizerActive : effet prolongé stabilisateur -->
+  <Trauma_Hediff_StabilizerActive.label>stabilizator nastroju</Trauma_Hediff_StabilizerActive.label>
+  <Trauma_Hediff_StabilizerActive.description>Stabilizator nastroju we krwi. Dopóki się utrzymuje, stopniowo wygładza wahania nastroju.</Trauma_Hediff_StabilizerActive.description>
+
+</LanguageData>

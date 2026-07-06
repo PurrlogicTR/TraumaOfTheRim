@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <Trauma_Thought_WasBeaten.stages.0.label>избит</Trauma_Thought_WasBeaten.stages.0.label>
+  <Trauma_Thought_WasBeaten.stages.0.description>Меня избили, когда я не мог дать отпор. У меня всё болит.</Trauma_Thought_WasBeaten.stages.0.description>
+
+  <Trauma_Thought_BeatenBy.stages.0.label>избил меня</Trauma_Thought_BeatenBy.stages.0.label>
+  <Trauma_Thought_BeatenBy.stages.0.description>Вот этот избил меня, когда я был беззащитным заключённым. Я не забуду.</Trauma_Thought_BeatenBy.stages.0.description>
+
+  <Trauma_Thought_BeatSomeone.stages.0.label>я избил заключённого</Trauma_Thought_BeatSomeone.stages.0.label>
+  <Trauma_Thought_BeatSomeone.stages.0.description>Сегодня я избил беззащитного заключённого. На мне это тоже оставляет след.</Trauma_Thought_BeatSomeone.stages.0.description>
+
+  <Trauma_Thought_EnjoyedBeating.stages.0.label>мне понравилось его избивать</Trauma_Thought_EnjoyedBeating.stages.0.label>
+  <Trauma_Thought_EnjoyedBeating.stages.0.description>Бить этого заключённого было приятно.</Trauma_Thought_EnjoyedBeating.stages.0.description>
+
+</LanguageData>

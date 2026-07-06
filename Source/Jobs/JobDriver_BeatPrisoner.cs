@@ -97,7 +97,7 @@ namespace TraumaOfTheRim
 
             TraumaTriggers.TryTriggerFamily(p, TraumaCauseFamily.AcuteShock, TraumaChance, "Trauma_Cause_NearDeath");
 
-            GameComponent_TraumaWatcher.Get()?.NudgeDim(pawn, PsychDimension.Empathy, BeaterEmpathyDrift);
+            GameComponent_TraumaWatcher.Get()?.DriftFacet(pawn, TraumaPsycheDefOf.Psyche_Facet_Compassion, BeaterEmpathyDrift);
 
             ApplySocialFallout(p);
 

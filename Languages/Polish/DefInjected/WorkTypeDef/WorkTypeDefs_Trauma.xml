@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Trauma_Therapy : métier de thérapeute -->
+  <Trauma_Therapy.labelShort>terapia</Trauma_Therapy.labelShort>
+  <Trauma_Therapy.pawnLabel>terapeuta</Trauma_Therapy.pawnLabel>
+  <Trauma_Therapy.gerundLabel>prowadzenie terapii</Trauma_Therapy.gerundLabel>
+  <Trauma_Therapy.description>Prowadzić sesje terapeutyczne ze straumatyzowanymi kolonistami, by ulżyć ich psychicznemu ciężarowi. Dobry terapeuta potrzebuje zarówno wiedzy medycznej, jak i umiejętności społecznych.</Trauma_Therapy.description>
+  <Trauma_Therapy.verb>prowadzić terapię</Trauma_Therapy.verb>
+
+</LanguageData>

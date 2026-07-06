@@ -3,6 +3,8 @@
 
   <!-- Onglet Psyche -->
   <Trauma_TabPsyche>Psyché</Trauma_TabPsyche>
+  <Trauma_Tab_Personality>Personnalité</Trauma_Tab_Personality>
+  <Trauma_Tab_Conditions>Conditions</Trauma_Tab_Conditions>
 
   <!-- Pharmacologie -->
   <Trauma_PsychiatricAction>Action psychiatrique</Trauma_PsychiatricAction>
@@ -14,6 +16,10 @@
   <Trauma_CrisisReason>Le trauma de {0} refait surface violemment.</Trauma_CrisisReason>
   <Trauma_CalmAttempt>Essayer de calmer</Trauma_CalmAttempt>
   <Trauma_HadTherapyLabel>a eu une séance de thérapie</Trauma_HadTherapyLabel>
+
+  <!-- Coexistence Rimpsyche : alerte + note dans les options -->
+  <Trauma_AlertRimpsyche>Deux systèmes de personnalité</Trauma_AlertRimpsyche>
+  <Trauma_AlertRimpsycheDesc>Rimpsyche tourne en même temps que la couche personnalité de Trauma of the Rim. Les deux systèmes façonnent vos colons en parallèle, ce qui peut faire doublon. Pour éviter le chevauchement, désactivez la couche personnalité de Trauma of the Rim dans ses options.</Trauma_AlertRimpsycheDesc>
 
   <!-- Strings UI de l'onglet Psyché (TraumaCardUtility) -->
   <Trauma_UI_NoConditions>Aucune condition mentale active.</Trauma_UI_NoConditions>
@@ -89,5 +95,14 @@
   <!-- Module D (Slice 2) : conditionnement -->
   <Trauma_Terrorized_LetterLabel>{0} est terrorisé</Trauma_Terrorized_LetterLabel>
   <Trauma_Terrorized_LetterText>{0} a été brisé par une terreur prolongée. Docile désormais, et lent, jamais vraiment présent.</Trauma_Terrorized_LetterText>
+
+  <!-- Carte de personnalité riche (Phase 4) : chrome de l'onglet Psyché. Les libellés de
+       pôles des facettes/nodes viennent des Defs (FR via DefInjected en Phase 5). -->
+  <Psyche_UI_NotableTraits>Traits marquants</Psyche_UI_NotableTraits>
+  <Psyche_UI_Balanced>équilibré</Psyche_UI_Balanced>
+  <Psyche_UI_Int_Slight>un peu</Psyche_UI_Int_Slight>
+  <Psyche_UI_Int_Moderate>plutôt</Psyche_UI_Int_Moderate>
+  <Psyche_UI_Int_Marked>très</Psyche_UI_Int_Marked>
+  <Psyche_UI_Int_Extreme>extrêmement</Psyche_UI_Int_Extreme>
 
 </LanguageData>

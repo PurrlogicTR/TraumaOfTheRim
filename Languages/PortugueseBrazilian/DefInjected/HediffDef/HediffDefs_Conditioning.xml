@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+
+  <Trauma_Lobotomized.label>lobotomizado</Trauma_Lobotomized.label>
+  <Trauma_Lobotomized.description>Um pedaço desta mente foi retirado. O que resta é lento, embotado e fácil de conduzir. O dano não cicatriza.</Trauma_Lobotomized.description>
+
+  <Trauma_ConditioningProgress.label>condicionado</Trauma_ConditioningProgress.label>
+  <Trauma_ConditioningProgress.description>O terror repetido remodela suas reações. Levado longe o bastante, algo permanente se instala.</Trauma_ConditioningProgress.description>
+  <Trauma_ConditioningProgress.stages.0.label>abalado</Trauma_ConditioningProgress.stages.0.label>
+  <Trauma_ConditioningProgress.stages.1.label>prestes a ceder</Trauma_ConditioningProgress.stages.1.label>
+
+</LanguageData>

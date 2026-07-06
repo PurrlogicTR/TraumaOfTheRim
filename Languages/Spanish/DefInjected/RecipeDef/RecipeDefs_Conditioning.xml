@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+
+  <Trauma_Op_Lobotomy.label>lobotomizar</Trauma_Op_Lobotomy.label>
+  <Trauma_Op_Lobotomy.description>Seccionar una parte del cerebro para quebrar la voluntad de forma definitiva. Deja un cascarón dócil y lento. Alta probabilidad de muerte.</Trauma_Op_Lobotomy.description>
+  <Trauma_Op_Lobotomy.jobString>Realizando una lobotomía.</Trauma_Op_Lobotomy.jobString>
+
+  <Trauma_Op_Condition.label>condicionar mediante el terror</Trauma_Op_Condition.label>
+  <Trauma_Op_Condition.description>Quebrar a alguien con un terror prolongado. Sesiones repetidas lo vuelven sumiso y dócil de forma duradera.</Trauma_Op_Condition.description>
+  <Trauma_Op_Condition.jobString>Condicionamiento mediante el terror.</Trauma_Op_Condition.jobString>
+
+</LanguageData>

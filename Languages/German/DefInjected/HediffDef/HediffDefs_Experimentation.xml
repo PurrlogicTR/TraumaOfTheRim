@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+
+  <Trauma_Vivisected.label>seziert</Trauma_Vivisected.label>
+  <Trauma_Vivisected.description>Bei lebendigem Leib aufgeschnitten und entnommen. Was bleibt, funktioniert kaum noch.</Trauma_Vivisected.description>
+
+  <Trauma_AcidScars.label>Säurenarben</Trauma_AcidScars.label>
+  <Trauma_AcidScars.description>Das Gesicht wurde von Säure zerfressen. Die Narben sind dauerhaft.</Trauma_AcidScars.description>
+
+  <Trauma_Crippled.label>verkrüppelt</Trauma_Crippled.label>
+  <Trauma_Crippled.description>Knochen, absichtlich gebrochen und schief wieder zusammengewachsen. Die Beweglichkeit kehrt nie wirklich zurück.</Trauma_Crippled.description>
+
+</LanguageData>

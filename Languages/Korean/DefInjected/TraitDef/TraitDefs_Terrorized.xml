@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+
+  <Trauma_Terrorized.degreeDatas.0.label>공포에 질림</Trauma_Terrorized.degreeDatas.0.label>
+  <Trauma_Terrorized.degreeDatas.0.description>[PAWN_nameDef] 안의 무언가가 두려움에 무너진 뒤 결코 다시 일어서지 못했습니다. [PAWN_pronoun]은(는) 시키는 대로 하고 거의 말썽을 일으키지 않지만, 불꽃은 사라졌습니다. [PAWN_pronoun]은(는) 텅 빈 눈으로 하루하루를 느릿느릿 지나갑니다.</Trauma_Terrorized.degreeDatas.0.description>
+
+</LanguageData>

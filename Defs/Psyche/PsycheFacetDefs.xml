@@ -1,0 +1,278 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <!--
+    Psyche Core - couche 1 : les 18 facettes (unite de stockage atomique, -1..+1)
+    regroupees en 6 dimensions x 3, et les 6 PsycheDimensionDef.
+
+    Schema (cf. Source/Psyche/Defs/PsycheFacetDef.cs / PsycheDimensionDef.cs) :
+      - PsycheFacetDef : defName, label, description, dimension (cross-ref),
+        lowLabel (pole -1), highLabel (pole +1). storageIndex est [Unsaved], NON
+        ecrit en XML : la database l'assigne au chargement par ordre d'enregistrement.
+      - PsycheDimensionDef : defName, label, description, facets (liste de cross-refs),
+        seedSigma (defaut 0.30). La database croise les deux sens : on declare
+        l'appartenance ici (<facets>) ET via <dimension> sur chaque facette.
+
+    Convention defName : Psyche_Facet_<EnglishName>, Psyche_Dimension_<English>.
+    Labels en anglais ; la FR passera par DefInjected en phase ulterieure.
+  -->
+
+  <!-- ============================================================ -->
+  <!-- DIMENSION 1 : Ouverture / Openness                           -->
+  <!-- ============================================================ -->
+
+  <Psyche.PsycheFacetDef>
+    <defName>Psyche_Facet_Imagination</defName>
+    <label>imagination</label>
+    <description>How readily this person drifts into fantasy, daydreams, and inner worlds versus staying anchored to the concrete here and now.</description>
+    <dimension>Psyche_Dimension_Openness</dimension>
+    <lowLabel>Grounded</lowLabel>
+    <highLabel>Imaginative</highLabel>
+  </Psyche.PsycheFacetDef>
+
+  <Psyche.PsycheFacetDef>
+    <defName>Psyche_Facet_Curiosity</defName>
+    <label>curiosity</label>
+    <description>Appetite for the new and the unfamiliar versus comfort in routine and the well-trodden.</description>
+    <dimension>Psyche_Dimension_Openness</dimension>
+    <lowLabel>Incurious</lowLabel>
+    <highLabel>Curious</highLabel>
+  </Psyche.PsycheFacetDef>
+
+  <Psyche.PsycheFacetDef>
+    <defName>Psyche_Facet_Intellect</defName>
+    <label>intellect</label>
+    <description>Pull toward abstract ideas and theory versus a preference for the concrete and the practical.</description>
+    <dimension>Psyche_Dimension_Openness</dimension>
+    <lowLabel>Concrete</lowLabel>
+    <highLabel>Cerebral</highLabel>
+  </Psyche.PsycheFacetDef>
+
+  <Psyche.PsycheDimensionDef>
+    <defName>Psyche_Dimension_Openness</defName>
+    <label>openness</label>
+    <description>Openness to experience: imagination, curiosity, and taste for abstract thought.</description>
+    <seedSigma>0.30</seedSigma>
+    <facets>
+      <li>Psyche_Facet_Imagination</li>
+      <li>Psyche_Facet_Curiosity</li>
+      <li>Psyche_Facet_Intellect</li>
+    </facets>
+  </Psyche.PsycheDimensionDef>
+
+  <!-- ============================================================ -->
+  <!-- DIMENSION 2 : Conscienciosite / Conscientiousness            -->
+  <!-- ============================================================ -->
+
+  <Psyche.PsycheFacetDef>
+    <defName>Psyche_Facet_Diligence</defName>
+    <label>diligence</label>
+    <description>Drive to put in the work and see effort through versus a tendency to coast and stay idle.</description>
+    <dimension>Psyche_Dimension_Conscientiousness</dimension>
+    <lowLabel>Idle</lowLabel>
+    <highLabel>Industrious</highLabel>
+  </Psyche.PsycheFacetDef>
+
+  <Psyche.PsycheFacetDef>
+    <defName>Psyche_Facet_Order</defName>
+    <label>order</label>
+    <description>Need for structure, tidiness, and method versus comfort with mess and improvisation.</description>
+    <dimension>Psyche_Dimension_Conscientiousness</dimension>
+    <lowLabel>Messy</lowLabel>
+    <highLabel>Orderly</highLabel>
+  </Psyche.PsycheFacetDef>
+
+  <Psyche.PsycheFacetDef>
+    <defName>Psyche_Facet_Integrity</defName>
+    <label>integrity</label>
+    <description>Steadiness of will and principle versus a wayward, easily swayed character.</description>
+    <dimension>Psyche_Dimension_Conscientiousness</dimension>
+    <lowLabel>Wayward</lowLabel>
+    <highLabel>Principled</highLabel>
+  </Psyche.PsycheFacetDef>
+
+  <Psyche.PsycheDimensionDef>
+    <defName>Psyche_Dimension_Conscientiousness</defName>
+    <label>conscientiousness</label>
+    <description>Conscientiousness: diligence, order, and principled self-discipline.</description>
+    <seedSigma>0.30</seedSigma>
+    <facets>
+      <li>Psyche_Facet_Diligence</li>
+      <li>Psyche_Facet_Order</li>
+      <li>Psyche_Facet_Integrity</li>
+    </facets>
+  </Psyche.PsycheDimensionDef>
+
+  <!-- ============================================================ -->
+  <!-- DIMENSION 3 : Extraversion                                   -->
+  <!-- ============================================================ -->
+
+  <Psyche.PsycheFacetDef>
+    <defName>Psyche_Facet_Sociability</defName>
+    <label>sociability</label>
+    <description>Hunger for company and contact versus contentment alone.</description>
+    <dimension>Psyche_Dimension_Extraversion</dimension>
+    <lowLabel>Solitary</lowLabel>
+    <highLabel>Sociable</highLabel>
+  </Psyche.PsycheFacetDef>
+
+  <Psyche.PsycheFacetDef>
+    <defName>Psyche_Facet_Assertiveness</defName>
+    <label>assertiveness</label>
+    <description>Willingness to push forward, lead, and take up space versus holding back and deferring.</description>
+    <dimension>Psyche_Dimension_Extraversion</dimension>
+    <lowLabel>Reserved</lowLabel>
+    <highLabel>Assertive</highLabel>
+  </Psyche.PsycheFacetDef>
+
+  <Psyche.PsycheFacetDef>
+    <defName>Psyche_Facet_Enthusiasm</defName>
+    <label>enthusiasm</label>
+    <description>Outward energy and zest versus a quiet, subdued bearing.</description>
+    <dimension>Psyche_Dimension_Extraversion</dimension>
+    <lowLabel>Subdued</lowLabel>
+    <highLabel>Exuberant</highLabel>
+  </Psyche.PsycheFacetDef>
+
+  <Psyche.PsycheDimensionDef>
+    <defName>Psyche_Dimension_Extraversion</defName>
+    <label>extraversion</label>
+    <description>Extraversion: sociability, assertiveness, and outward enthusiasm.</description>
+    <seedSigma>0.30</seedSigma>
+    <facets>
+      <li>Psyche_Facet_Sociability</li>
+      <li>Psyche_Facet_Assertiveness</li>
+      <li>Psyche_Facet_Enthusiasm</li>
+    </facets>
+  </Psyche.PsycheDimensionDef>
+
+  <!-- ============================================================ -->
+  <!-- DIMENSION 4 : Agreabilite / Agreeableness                    -->
+  <!-- ============================================================ -->
+
+  <Psyche.PsycheFacetDef>
+    <defName>Psyche_Facet_Compassion</defName>
+    <label>compassion</label>
+    <description>Warmth and concern for the suffering of others versus a cold, callous detachment.</description>
+    <dimension>Psyche_Dimension_Agreeableness</dimension>
+    <lowLabel>Callous</lowLabel>
+    <highLabel>Compassionate</highLabel>
+  </Psyche.PsycheFacetDef>
+
+  <Psyche.PsycheFacetDef>
+    <defName>Psyche_Facet_Cooperation</defName>
+    <label>cooperation</label>
+    <description>Tendency to yield and seek harmony versus a competitive drive to win.</description>
+    <dimension>Psyche_Dimension_Agreeableness</dimension>
+    <lowLabel>Competitive</lowLabel>
+    <highLabel>Cooperative</highLabel>
+  </Psyche.PsycheFacetDef>
+
+  <Psyche.PsycheFacetDef>
+    <defName>Psyche_Facet_Humility</defName>
+    <label>humility</label>
+    <description>Modesty about one's own standing versus pride and a need to be seen above others.</description>
+    <dimension>Psyche_Dimension_Agreeableness</dimension>
+    <lowLabel>Proud</lowLabel>
+    <highLabel>Humble</highLabel>
+  </Psyche.PsycheFacetDef>
+
+  <Psyche.PsycheDimensionDef>
+    <defName>Psyche_Dimension_Agreeableness</defName>
+    <label>agreeableness</label>
+    <description>Agreeableness: compassion, cooperation, and humility.</description>
+    <seedSigma>0.30</seedSigma>
+    <facets>
+      <li>Psyche_Facet_Compassion</li>
+      <li>Psyche_Facet_Cooperation</li>
+      <li>Psyche_Facet_Humility</li>
+    </facets>
+  </Psyche.PsycheDimensionDef>
+
+  <!-- ============================================================ -->
+  <!-- DIMENSION 5 : Nevrosisme / Neuroticism                       -->
+  <!-- ============================================================ -->
+
+  <Psyche.PsycheFacetDef>
+    <defName>Psyche_Facet_Anxiety</defName>
+    <label>anxiety</label>
+    <description>Proneness to worry, dread, and nervous tension versus a settled calm.</description>
+    <dimension>Psyche_Dimension_Neuroticism</dimension>
+    <lowLabel>Calm</lowLabel>
+    <highLabel>Anxious</highLabel>
+  </Psyche.PsycheFacetDef>
+
+  <Psyche.PsycheFacetDef>
+    <defName>Psyche_Facet_Volatility</defName>
+    <label>volatility</label>
+    <description>Quickness of temper and emotional flare versus an even, placid keel.</description>
+    <dimension>Psyche_Dimension_Neuroticism</dimension>
+    <lowLabel>Even</lowLabel>
+    <highLabel>Volatile</highLabel>
+  </Psyche.PsycheFacetDef>
+
+  <Psyche.PsycheFacetDef>
+    <defName>Psyche_Facet_Pessimism</defName>
+    <label>pessimism</label>
+    <description>Lean toward expecting the worst versus a sunny, hopeful outlook.</description>
+    <dimension>Psyche_Dimension_Neuroticism</dimension>
+    <lowLabel>Sunny</lowLabel>
+    <highLabel>Bleak</highLabel>
+  </Psyche.PsycheFacetDef>
+
+  <Psyche.PsycheDimensionDef>
+    <defName>Psyche_Dimension_Neuroticism</defName>
+    <label>neuroticism</label>
+    <description>Neuroticism: anxiety, volatility, and pessimism.</description>
+    <seedSigma>0.30</seedSigma>
+    <facets>
+      <li>Psyche_Facet_Anxiety</li>
+      <li>Psyche_Facet_Volatility</li>
+      <li>Psyche_Facet_Pessimism</li>
+    </facets>
+  </Psyche.PsycheDimensionDef>
+
+  <!-- ============================================================ -->
+  <!-- DIMENSION 6 : Blessure / Wound (NOTRE dimension, l'edge)     -->
+  <!-- ============================================================ -->
+
+  <Psyche.PsycheFacetDef>
+    <defName>Psyche_Facet_Trust</defName>
+    <label>trust</label>
+    <description>Readiness to trust others and lower one's guard versus a guarded wariness. The low pole is paranoia.</description>
+    <dimension>Psyche_Dimension_Wound</dimension>
+    <lowLabel>Guarded</lowLabel>
+    <highLabel>Trusting</highLabel>
+  </Psyche.PsycheFacetDef>
+
+  <Psyche.PsycheFacetDef>
+    <defName>Psyche_Facet_SelfEsteem</defName>
+    <label>self-esteem</label>
+    <description>Sense of one's own worth and footing versus a corroding worthlessness. The low pole is self-loathing.</description>
+    <dimension>Psyche_Dimension_Wound</dimension>
+    <lowLabel>Worthless</lowLabel>
+    <highLabel>Self-assured</highLabel>
+  </Psyche.PsycheFacetDef>
+
+  <Psyche.PsycheFacetDef>
+    <defName>Psyche_Facet_Grounding</defName>
+    <label>grounding</label>
+    <description>Presence in one's own body and the moment versus a detached, dissociated drift. The low pole is dissociation.</description>
+    <dimension>Psyche_Dimension_Wound</dimension>
+    <lowLabel>Dissociated</lowLabel>
+    <highLabel>Grounded</highLabel>
+  </Psyche.PsycheFacetDef>
+
+  <Psyche.PsycheDimensionDef>
+    <defName>Psyche_Dimension_Wound</defName>
+    <label>wound</label>
+    <description>The wound: trust, self-esteem, and grounding. The dimension the trauma engine forges and reads.</description>
+    <seedSigma>0.30</seedSigma>
+    <facets>
+      <li>Psyche_Facet_Trust</li>
+      <li>Psyche_Facet_SelfEsteem</li>
+      <li>Psyche_Facet_Grounding</li>
+    </facets>
+  </Psyche.PsycheDimensionDef>
+
+</Defs>

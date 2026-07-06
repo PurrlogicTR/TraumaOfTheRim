@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Trauma_Op_NeuralImplant -->
+  <Trauma_Op_NeuralImplant.label>신경 임플란트 이식하기</Trauma_Op_NeuralImplant.label>
+  <Trauma_Op_NeuralImplant.description>대상에게 통제된 트라우마 반응을 일으키는 신경 장치를 이식합니다. 결과는 예측할 수 없습니다.</Trauma_Op_NeuralImplant.description>
+  <Trauma_Op_NeuralImplant.jobString>신경 임플란트 이식 중.</Trauma_Op_NeuralImplant.jobString>
+
+</LanguageData>

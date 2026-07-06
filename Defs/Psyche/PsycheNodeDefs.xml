@@ -1,0 +1,493 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <!--
+    Psyche Core - couche 2 : les 35 nodes. Un node = melange pondere de facettes,
+    resolu en -1..+1 par Clamp(somme(facetValue * weight), -1, 1) (cf.
+    PsycheNodeDef.ResolveRaw). C'est la couche que TOUT le contenu lit.
+
+    Schema (Source/Psyche/Defs/PsycheNodeDef.cs + FacetWeight.cs) :
+      <weights> est une List<FacetWeight> ; chaque <li> = <facet> (cross-ref
+      PsycheFacetDef defName) + <weight> (float ; un poids negatif inverse le pole
+      de la facette). storageIndex est [Unsaved], assigne au chargement.
+
+    Convention de tuning : la somme des |poids| d'un node vaut ~1.0 (le Core
+    avertit sinon, non fatal). Facette dominante ~0.4-0.6, le reste partage entre
+    les facettes de soutien. Les poids ci-dessous suivent la colonne "facettes
+    principales" du PLAN section 4.2 (un signe moins => poids negatif).
+
+    Mapping facette PLAN -> defName : Application=Diligence, Assurance=Assertiveness,
+    Entrain=Enthusiasm, Confiance=Trust, EstimeDeSoi=SelfEsteem, Ancrage=Grounding.
+
+    Nodes marques (trauma propres au mod, l'edge) : Distrust, SelfWorth, Detachment,
+    GuiltProneness, ShockVulnerability, ShockResistance, Repression, FightOrFlight,
+    Rumination.
+  -->
+
+  <!-- 1. Bavardage : Sociabilite, Entrain -->
+  <Psyche.PsycheNodeDef>
+    <defName>Psyche_Node_Talkativeness</defName>
+    <label>talkativeness</label>
+    <description>How much this person fills the air with words versus keeping to themselves.</description>
+    <lowLabel>Taciturn</lowLabel>
+    <highLabel>Talkative</highLabel>
+    <weights>
+      <li><facet>Psyche_Facet_Sociability</facet><weight>0.55</weight></li>
+      <li><facet>Psyche_Facet_Enthusiasm</facet><weight>0.45</weight></li>
+    </weights>
+  </Psyche.PsycheNodeDef>
+
+  <!-- 2. Tact : Cooperation, Compassion, -Volatilite -->
+  <Psyche.PsycheNodeDef>
+    <defName>Psyche_Node_Tact</defName>
+    <label>tact</label>
+    <description>Whether words land softly and well-judged or land like a slap.</description>
+    <lowLabel>Blunt</lowLabel>
+    <highLabel>Diplomatic</highLabel>
+    <weights>
+      <li><facet>Psyche_Facet_Cooperation</facet><weight>0.4</weight></li>
+      <li><facet>Psyche_Facet_Compassion</facet><weight>0.35</weight></li>
+      <li><facet>Psyche_Facet_Volatility</facet><weight>-0.25</weight></li>
+    </weights>
+  </Psyche.PsycheNodeDef>
+
+  <!-- 3. Presence : Assurance, Entrain -->
+  <Psyche.PsycheNodeDef>
+    <defName>Psyche_Node_Presence</defName>
+    <label>presence</label>
+    <description>How much this person commands a room versus fading into the background.</description>
+    <lowLabel>Unobtrusive</lowLabel>
+    <highLabel>Charismatic</highLabel>
+    <weights>
+      <li><facet>Psyche_Facet_Assertiveness</facet><weight>0.55</weight></li>
+      <li><facet>Psyche_Facet_Enthusiasm</facet><weight>0.45</weight></li>
+    </weights>
+  </Psyche.PsycheNodeDef>
+
+  <!-- 4. Dominance : Assurance, -Humilite, -Cooperation -->
+  <Psyche.PsycheNodeDef>
+    <defName>Psyche_Node_Dominance</defName>
+    <label>dominance</label>
+    <description>Drive to lead and impose one's will versus a readiness to submit.</description>
+    <lowLabel>Submissive</lowLabel>
+    <highLabel>Domineering</highLabel>
+    <weights>
+      <li><facet>Psyche_Facet_Assertiveness</facet><weight>0.5</weight></li>
+      <li><facet>Psyche_Facet_Humility</facet><weight>-0.3</weight></li>
+      <li><facet>Psyche_Facet_Cooperation</facet><weight>-0.2</weight></li>
+    </weights>
+  </Psyche.PsycheNodeDef>
+
+  <!-- 5. Chaleur : Compassion, Sociabilite -->
+  <Psyche.PsycheNodeDef>
+    <defName>Psyche_Node_Warmth</defName>
+    <label>warmth</label>
+    <description>Whether this person draws others in with warmth or keeps them at a distance.</description>
+    <lowLabel>Distant</lowLabel>
+    <highLabel>Warm</highLabel>
+    <weights>
+      <li><facet>Psyche_Facet_Compassion</facet><weight>0.55</weight></li>
+      <li><facet>Psyche_Facet_Sociability</facet><weight>0.45</weight></li>
+    </weights>
+  </Psyche.PsycheNodeDef>
+
+  <!-- 6. Loyaute : Integrite, Cooperation, Confiance -->
+  <Psyche.PsycheNodeDef>
+    <defName>Psyche_Node_Loyalty</defName>
+    <label>loyalty</label>
+    <description>Steadfastness toward bonds and allegiances versus a fickle, shifting loyalty.</description>
+    <lowLabel>Fickle</lowLabel>
+    <highLabel>Loyal</highLabel>
+    <weights>
+      <li><facet>Psyche_Facet_Integrity</facet><weight>0.45</weight></li>
+      <li><facet>Psyche_Facet_Cooperation</facet><weight>0.3</weight></li>
+      <li><facet>Psyche_Facet_Trust</facet><weight>0.25</weight></li>
+    </weights>
+  </Psyche.PsycheNodeDef>
+
+  <!-- 7. Application : Application (Diligence) -->
+  <Psyche.PsycheNodeDef>
+    <defName>Psyche_Node_Industriousness</defName>
+    <label>industriousness</label>
+    <description>How hard this person throws themselves at work versus coasting.</description>
+    <lowLabel>Idle</lowLabel>
+    <highLabel>Relentless</highLabel>
+    <weights>
+      <li><facet>Psyche_Facet_Diligence</facet><weight>1.0</weight></li>
+    </weights>
+  </Psyche.PsycheNodeDef>
+
+  <!-- 8. Organisation : Ordre -->
+  <Psyche.PsycheNodeDef>
+    <defName>Psyche_Node_Organization</defName>
+    <label>organization</label>
+    <description>Whether life is kept in neat order or left in cheerful chaos.</description>
+    <lowLabel>Chaotic</lowLabel>
+    <highLabel>Methodical</highLabel>
+    <weights>
+      <li><facet>Psyche_Facet_Order</facet><weight>1.0</weight></li>
+    </weights>
+  </Psyche.PsycheNodeDef>
+
+  <!-- 9. Concentration : -Anxiete, Ordre, Intellect -->
+  <Psyche.PsycheNodeDef>
+    <defName>Psyche_Node_Focus</defName>
+    <label>focus</label>
+    <description>Ability to lock onto a task versus scattering across distractions.</description>
+    <lowLabel>Scattered</lowLabel>
+    <highLabel>Focused</highLabel>
+    <weights>
+      <li><facet>Psyche_Facet_Anxiety</facet><weight>-0.45</weight></li>
+      <li><facet>Psyche_Facet_Order</facet><weight>0.3</weight></li>
+      <li><facet>Psyche_Facet_Intellect</facet><weight>0.25</weight></li>
+    </weights>
+  </Psyche.PsycheNodeDef>
+
+  <!-- 10. Perseverance : Integrite, -Anxiete, EstimeDeSoi -->
+  <Psyche.PsycheNodeDef>
+    <defName>Psyche_Node_Perseverance</defName>
+    <label>perseverance</label>
+    <description>Whether this person grinds through hardship or gives up when it bites.</description>
+    <lowLabel>Quitter</lowLabel>
+    <highLabel>Tenacious</highLabel>
+    <weights>
+      <li><facet>Psyche_Facet_Integrity</facet><weight>0.4</weight></li>
+      <li><facet>Psyche_Facet_Anxiety</facet><weight>-0.3</weight></li>
+      <li><facet>Psyche_Facet_SelfEsteem</facet><weight>0.3</weight></li>
+    </weights>
+  </Psyche.PsycheNodeDef>
+
+  <!-- 11. Ambition : Assurance, Application, -Humilite -->
+  <Psyche.PsycheNodeDef>
+    <defName>Psyche_Node_Ambition</defName>
+    <label>ambition</label>
+    <description>Hunger to rise and achieve versus contentment with where one stands.</description>
+    <lowLabel>Unambitious</lowLabel>
+    <highLabel>Ambitious</highLabel>
+    <weights>
+      <li><facet>Psyche_Facet_Assertiveness</facet><weight>0.4</weight></li>
+      <li><facet>Psyche_Facet_Diligence</facet><weight>0.35</weight></li>
+      <li><facet>Psyche_Facet_Humility</facet><weight>-0.25</weight></li>
+    </weights>
+  </Psyche.PsycheNodeDef>
+
+  <!-- 12. Audace : Curiosite, -Anxiete, Assurance -->
+  <Psyche.PsycheNodeDef>
+    <defName>Psyche_Node_Boldness</defName>
+    <label>boldness</label>
+    <description>Appetite for risk and the untried versus a cautious, hedging temperament.</description>
+    <lowLabel>Cautious</lowLabel>
+    <highLabel>Bold</highLabel>
+    <weights>
+      <li><facet>Psyche_Facet_Curiosity</facet><weight>0.35</weight></li>
+      <li><facet>Psyche_Facet_Anxiety</facet><weight>-0.35</weight></li>
+      <li><facet>Psyche_Facet_Assertiveness</facet><weight>0.3</weight></li>
+    </weights>
+  </Psyche.PsycheNodeDef>
+
+  <!-- 13. Imagination : Imagination, Curiosite -->
+  <Psyche.PsycheNodeDef>
+    <defName>Psyche_Node_Inventiveness</defName>
+    <label>inventiveness</label>
+    <description>Whether the mind reaches for novel ideas or stays on practical rails.</description>
+    <lowLabel>Pragmatic</lowLabel>
+    <highLabel>Inventive</highLabel>
+    <weights>
+      <li><facet>Psyche_Facet_Imagination</facet><weight>0.55</weight></li>
+      <li><facet>Psyche_Facet_Curiosity</facet><weight>0.45</weight></li>
+    </weights>
+  </Psyche.PsycheNodeDef>
+
+  <!-- 14. Reflexion : Intellect, -Entrain -->
+  <Psyche.PsycheNodeDef>
+    <defName>Psyche_Node_Deliberation</defName>
+    <label>deliberation</label>
+    <description>Whether choices are weighed and reasoned or made on impulse.</description>
+    <lowLabel>Impulsive</lowLabel>
+    <highLabel>Deliberate</highLabel>
+    <weights>
+      <li><facet>Psyche_Facet_Intellect</facet><weight>0.6</weight></li>
+      <li><facet>Psyche_Facet_Enthusiasm</facet><weight>-0.4</weight></li>
+    </weights>
+  </Psyche.PsycheNodeDef>
+
+  <!-- 15. Optimisme : -Pessimisme, -Anxiete -->
+  <Psyche.PsycheNodeDef>
+    <defName>Psyche_Node_Optimism</defName>
+    <label>optimism</label>
+    <description>Whether the future looks bright or looms dark.</description>
+    <lowLabel>Bleak</lowLabel>
+    <highLabel>Bright</highLabel>
+    <weights>
+      <li><facet>Psyche_Facet_Pessimism</facet><weight>-0.6</weight></li>
+      <li><facet>Psyche_Facet_Anxiety</facet><weight>-0.4</weight></li>
+    </weights>
+  </Psyche.PsycheNodeDef>
+
+  <!-- 16. Stabilite : -Anxiete, -Volatilite, Ancrage -->
+  <Psyche.PsycheNodeDef>
+    <defName>Psyche_Node_Stability</defName>
+    <label>stability</label>
+    <description>Overall emotional steadiness, read by the mental-break threshold.</description>
+    <lowLabel>Unstable</lowLabel>
+    <highLabel>Stable</highLabel>
+    <weights>
+      <li><facet>Psyche_Facet_Anxiety</facet><weight>-0.4</weight></li>
+      <li><facet>Psyche_Facet_Volatility</facet><weight>-0.35</weight></li>
+      <li><facet>Psyche_Facet_Grounding</facet><weight>0.25</weight></li>
+    </weights>
+  </Psyche.PsycheNodeDef>
+
+  <!-- 17. Tension : Anxiete, -EstimeDeSoi -->
+  <Psyche.PsycheNodeDef>
+    <defName>Psyche_Node_Tension</defName>
+    <label>tension</label>
+    <description>How tightly wound this person is versus how relaxed.</description>
+    <lowLabel>Relaxed</lowLabel>
+    <highLabel>Tense</highLabel>
+    <weights>
+      <li><facet>Psyche_Facet_Anxiety</facet><weight>0.6</weight></li>
+      <li><facet>Psyche_Facet_SelfEsteem</facet><weight>-0.4</weight></li>
+    </weights>
+  </Psyche.PsycheNodeDef>
+
+  <!-- 18. Irritabilite : Volatilite -->
+  <Psyche.PsycheNodeDef>
+    <defName>Psyche_Node_Irritability</defName>
+    <label>irritability</label>
+    <description>How short the fuse is.</description>
+    <lowLabel>Calm</lowLabel>
+    <highLabel>Hot-tempered</highLabel>
+    <weights>
+      <li><facet>Psyche_Facet_Volatility</facet><weight>1.0</weight></li>
+    </weights>
+  </Psyche.PsycheNodeDef>
+
+  <!-- 19. Spontaneite : Entrain, -Ordre -->
+  <Psyche.PsycheNodeDef>
+    <defName>Psyche_Node_Spontaneity</defName>
+    <label>spontaneity</label>
+    <description>Whether this person acts on a whim or holds everything in check.</description>
+    <lowLabel>Restrained</lowLabel>
+    <highLabel>Spontaneous</highLabel>
+    <weights>
+      <li><facet>Psyche_Facet_Enthusiasm</facet><weight>0.55</weight></li>
+      <li><facet>Psyche_Facet_Order</facet><weight>-0.45</weight></li>
+    </weights>
+  </Psyche.PsycheNodeDef>
+
+  <!-- 20. Compassion : Compassion -->
+  <Psyche.PsycheNodeDef>
+    <defName>Psyche_Node_Compassion</defName>
+    <label>compassion</label>
+    <description>Raw care for the suffering of others.</description>
+    <lowLabel>Brutal</lowLabel>
+    <highLabel>Compassionate</highLabel>
+    <weights>
+      <li><facet>Psyche_Facet_Compassion</facet><weight>1.0</weight></li>
+    </weights>
+  </Psyche.PsycheNodeDef>
+
+  <!-- 21. Moralite : Integrite, Compassion -->
+  <Psyche.PsycheNodeDef>
+    <defName>Psyche_Node_Morality</defName>
+    <label>morality</label>
+    <description>Whether this person holds a moral line or has none to hold.</description>
+    <lowLabel>Unscrupulous</lowLabel>
+    <highLabel>Upright</highLabel>
+    <weights>
+      <li><facet>Psyche_Facet_Integrity</facet><weight>0.55</weight></li>
+      <li><facet>Psyche_Facet_Compassion</facet><weight>0.45</weight></li>
+    </weights>
+  </Psyche.PsycheNodeDef>
+
+  <!-- 22. Honnetete : Integrite, -Cooperation -->
+  <Psyche.PsycheNodeDef>
+    <defName>Psyche_Node_Honesty</defName>
+    <label>honesty</label>
+    <description>Whether this person speaks plain truth or bends it to manipulate.</description>
+    <lowLabel>Manipulative</lowLabel>
+    <highLabel>Frank</highLabel>
+    <weights>
+      <li><facet>Psyche_Facet_Integrity</facet><weight>0.6</weight></li>
+      <li><facet>Psyche_Facet_Cooperation</facet><weight>-0.4</weight></li>
+    </weights>
+  </Psyche.PsycheNodeDef>
+
+  <!-- 23. Egoisme : -Compassion, -Humilite, -Cooperation -->
+  <Psyche.PsycheNodeDef>
+    <defName>Psyche_Node_Selfishness</defName>
+    <label>selfishness</label>
+    <description>Whether others come first or only the self does.</description>
+    <lowLabel>Altruistic</lowLabel>
+    <highLabel>Selfish</highLabel>
+    <weights>
+      <li><facet>Psyche_Facet_Compassion</facet><weight>-0.4</weight></li>
+      <li><facet>Psyche_Facet_Humility</facet><weight>-0.3</weight></li>
+      <li><facet>Psyche_Facet_Cooperation</facet><weight>-0.3</weight></li>
+    </weights>
+  </Psyche.PsycheNodeDef>
+
+  <!-- 24. Bravoure : -Anxiete, Assurance, EstimeDeSoi -->
+  <Psyche.PsycheNodeDef>
+    <defName>Psyche_Node_Bravery</defName>
+    <label>bravery</label>
+    <description>Whether danger is faced down or fled from.</description>
+    <lowLabel>Fearful</lowLabel>
+    <highLabel>Brave</highLabel>
+    <weights>
+      <li><facet>Psyche_Facet_Anxiety</facet><weight>-0.4</weight></li>
+      <li><facet>Psyche_Facet_Assertiveness</facet><weight>0.3</weight></li>
+      <li><facet>Psyche_Facet_SelfEsteem</facet><weight>0.3</weight></li>
+    </weights>
+  </Psyche.PsycheNodeDef>
+
+  <!-- 25. Agressivite : Volatilite, -Compassion, Assurance -->
+  <Psyche.PsycheNodeDef>
+    <defName>Psyche_Node_Aggression</defName>
+    <label>aggression</label>
+    <description>Readiness to lash out and force the issue versus keeping the peace.</description>
+    <lowLabel>Peaceable</lowLabel>
+    <highLabel>Aggressive</highLabel>
+    <weights>
+      <li><facet>Psyche_Facet_Volatility</facet><weight>0.4</weight></li>
+      <li><facet>Psyche_Facet_Compassion</facet><weight>-0.3</weight></li>
+      <li><facet>Psyche_Facet_Assertiveness</facet><weight>0.3</weight></li>
+    </weights>
+  </Psyche.PsycheNodeDef>
+
+  <!-- 26. SangFroid : -Anxiete, -Volatilite, Ancrage -->
+  <Psyche.PsycheNodeDef>
+    <defName>Psyche_Node_Composure</defName>
+    <label>composure</label>
+    <description>Whether this person holds steady under pressure or comes apart.</description>
+    <lowLabel>Panicky</lowLabel>
+    <highLabel>Unflappable</highLabel>
+    <weights>
+      <li><facet>Psyche_Facet_Anxiety</facet><weight>-0.4</weight></li>
+      <li><facet>Psyche_Facet_Volatility</facet><weight>-0.3</weight></li>
+      <li><facet>Psyche_Facet_Grounding</facet><weight>0.3</weight></li>
+    </weights>
+  </Psyche.PsycheNodeDef>
+
+  <!-- 27. Mefiance (trauma) : -Confiance -->
+  <Psyche.PsycheNodeDef>
+    <defName>Psyche_Node_Distrust</defName>
+    <label>distrust</label>
+    <description>How readily this person suspects threat and betrayal in others.</description>
+    <lowLabel>Naive</lowLabel>
+    <highLabel>Paranoid</highLabel>
+    <weights>
+      <li><facet>Psyche_Facet_Trust</facet><weight>-1.0</weight></li>
+    </weights>
+  </Psyche.PsycheNodeDef>
+
+  <!-- 28. EstimeDeSoi (trauma) : EstimeDeSoi -->
+  <Psyche.PsycheNodeDef>
+    <defName>Psyche_Node_SelfWorth</defName>
+    <label>self-worth</label>
+    <description>How whole or how broken this person feels at the core.</description>
+    <lowLabel>Broken</lowLabel>
+    <highLabel>Self-assured</highLabel>
+    <weights>
+      <li><facet>Psyche_Facet_SelfEsteem</facet><weight>1.0</weight></li>
+    </weights>
+  </Psyche.PsycheNodeDef>
+
+  <!-- 29. Detachement (trauma) : -Ancrage -->
+  <Psyche.PsycheNodeDef>
+    <defName>Psyche_Node_Detachment</defName>
+    <label>detachment</label>
+    <description>How far this person drifts out of the moment into dissociation.</description>
+    <lowLabel>Present</lowLabel>
+    <highLabel>Dissociated</highLabel>
+    <weights>
+      <li><facet>Psyche_Facet_Grounding</facet><weight>-1.0</weight></li>
+    </weights>
+  </Psyche.PsycheNodeDef>
+
+  <!-- 30. CulpabiliteFacile (trauma) : Compassion, -EstimeDeSoi, Integrite -->
+  <Psyche.PsycheNodeDef>
+    <defName>Psyche_Node_GuiltProneness</defName>
+    <label>guilt proneness</label>
+    <description>How easily guilt takes root and gnaws, including survivor's guilt.</description>
+    <lowLabel>Impervious</lowLabel>
+    <highLabel>Guilt-ridden</highLabel>
+    <weights>
+      <li><facet>Psyche_Facet_Compassion</facet><weight>0.4</weight></li>
+      <li><facet>Psyche_Facet_SelfEsteem</facet><weight>-0.35</weight></li>
+      <li><facet>Psyche_Facet_Integrity</facet><weight>0.25</weight></li>
+    </weights>
+  </Psyche.PsycheNodeDef>
+
+  <!-- 31. VulnerabiliteChoc (trauma) : Anxiete, -EstimeDeSoi, -Ancrage -->
+  <Psyche.PsycheNodeDef>
+    <defName>Psyche_Node_ShockVulnerability</defName>
+    <label>shock vulnerability</label>
+    <description>How exposed this person is to trauma taking hold. Read by the emergence engine.</description>
+    <lowLabel>Armored</lowLabel>
+    <highLabel>Raw</highLabel>
+    <weights>
+      <li><facet>Psyche_Facet_Anxiety</facet><weight>0.4</weight></li>
+      <li><facet>Psyche_Facet_SelfEsteem</facet><weight>-0.3</weight></li>
+      <li><facet>Psyche_Facet_Grounding</facet><weight>-0.3</weight></li>
+    </weights>
+  </Psyche.PsycheNodeDef>
+
+  <!-- 32. ResistanceChoc (trauma) : -Anxiete, EstimeDeSoi, Ancrage -->
+  <Psyche.PsycheNodeDef>
+    <defName>Psyche_Node_ShockResistance</defName>
+    <label>shock resistance</label>
+    <description>How well this person weathers trauma. Read by the accumulation thresholds and virtue bias.</description>
+    <lowLabel>Fragile</lowLabel>
+    <highLabel>Hardened</highLabel>
+    <weights>
+      <li><facet>Psyche_Facet_Anxiety</facet><weight>-0.4</weight></li>
+      <li><facet>Psyche_Facet_SelfEsteem</facet><weight>0.3</weight></li>
+      <li><facet>Psyche_Facet_Grounding</facet><weight>0.3</weight></li>
+    </weights>
+  </Psyche.PsycheNodeDef>
+
+  <!-- 33. Refoulement (trauma) : -Entrain, -Anxiete, Ancrage (interiorise vs exprime) -->
+  <Psyche.PsycheNodeDef>
+    <defName>Psyche_Node_Repression</defName>
+    <label>repression</label>
+    <description>Whether feeling is let out or pushed down and locked away.</description>
+    <lowLabel>Expressive</lowLabel>
+    <highLabel>Repressed</highLabel>
+    <weights>
+      <li><facet>Psyche_Facet_Enthusiasm</facet><weight>-0.4</weight></li>
+      <li><facet>Psyche_Facet_Anxiety</facet><weight>-0.3</weight></li>
+      <li><facet>Psyche_Facet_Grounding</facet><weight>0.3</weight></li>
+    </weights>
+  </Psyche.PsycheNodeDef>
+
+  <!-- 34. FuiteOuLutte (trauma) : Volatilite, Assurance, -Anxiete -->
+  <Psyche.PsycheNodeDef>
+    <defName>Psyche_Node_FightOrFlight</defName>
+    <label>fight or flight</label>
+    <description>Under threat, whether this person turns to fight or to flee.</description>
+    <lowLabel>Flight</lowLabel>
+    <highLabel>Fight</highLabel>
+    <weights>
+      <li><facet>Psyche_Facet_Volatility</facet><weight>0.4</weight></li>
+      <li><facet>Psyche_Facet_Assertiveness</facet><weight>0.35</weight></li>
+      <li><facet>Psyche_Facet_Anxiety</facet><weight>-0.25</weight></li>
+    </weights>
+  </Psyche.PsycheNodeDef>
+
+  <!-- 35. Rumination (trauma) : Intellect, Pessimisme, Anxiete -->
+  <Psyche.PsycheNodeDef>
+    <defName>Psyche_Node_Rumination</defName>
+    <label>rumination</label>
+    <description>Whether the mind churns over the past or looks ahead.</description>
+    <lowLabel>Forward-looking</lowLabel>
+    <highLabel>Ruminative</highLabel>
+    <weights>
+      <li><facet>Psyche_Facet_Intellect</facet><weight>0.3</weight></li>
+      <li><facet>Psyche_Facet_Pessimism</facet><weight>0.4</weight></li>
+      <li><facet>Psyche_Facet_Anxiety</facet><weight>0.3</weight></li>
+    </weights>
+  </Psyche.PsycheNodeDef>
+
+</Defs>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Trauma_Op_NeuralImplant -->
+  <Trauma_Op_NeuralImplant.label>installare un impianto neurale</Trauma_Op_NeuralImplant.label>
+  <Trauma_Op_NeuralImplant.description>Impiantare un dispositivo neurale che provoca una risposta traumatica controllata nel soggetto. Il risultato è imprevedibile.</Trauma_Op_NeuralImplant.description>
+  <Trauma_Op_NeuralImplant.jobString>Installazione di un impianto neurale.</Trauma_Op_NeuralImplant.jobString>
+
+</LanguageData>

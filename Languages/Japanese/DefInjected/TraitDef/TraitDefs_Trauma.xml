@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Trauma_Disposition : vertu (degree +1) et affliction (degree -1) -->
+  <!-- degreeDatas.0 = premier dans le XML = degree +1 "steeled" -->
+  <Trauma_Disposition.degreeDatas.0.label>鍛え上げられた</Trauma_Disposition.degreeDatas.0.label>
+  <Trauma_Disposition.degreeDatas.0.description>[PAWN_nameDef]は誰をも壊しかねないものを潜り抜けた。その試練が、ほとんどの者が知らぬ内なる強さを鍛え上げた。</Trauma_Disposition.degreeDatas.0.description>
+  <!-- degreeDatas.1 = second dans le XML = degree -1 "shaken" -->
+  <Trauma_Disposition.degreeDatas.1.label>揺さぶられた</Trauma_Disposition.degreeDatas.1.label>
+  <Trauma_Disposition.degreeDatas.1.description>[PAWN_nameDef]は起きたことを本当には消化しきれなかった。かつての確信のあった場所に、新たな脆さが居座った。</Trauma_Disposition.degreeDatas.1.description>
+
+</LanguageData>

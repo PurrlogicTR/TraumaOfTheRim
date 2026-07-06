@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+
+  <Trauma_Tolerance_Anxiolytic.label>tolerancja na leki przeciwlękowe</Trauma_Tolerance_Anxiolytic.label>
+  <Trauma_Tolerance_Anxiolytic.description>Ciało przyzwyczaiło się do leków przeciwlękowych. Każda dawka działa odrobinę słabiej; do tej samej ulgi trzeba ich coraz więcej. Maleje po odstawieniu.</Trauma_Tolerance_Anxiolytic.description>
+
+  <Trauma_Tolerance_Antipsychotic.label>tolerancja na leki przeciwpsychotyczne</Trauma_Tolerance_Antipsychotic.label>
+  <Trauma_Tolerance_Antipsychotic.description>Ciało przyzwyczaiło się do leków przeciwpsychotycznych. Każda dawka działa odrobinę słabiej; do tego samego efektu trzeba ich coraz więcej. Maleje po odstawieniu.</Trauma_Tolerance_Antipsychotic.description>
+
+  <Trauma_Tolerance_Antidepressant.label>tolerancja na leki przeciwdepresyjne</Trauma_Tolerance_Antidepressant.label>
+  <Trauma_Tolerance_Antidepressant.description>Ciało przyzwyczaiło się do leków przeciwdepresyjnych. Każda kuracja działa odrobinę słabiej; do tego samego podniesienia na duchu trzeba ich coraz więcej. Maleje po odstawieniu.</Trauma_Tolerance_Antidepressant.description>
+
+  <Trauma_Tolerance_Stabilizer.label>tolerancja na stabilizatory nastroju</Trauma_Tolerance_Stabilizer.label>
+  <Trauma_Tolerance_Stabilizer.description>Ciało przyzwyczaiło się do stabilizatorów. Każda kuracja działa odrobinę słabiej; do tego samego wyrównania trzeba ich coraz więcej. Maleje po odstawieniu.</Trauma_Tolerance_Stabilizer.description>
+
+</LanguageData>

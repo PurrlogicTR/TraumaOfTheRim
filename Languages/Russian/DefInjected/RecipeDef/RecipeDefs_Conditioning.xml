@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+
+  <Trauma_Op_Lobotomy.label>лоботомировать</Trauma_Op_Lobotomy.label>
+  <Trauma_Op_Lobotomy.description>Рассечь часть мозга, чтобы навсегда сломить волю. Оставляет покорную и медлительную оболочку. Высокая вероятность смерти.</Trauma_Op_Lobotomy.description>
+  <Trauma_Op_Lobotomy.jobString>Идёт лоботомия.</Trauma_Op_Lobotomy.jobString>
+
+  <Trauma_Op_Condition.label>обработать ужасом</Trauma_Op_Condition.label>
+  <Trauma_Op_Condition.description>Сломить кого-либо затяжным ужасом. Повторяющиеся сеансы делают его стойко покорным и податливым.</Trauma_Op_Condition.description>
+  <Trauma_Op_Condition.jobString>Обработка ужасом.</Trauma_Op_Condition.jobString>
+
+</LanguageData>

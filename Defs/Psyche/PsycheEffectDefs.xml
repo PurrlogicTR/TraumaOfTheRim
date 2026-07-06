@@ -1,0 +1,153 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <!--
+    Phase 3 - largeur comportementale (effets de stat data-driven).
+    Chaque PsycheEffectDef mappe un node (-1..+1) vers un facteur (mode Factor) ou un
+    offset (mode Offset) d'un StatDef vanilla. Le StatPart generique est injecte
+    automatiquement sur le stat cible (PsycheStatBridge) : zero patch XML par stat.
+
+    Convention de tuning : effets MODESTES (la perso colore, ne domine pas). Facteurs
+    ~0.85..1.15, offsets ~0.03..0.05. La courbe est lineaire entre les deux poles ;
+    a node 0 => neutre (facteur 1 / offset 0). StatDef et node verifies existants.
+  -->
+
+  <!-- Travail : l'application paie. -->
+  <Psyche.PsycheEffectDef>
+    <defName>Psyche_Effect_WorkSpeed_Industriousness</defName>
+    <statDef>WorkSpeedGlobal</statDef>
+    <node>Psyche_Node_Industriousness</node>
+    <mode>Factor</mode>
+    <curve><points><li>(-1, 0.85)</li><li>(1, 1.15)</li></points></curve>
+  </Psyche.PsycheEffectDef>
+
+  <Psyche.PsycheEffectDef>
+    <defName>Psyche_Effect_PlantWork_Industriousness</defName>
+    <statDef>PlantWorkSpeed</statDef>
+    <node>Psyche_Node_Industriousness</node>
+    <mode>Factor</mode>
+    <curve><points><li>(-1, 0.9)</li><li>(1, 1.1)</li></points></curve>
+  </Psyche.PsycheEffectDef>
+
+  <!-- Methode et ordre : construire et nettoyer proprement. -->
+  <Psyche.PsycheEffectDef>
+    <defName>Psyche_Effect_Construction_Organization</defName>
+    <statDef>ConstructionSpeed</statDef>
+    <node>Psyche_Node_Organization</node>
+    <mode>Factor</mode>
+    <curve><points><li>(-1, 0.9)</li><li>(1, 1.1)</li></points></curve>
+  </Psyche.PsycheEffectDef>
+
+  <Psyche.PsycheEffectDef>
+    <defName>Psyche_Effect_Cleaning_Organization</defName>
+    <statDef>CleaningSpeed</statDef>
+    <node>Psyche_Node_Organization</node>
+    <mode>Factor</mode>
+    <curve><points><li>(-1, 0.85)</li><li>(1, 1.15)</li></points></curve>
+  </Psyche.PsycheEffectDef>
+
+  <!-- Intellect : curiosite et inventivite font apprendre et chercher plus vite. -->
+  <Psyche.PsycheEffectDef>
+    <defName>Psyche_Effect_Learning_Inventiveness</defName>
+    <statDef>GlobalLearningFactor</statDef>
+    <node>Psyche_Node_Inventiveness</node>
+    <mode>Factor</mode>
+    <curve><points><li>(-1, 0.85)</li><li>(1, 1.15)</li></points></curve>
+  </Psyche.PsycheEffectDef>
+
+  <Psyche.PsycheEffectDef>
+    <defName>Psyche_Effect_Research_Inventiveness</defName>
+    <statDef>ResearchSpeed</statDef>
+    <node>Psyche_Node_Inventiveness</node>
+    <mode>Factor</mode>
+    <curve><points><li>(-1, 0.9)</li><li>(1, 1.1)</li></points></curve>
+  </Psyche.PsycheEffectDef>
+
+  <!-- Social : la presence porte, la dominance negocie, le manipulateur marchande. -->
+  <Psyche.PsycheEffectDef>
+    <defName>Psyche_Effect_SocialImpact_Presence</defName>
+    <statDef>SocialImpact</statDef>
+    <node>Psyche_Node_Presence</node>
+    <mode>Factor</mode>
+    <curve><points><li>(-1, 0.85)</li><li>(1, 1.15)</li></points></curve>
+  </Psyche.PsycheEffectDef>
+
+  <Psyche.PsycheEffectDef>
+    <defName>Psyche_Effect_Negotiation_Dominance</defName>
+    <statDef>NegotiationAbility</statDef>
+    <node>Psyche_Node_Dominance</node>
+    <mode>Factor</mode>
+    <curve><points><li>(-1, 0.9)</li><li>(1, 1.1)</li></points></curve>
+  </Psyche.PsycheEffectDef>
+
+  <!-- Le franc fait un mauvais maquignon ; le manipulateur arrache de meilleurs prix. -->
+  <Psyche.PsycheEffectDef>
+    <defName>Psyche_Effect_TradePrice_Honesty</defName>
+    <statDef>TradePriceImprovement</statDef>
+    <node>Psyche_Node_Honesty</node>
+    <mode>Offset</mode>
+    <curve><points><li>(-1, 0.04)</li><li>(1, -0.04)</li></points></curve>
+  </Psyche.PsycheEffectDef>
+
+  <!-- Combat : le sang-froid affine le tir, l'agressivite trouve la cible au corps a corps. -->
+  <Psyche.PsycheEffectDef>
+    <defName>Psyche_Effect_Shooting_Composure</defName>
+    <statDef>ShootingAccuracyPawn</statDef>
+    <node>Psyche_Node_Composure</node>
+    <mode>Offset</mode>
+    <curve><points><li>(-1, -0.04)</li><li>(1, 0.04)</li></points></curve>
+  </Psyche.PsycheEffectDef>
+
+  <Psyche.PsycheEffectDef>
+    <defName>Psyche_Effect_MeleeHit_Aggression</defName>
+    <statDef>MeleeHitChance</statDef>
+    <node>Psyche_Node_Aggression</node>
+    <mode>Offset</mode>
+    <curve><points><li>(-1, -0.03)</li><li>(1, 0.03)</li></points></curve>
+  </Psyche.PsycheEffectDef>
+
+  <!-- Animaux : la chaleur apprivoise et dresse. -->
+  <Psyche.PsycheEffectDef>
+    <defName>Psyche_Effect_Tame_Compassion</defName>
+    <statDef>TameAnimalChance</statDef>
+    <node>Psyche_Node_Compassion</node>
+    <mode>Offset</mode>
+    <curve><points><li>(-1, -0.05)</li><li>(1, 0.05)</li></points></curve>
+  </Psyche.PsycheEffectDef>
+
+  <Psyche.PsycheEffectDef>
+    <defName>Psyche_Effect_Train_Warmth</defName>
+    <statDef>TrainAnimalChance</statDef>
+    <node>Psyche_Node_Warmth</node>
+    <mode>Offset</mode>
+    <curve><points><li>(-1, -0.04)</li><li>(1, 0.04)</li></points></curve>
+  </Psyche.PsycheEffectDef>
+
+  <!-- Medecine : des mains calmes soignent mieux. -->
+  <Psyche.PsycheEffectDef>
+    <defName>Psyche_Effect_TendQuality_Composure</defName>
+    <statDef>MedicalTendQuality</statDef>
+    <node>Psyche_Node_Composure</node>
+    <mode>Offset</mode>
+    <curve><points><li>(-1, -0.04)</li><li>(1, 0.04)</li></points></curve>
+  </Psyche.PsycheEffectDef>
+
+  <!-- Chasse : le sang-froid garde la discretion. -->
+  <Psyche.PsycheEffectDef>
+    <defName>Psyche_Effect_HuntStealth_Composure</defName>
+    <statDef>HuntingStealth</statDef>
+    <node>Psyche_Node_Composure</node>
+    <mode>Factor</mode>
+    <curve><points><li>(-1, 0.9)</li><li>(1, 1.1)</li></points></curve>
+  </Psyche.PsycheEffectDef>
+
+  <!-- Sante : l'optimisme, l'envie de s'en sortir, accelere l'immunite. -->
+  <Psyche.PsycheEffectDef>
+    <defName>Psyche_Effect_Immunity_Optimism</defName>
+    <statDef>ImmunityGainSpeed</statDef>
+    <node>Psyche_Node_Optimism</node>
+    <mode>Factor</mode>
+    <curve><points><li>(-1, 0.92)</li><li>(1, 1.08)</li></points></curve>
+  </Psyche.PsycheEffectDef>
+
+</Defs>

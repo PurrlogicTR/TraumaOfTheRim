@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Trauma_Empath : trait de personnalité normal, meilleur thérapeute -->
+  <Trauma_Empath.degreeDatas.0.label>共感者</Trauma_Empath.degreeDatas.0.label>
+  <Trauma_Empath.degreeDatas.0.description>[PAWN_nameDef]はたやすく他人を読み取り、その痛みを背負っても壊れない。心を癒す生まれながらの才に恵まれ、重圧の下でもいくぶん揺るがない。</Trauma_Empath.degreeDatas.0.description>
+
+</LanguageData>

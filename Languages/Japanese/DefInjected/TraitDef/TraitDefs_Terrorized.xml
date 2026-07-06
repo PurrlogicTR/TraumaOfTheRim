@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+
+  <Trauma_Terrorized.degreeDatas.0.label>恐怖に支配された</Trauma_Terrorized.degreeDatas.0.label>
+  <Trauma_Terrorized.degreeDatas.0.description>[PAWN_nameDef]の中の何かが恐怖の下で折れ、二度と立ち直らなかった。[PAWN_pronoun]は言われた通りにし、もうほとんど問題を起こさないが、輝きは消えている。[PAWN_pronoun]は虚ろな目で、緩慢に日々を過ごす。</Trauma_Terrorized.degreeDatas.0.description>
+
+</LanguageData>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+
+  <!-- Trauma_MadScience : arc du chirurgien. degreeDatas dans l'ordre du XML (1/2/3). -->
+  <Trauma_MadScience.degreeDatas.0.label>臨床的</Trauma_MadScience.degreeDatas.0.label>
+  <Trauma_MadScience.degreeDatas.0.description>[PAWN_nameDef]はもう眉ひとつ動かさぬほど切り刻んできた。仕事は少し速くなり、やり取りは少し冷たくなる。</Trauma_MadScience.degreeDatas.0.description>
+
+  <Trauma_MadScience.degreeDatas.1.label>冷血</Trauma_MadScience.degreeDatas.1.label>
+  <Trauma_MadScience.degreeDatas.1.description>[PAWN_nameDef]は台の上にもう人を見ない、ただ解くべき問題を見るだけだ。確かな手、強い神経、そして他の者が感じ取る冷たさ。</Trauma_MadScience.degreeDatas.1.description>
+
+  <Trauma_MadScience.degreeDatas.2.label>常軌を逸した</Trauma_MadScience.degreeDatas.2.label>
+  <Trauma_MadScience.degreeDatas.2.description>[PAWN_nameDef]はメスにかけては見事だが、もう完全にはここにいない。[PAWN_objective]にとって、まだ意味を持つのは仕事だけだ。</Trauma_MadScience.degreeDatas.2.description>
+
+</LanguageData>

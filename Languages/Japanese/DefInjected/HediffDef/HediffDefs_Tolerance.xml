@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+
+  <Trauma_Tolerance_Anxiolytic.label>抗不安薬への耐性</Trauma_Tolerance_Anxiolytic.label>
+  <Trauma_Tolerance_Anxiolytic.description>身体が抗不安薬に慣れてしまった。一回ごとの効きは少しずつ弱まり、同じ緩和を得るにはより多くが必要になる。服用を止めると低下する。</Trauma_Tolerance_Anxiolytic.description>
+
+  <Trauma_Tolerance_Antipsychotic.label>抗精神病薬への耐性</Trauma_Tolerance_Antipsychotic.label>
+  <Trauma_Tolerance_Antipsychotic.description>身体が抗精神病薬に慣れてしまった。一回ごとの効きは少しずつ弱まり、同じ結果を得るにはより多くが必要になる。服用を止めると低下する。</Trauma_Tolerance_Antipsychotic.description>
+
+  <Trauma_Tolerance_Antidepressant.label>抗うつ薬への耐性</Trauma_Tolerance_Antidepressant.label>
+  <Trauma_Tolerance_Antidepressant.description>身体が抗うつ薬に慣れてしまった。一クールごとの効きは少しずつ弱まり、同じ高揚を得るにはより多くが必要になる。服用を止めると低下する。</Trauma_Tolerance_Antidepressant.description>
+
+  <Trauma_Tolerance_Stabilizer.label>気分安定薬への耐性</Trauma_Tolerance_Stabilizer.label>
+  <Trauma_Tolerance_Stabilizer.description>身体が安定薬に慣れてしまった。一クールごとの効きは少しずつ弱まり、同じ均しを得るにはより多くが必要になる。服用を止めると低下する。</Trauma_Tolerance_Stabilizer.description>
+
+</LanguageData>

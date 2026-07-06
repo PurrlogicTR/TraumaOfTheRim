@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Trauma_Shellshocked : séquelle de PTSD / choc de combat -->
+  <Trauma_Shellshocked.degreeDatas.0.label>전투에 충격받음</Trauma_Shellshocked.degreeDatas.0.label>
+  <Trauma_Shellshocked.degreeDatas.0.description>[PAWN_nameDef]은(는) 전쟁을 자신과 함께 데려옵니다. 큰 소리와 갑작스러운 움직임은 여전히 그를 경계 태세로 몰아넣고, 정신 붕괴가 대부분의 사람들보다 더 빨리 찾아옵니다.</Trauma_Shellshocked.degreeDatas.0.description>
+
+  <!-- Trauma_Hollowed : séquelle de dépression / deuil / dissociation -->
+  <Trauma_Hollowed.degreeDatas.0.label>텅 빔</Trauma_Hollowed.degreeDatas.0.label>
+  <Trauma_Hollowed.degreeDatas.0.description>[PAWN_nameDef] 안의 무언가가 꺼진 뒤 결코 돌아오지 않았습니다. 하루하루를 멀찍이서 지나치며, 마치 긴 복도 끝에서 자신의 삶을 바라보는 것 같습니다.</Trauma_Hollowed.degreeDatas.0.description>
+
+  <!-- Trauma_Volatile : séquelle de paranoïa / bipolaire / ferveur / terreur du vide -->
+  <Trauma_Volatile.degreeDatas.0.label>불안정함</Trauma_Volatile.degreeDatas.0.label>
+  <Trauma_Volatile.degreeDatas.0.description>[PAWN_nameDef]은(는) 쉽게 폭발합니다. 이제 평온과 위기 사이의 경계는 얇아졌고, 주위 사람들은 입을 열기 전에 분위기를 읽는 법을 익혔습니다.</Trauma_Volatile.degreeDatas.0.description>
+
+</LanguageData>

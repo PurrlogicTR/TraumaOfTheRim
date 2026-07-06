@@ -23,6 +23,11 @@ namespace TraumaOfTheRim
         // Correspond au stage severe des conditions a risque.
         private const float AdvancedSeverityFloor = 0.80f;
 
+        // Liste vide partagee renvoyee dans le cas frequent ou aucun colon n'est a
+        // risque : evite d'allouer une List<Pawn> a chaque GetReport (cadence alerte).
+        // Les appelants ne font que .Any() / iteration, jamais d'ecriture.
+        private static readonly List<Pawn> EmptyColonists = new List<Pawn>();
+
         public Alert_SelfHarmRisk()
         {
             defaultLabel = "Colonist at risk of crisis";
@@ -33,22 +38,23 @@ namespace TraumaOfTheRim
 
         private List<Pawn> AtRiskColonists()
         {
-            var result = new List<Pawn>();
-
             if (TraumaMod.Settings != null && !TraumaMod.Settings.enableSelfHarm)
             {
-                return result;
+                return EmptyColonists;
             }
+
+            List<Pawn> result = null;
 
             foreach (Pawn pawn in PawnsFinder.AllMaps_FreeColonistsSpawned)
             {
                 if (IsAtRisk(pawn))
                 {
+                    result ??= new List<Pawn>();
                     result.Add(pawn);
                 }
             }
 
-            return result;
+            return result ?? EmptyColonists;
         }
 
         private static bool IsAtRisk(Pawn pawn)

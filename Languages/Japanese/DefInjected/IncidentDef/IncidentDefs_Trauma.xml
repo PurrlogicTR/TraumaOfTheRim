@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Trauma_PsychCrisis : événement storyteller -->
+  <Trauma_PsychCrisis.label>精神的危機</Trauma_PsychCrisis.label>
+  <Trauma_PsychCrisis.letterLabel>精神的危機</Trauma_PsychCrisis.letterLabel>
+  <Trauma_PsychCrisis.letterText>過去の重みが{PAWN_labelShort}に追いつく。入植地に危機が勃発する。</Trauma_PsychCrisis.letterText>
+
+</LanguageData>

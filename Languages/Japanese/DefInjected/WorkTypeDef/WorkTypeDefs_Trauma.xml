@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Trauma_Therapy : métier de thérapeute -->
+  <Trauma_Therapy.labelShort>セラピー</Trauma_Therapy.labelShort>
+  <Trauma_Therapy.pawnLabel>セラピスト</Trauma_Therapy.pawnLabel>
+  <Trauma_Therapy.gerundLabel>セラピーを行う</Trauma_Therapy.gerundLabel>
+  <Trauma_Therapy.description>トラウマを負った入植者とセラピーを行い、その精神的な重荷を軽くする。優れたセラピストには医療知識と社交スキルの両方が必要だ。</Trauma_Therapy.description>
+  <Trauma_Therapy.verb>セラピーを行う</Trauma_Therapy.verb>
+
+</LanguageData>

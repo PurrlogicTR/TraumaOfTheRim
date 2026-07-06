@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Trauma_Shellshocked : séquelle de PTSD / choc de combat -->
+  <Trauma_Shellshocked.degreeDatas.0.label>savaştan sarsılmış</Trauma_Shellshocked.degreeDatas.0.label>
+  <Trauma_Shellshocked.degreeDatas.0.description>[PAWN_nameDef] savaşı yanında getiriyor. Yüksek sesler ve ani hareketler hâlâ tetikte olmaya yol açıyor ve çöküş çoğu kişiden daha hızlı geliyor.</Trauma_Shellshocked.degreeDatas.0.description>
+
+  <!-- Trauma_Hollowed : séquelle de dépression / deuil / dissociation -->
+  <Trauma_Hollowed.degreeDatas.0.label>boşalmış</Trauma_Hollowed.degreeDatas.0.label>
+  <Trauma_Hollowed.degreeDatas.0.description>[PAWN_nameDef] içinde bir şey söndü ve bir daha hiç geri gelmedi. Günler uzaktan geçiriliyor, sanki kendi hayatını uzun bir koridorun ucundan izliyormuş gibi.</Trauma_Hollowed.degreeDatas.0.description>
+
+  <!-- Trauma_Volatile : séquelle de paranoïa / bipolaire / ferveur / terreur du vide -->
+  <Trauma_Volatile.degreeDatas.0.label>dengesiz</Trauma_Volatile.degreeDatas.0.label>
+  <Trauma_Volatile.degreeDatas.0.description>[PAWN_nameDef] çabuk parlıyor. Sakinlikle kriz arasındaki sınır artık ince ve etrafındakiler konuşmadan önce havayı okumayı öğrendi.</Trauma_Volatile.degreeDatas.0.description>
+
+</LanguageData>

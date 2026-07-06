@@ -8,13 +8,61 @@
     <Nullable>disable</Nullable>
     <!-- On lie la logique pure par fichier, on ne reference PAS le mod (il tire RimWorld). -->
     <EnableDefaultCompileItems>true</EnableDefaultCompileItems>
+
+    <!-- Chemin du dossier Managed de RimWorld (DLL runtime REELLES, pas les ref
+         strippees de Krafs : il faut des corps de methode executables pour faire
+         tourner Mathf.Clamp et instancier un Verse.Def en test).
+         Surchargeable : dotnet test -p:RimWorldManaged="C:\...\Managed".
+         Defaut = install non-Steam D:\Games\RimWorld (cf. repack de deploiement). -->
+    <RimWorldManaged Condition="'$(RimWorldManaged)' == ''">D:\Games\RimWorld\RimWorldWin64_Data\Managed</RimWorldManaged>
+    <RimWorldManaged Condition="!Exists('$(RimWorldManaged)')">C:\Program Files (x86)\Steam\steamapps\common\RimWorld\RimWorldWin64_Data\Managed</RimWorldManaged>
   </PropertyGroup>
 
   <ItemGroup>
-    <!-- Logique pure incluse par LIEN : pas de reference au mod csproj (RimWorld-free). -->
+    <!-- Logique pure du mod (namespace TraumaOfTheRim.Core) : RimWorld-free, liee par fichier. -->
     <Compile Include="..\Source\Core\*.cs">
       <Link>Core\%(Filename)%(Extension)</Link>
     </Compile>
+
+    <!-- Logique PURE du Psyche Core testable hors-jeu : resolution de node (somme
+         ponderee + clamp), propriete derivee de gate, defauts des list-elements.
+         On lie UNIQUEMENT les fichiers dont la logique testee ne touche aucun etat de
+         jeu (pas de Rand, pas de DefDatabase, pas de ThingComp). PsycheSeeder /
+         CompPsyche / PsycheCache / PsycheApi / PsycheFormulas.Compute exigent un jeu
+         vivant et ne sont PAS inclus ici (cf. PsychePureLogicTests pour le detail). -->
+    <Compile Include="..\Source\Psyche\IPsycheFacetSource.cs">
+      <Link>Psyche\%(Filename)%(Extension)</Link>
+    </Compile>
+    <Compile Include="..\Source\Psyche\Defs\PsycheFacetDef.cs">
+      <Link>Psyche\Defs\%(Filename)%(Extension)</Link>
+    </Compile>
+    <Compile Include="..\Source\Psyche\Defs\PsycheDimensionDef.cs">
+      <Link>Psyche\Defs\%(Filename)%(Extension)</Link>
+    </Compile>
+    <Compile Include="..\Source\Psyche\Defs\PsycheNodeDef.cs">
+      <Link>Psyche\Defs\%(Filename)%(Extension)</Link>
+    </Compile>
+    <Compile Include="..\Source\Psyche\Defs\PsycheGateDef.cs">
+      <Link>Psyche\Defs\%(Filename)%(Extension)</Link>
+    </Compile>
+    <Compile Include="..\Source\Psyche\Defs\FacetWeight.cs">
+      <Link>Psyche\Defs\%(Filename)%(Extension)</Link>
+    </Compile>
+  </ItemGroup>
+
+  <!-- DLL RUNTIME reelles de RimWorld (corps executables). Verse fournit Def ;
+       UnityEngine.CoreModule fournit Mathf. Copiees a cote des tests (Private=true)
+       pour que le runner les charge. Le build du MOD n'utilise PAS ce csproj : il
+       reference Krafs.Rimworld.Ref et reste intact. -->
+  <ItemGroup>
+    <Reference Include="UnityEngine.CoreModule">
+      <HintPath>$(RimWorldManaged)\UnityEngine.CoreModule.dll</HintPath>
+      <Private>true</Private>
+    </Reference>
+    <Reference Include="Assembly-CSharp">
+      <HintPath>$(RimWorldManaged)\Assembly-CSharp.dll</HintPath>
+      <Private>true</Private>
+    </Reference>
   </ItemGroup>
 
   <ItemGroup>

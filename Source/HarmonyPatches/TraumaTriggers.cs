@@ -61,23 +61,56 @@ namespace TraumaOfTheRim
             return CountConditions(p) < 2;
         }
 
-        public static int CountConditions(Pawn p) =>
-            p.health.hediffSet.hediffs.Count(h => h.def.HasModExtension<ConditionExtension>());
+        public static int CountConditions(Pawn p)
+        {
+            // Les appelants ne testent que la borne < 2 / >= 2 : on s'arrete des qu'on atteint 2.
+            List<Hediff> hediffs = p.health.hediffSet.hediffs;
+            int count = 0;
+            for (int i = 0; i < hediffs.Count; i++)
+            {
+                if (hediffs[i].def.HasModExtension<ConditionExtension>())
+                {
+                    count++;
+                    if (count >= 2) return count;
+                }
+            }
+            return count;
+        }
+
+        // Cache famille -> conditions evenementielles (gauge None) + leur poids de tirage,
+        // construit une fois (les Defs et leurs extensions sont immuables au runtime).
+        private static Dictionary<TraumaCauseFamily, List<HediffDef>> conditionsByFamily;
+        private static Dictionary<HediffDef, float> familyWeightByDef;
+
+        private static void BuildFamilyMap()
+        {
+            conditionsByFamily = new Dictionary<TraumaCauseFamily, List<HediffDef>>();
+            familyWeightByDef = new Dictionary<HediffDef, float>();
+            foreach (HediffDef d in DefDatabase<HediffDef>.AllDefsListForReading)
+            {
+                ConditionExtension ext = d.GetModExtension<ConditionExtension>();
+                if (ext == null || ext.gauge != AccumulationGauge.None) continue;
+                if (!conditionsByFamily.TryGetValue(ext.causeFamily, out List<HediffDef> list))
+                {
+                    list = new List<HediffDef>();
+                    conditionsByFamily[ext.causeFamily] = list;
+                }
+                list.Add(d);
+                familyWeightByDef[d] = ext.familyWeight;
+            }
+        }
 
         // Candidats = famille demandee, canal evenementiel (gauge None), pas deja portee,
         // pas en periode blanche. Tirage pondere par familyWeight.
         private static HediffDef PickFromFamily(TraumaCauseFamily family, Pawn p)
         {
+            if (conditionsByFamily == null) BuildFamilyMap();
+            if (!conditionsByFamily.TryGetValue(family, out List<HediffDef> familyDefs) || familyDefs.Count == 0)
+                return null;
+
             GameComponent_TraumaWatcher watcher = GameComponent_TraumaWatcher.Get();
 
-            List<HediffDef> candidates = DefDatabase<HediffDef>.AllDefsListForReading
-                .Where(d =>
-                {
-                    ConditionExtension ext = d.GetModExtension<ConditionExtension>();
-                    return ext != null
-                        && ext.causeFamily == family
-                        && ext.gauge == AccumulationGauge.None;
-                })
+            List<HediffDef> candidates = familyDefs
                 .Where(d => !p.health.hediffSet.HasHediff(d))
                 .Where(d => watcher == null || !watcher.IsOnCooldown(p, d))
                 .ToList();
@@ -85,7 +118,7 @@ namespace TraumaOfTheRim
             if (candidates.Count == 0) return null;
 
             return candidates.RandomElementByWeight(d =>
-                Mathf.Max(0.01f, d.GetModExtension<ConditionExtension>().familyWeight));
+                Mathf.Max(0.01f, familyWeightByDef[d]));
         }
 
         private static void SendEmergenceLetter(Pawn p, HediffDef def, string causeKey)

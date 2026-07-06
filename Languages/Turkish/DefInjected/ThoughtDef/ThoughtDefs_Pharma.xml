@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+
+  <Trauma_Thought_Medicated.stages.0.label>ilaçla sakinleşmiş</Trauma_Thought_Medicated.stages.0.label>
+  <Trauma_Thought_Medicated.stages.0.description>Gerginlik geçti. Küçük bir kimyasal sükûnet.</Trauma_Thought_Medicated.stages.0.description>
+
+  <Trauma_Thought_OverMedicated.stages.0.label>aşırı ilaçlanmış</Trauma_Thought_OverMedicated.stages.0.label>
+  <Trauma_Thought_OverMedicated.stages.0.description>Çok fazla hap, çok sık. Bulanık, sönük, uyuşuk.</Trauma_Thought_OverMedicated.stages.0.description>
+
+</LanguageData>

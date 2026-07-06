@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+
+  <Trauma_Thought_Medicated.stages.0.label>薬による落ち着き</Trauma_Thought_Medicated.stages.0.label>
+  <Trauma_Thought_Medicated.stages.0.description>張りつめが緩んだ。ささやかな化学的な静けさ。</Trauma_Thought_Medicated.stages.0.description>
+
+  <Trauma_Thought_OverMedicated.stages.0.label>過剰投薬</Trauma_Thought_OverMedicated.stages.0.label>
+  <Trauma_Thought_OverMedicated.stages.0.description>薬が多すぎる、間隔が近すぎる。霞がかかり、ぼんやりして、気力が湧かない。</Trauma_Thought_OverMedicated.stages.0.description>
+
+</LanguageData>

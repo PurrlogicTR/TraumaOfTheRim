@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- 1. PTSD -->
+  <Trauma_PTSD_Mood.stages.0.label>戒备不解</Trauma_PTSD_Mood.stages.0.label>
+  <Trauma_PTSD_Mood.stages.0.description>我没法放松。我的一部分还留在那边，等着那一切重新开始。</Trauma_PTSD_Mood.stages.0.description>
+  <Trauma_PTSD_Mood.stages.1.label>被它纠缠</Trauma_PTSD_Mood.stages.1.label>
+  <Trauma_PTSD_Mood.stages.1.description>记忆会冷不防地袭来。一个声音，一缕气味，我就又回到了最糟的那一刻。</Trauma_PTSD_Mood.stages.1.description>
+  <Trauma_PTSD_Mood.stages.2.label>从未走出战斗</Trauma_PTSD_Mood.stages.2.label>
+  <Trauma_PTSD_Mood.stages.2.description>我的身体从未放下武器。我精疲力竭，被自己的心智追猎，无路可逃。</Trauma_PTSD_Mood.stages.2.description>
+
+  <!-- 2. Dépression majeure -->
+  <Trauma_Depression_Mood.stages.0.label>沉重压身</Trauma_Depression_Mood.stages.0.label>
+  <Trauma_Depression_Mood.stages.0.description>一切都比它本该有的更沉重。熬过一天就是一场挣扎。</Trauma_Depression_Mood.stages.0.description>
+  <Trauma_Depression_Mood.stages.1.label>色彩尽褪</Trauma_Depression_Mood.stages.1.label>
+  <Trauma_Depression_Mood.stages.1.description>再没有什么能触动我了。我只是机械地动着，却什么也感觉不到。</Trauma_Depression_Mood.stages.1.description>
+  <Trauma_Depression_Mood.stages.2.label>逐渐溺没</Trauma_Depression_Mood.stages.2.label>
+  <Trauma_Depression_Mood.stages.2.description>没有尽头。我已经想不起来上一次有什么事让我在意是什么时候了。</Trauma_Depression_Mood.stages.2.description>
+
+  <!-- 3. Anxiété généralisée -->
+  <Trauma_Anxiety_Mood.stages.0.label>心神不宁</Trauma_Anxiety_Mood.stages.0.label>
+  <Trauma_Anxiety_Mood.stages.0.description>有什么不对劲，我说不上是什么。我永远没法安定下来。</Trauma_Anxiety_Mood.stages.0.description>
+  <Trauma_Anxiety_Mood.stages.1.label>时刻警觉</Trauma_Anxiety_Mood.stages.1.label>
+  <Trauma_Anxiety_Mood.stages.1.description>我的心智不断奔向所有最坏的情形。没有开关能把它关掉。</Trauma_Anxiety_Mood.stages.1.description>
+  <Trauma_Anxiety_Mood.stages.2.label>濒临崩溃</Trauma_Anxiety_Mood.stages.2.label>
+  <Trauma_Anxiety_Mood.stages.2.description>无休止的恐惧把我掏空了。我累得睡眠也无法修复。</Trauma_Anxiety_Mood.stages.2.description>
+
+  <!-- 4. Trouble panique -->
+  <Trauma_Panic_Mood.stages.0.label>紧张不安</Trauma_Panic_Mood.stages.0.label>
+  <Trauma_Panic_Mood.stages.0.description>我的心毫无理由地狂跳。我永远不知道下一波什么时候来袭。</Trauma_Panic_Mood.stages.0.description>
+  <Trauma_Panic_Mood.stages.1.label>畏惧下次发作</Trauma_Panic_Mood.stages.1.label>
+  <Trauma_Panic_Mood.stages.1.description>发作不知从何而来，夺走一切。如今我连恐惧本身都害怕。</Trauma_Panic_Mood.stages.1.description>
+  <Trauma_Panic_Mood.stages.2.label>任其摆布</Trauma_Panic_Mood.stages.2.label>
+  <Trauma_Panic_Mood.stages.2.description>恐惧支配着我。它想来就来，每一次都把我击垮。</Trauma_Panic_Mood.stages.2.description>
+
+  <!-- 5. Paranoïa -->
+  <Trauma_Paranoia_Mood.stages.0.label>满腹猜疑</Trauma_Paranoia_Mood.stages.0.label>
+  <Trauma_Paranoia_Mood.stages.0.description>我没法真正信任身边的人。他们藏着什么，我敢肯定。</Trauma_Paranoia_Mood.stages.0.description>
+  <Trauma_Paranoia_Mood.stages.1.label>监视所有人</Trauma_Paranoia_Mood.stages.1.label>
+  <Trauma_Paranoia_Mood.stages.1.description>每一道目光、每一句低语都冲着我来。我得始终抢在他们前头。</Trauma_Paranoia_Mood.stages.1.description>
+  <Trauma_Paranoia_Mood.stages.2.label>四面皆敌</Trauma_Paranoia_Mood.stages.2.label>
+  <Trauma_Paranoia_Mood.stages.2.description>他们全都串通好了。没有人是安全的，没有什么是它表面的样子，而我孤身对抗所有人。</Trauma_Paranoia_Mood.stages.2.description>
+
+  <!-- 6. Trouble bipolaire -->
+  <Trauma_Bipolar_Mood.stages.0.label>失衡</Trauma_Bipolar_Mood.stages.0.label>
+  <Trauma_Bipolar_Mood.stages.0.description>我的情绪不肯安分。今天我能触到星辰，明天却几乎动弹不得。</Trauma_Bipolar_Mood.stages.0.description>
+  <Trauma_Bipolar_Mood.stages.1.label>剧烈摆荡</Trauma_Bipolar_Mood.stages.1.label>
+  <Trauma_Bipolar_Mood.stages.1.description>低谷把我拽向谷底，高峰又把我从悬崖边抛出去。我永远不知道自己会倒向哪一边。</Trauma_Bipolar_Mood.stages.1.description>
+  <Trauma_Bipolar_Mood.stages.2.label>坠入深渊</Trauma_Bipolar_Mood.stages.2.label>
+  <Trauma_Bipolar_Mood.stages.2.description>登顶之后的坠落最难熬。我在高处做的一切，都要在这谷底偿还。</Trauma_Bipolar_Mood.stages.2.description>
+
+  <!-- 7. Épisodes dissociatifs -->
+  <Trauma_Dissociation_Mood.stages.0.label>恍惚</Trauma_Dissociation_Mood.stages.0.label>
+  <Trauma_Dissociation_Mood.stages.0.description>一切都显得有点不真实，仿佛我从别处看着自己。</Trauma_Dissociation_Mood.stages.0.description>
+  <Trauma_Dissociation_Mood.stages.1.label>形神不在</Trauma_Dissociation_Mood.stages.1.label>
+  <Trauma_Dissociation_Mood.stages.1.description>世界变得扁平而遥远。我做着各种事，却从未真正在场。</Trauma_Dissociation_Mood.stages.1.description>
+  <Trauma_Dissociation_Mood.stages.2.label>彻底抽离</Trauma_Dissociation_Mood.stages.2.label>
+  <Trauma_Dissociation_Mood.stages.2.description>我对什么是真实失去了把握。几个小时凭空消失，我不知道自己去了哪里。</Trauma_Dissociation_Mood.stages.2.description>
+
+  <!-- 8. Cauchemars chroniques -->
+  <Trauma_Nightmares_Mood.stages.0.label>睡眠糟糕</Trauma_Nightmares_Mood.stages.0.label>
+  <Trauma_Nightmares_Mood.stages.0.description>梦境不断把我惊醒。我再也感觉不到休息够了。</Trauma_Nightmares_Mood.stages.0.description>
+  <Trauma_Nightmares_Mood.stages.1.label>畏惧入睡</Trauma_Nightmares_Mood.stages.1.label>
+  <Trauma_Nightmares_Mood.stages.1.description>夜复一夜，同样的恐怖卷土重来。我开始害怕闭上眼睛。</Trauma_Nightmares_Mood.stages.1.description>
+  <Trauma_Nightmares_Mood.stages.2.label>空耗度日</Trauma_Nightmares_Mood.stages.2.label>
+  <Trauma_Nightmares_Mood.stages.2.description>真正的休息已经消失。我拖着身子熬过白昼，空洞而疲惫。</Trauma_Nightmares_Mood.stages.2.description>
+
+  <!-- 9. Choc de combat -->
+  <Trauma_CombatShock_Mood.stages.0.label>逐渐平复</Trauma_CombatShock_Mood.stages.0.label>
+  <Trauma_CombatShock_Mood.stages.0.description>战斗结束了，可我的身体没跟上。我只是需要喘口气。</Trauma_CombatShock_Mood.stages.0.description>
+  <Trauma_CombatShock_Mood.stages.1.label>仍在颤栗</Trauma_CombatShock_Mood.stages.1.label>
+  <Trauma_CombatShock_Mood.stages.1.description>我的双手停不下来地发抖。每一点声响都让我惊跳。</Trauma_CombatShock_Mood.stages.1.description>
+  <Trauma_CombatShock_Mood.stages.2.label>仍在战中</Trauma_CombatShock_Mood.stages.2.label>
+  <Trauma_CombatShock_Mood.stages.2.description>那场战斗还在我眼后不断重演。我没法说服自己已经安全了。</Trauma_CombatShock_Mood.stages.2.description>
+
+  <!-- 10. Terreur du vide -->
+  <Trauma_VoidTerror_Mood.stages.0.label>为之动摇</Trauma_VoidTerror_Mood.stages.0.label>
+  <Trauma_VoidTerror_Mood.stages.0.description>我在那边看到了某种东西。我抹不掉它，也解释不了它。</Trauma_VoidTerror_Mood.stages.0.description>
+  <Trauma_VoidTerror_Mood.stages.1.label>被虚空烙印</Trauma_VoidTerror_Mood.stages.1.label>
+  <Trauma_VoidTerror_Mood.stages.1.description>那个形状一直留着。旁人都能看出，我身上有什么东西碎着回来了。</Trauma_VoidTerror_Mood.stages.1.description>
+  <Trauma_VoidTerror_Mood.stages.2.label>它回望了过来</Trauma_VoidTerror_Mood.stages.2.label>
+  <Trauma_VoidTerror_Mood.stages.2.description>它现在认得我了。理智给不了我任何可抓握之物，也没有人能跟到我去过的地方。</Trauma_VoidTerror_Mood.stages.2.description>
+
+  <!-- 11. Culpabilité du survivant -->
+  <Trauma_SurvivorGuilt_Mood.stages.0.label>不该是我活下来</Trauma_SurvivorGuilt_Mood.stages.0.label>
+  <Trauma_SurvivorGuilt_Mood.stages.0.description>他们走了，我却还在。我不明白自己凭什么配活下来。</Trauma_SurvivorGuilt_Mood.stages.0.description>
+  <Trauma_SurvivorGuilt_Mood.stages.1.label>被逝者萦绕</Trauma_SurvivorGuilt_Mood.stages.1.label>
+  <Trauma_SurvivorGuilt_Mood.stages.1.description>寂静中我看见他们的面孔。我不停地问自己，当时本可以有什么不一样的做法。</Trauma_SurvivorGuilt_Mood.stages.1.description>
+  <Trauma_SurvivorGuilt_Mood.stages.2.label>因幸存而崩溃</Trauma_SurvivorGuilt_Mood.stages.2.label>
+  <Trauma_SurvivorGuilt_Mood.stages.2.description>活着像是一笔我永远还不清的债。他们的死，在我每一个清醒的时刻压着我。</Trauma_SurvivorGuilt_Mood.stages.2.description>
+
+  <!-- 12. Ferveur destructrice (atypique : malus faible puis positif) -->
+  <Trauma_Fervor_Mood.stages.0.label>躁动</Trauma_Fervor_Mood.stages.0.label>
+  <Trauma_Fervor_Mood.stages.0.description>有什么东西在我心里燃烧。我说不准这是不是好事，但它感觉像是一种目标。</Trauma_Fervor_Mood.stages.0.description>
+  <Trauma_Fervor_Mood.stages.1.label>满怀笃信</Trauma_Fervor_Mood.stages.1.label>
+  <Trauma_Fervor_Mood.stages.1.description>疑虑消失了。我清楚地知道什么必须去做，没有什么能挡在我的路上。</Trauma_Fervor_Mood.stages.1.description>
+  <Trauma_Fervor_Mood.stages.2.label>义无反顾，烈焰加身</Trauma_Fervor_Mood.stages.2.label>
+  <Trauma_Fervor_Mood.stages.2.description>我从未如此笃定，如此鲜活。这火焰由我来播撒，而这无比辉煌。</Trauma_Fervor_Mood.stages.2.description>
+
+</LanguageData>

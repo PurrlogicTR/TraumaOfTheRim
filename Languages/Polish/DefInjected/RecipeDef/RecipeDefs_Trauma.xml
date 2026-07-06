@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Trauma_Op_NeuralImplant -->
+  <Trauma_Op_NeuralImplant.label>wszczep implant neuronowy</Trauma_Op_NeuralImplant.label>
+  <Trauma_Op_NeuralImplant.description>Wszczepić urządzenie neuronowe wywołujące u obiektu kontrolowaną reakcję traumatyczną. Wynik jest nieprzewidywalny.</Trauma_Op_NeuralImplant.description>
+  <Trauma_Op_NeuralImplant.jobString>Wszczepianie implantu neuronowego.</Trauma_Op_NeuralImplant.jobString>
+
+</LanguageData>

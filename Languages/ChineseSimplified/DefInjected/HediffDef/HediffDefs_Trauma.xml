@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Trauma_Acute : trauma aigu transitoire -->
+  <Trauma_Acute.label>急性创伤</Trauma_Acute.label>
+  <Trauma_Acute.description>一道新鲜的心理伤口。仍然鲜活而不稳定。若不加治疗，它可能固化为某种永久之物；若及时医治，则会消退。</Trauma_Acute.description>
+  <Trauma_Acute.stages.0.label>初发</Trauma_Acute.stages.0.label>
+  <Trauma_Acute.stages.1.label>扎根</Trauma_Acute.stages.1.label>
+  <Trauma_Acute.stages.2.label>严重</Trauma_Acute.stages.2.label>
+
+  <!-- Trauma_Hediff_Tranquil : effet drogue sédatif -->
+  <Trauma_Hediff_Tranquil.label>镇定</Trauma_Hediff_Tranquil.label>
+  <Trauma_Hediff_Tranquil.description>一层轻柔的安抚之纱。只要药效持续，心智就更难被动摇。</Trauma_Hediff_Tranquil.description>
+
+  <!-- Trauma_Hediff_AntidepressantActive : effet prolongé antidépresseur -->
+  <Trauma_Hediff_AntidepressantActive.label>抗抑郁药</Trauma_Hediff_AntidepressantActive.label>
+  <Trauma_Hediff_AntidepressantActive.description>血液中含有抗抑郁药。只要药效持续，它就会逐步缓解抑郁状态。</Trauma_Hediff_AntidepressantActive.description>
+
+  <!-- Trauma_Hediff_StabilizerActive : effet prolongé stabilisateur -->
+  <Trauma_Hediff_StabilizerActive.label>情绪稳定剂</Trauma_Hediff_StabilizerActive.label>
+  <Trauma_Hediff_StabilizerActive.description>血液中含有情绪稳定剂。只要药效持续，它就会逐步平抑情绪的起伏循环。</Trauma_Hediff_StabilizerActive.description>
+
+</LanguageData>

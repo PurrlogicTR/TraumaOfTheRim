@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Trauma_Flashback -->
+  <Trauma_Flashback.label>флешбэк</Trauma_Flashback.label>
+  <Trauma_Flashback.beginLetterLabel>Флешбэк</Trauma_Flashback.beginLetterLabel>
+  <Trauma_Flashback.beginLetter>Флешбэк захватывает {0}. Заново переживая ту сцену, {0} яростно набрасывается на {1}.</Trauma_Flashback.beginLetter>
+  <Trauma_Flashback.baseInspectLine>Психическое состояние: заново переживает сцену</Trauma_Flashback.baseInspectLine>
+
+  <!-- Trauma_SelfHarmCrisis -->
+  <Trauma_SelfHarmCrisis.label>кризис</Trauma_SelfHarmCrisis.label>
+  <Trauma_SelfHarmCrisis.beginLetterLabel>Психический срыв: кризис</Trauma_SelfHarmCrisis.beginLetterLabel>
+  <Trauma_SelfHarmCrisis.beginLetter>{0} в остром расстройстве и причиняет себе вред. Вмешайтесь сейчас: арестуйте или свалите наземь, чтобы это прекратить.</Trauma_SelfHarmCrisis.beginLetter>
+  <Trauma_SelfHarmCrisis.baseInspectLine>Психическое состояние: кризис</Trauma_SelfHarmCrisis.baseInspectLine>
+
+</LanguageData>

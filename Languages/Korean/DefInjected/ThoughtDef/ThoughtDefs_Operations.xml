@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+
+  <Trauma_Thought_WasInterrogated.stages.0.label>심문당함</Trauma_Thought_WasInterrogated.stages.0.label>
+  <Trauma_Thought_WasInterrogated.stages.0.description>그들이 질문을 퍼부어 나를 무너뜨렸다. 아직도 그게 느껴진다.</Trauma_Thought_WasInterrogated.stages.0.description>
+
+  <Trauma_Thought_GotImplant.stages.0.label>머릿속의 무언가</Trauma_Thought_GotImplant.stages.0.label>
+  <Trauma_Thought_GotImplant.stages.0.description>그들이 내 안에 무언가를 넣었다. 더는 온전히 내가 아닌 것 같다.</Trauma_Thought_GotImplant.stages.0.description>
+
+  <Trauma_Thought_DidInterrogation.stages.0.label>누군가를 무너뜨림</Trauma_Thought_DidInterrogation.stages.0.label>
+  <Trauma_Thought_DidInterrogation.stages.0.description>오늘 한 사람을, 의도적으로 무너뜨렸다. 마음에 걸린다.</Trauma_Thought_DidInterrogation.stages.0.description>
+
+  <Trauma_Thought_DidImplant.stages.0.label>누군가에게 실험함</Trauma_Thought_DidImplant.stages.0.label>
+  <Trauma_Thought_DidImplant.stages.0.description>누군가를 그 사람이게 하는 것을 만지작거렸다. 역겨운 일이었다.</Trauma_Thought_DidImplant.stages.0.description>
+
+  <Trauma_Thought_DidTherapy.stages.0.label>누군가의 회복을 도움</Trauma_Thought_DidTherapy.stages.0.label>
+  <Trauma_Thought_DidTherapy.stages.0.description>오늘 누군가를 벼랑 끝에서 데려오는 것을 도왔다. 그건 의미가 있다.</Trauma_Thought_DidTherapy.stages.0.description>
+
+</LanguageData>

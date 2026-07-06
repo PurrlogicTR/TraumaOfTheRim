@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Trauma_Therapy : métier de thérapeute -->
+  <Trauma_Therapy.labelShort>상담 치료</Trauma_Therapy.labelShort>
+  <Trauma_Therapy.pawnLabel>상담 치료사</Trauma_Therapy.pawnLabel>
+  <Trauma_Therapy.gerundLabel>상담 치료하기</Trauma_Therapy.gerundLabel>
+  <Trauma_Therapy.description>트라우마를 입은 정착민들과 상담 치료를 진행하여 그들의 정신적 짐을 덜어줍니다. 좋은 상담 치료사에게는 의학 지식과 사교 기술이 모두 필요합니다.</Trauma_Therapy.description>
+  <Trauma_Therapy.verb>상담 치료하기</Trauma_Therapy.verb>
+
+</LanguageData>

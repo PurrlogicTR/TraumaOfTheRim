@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+
+  <Trauma_Vivisected.label>canlı kesim geçirmiş</Trauma_Vivisected.label>
+  <Trauma_Vivisected.description>Hâlâ canlıyken açıldı ve içinden parça alındı. Geriye kalan zar zor işliyor.</Trauma_Vivisected.description>
+
+  <Trauma_AcidScars.label>asit yaraları</Trauma_AcidScars.label>
+  <Trauma_AcidScars.description>Yüz asitle kemirildi. Yaralar kalıcı.</Trauma_AcidScars.description>
+
+  <Trauma_Crippled.label>sakat bırakılmış</Trauma_Crippled.label>
+  <Trauma_Crippled.description>Kasıtlı olarak kırılıp yamuk kaynatılmış kemikler. Hareket kabiliyeti bir daha asla tam dönmüyor.</Trauma_Crippled.description>
+
+</LanguageData>

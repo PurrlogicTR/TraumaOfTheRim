@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+
+  <Trauma_Op_Vivisect.label>Vivisektion durchführen</Trauma_Op_Vivisect.label>
+  <Trauma_Op_Vivisect.description>Ein lebendes Subjekt aufschneiden, um verwertbares Material zu ernten. Verstümmelt oder tötet und liefert Neutroamin und Chemfuel. Die Arbeit lehrt enorm viel.</Trauma_Op_Vivisect.description>
+  <Trauma_Op_Vivisect.jobString>Vivisektion läuft.</Trauma_Op_Vivisect.jobString>
+
+  <Trauma_Op_Experiment.label>medizinisches Experiment</Trauma_Op_Experiment.label>
+  <Trauma_Op_Experiment.description>Rohe Experimente an einem gefangenen Körper durchführen. Lehrt den Chirurgen enorm viel und lässt das Subjekt verletzt, aber lebendig zurück. Wiederholbar.</Trauma_Op_Experiment.description>
+  <Trauma_Op_Experiment.jobString>Experiment am Subjekt.</Trauma_Op_Experiment.jobString>
+
+  <Trauma_Op_AcidFace.label>Gesicht mit Säure verstümmeln</Trauma_Op_AcidFace.label>
+  <Trauma_Op_AcidFace.description>Das Gesicht des Subjekts mit Säure verbrennen. Dauerhafte Narben und bleibendes Trauma.</Trauma_Op_AcidFace.description>
+  <Trauma_Op_AcidFace.jobString>Verätzen des Gesichts mit Säure.</Trauma_Op_AcidFace.jobString>
+
+  <Trauma_Op_Cripple.label>verkrüppeln</Trauma_Op_Cripple.label>
+  <Trauma_Op_Cripple.description>Die Beine des Subjekts brechen und schief zusammenwachsen lassen. Dauerhafter Mobilitätsverlust und Trauma.</Trauma_Op_Cripple.description>
+  <Trauma_Op_Cripple.jobString>Verstümmelung der Beine.</Trauma_Op_Cripple.jobString>
+
+</LanguageData>

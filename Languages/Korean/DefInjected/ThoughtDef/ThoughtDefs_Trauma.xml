@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Trauma_MoodLoss : malus de moral du trauma aigu -->
+  <Trauma_MoodLoss.stages.0.label>좀먹는 트라우마</Trauma_MoodLoss.stages.0.label>
+  <Trauma_MoodLoss.stages.0.description>무언가 나를 갉아먹는다. 떨쳐낼 수가 없다.</Trauma_MoodLoss.stages.0.description>
+  <Trauma_MoodLoss.stages.1.label>침투하는 기억</Trauma_MoodLoss.stages.1.label>
+  <Trauma_MoodLoss.stages.1.description>영상이 예고 없이 되돌아온다. 통제력을 잃어간다.</Trauma_MoodLoss.stages.1.description>
+  <Trauma_MoodLoss.stages.2.label>부서진 정신</Trauma_MoodLoss.stages.2.label>
+  <Trauma_MoodLoss.stages.2.description>더는 버틸 수가 없다. 안에서 모든 것이 무너진다.</Trauma_MoodLoss.stages.2.description>
+
+</LanguageData>

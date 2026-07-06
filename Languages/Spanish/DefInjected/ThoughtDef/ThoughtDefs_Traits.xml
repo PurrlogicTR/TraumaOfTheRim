@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Trauma_HollowedMood : malus de fond permanent lié au trait Hollowed -->
+  <Trauma_HollowedMood.stages.0.label>vacío</Trauma_HollowedMood.stages.0.label>
+  <Trauma_HollowedMood.stages.0.description>Ya nada llega de verdad al fondo. Los colores están ahí, pero no aterrizan.</Trauma_HollowedMood.stages.0.description>
+
+</LanguageData>

@@ -51,15 +51,20 @@ namespace TraumaOfTheRim
                 return;
             }
 
+            if (Pawn.health.hediffSet.hediffs.Count == 0)
+            {
+                return;
+            }
+
             float dayFraction = delta / TicksPerDay;
             // Tolerance : l'effet therapeutique prolonge faiblit aussi avec l'accoutumance.
             float scale = TraumaPharma.EffectScale(Pawn, chemical);
 
-            // Snapshot : ne pas muter la collection pendant l'iteration.
-            List<Hediff> snapshot = new List<Hediff>(Pawn.health.hediffSet.hediffs);
-            for (int i = 0; i < snapshot.Count; i++)
+            // La boucle n'ecrit que h.Severity (pas d'add/remove de hediff) : pas besoin de copie defensive.
+            List<Hediff> hediffs = Pawn.health.hediffSet.hediffs;
+            for (int i = 0; i < hediffs.Count; i++)
             {
-                Hediff h = snapshot[i];
+                Hediff h = hediffs[i];
                 ConditionExtension ext = h.def?.GetModExtension<ConditionExtension>();
                 if (ext == null)
                 {

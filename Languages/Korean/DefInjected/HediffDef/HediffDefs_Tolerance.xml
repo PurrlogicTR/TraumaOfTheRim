@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+
+  <Trauma_Tolerance_Anxiolytic.label>항불안제 내성</Trauma_Tolerance_Anxiolytic.label>
+  <Trauma_Tolerance_Anxiolytic.description>몸이 항불안제에 익숙해졌습니다. 매 복용마다 효과가 조금씩 줄어들어, 같은 완화를 얻으려면 더 많은 양이 필요합니다. 복용을 멈추면 줄어듭니다.</Trauma_Tolerance_Anxiolytic.description>
+
+  <Trauma_Tolerance_Antipsychotic.label>항정신병제 내성</Trauma_Tolerance_Antipsychotic.label>
+  <Trauma_Tolerance_Antipsychotic.description>몸이 항정신병제에 익숙해졌습니다. 매 복용마다 효과가 조금씩 줄어들어, 같은 결과를 얻으려면 더 많은 양이 필요합니다. 복용을 멈추면 줄어듭니다.</Trauma_Tolerance_Antipsychotic.description>
+
+  <Trauma_Tolerance_Antidepressant.label>항우울제 내성</Trauma_Tolerance_Antidepressant.label>
+  <Trauma_Tolerance_Antidepressant.description>몸이 항우울제에 익숙해졌습니다. 매 투약마다 효과가 조금씩 줄어들어, 같은 회복을 얻으려면 더 많은 양이 필요합니다. 복용을 멈추면 줄어듭니다.</Trauma_Tolerance_Antidepressant.description>
+
+  <Trauma_Tolerance_Stabilizer.label>기분 안정제 내성</Trauma_Tolerance_Stabilizer.label>
+  <Trauma_Tolerance_Stabilizer.description>몸이 안정제에 익숙해졌습니다. 매 투약마다 효과가 조금씩 줄어들어, 같은 평탄화를 얻으려면 더 많은 양이 필요합니다. 복용을 멈추면 줄어듭니다.</Trauma_Tolerance_Stabilizer.description>
+
+</LanguageData>

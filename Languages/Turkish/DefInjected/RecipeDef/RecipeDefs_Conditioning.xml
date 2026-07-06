@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+
+  <Trauma_Op_Lobotomy.label>lobotomi uygula</Trauma_Op_Lobotomy.label>
+  <Trauma_Op_Lobotomy.description>İradeyi kalıcı olarak kırmak için beynin bir bölümünü kesmek. Geriye itaatkâr ve yavaş bir kabuk bırakır. Yüksek ölüm olasılığı.</Trauma_Op_Lobotomy.description>
+  <Trauma_Op_Lobotomy.jobString>Lobotomi uygulanıyor.</Trauma_Op_Lobotomy.jobString>
+
+  <Trauma_Op_Condition.label>dehşetle koşullandır</Trauma_Op_Condition.label>
+  <Trauma_Op_Condition.description>Birini uzun süren dehşetle kırmak. Tekrarlanan seanslar onu kalıcı olarak boyun eğmiş ve itaatkâr kılar.</Trauma_Op_Condition.description>
+  <Trauma_Op_Condition.jobString>Dehşetle koşullandırma.</Trauma_Op_Condition.jobString>
+
+</LanguageData>

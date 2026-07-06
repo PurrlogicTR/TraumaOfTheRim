@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+
+  <Trauma_Tolerance_Anxiolytic.label>Toleranz gegen Anxiolytika</Trauma_Tolerance_Anxiolytic.label>
+  <Trauma_Tolerance_Anxiolytic.description>Der Körper hat sich an Anxiolytika gewöhnt. Jede Dosis wirkt etwas schwächer; es braucht mehr für dieselbe Linderung. Nimmt bei Absetzen ab.</Trauma_Tolerance_Anxiolytic.description>
+
+  <Trauma_Tolerance_Antipsychotic.label>Toleranz gegen Antipsychotika</Trauma_Tolerance_Antipsychotic.label>
+  <Trauma_Tolerance_Antipsychotic.description>Der Körper hat sich an Antipsychotika gewöhnt. Jede Dosis wirkt etwas schwächer; es braucht mehr für dasselbe Ergebnis. Nimmt bei Absetzen ab.</Trauma_Tolerance_Antipsychotic.description>
+
+  <Trauma_Tolerance_Antidepressant.label>Toleranz gegen Antidepressiva</Trauma_Tolerance_Antidepressant.label>
+  <Trauma_Tolerance_Antidepressant.description>Der Körper hat sich an Antidepressiva gewöhnt. Jede Kur wirkt etwas schwächer; es braucht mehr für denselben Auftrieb. Nimmt bei Absetzen ab.</Trauma_Tolerance_Antidepressant.description>
+
+  <Trauma_Tolerance_Stabilizer.label>Toleranz gegen Stimmungsstabilisatoren</Trauma_Tolerance_Stabilizer.label>
+  <Trauma_Tolerance_Stabilizer.description>Der Körper hat sich an Stabilisatoren gewöhnt. Jede Kur wirkt etwas schwächer; es braucht mehr für denselben Ausgleich. Nimmt bei Absetzen ab.</Trauma_Tolerance_Stabilizer.description>
+
+</LanguageData>

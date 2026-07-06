@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+
+  <!-- Trauma_MadScience : arc du chirurgien. degreeDatas dans l'ordre du XML (1/2/3). -->
+  <Trauma_MadScience.degreeDatas.0.label>kliniczny</Trauma_MadScience.degreeDatas.0.label>
+  <Trauma_MadScience.degreeDatas.0.description>[PAWN_nameDef] napatroszył się dość, by już nie drgnąć. Praca idzie odrobinę szybciej, rozmowy stają się odrobinę chłodniejsze.</Trauma_MadScience.degreeDatas.0.description>
+
+  <Trauma_MadScience.degreeDatas.1.label>zimnokrwisty</Trauma_MadScience.degreeDatas.1.label>
+  <Trauma_MadScience.degreeDatas.1.description>[PAWN_nameDef] nie widzi już na stole człowieka, tylko problem do rozwiązania. Pewne dłonie, mocne nerwy i chłód, który inni wyczuwają.</Trauma_MadScience.degreeDatas.1.description>
+
+  <Trauma_MadScience.degreeDatas.2.label>niezrównoważony</Trauma_MadScience.degreeDatas.2.label>
+  <Trauma_MadScience.degreeDatas.2.description>[PAWN_nameDef] jest genialny ze skalpelem i już nie do końca obecny. Praca jest jedyną rzeczą, która ma jeszcze dla [PAWN_objective] sens.</Trauma_MadScience.degreeDatas.2.description>
+
+</LanguageData>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+
+  <Trauma_Aura_Optimist.stages.0.label>낙관적인 사람 곁에 있음</Trauma_Aura_Optimist.stages.0.label>
+  <Trauma_Aura_Optimist.stages.0.description>드러내놓고 낙관적인 정착민과 함께 지내니 기분이 나아집니다.</Trauma_Aura_Optimist.stages.0.description>
+
+  <Trauma_Aura_Pessimist.stages.0.label>비관적인 사람 곁에 있음</Trauma_Aura_Pessimist.stages.0.label>
+  <Trauma_Aura_Pessimist.stages.0.description>늘 비관적인 정착민과 함께 지내니 기분이 가라앉습니다.</Trauma_Aura_Pessimist.stages.0.description>
+
+</LanguageData>
