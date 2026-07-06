@@ -10,7 +10,7 @@
 
   <!-- 2. Depressao maior -->
   <Trauma_Depression.label>depressão maior</Trauma_Depression.label>
-  <Trauma_Depression.description>Um cinza pesado e duradouro que sufoca tudo. A energia, a alegria e a esperança se evaporam. Ignorada, ela se aprofunda, e no seu pior se volta para dentro da maneira mais sombria.</Trauma_Depression.description>
+  <Trauma_Depression.description>Um cinza pesado e duradouro que sufoca tudo. A energia, a alegria e a esperança se evaporam. Ignorada, ela se aprofunda, e no seu pior se volta contra si mesma do modo mais sombrio.</Trauma_Depression.description>
   <Trauma_Depression.stages.0.label>recente</Trauma_Depression.stages.0.label>
   <Trauma_Depression.stages.1.label>enraizada</Trauma_Depression.stages.1.label>
   <Trauma_Depression.stages.2.label>severa</Trauma_Depression.stages.2.label>

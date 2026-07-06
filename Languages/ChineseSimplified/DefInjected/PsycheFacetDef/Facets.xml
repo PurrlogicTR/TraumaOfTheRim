@@ -12,9 +12,9 @@
   <Psyche_Facet_Curiosity.lowLabel>因循守旧</Psyche_Facet_Curiosity.lowLabel>
   <Psyche_Facet_Curiosity.highLabel>充满好奇</Psyche_Facet_Curiosity.highLabel>
 
-  <Psyche_Facet_Intellect.label>思辨</Psyche_Facet_Intellect.label>
-  <Psyche_Facet_Intellect.lowLabel>务实</Psyche_Facet_Intellect.lowLabel>
-  <Psyche_Facet_Intellect.highLabel>好思</Psyche_Facet_Intellect.highLabel>
+  <Psyche_Facet_Intellect.label>思辨性</Psyche_Facet_Intellect.label>
+  <Psyche_Facet_Intellect.lowLabel>具象务实</Psyche_Facet_Intellect.lowLabel>
+  <Psyche_Facet_Intellect.highLabel>善思辨</Psyche_Facet_Intellect.highLabel>
 
   <!-- 尽责性 -->
   <Psyche_Facet_Diligence.label>勤勉</Psyche_Facet_Diligence.label>
@@ -53,12 +53,12 @@
 
   <Psyche_Facet_Humility.label>谦逊</Psyche_Facet_Humility.label>
   <Psyche_Facet_Humility.lowLabel>高傲</Psyche_Facet_Humility.lowLabel>
-  <Psyche_Facet_Humility.highLabel>谦逊</Psyche_Facet_Humility.highLabel>
+  <Psyche_Facet_Humility.highLabel>谦和</Psyche_Facet_Humility.highLabel>
 
   <!-- 神经质 -->
   <Psyche_Facet_Anxiety.label>焦虑</Psyche_Facet_Anxiety.label>
   <Psyche_Facet_Anxiety.lowLabel>安宁</Psyche_Facet_Anxiety.lowLabel>
-  <Psyche_Facet_Anxiety.highLabel>焦虑</Psyche_Facet_Anxiety.highLabel>
+  <Psyche_Facet_Anxiety.highLabel>焦躁不安</Psyche_Facet_Anxiety.highLabel>
 
   <Psyche_Facet_Volatility.label>情绪波动</Psyche_Facet_Volatility.label>
   <Psyche_Facet_Volatility.lowLabel>平和</Psyche_Facet_Volatility.lowLabel>
@@ -66,7 +66,7 @@
 
   <Psyche_Facet_Pessimism.label>悲观</Psyche_Facet_Pessimism.label>
   <Psyche_Facet_Pessimism.lowLabel>乐观</Psyche_Facet_Pessimism.lowLabel>
-  <Psyche_Facet_Pessimism.highLabel>悲观</Psyche_Facet_Pessimism.highLabel>
+  <Psyche_Facet_Pessimism.highLabel>消沉</Psyche_Facet_Pessimism.highLabel>
 
   <!-- 创痕 -->
   <Psyche_Facet_Trust.label>信任</Psyche_Facet_Trust.label>

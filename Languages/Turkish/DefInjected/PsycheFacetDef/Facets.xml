@@ -14,7 +14,7 @@
 
   <Psyche_Facet_Intellect.label>akıl</Psyche_Facet_Intellect.label>
   <Psyche_Facet_Intellect.lowLabel>Somut</Psyche_Facet_Intellect.lowLabel>
-  <Psyche_Facet_Intellect.highLabel>Düşünceci</Psyche_Facet_Intellect.highLabel>
+  <Psyche_Facet_Intellect.highLabel>Kuramsal</Psyche_Facet_Intellect.highLabel>
 
   <!-- Özdisiplin -->
   <Psyche_Facet_Diligence.label>çalışkanlık</Psyche_Facet_Diligence.label>
@@ -34,7 +34,7 @@
   <Psyche_Facet_Sociability.lowLabel>Yalnız</Psyche_Facet_Sociability.lowLabel>
   <Psyche_Facet_Sociability.highLabel>Girişken</Psyche_Facet_Sociability.highLabel>
 
-  <Psyche_Facet_Assertiveness.label>öz güven</Psyche_Facet_Assertiveness.label>
+  <Psyche_Facet_Assertiveness.label>atılganlık</Psyche_Facet_Assertiveness.label>
   <Psyche_Facet_Assertiveness.lowLabel>Çekingen</Psyche_Facet_Assertiveness.lowLabel>
   <Psyche_Facet_Assertiveness.highLabel>Atılgan</Psyche_Facet_Assertiveness.highLabel>
 
@@ -77,8 +77,8 @@
   <Psyche_Facet_SelfEsteem.lowLabel>Değersiz hisseden</Psyche_Facet_SelfEsteem.lowLabel>
   <Psyche_Facet_SelfEsteem.highLabel>Kendinden emin</Psyche_Facet_SelfEsteem.highLabel>
 
-  <Psyche_Facet_Grounding.label>tutunma</Psyche_Facet_Grounding.label>
+  <Psyche_Facet_Grounding.label>anda kalma</Psyche_Facet_Grounding.label>
   <Psyche_Facet_Grounding.lowLabel>Kopuk</Psyche_Facet_Grounding.lowLabel>
-  <Psyche_Facet_Grounding.highLabel>Ânında</Psyche_Facet_Grounding.highLabel>
+  <Psyche_Facet_Grounding.highLabel>Anda olan</Psyche_Facet_Grounding.highLabel>
 
 </LanguageData>

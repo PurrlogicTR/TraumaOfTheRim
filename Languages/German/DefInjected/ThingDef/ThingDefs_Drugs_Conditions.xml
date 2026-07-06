@@ -9,7 +9,7 @@
 
   <!-- Trauma_Drug_Anxiolytic -->
   <Trauma_Drug_Anxiolytic.label>Anxiolytikum</Trauma_Drug_Anxiolytic.label>
-  <Trauma_Drug_Anxiolytic.description>Ein schnell wirkendes Beruhigungsmittel. Es dämpft Angst und Panik im Moment und mildert die Übervigilanz eines Kampftraumas. Gegen einfache Depression von geringem Nutzen, die es stillschweigend verschlimmern kann.</Trauma_Drug_Anxiolytic.description>
+  <Trauma_Drug_Anxiolytic.description>Ein schnell wirkendes Beruhigungsmittel. Es dämpft Angst und Panik im Moment und mildert die Hypervigilanz eines Kampftraumas. Gegen einfache Depression von geringem Nutzen, die es stillschweigend verschlimmern kann.</Trauma_Drug_Anxiolytic.description>
 
   <!-- Trauma_Drug_Antipsychotic -->
   <Trauma_Drug_Antipsychotic.label>Antipsychotikum</Trauma_Drug_Antipsychotic.label>

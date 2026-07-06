@@ -3,7 +3,7 @@
 
   <!-- 1. PTSD / Trauma de combat -->
   <Trauma_PTSD.label>Kampftrauma</Trauma_PTSD.label>
-  <Trauma_PTSD.description>Eine tiefe, bleibende Wunde davon, das Unüberlebbare überlebt zu haben. Der Geist bleibt in Alarmbereitschaft vor einer Bedrohung, die längst vorüber ist. Plötzliche Erinnerungen, Übervigilanz, ein Körper, der sich weigert aufzugeben.</Trauma_PTSD.description>
+  <Trauma_PTSD.description>Eine tiefe, bleibende Wunde davon, das Unüberlebbare überlebt zu haben. Der Geist bleibt in Alarmbereitschaft vor einer Bedrohung, die längst vorüber ist. Plötzliche Erinnerungen, Hypervigilanz, ein Körper, der sich weigert aufzugeben.</Trauma_PTSD.description>
   <Trauma_PTSD.stages.0.label>frisch</Trauma_PTSD.stages.0.label>
   <Trauma_PTSD.stages.1.label>verankert</Trauma_PTSD.stages.1.label>
   <Trauma_PTSD.stages.2.label>schwer</Trauma_PTSD.stages.2.label>

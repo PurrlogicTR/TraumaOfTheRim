@@ -39,7 +39,7 @@
   <Psyche_Facet_Assertiveness.highLabel>Напористый</Psyche_Facet_Assertiveness.highLabel>
 
   <Psyche_Facet_Enthusiasm.label>запал</Psyche_Facet_Enthusiasm.label>
-  <Psyche_Facet_Enthusiasm.lowLabel>Сдержанный</Psyche_Facet_Enthusiasm.lowLabel>
+  <Psyche_Facet_Enthusiasm.lowLabel>Приглушённый</Psyche_Facet_Enthusiasm.lowLabel>
   <Psyche_Facet_Enthusiasm.highLabel>Кипучий</Psyche_Facet_Enthusiasm.highLabel>
 
   <!-- Доброжелательность -->
@@ -49,7 +49,7 @@
 
   <Psyche_Facet_Cooperation.label>сотрудничество</Psyche_Facet_Cooperation.label>
   <Psyche_Facet_Cooperation.lowLabel>Соперничающий</Psyche_Facet_Cooperation.lowLabel>
-  <Psyche_Facet_Cooperation.highLabel>Уступчивый</Psyche_Facet_Cooperation.highLabel>
+  <Psyche_Facet_Cooperation.highLabel>Сговорчивый</Psyche_Facet_Cooperation.highLabel>
 
   <Psyche_Facet_Humility.label>скромность</Psyche_Facet_Humility.label>
   <Psyche_Facet_Humility.lowLabel>Гордец</Psyche_Facet_Humility.lowLabel>
@@ -74,7 +74,7 @@
   <Psyche_Facet_Trust.highLabel>Доверчивый</Psyche_Facet_Trust.highLabel>
 
   <Psyche_Facet_SelfEsteem.label>самооценка</Psyche_Facet_SelfEsteem.label>
-  <Psyche_Facet_SelfEsteem.lowLabel>Обесцененный</Psyche_Facet_SelfEsteem.lowLabel>
+  <Psyche_Facet_SelfEsteem.lowLabel>Никчёмный</Psyche_Facet_SelfEsteem.lowLabel>
   <Psyche_Facet_SelfEsteem.highLabel>Уверенный в себе</Psyche_Facet_SelfEsteem.highLabel>
 
   <Psyche_Facet_Grounding.label>заземлённость</Psyche_Facet_Grounding.label>

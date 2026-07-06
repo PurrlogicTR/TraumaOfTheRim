@@ -3,7 +3,7 @@
 
   <!-- 1. PTSD / Trauma de combat -->
   <Trauma_PTSD.label>戦闘トラウマ</Trauma_PTSD.label>
-  <Trauma_PTSD.description>生き延びられぬはずのものを生き延びたことが残した、深く長く続く傷。心はすでに過ぎ去った脅威を警戒し続ける。突然蘇る記憶、過度の警戒、決して降伏を拒む身体。</Trauma_PTSD.description>
+  <Trauma_PTSD.description>生き延びられぬはずのものを生き延びたことが残した、深く長く続く傷。心はすでに過ぎ去った脅威を警戒し続ける。突然蘇る記憶、過度の警戒、決して警戒を解こうとしない身体。</Trauma_PTSD.description>
   <Trauma_PTSD.stages.0.label>新しい</Trauma_PTSD.stages.0.label>
   <Trauma_PTSD.stages.1.label>根を張った</Trauma_PTSD.stages.1.label>
   <Trauma_PTSD.stages.2.label>重度</Trauma_PTSD.stages.2.label>

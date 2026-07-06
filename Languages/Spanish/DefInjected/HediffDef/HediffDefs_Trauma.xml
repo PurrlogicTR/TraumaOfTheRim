@@ -9,7 +9,7 @@
   <Trauma_Acute.stages.2.label>grave</Trauma_Acute.stages.2.label>
 
   <!-- Trauma_Hediff_Tranquil : effet drogue sédatif -->
-  <Trauma_Hediff_Tranquil.label>tranquil</Trauma_Hediff_Tranquil.label>
+  <Trauma_Hediff_Tranquil.label>sedado</Trauma_Hediff_Tranquil.label>
   <Trauma_Hediff_Tranquil.description>Un leve velo calmante. La mente es más difícil de alterar mientras dura el efecto.</Trauma_Hediff_Tranquil.description>
 
   <!-- Trauma_Hediff_AntidepressantActive : effet prolongé antidépresseur -->

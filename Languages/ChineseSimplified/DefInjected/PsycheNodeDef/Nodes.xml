@@ -25,7 +25,7 @@
 
   <Psyche_Node_Loyalty.label>忠诚</Psyche_Node_Loyalty.label>
   <Psyche_Node_Loyalty.lowLabel>善变</Psyche_Node_Loyalty.lowLabel>
-  <Psyche_Node_Loyalty.highLabel>忠诚</Psyche_Node_Loyalty.highLabel>
+  <Psyche_Node_Loyalty.highLabel>忠贞不渝</Psyche_Node_Loyalty.highLabel>
 
   <Psyche_Node_Industriousness.label>勤勉</Psyche_Node_Industriousness.label>
   <Psyche_Node_Industriousness.lowLabel>懒散</Psyche_Node_Industriousness.lowLabel>
@@ -65,11 +65,11 @@
 
   <Psyche_Node_Stability.label>稳定</Psyche_Node_Stability.label>
   <Psyche_Node_Stability.lowLabel>不稳定</Psyche_Node_Stability.lowLabel>
-  <Psyche_Node_Stability.highLabel>稳定</Psyche_Node_Stability.highLabel>
+  <Psyche_Node_Stability.highLabel>稳如磐石</Psyche_Node_Stability.highLabel>
 
   <Psyche_Node_Tension.label>紧绷</Psyche_Node_Tension.label>
   <Psyche_Node_Tension.lowLabel>放松</Psyche_Node_Tension.lowLabel>
-  <Psyche_Node_Tension.highLabel>紧绷</Psyche_Node_Tension.highLabel>
+  <Psyche_Node_Tension.highLabel>绷紧</Psyche_Node_Tension.highLabel>
 
   <Psyche_Node_Irritability.label>易怒度</Psyche_Node_Irritability.label>
   <Psyche_Node_Irritability.lowLabel>沉稳</Psyche_Node_Irritability.lowLabel>
@@ -93,7 +93,7 @@
 
   <Psyche_Node_Selfishness.label>自私</Psyche_Node_Selfishness.label>
   <Psyche_Node_Selfishness.lowLabel>无私</Psyche_Node_Selfishness.lowLabel>
-  <Psyche_Node_Selfishness.highLabel>自私</Psyche_Node_Selfishness.highLabel>
+  <Psyche_Node_Selfishness.highLabel>利己</Psyche_Node_Selfishness.highLabel>
 
   <Psyche_Node_Bravery.label>勇气</Psyche_Node_Bravery.label>
   <Psyche_Node_Bravery.lowLabel>胆怯</Psyche_Node_Bravery.lowLabel>
@@ -133,7 +133,7 @@
 
   <Psyche_Node_Repression.label>压抑</Psyche_Node_Repression.label>
   <Psyche_Node_Repression.lowLabel>外露</Psyche_Node_Repression.lowLabel>
-  <Psyche_Node_Repression.highLabel>压抑</Psyche_Node_Repression.highLabel>
+  <Psyche_Node_Repression.highLabel>压抑内敛</Psyche_Node_Repression.highLabel>
 
   <Psyche_Node_FightOrFlight.label>战或逃</Psyche_Node_FightOrFlight.label>
   <Psyche_Node_FightOrFlight.lowLabel>逃</Psyche_Node_FightOrFlight.lowLabel>

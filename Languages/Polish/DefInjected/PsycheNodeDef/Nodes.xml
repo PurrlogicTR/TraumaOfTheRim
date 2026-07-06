@@ -117,10 +117,10 @@
 
   <Psyche_Node_Detachment.label>oderwanie</Psyche_Node_Detachment.label>
   <Psyche_Node_Detachment.lowLabel>Obecny</Psyche_Node_Detachment.lowLabel>
-  <Psyche_Node_Detachment.highLabel>Rozdwojony</Psyche_Node_Detachment.highLabel>
+  <Psyche_Node_Detachment.highLabel>Odłączony</Psyche_Node_Detachment.highLabel>
 
   <Psyche_Node_GuiltProneness.label>poczucie winy</Psyche_Node_GuiltProneness.label>
-  <Psyche_Node_GuiltProneness.lowLabel>Nieprzenikniony</Psyche_Node_GuiltProneness.lowLabel>
+  <Psyche_Node_GuiltProneness.lowLabel>Odporny</Psyche_Node_GuiltProneness.lowLabel>
   <Psyche_Node_GuiltProneness.highLabel>Dręczony</Psyche_Node_GuiltProneness.highLabel>
 
   <Psyche_Node_ShockVulnerability.label>podatność na wstrząs</Psyche_Node_ShockVulnerability.label>
