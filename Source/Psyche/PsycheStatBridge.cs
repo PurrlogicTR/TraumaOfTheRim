@@ -1,4 +1,5 @@
 using System.Collections.Generic;
+using System.Linq;
 using RimWorld;
 using Verse;
 
@@ -42,6 +43,12 @@ namespace Psyche
 
                 StatPart_Psyche part = new StatPart_Psyche { parentStat = stat, effects = kvp.Value };
                 stat.parts.Add(part);
+                // StatDef.PostLoad a deja trie parts par priorite decroissante avant ce
+                // constructeur statique, et rien ne re-trie ensuite : sans ce re-tri
+                // (le meme que vanilla, tri stable), la priorite d'un StatPart tiers
+                // present sur le meme stat ne serait plus honoree (finding review, audit).
+                List<StatPart> partsCopy = stat.parts.ToList();
+                stat.parts.SortBy(x => 0f - x.priority, x => partsCopy.IndexOf(x));
                 injected++;
             }
             if (injected > 0) Log.Message("[Psyche] Injected stat effects into " + injected + " stats.");

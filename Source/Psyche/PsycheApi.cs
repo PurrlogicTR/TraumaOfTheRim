@@ -86,7 +86,7 @@ namespace Psyche
 
             if (correlated && applied != 0f)
             {
-                ApplyCorrelatedNudge(comp, idx, applied * CorrelatedFraction);
+                ApplyCorrelatedNudge(comp, pawn, idx, applied * CorrelatedFraction);
             }
 
             if (changed)
@@ -106,7 +106,10 @@ namespace Psyche
 
         // Pousse les 2 autres facettes de la dimension de 'nudge'. Generique : lit la
         // composition de la dimension depuis la database, aucun defName en dur.
-        private static void ApplyCorrelatedNudge(CompPsyche comp, int targetIdx, float nudge)
+        // Les soeurs passent par le MEME contrat d'evenements que la facette cible
+        // (OnMutate + hysteresis OnFacetExtreme) : sans ca, tout abonne etait aveugle
+        // aux changements portes par la derive correlee (finding review, audit).
+        private static void ApplyCorrelatedNudge(CompPsyche comp, Pawn pawn, int targetIdx, float nudge)
         {
             if (nudge == 0f) return;
             int dim = PsycheDatabase.FacetDimensionOfIndex[targetIdx];
@@ -116,8 +119,18 @@ namespace Psyche
             {
                 int j = indices[i];
                 if (j == targetIdx) continue;
-                float v = comp.GetFacetRaw(j);
-                comp.SetFacetRaw(j, Mathf.Clamp(v + nudge, -1f, 1f));
+                float before = comp.GetFacetRaw(j);
+                float after = Mathf.Clamp(before + nudge, -1f, 1f);
+                if (!comp.SetFacetRaw(j, after)) continue;
+
+                PsycheFacetDef sibling = j < PsycheDatabase.Facets.Count ? PsycheDatabase.Facets[j] : null;
+                if (sibling == null) continue;
+                PsycheEvents.RaiseMutate(pawn, sibling, after - before);
+                int pole = comp.ConsumeExtremeCrossing(j, after, ExtremeThreshold);
+                if (pole != 0)
+                {
+                    PsycheEvents.RaiseFacetExtreme(pawn, sibling, pole);
+                }
             }
         }
     }
