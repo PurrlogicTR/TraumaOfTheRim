@@ -14,7 +14,7 @@
 
     A VERIFIER EN JEU : le couple ThoughtWorker_AlwaysActive + requiredTraits comme
     source d'un malus de moral permanent lie a un trait (mecanisme vanilla standard,
-    non reverifie verbatim dans cette passe contre le decompile local, absent).
+    non reverifie verbatim dans cette passe contre la reference locale, absente).
   -->
   <ThoughtDef>
     <defName>Trauma_HollowedMood</defName>

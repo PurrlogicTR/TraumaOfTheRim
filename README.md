@@ -85,6 +85,7 @@ through NuGet.
 
 ## License
 
-[CC BY-NC 4.0](LICENSE). You can use, modify, and redistribute it for
-non-commercial purposes, with credit. Addons and patches are welcome under the
-same terms.
+[MIT](LICENSE). Do what you want with it. A credit is appreciated, and addons
+and patches are welcome.
+
+RimWorld is a trademark of Ludeon Studios. This mod is not affiliated with or endorsed by Ludeon Studios.

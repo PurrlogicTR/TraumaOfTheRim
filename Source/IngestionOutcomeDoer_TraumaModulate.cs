@@ -15,7 +15,7 @@ namespace TraumaOfTheRim
     // La source de verite est la CONDITION (data-driven cote HediffDef), pas le doer : un
     // seul medoc agit differemment selon ce que porte le pawn, sans table locale a maintenir.
     //
-    // Signature confirmee (decompile 1.6.4850) :
+    // Signature confirmee (RimWorld 1.6.4850) :
     //   protected abstract void DoIngestionOutcomeSpecial(Pawn pawn, Thing ingested, int ingestedCount)
     public class IngestionOutcomeDoer_TraumaModulate : IngestionOutcomeDoer
     {
@@ -70,7 +70,7 @@ namespace TraumaOfTheRim
                     continue;
                 }
 
-                // Le setter de Severity clamp sur def.minSeverity/maxSeverity (confirme decompile).
+                // Le setter de Severity clamp sur def.minSeverity/maxSeverity (confirme sur le jeu).
                 h.Severity = h.Severity + delta;
 
                 // Allegement qui resorbe la condition : on retire le hediff comme le fait la therapie.

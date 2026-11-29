@@ -7,7 +7,7 @@
     et un anxiolytique ne partagent pas de tolerance).
 
     Ce sont des medicaments MEDICAUX, pas des drogues recreatives :
-      - canBeAddicted=false  -> aucun appareil d'addiction requis. Verifie decompile 1.6.4850 :
+      - canBeAddicted=false  -> aucun appareil d'addiction requis. Verifie contre RimWorld 1.6.4850 :
         ChemicalDef.ConfigErrors n'exige addictionHediff QUE si canBeAddicted est vrai.
         Donc pas de HediffDef d'addiction, pas de NeedDef, pas de tolerance hediff a declarer.
       - canBinge=false       -> jamais binge en mental break (ce ne sont pas des drogues sociales/dures).

@@ -26,7 +26,7 @@ namespace TraumaOfTheRim
     // doucement la severity des conditions du pawn. Modelise une action progressive
     // (un antidepresseur agit sur plusieurs jours, pas en un shot).
     //
-    // Hook 1.6 : CompPostTickInterval(ref float, int delta) — confirme decompile 1.6.4850.
+    // Hook 1.6 : CompPostTickInterval(ref float, int delta) — confirme sur RimWorld 1.6.4850.
     // delta = nombre de ticks ecoules (ne JAMAIS supposer delta == 1).
     public class HediffComp_TraumaModulate : HediffComp
     {
