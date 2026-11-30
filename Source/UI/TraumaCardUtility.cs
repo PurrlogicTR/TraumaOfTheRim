@@ -22,7 +22,6 @@ namespace TraumaOfTheRim
         private static readonly Color BarMid = new Color(0.78f, 0.62f, 0.30f);
         private static readonly Color BarHigh = new Color(0.72f, 0.32f, 0.27f);
         private static readonly Color Helps = new Color(0.55f, 0.82f, 0.45f);
-        private static readonly Color Worsens = new Color(0.86f, 0.42f, 0.36f);
 
         public static void Draw(Rect rect, Pawn pawn, ref Vector2 scrollPos)
         {
@@ -32,7 +31,7 @@ namespace TraumaOfTheRim
 
             if (conditions.Count == 0)
             {
-                Widgets.Label(rect, "Trauma_UI_NoConditions".Translate());
+                Widgets.Label(rect, "Trauma_UI_StableNoConditions".Translate());
                 return;
             }
 
@@ -87,12 +86,19 @@ namespace TraumaOfTheRim
             Rect barRect = new Rect(inner.x, inner.y + 64f, inner.width, 18f);
             DrawSeverityBar(barRect, hediff);
 
-            string stage = hediff.CurStage != null ? hediff.CurStage.label : null;
-            string sevLine = "Trauma_UI_Severity".Translate() + hediff.Severity.ToStringPercent();
-            if (!stage.NullOrEmpty()) sevLine += " (" + stage + ")";
             HediffComp_Trauma comp = hediff.TryGetComp<HediffComp_Trauma>();
-            if (comp != null && comp.DaysUntilCrystallize > 0f)
-                sevLine += "Trauma_UI_HardensIn".Translate() + comp.DaysUntilCrystallize.ToString("0.0") + "Trauma_UI_Days".Translate();
+            string stage = hediff.CurStage != null ? hediff.CurStage.label.CapitalizeFirst() : null;
+            string state = comp?.IsInnate == true
+                ? "Trauma_UI_InnateCondition".Translate()
+                : "Trauma_UI_Recovering".Translate();
+            if (comp?.IsInnate != true && comp?.IsStabilized == true)
+                state = "Trauma_UI_Stabilized".Translate();
+            else if (comp?.Supporter != null)
+                state = "Trauma_UI_SupportedBy".Translate(comp.Supporter.LabelShortCap);
+
+            string sevLine = stage.NullOrEmpty() ? state : stage + "  -  " + state;
+            if (comp?.IsRecurrence == true && hediff.CurStageIndex >= 2)
+                sevLine += "  -  " + "Trauma_UI_ScarRisk".Translate(comp.DaysUntilCrystallize.ToString("0.0"));
 
             Text.Font = GameFont.Tiny;
             Text.Anchor = TextAnchor.MiddleCenter;
@@ -101,10 +107,16 @@ namespace TraumaOfTheRim
 
             // Traitements
             float ty = inner.y + 88f;
+            if (comp != null && !comp.CauseLabel.NullOrEmpty())
+            {
+                Text.Font = GameFont.Tiny;
+                Widgets.Label(new Rect(inner.x, ty, inner.width, 18f),
+                    "Trauma_UI_Cause".Translate(comp.CauseLabel));
+                ty += 18f;
+            }
             if (ext != null)
             {
-                ty = DrawChemLine(inner.x, ty, inner.width, "Trauma_UI_HelpedBy".Translate(), ext.helpedByChemicals, Helps);
-                DrawChemLine(inner.x, ty, inner.width, "Trauma_UI_WorsenedBy".Translate(), ext.worsenedByChemicals, Worsens);
+                DrawChemLine(inner.x, ty, inner.width, "Trauma_UI_HelpedBy".Translate(), ext.helpedByChemicals, Helps);
             }
             Text.Font = GameFont.Small;
         }
@@ -166,15 +178,13 @@ namespace TraumaOfTheRim
             sb.AppendLine("Trauma_UI_DetailSeverity".Translate() + hediff.Severity.ToStringPercent() + (!stage.NullOrEmpty() ? " (" + stage + ")" : ""));
 
             HediffComp_Trauma comp = hediff.TryGetComp<HediffComp_Trauma>();
-            if (comp != null && comp.DaysUntilCrystallize > 0f)
-                sb.AppendLine("Trauma_UI_DetailHardensIn".Translate() + comp.DaysUntilCrystallize.ToString("0.0") + "Trauma_UI_DetailHardensSuffix".Translate());
+            if (comp?.IsRecurrence == true)
+                sb.AppendLine("Trauma_UI_DetailScarRisk".Translate(comp.DaysUntilCrystallize.ToString("0.0")));
 
             if (ext != null)
             {
                 if (ext.helpedByChemicals != null && ext.helpedByChemicals.Any(c => c != null))
                     sb.AppendLine("\n" + "Trauma_UI_HelpedBy".Translate() + ": " + string.Join(", ", ext.helpedByChemicals.Where(c => c != null).Select(c => c.label).ToArray()));
-                if (ext.worsenedByChemicals != null && ext.worsenedByChemicals.Any(c => c != null))
-                    sb.AppendLine("Trauma_UI_WorsenedBy".Translate() + ": " + string.Join(", ", ext.worsenedByChemicals.Where(c => c != null).Select(c => c.label).ToArray()));
             }
 
             return sb.ToString();

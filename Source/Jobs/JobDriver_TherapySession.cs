@@ -15,7 +15,6 @@ namespace TraumaOfTheRim
     {
         private const TargetIndex PatientInd = TargetIndex.A;
         private const int BaseDuration = 2500;
-        private const float BaseRelief = 0.15f;
 
         private Pawn Patient => (Pawn)job.GetTarget(PatientInd).Thing;
 
@@ -75,20 +74,18 @@ namespace TraumaOfTheRim
 
         private void ApplyOutcome()
         {
-            // Moral : memoire positive (la therapie remonte le moral).
-            Patient.needs?.mood?.thoughts?.memories?.TryGainMemory(TraumaDefOf.Trauma_HadTherapy);
-
-            // Soulager la condition la plus severe.
+            // Soulager la condition eligible la plus severe et poser plusieurs jours
+            // de soutien. Le cooldown empeche les seances en boucle.
             Hediff worst = Patient.health?.hediffSet?.hediffs?
-                .Where(h => h.def.HasModExtension<ConditionExtension>())
+                .Where(h => h.TryGetComp<HediffComp_Trauma>()?.CanReceiveTherapy == true)
                 .OrderByDescending(h => h.Severity)
                 .FirstOrDefault();
-            if (worst != null)
-            {
-                float relief = BaseRelief * Mathf.Clamp(Effectiveness(), 0.4f, 3f);
-                worst.Severity = Mathf.Max(0f, worst.Severity - relief);
-                if (worst.Severity <= 0.001f) Patient.health.RemoveHediff(worst);
-            }
+            if (worst == null) return;
+
+            worst.TryGetComp<HediffComp_Trauma>()?.ApplyTherapy(pawn, Effectiveness());
+
+            // Moral : memoire positive (la therapie remonte le moral).
+            Patient.needs?.mood?.thoughts?.memories?.TryGainMemory(TraumaDefOf.Trauma_HadTherapy);
 
             pawn.skills.Learn(SkillDefOf.Social, 150f);
             pawn.skills.Learn(SkillDefOf.Medicine, 60f);

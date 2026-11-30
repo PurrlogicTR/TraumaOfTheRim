@@ -6,29 +6,28 @@ namespace TraumaOfTheRim.Tests
     public class TraumaProgressionTests
     {
         [Fact]
-        public void Step_crystallizes_when_timer_expired_and_no_treatment()
+        public void Step_recovers_naturally_when_legacy_timer_expired()
         {
             var state = new TraumaState(ticksRemaining: 0, underTreatment: false);
 
             TraumaStep step = TraumaProgression.Step(state);
 
-            Assert.Equal(TraumaStep.Crystallize, step);
+            Assert.Equal(TraumaStep.Heal, step);
         }
 
         [Fact]
-        public void Step_crystallizes_when_timer_negative_and_no_treatment()
+        public void Step_recovers_naturally_when_legacy_timer_is_negative()
         {
             var state = new TraumaState(ticksRemaining: -10, underTreatment: false);
 
             TraumaStep step = TraumaProgression.Step(state);
 
-            Assert.Equal(TraumaStep.Crystallize, step);
+            Assert.Equal(TraumaStep.Heal, step);
         }
 
         [Fact]
-        public void Step_heals_under_treatment_even_when_timer_expired()
+        public void Step_keeps_natural_recovery_while_stabilized()
         {
-            // Le traitement empeche la cristallisation : c'est la boucle de gestion voulue.
             var state = new TraumaState(ticksRemaining: 0, underTreatment: true);
 
             TraumaStep step = TraumaProgression.Step(state);
@@ -37,7 +36,7 @@ namespace TraumaOfTheRim.Tests
         }
 
         [Fact]
-        public void Step_heals_under_treatment_when_timer_remaining()
+        public void Step_keeps_recovering_while_stabilized_with_legacy_timer()
         {
             var state = new TraumaState(ticksRemaining: 500, underTreatment: true);
 
@@ -47,13 +46,13 @@ namespace TraumaOfTheRim.Tests
         }
 
         [Fact]
-        public void Step_persists_when_timer_remaining_and_no_treatment()
+        public void Step_recovers_naturally_without_treatment()
         {
             var state = new TraumaState(ticksRemaining: 500, underTreatment: false);
 
             TraumaStep step = TraumaProgression.Step(state);
 
-            Assert.Equal(TraumaStep.Persist, step);
+            Assert.Equal(TraumaStep.Heal, step);
         }
     }
 }

@@ -1,5 +1,6 @@
 using HarmonyLib;
 using Psyche;
+using TraumaOfTheRim.Core;
 using UnityEngine;
 using Verse;
 
@@ -28,11 +29,11 @@ namespace TraumaOfTheRim
             var listing = new Listing_Standard();
             listing.Begin(inRect);
 
-            listing.Label($"Chance de vertu (jackpot): {Settings.virtueChance:P0}");
-            Settings.virtueChance = listing.Slider(Settings.virtueChance, 0f, 0.5f);
-
-            listing.Label($"Jours avant cristallisation: {Settings.crystallizeDays:F0}");
-            Settings.crystallizeDays = listing.Slider(Settings.crystallizeDays, 1f, 30f);
+            listing.Label($"Transformations durables positives : {Settings.virtueChance:P0}");
+            Settings.virtueChance = listing.Slider(
+                Settings.virtueChance,
+                TraumaOutcomePolicy.MinimumPositiveChance,
+                TraumaOutcomePolicy.MaximumPositiveChance);
 
             listing.Label($"Trauma apres avoir frole la mort: {Settings.nearDeathTraumaChance:P0}");
             Settings.nearDeathTraumaChance = listing.Slider(Settings.nearDeathTraumaChance, 0f, 1f);

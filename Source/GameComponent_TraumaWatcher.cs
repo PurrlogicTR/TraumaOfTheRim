@@ -45,7 +45,7 @@ namespace TraumaOfTheRim
     //   - social  : plusieurs relations toxiques             -> paranoia
     // Quand une jauge franchit le seuil (accumulationThreshold, en jours) de la condition
     // mappee, la condition emerge (avec notification). Anti-cascade : l'accumulation est
-    // fortement ralentie quand le colon porte deja 2 conditions.
+    // fortement ralentie quand le colon porte deja une condition acquise.
     public class GameComponent_TraumaWatcher : GameComponent
     {
         private const int TickInterval = 2500;            // ~1 heure de jeu
@@ -56,7 +56,7 @@ namespace TraumaOfTheRim
         private const int StrongNegativeCount = 2;         // nb minimum de relations toxiques
         private const int AllyOpinion = 20;                // opinion >= : relation amicale (contrepoids)
         private const float RecoverFactor = 0.5f;          // les jauges retombent a demi-vitesse
-        private const float CappedAccumulationFactor = 0.25f; // accumulation ralentie a 2 conditions
+        private const float CappedAccumulationFactor = 0.25f;
         private const float MentalBreakStressDays = 1.5f;  // bump stress par crise mentale vanilla
         private const int RefractoryTicks = 8 * 60000;     // periode blanche : 8 jours
 
@@ -96,6 +96,12 @@ namespace TraumaOfTheRim
         private List<Pawn> surgeonKeysWork;
         private List<int> surgeonValuesWork;
 
+        // Familles deja vecues par colon. Un premier episode reste temporaire ; une
+        // recidive de la meme famille peut seule laisser une sequelle durable.
+        private Dictionary<Pawn, int> experiencedFamilyMasks = new Dictionary<Pawn, int>();
+        private List<Pawn> familyMaskKeysWork;
+        private List<int> familyMaskValuesWork;
+
         // Cache jauge -> conditions mappees (construit une fois, partage).
         private static Dictionary<AccumulationGauge, List<HediffDef>> conditionsByGauge;
 
@@ -134,9 +140,8 @@ namespace TraumaOfTheRim
             // La psyche (CompPsyche) se seed paresseusement au premier acces de node
             // ci-dessous (synchronise par pion via thingIDNumber, sur en multijoueur).
 
-            // Anti-cascade : si le colon porte deja 2 conditions, on ralentit fortement
-            // la montee des autres jauges (pas de cascade infinie, pas de burst au deblocage).
-            float factor = TraumaTriggers.CountConditions(p) >= 2 ? CappedAccumulationFactor : 1f;
+            // Anti-cascade : une condition acquise ralentit fortement les autres jauges.
+            float factor = TraumaTriggers.CountAcquiredConditions(p) >= 1 ? CappedAccumulationFactor : 1f;
 
             float mood = p.needs.mood.CurLevelPercentage;
             Integrate(ref g.misery, mood < MiseryMoodCeiling, factor);
@@ -278,6 +283,42 @@ namespace TraumaOfTheRim
         {
             DriftFacet(p, TraumaPsycheDefOf.Psyche_Facet_SelfEsteem, DriftTherapyEsteem);
             DriftFacet(p, TraumaPsycheDefOf.Psyche_Facet_Grounding, DriftTherapyGrounding);
+        }
+
+        public bool RegisterEpisode(Pawn p, TraumaCauseFamily family)
+        {
+            if (p == null || family == TraumaCauseFamily.Innate) return false;
+
+            int bit = 1 << (int)family;
+            experiencedFamilyMasks.TryGetValue(p, out int mask);
+            bool recurrence = (mask & bit) != 0;
+            experiencedFamilyMasks[p] = mask | bit;
+            return recurrence;
+        }
+
+        // API publique optionnelle lue par Purpose of the Rim par reflexion.
+        // Accomplir un arc soutient une recuperation en cours sans creer de dependance.
+        public void GrantExternalResilience(Pawn p)
+        {
+            HediffComp_Trauma comp = ActiveAcquiredCondition(p)?.TryGetComp<HediffComp_Trauma>();
+            if (comp == null) return;
+
+            comp.GrantExternalResilience();
+            OnTherapy(p);
+        }
+
+        private static Hediff ActiveAcquiredCondition(Pawn p)
+        {
+            List<Hediff> hediffs = p?.health?.hediffSet?.hediffs;
+            if (hediffs == null) return null;
+
+            for (int i = 0; i < hediffs.Count; i++)
+            {
+                ConditionExtension ext = hediffs[i].def.GetModExtension<ConditionExtension>();
+                if (ext != null && ext.causeFamily != TraumaCauseFamily.Innate)
+                    return hediffs[i];
+            }
+            return null;
         }
 
         // --- Module D : arc Mad Scientist ----------------------------------
@@ -480,6 +521,11 @@ namespace TraumaOfTheRim
                 .Where(p => p == null || p.Dead || p.Discarded)
                 .ToList();
             foreach (Pawn p in staleSurgeons) surgeonOps.Remove(p);
+
+            List<Pawn> staleHistories = experiencedFamilyMasks.Keys
+                .Where(p => p == null || p.Dead || p.Discarded)
+                .ToList();
+            foreach (Pawn p in staleHistories) experiencedFamilyMasks.Remove(p);
         }
 
         public override void ExposeData()
@@ -490,12 +536,15 @@ namespace TraumaOfTheRim
             Scribe_Collections.Look(ref cooldowns, "traumaCooldowns", LookMode.Deep);
             Scribe_Collections.Look(ref surgeonOps, "traumaSurgeonOps",
                 LookMode.Reference, LookMode.Value, ref surgeonKeysWork, ref surgeonValuesWork);
+            Scribe_Collections.Look(ref experiencedFamilyMasks, "traumaExperiencedFamilies",
+                LookMode.Reference, LookMode.Value, ref familyMaskKeysWork, ref familyMaskValuesWork);
 
             if (Scribe.mode == LoadSaveMode.PostLoadInit)
             {
                 if (gauges == null) gauges = new Dictionary<Pawn, GaugeSet>();
                 if (cooldowns == null) cooldowns = new List<TraumaCooldown>();
                 if (surgeonOps == null) surgeonOps = new Dictionary<Pawn, int>();
+                if (experiencedFamilyMasks == null) experiencedFamilyMasks = new Dictionary<Pawn, int>();
             }
         }
 

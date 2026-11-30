@@ -11,22 +11,37 @@ namespace TraumaOfTheRim
     // Declencheurs de conditions mentales, modele CAUSAL (Module A).
     // Une cause ne tire QUE dans sa famille. Les conditions chroniques (jauge != None)
     // et innees ne se tirent jamais par evenement. Toute pose de condition passe par
-    // ApplyCondition : eligibilite + periode blanche + notification au joueur.
+    // ApplyCondition : eligibilite, recidive et periode blanche.
     // Harmony POSTFIX uniquement -> additif, compatible.
     public static class TraumaTriggers
     {
-        // Point de passage UNIQUE : pose la condition si possible et notifie le joueur.
+        // Point de passage UNIQUE : pose un premier episode ou aggrave la condition
+        // acquise deja active. Les episodes legers restent silencieux.
         // causeKey = cle Keyed decrivant la cause (ex. "Trauma_Cause_NearDeath").
         public static bool ApplyCondition(Pawn p, HediffDef def, string causeKey)
         {
             if (def == null || !IsEligible(p)) return false;
+
+            ConditionExtension ext = def.GetModExtension<ConditionExtension>();
+            if (ext == null) return false;
+
+            Hediff active = ActiveAcquiredCondition(p);
+            if (ext.causeFamily != TraumaCauseFamily.Innate && active != null)
+            {
+                active.TryGetComp<HediffComp_Trauma>()?.ApplyRepeatedShock(ext.causeFamily, causeKey);
+                return true;
+            }
+
             if (p.health.hediffSet.HasHediff(def)) return false;
 
             GameComponent_TraumaWatcher watcher = GameComponent_TraumaWatcher.Get();
             if (watcher != null && watcher.IsOnCooldown(p, def)) return false;
 
+            bool recurrence = watcher?.RegisterEpisode(p, ext.causeFamily) ?? false;
             p.health.AddHediff(def);
-            SendEmergenceLetter(p, def, causeKey);
+            p.health.hediffSet.GetFirstHediffOfDef(def)
+                ?.TryGetComp<HediffComp_Trauma>()
+                ?.ConfigureEpisode(recurrence, causeKey);
             watcher?.OnConditionEmerged(p, def);
             return true;
         }
@@ -47,7 +62,9 @@ namespace TraumaOfTheRim
             ApplyCondition(p, def, causeKey);
         }
 
-        // Garde-fou commun : colon humanlike vivant, pas deja sature de conditions.
+        // Garde-fou commun : colon humanlike adulte vivant. La limite d'une condition
+        // acquise est appliquee dans ApplyCondition, qui transforme les nouveaux chocs
+        // en aggravation plutot qu'en carte supplementaire.
         public static bool IsEligible(Pawn p)
         {
             if (p == null || p.Dead || p.health == null || p.story == null) return false;
@@ -58,7 +75,19 @@ namespace TraumaOfTheRim
             // Adulte only : exclut enfants/bebes (Biotech). Sans Biotech, tous adultes.
             if (!p.DevelopmentalStage.Adult()) return false;
 
-            return CountConditions(p) < 2;
+            return true;
+        }
+
+        private static Hediff ActiveAcquiredCondition(Pawn p)
+        {
+            List<Hediff> hediffs = p.health.hediffSet.hediffs;
+            for (int i = 0; i < hediffs.Count; i++)
+            {
+                ConditionExtension ext = hediffs[i].def.GetModExtension<ConditionExtension>();
+                if (ext != null && ext.causeFamily != TraumaCauseFamily.Innate)
+                    return hediffs[i];
+            }
+            return null;
         }
 
         public static int CountConditions(Pawn p)
@@ -73,6 +102,19 @@ namespace TraumaOfTheRim
                     count++;
                     if (count >= 2) return count;
                 }
+            }
+            return count;
+        }
+
+        public static int CountAcquiredConditions(Pawn p)
+        {
+            List<Hediff> hediffs = p.health.hediffSet.hediffs;
+            int count = 0;
+            for (int i = 0; i < hediffs.Count; i++)
+            {
+                ConditionExtension ext = hediffs[i].def.GetModExtension<ConditionExtension>();
+                if (ext != null && ext.causeFamily != TraumaCauseFamily.Innate)
+                    count++;
             }
             return count;
         }
@@ -121,13 +163,6 @@ namespace TraumaOfTheRim
                 Mathf.Max(0.01f, familyWeightByDef[d]));
         }
 
-        private static void SendEmergenceLetter(Pawn p, HediffDef def, string causeKey)
-        {
-            string cause = causeKey.Translate();
-            TaggedString label = "Trauma_Letter_Label".Translate(def.LabelCap);
-            TaggedString text = "Trauma_Letter_Text".Translate(p.LabelShortCap, cause, def.LabelCap);
-            Find.LetterStack.ReceiveLetter(label, text, LetterDefOf.NegativeEvent, new LookTargets(p));
-        }
     }
 
     // Froler la mort : choc subi (Famille 1).

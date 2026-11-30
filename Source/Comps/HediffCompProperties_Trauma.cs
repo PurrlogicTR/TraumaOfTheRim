@@ -6,8 +6,8 @@ namespace TraumaOfTheRim
     // RimWorld instancie HediffComp_Trauma au chargement du HediffDef.
     public class HediffCompProperties_Trauma : HediffCompProperties
     {
-        // Jours avant cristallisation. -1 = utiliser le reglage global (ModSettings).
-        // Permet a chaque condition d'avoir son propre rythme de cristallisation.
+        // Champ historique conserve pour que les anciens addons XML continuent a charger.
+        // La boucle passive utilise des jours graves cumules, pas un timer par condition.
         public float daysToCrystallize = -1f;
 
         public HediffCompProperties_Trauma()

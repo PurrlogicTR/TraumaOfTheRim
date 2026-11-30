@@ -29,7 +29,13 @@ namespace TraumaOfTheRim
             // Etre mutile, c'est traumatisant : on alimente le systeme de trauma aigu.
             // SEULEMENT sur un colon : le trauma/cristallisation est un arc colon (cf. IsEligible).
             // Un prisonnier encaisse la blessure + le mood, mais pas l'arc de trauma.
-            if (pawn.IsColonist) pawn.health.AddHediff(TraumaDefOf.Trauma_Acute);
+            if (pawn.IsColonist)
+            {
+                TraumaTriggers.ApplyCondition(
+                    pawn,
+                    TraumaDefOf.Trauma_Acute,
+                    "Trauma_Cause_Mutilation");
+            }
 
             if (IsViolationOnPawn(pawn, part, billDoer?.Faction))
             {

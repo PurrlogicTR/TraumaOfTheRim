@@ -58,7 +58,7 @@ namespace TraumaOfTheRim
 
     // Culpabilite du survivant (Famille 2, evenementiel) : la mort d'un pawn frappe
     // les colons qui avaient un lien fort avec lui (parente/romance proche, ou simple
-    // forte estime). Le garde-fou d'eligibilite (max 2 conditions) borne la diffusion.
+    // forte estime). Une condition acquise deja active est aggravee au lieu d'en empiler une autre.
     [HarmonyPatch(typeof(Pawn), nameof(Pawn.Kill))]
     public static class Patch_Pawn_Kill_SurvivorGuilt
     {

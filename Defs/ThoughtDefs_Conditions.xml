@@ -153,7 +153,7 @@
       <li>
         <label>off balance</label>
         <description>My moods will not hold still. One day I am soaring, the next I can barely move.</description>
-        <baseMoodEffect>-8</baseMoodEffect>
+        <baseMoodEffect>-2</baseMoodEffect>
       </li>
       <li>
         <label>swinging hard</label>

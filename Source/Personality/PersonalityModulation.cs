@@ -1,5 +1,6 @@
 using Psyche;
 using RimWorld;
+using TraumaOfTheRim.Core;
 using UnityEngine;
 using Verse;
 
@@ -15,15 +16,13 @@ namespace TraumaOfTheRim
         public const float NodePoleThreshold = 0.6f;
 
         // --- Seuils d'accumulation (Fragile emerge plus vite, Endurci plus lentement) ---
-        private const float GlobalThreshold = 0.35f; // poids de la ResistanceChoc (tous canaux)
-        private const float AxisThreshold = 0.25f;   // poids du node specifique au canal
-        private const float ThresholdMin = 0.5f;     // au plus 2x plus rapide
-        private const float ThresholdMax = 1.8f;     // au plus 1.8x plus lent
+        private const float GlobalThreshold = 0.15f;
+        private const float AxisThreshold = 0.10f;
+        private const float ThresholdMin = 0.8f;
+        private const float ThresholdMax = 1.2f;
 
         // --- Biais du jackpot vertu/affliction a la cristallisation ---
-        private const float VirtueLift = 1.5f;       // amplitude du biais
-        private const float VirtueMin = 0.02f;
-        private const float VirtueMax = 0.6f;
+        private const float VirtueLift = 0.25f;
 
         // --- Offset du seuil de rupture mentale (StatPart) ---
         // MentalBreakThreshold : plus BAS = plus solide (il faut etre plus miserable
@@ -65,10 +64,14 @@ namespace TraumaOfTheRim
         // de cristalliser en vertu plutot qu'en cicatrice.
         public static float VirtueChance(Pawn p, float baseChance)
         {
-            if (p == null || !TraumaMod.Settings.enablePersonality) return baseChance;
+            float normalizedBase = TraumaOutcomePolicy.NormalizePositiveChance(baseChance);
+            if (p == null || !TraumaMod.Settings.enablePersonality) return normalizedBase;
             float lift = (p.Node(TraumaPsycheDefOf.Psyche_Node_ShockResistance)
                           + p.Node(TraumaPsycheDefOf.Psyche_Node_Optimism)) * 0.5f; // -1..+1
-            return Mathf.Clamp(baseChance * (1f + lift * VirtueLift), VirtueMin, VirtueMax);
+            return Mathf.Clamp(
+                normalizedBase * (1f + lift * VirtueLift),
+                TraumaOutcomePolicy.MinimumPositiveChance,
+                TraumaOutcomePolicy.MaximumPositiveChance);
         }
 
         // Un colon est sujet a la personnalite s'il est un humanlike adulte de la

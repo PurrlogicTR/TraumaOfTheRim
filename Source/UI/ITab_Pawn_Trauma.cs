@@ -13,7 +13,7 @@ namespace TraumaOfTheRim
     {
         private enum Mode { Personality, Conditions }
 
-        private Mode mode = Mode.Personality;
+        private Mode mode = Mode.Conditions;
         private Vector2 scrollPos = Vector2.zero;
 
         private const float ToggleH = 28f;
@@ -79,10 +79,10 @@ namespace TraumaOfTheRim
         private void DrawModeToggle(Rect r)
         {
             float bw = r.width / 2f;
-            if (DrawSegment(new Rect(r.x, r.y, bw, r.height), "Trauma_Tab_Personality".Translate(), mode == Mode.Personality))
-                mode = Mode.Personality;
-            if (DrawSegment(new Rect(r.x + bw, r.y, bw, r.height), "Trauma_Tab_Conditions".Translate(), mode == Mode.Conditions))
+            if (DrawSegment(new Rect(r.x, r.y, bw, r.height), "Trauma_Tab_Conditions".Translate(), mode == Mode.Conditions))
                 mode = Mode.Conditions;
+            if (DrawSegment(new Rect(r.x + bw, r.y, bw, r.height), "Trauma_Tab_Personality".Translate(), mode == Mode.Personality))
+                mode = Mode.Personality;
         }
 
         private static bool DrawSegment(Rect r, string label, bool active)

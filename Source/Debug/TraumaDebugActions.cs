@@ -110,7 +110,7 @@ namespace TraumaOfTheRim
             else
             {
                 p.health.AddHediff(TraumaDefOf.Trauma_Hediff_Tranquil);
-                Msg($"Sedation appliquee a {p.LabelShort} (= sous traitement)", p);
+                Msg($"Sedation appliquee a {p.LabelShort} (= stabilise)", p);
             }
         }
 

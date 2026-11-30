@@ -6,8 +6,8 @@
     Chaque condition partage le pattern commun etabli par Trauma_Acute :
       - hediffClass HediffWithComps, isBad true, 3 stages (fresh / entrenched / severe)
         cales sur minSeverity 0 / 0.4 / 0.8.
-      - HediffComp_Trauma (cristallisation en trait, daysToCrystallize par theme).
-      - HediffCompProperties_SeverityPerDay (aggravation passive, ou decay si negatif).
+      - HediffComp_Trauma (recuperation, soutien, recidive, transformation durable).
+      - HediffCompProperties_SeverityPerDay neutralise : la recuperation vit dans le comp.
       - mentalStateGivers sur les stages hauts (breaks thematiques).
       - statOffsets MentalBreakThreshold positif modere quand la condition fragilise.
       - ConditionExtension (modExtensions) : classification, cristallisation, pharmaco.
@@ -59,20 +59,13 @@
           <li>Trauma_Chem_Anxiolytic</li>
           <li>Trauma_Chem_Antidepressant</li>
         </helpedByChemicals>
-        <worsenedByChemicals>
-          <li>WakeUp</li>
-          <li>GoJuice</li>
-          <li>Psychite</li>
-          <li>Alcohol</li>
-        </worsenedByChemicals>
       </li>
     </modExtensions>
     <comps>
       <li Class="TraumaOfTheRim.HediffCompProperties_Trauma">
-        <daysToCrystallize>30</daysToCrystallize>
       </li>
       <li Class="HediffCompProperties_SeverityPerDay">
-        <severityPerDay>0.03</severityPerDay>
+        <severityPerDay>0</severityPerDay>
       </li>
     </comps>
     <stages>
@@ -146,19 +139,13 @@
         <helpedByChemicals>
           <li>Trauma_Chem_Antidepressant</li>
         </helpedByChemicals>
-        <worsenedByChemicals>
-          <li>Trauma_Chem_Sedative</li>
-          <li>Psychite</li>
-          <li>GoJuice</li>
-        </worsenedByChemicals>
       </li>
     </modExtensions>
     <comps>
       <li Class="TraumaOfTheRim.HediffCompProperties_Trauma">
-        <daysToCrystallize>25</daysToCrystallize>
       </li>
       <li Class="HediffCompProperties_SeverityPerDay">
-        <severityPerDay>0.05</severityPerDay>
+        <severityPerDay>0</severityPerDay>
       </li>
     </comps>
     <stages>
@@ -246,19 +233,13 @@
           <li>Trauma_Chem_Anxiolytic</li>
           <li>Trauma_Chem_Antidepressant</li>
         </helpedByChemicals>
-        <worsenedByChemicals>
-          <li>WakeUp</li>
-          <li>Psychite</li>
-          <li>GoJuice</li>
-        </worsenedByChemicals>
       </li>
     </modExtensions>
     <comps>
       <li Class="TraumaOfTheRim.HediffCompProperties_Trauma">
-        <daysToCrystallize>20</daysToCrystallize>
       </li>
       <li Class="HediffCompProperties_SeverityPerDay">
-        <severityPerDay>0.05</severityPerDay>
+        <severityPerDay>0</severityPerDay>
       </li>
     </comps>
     <stages>
@@ -331,19 +312,13 @@
         <helpedByChemicals>
           <li>Trauma_Chem_Anxiolytic</li>
         </helpedByChemicals>
-        <worsenedByChemicals>
-          <li>WakeUp</li>
-          <li>Psychite</li>
-          <li>GoJuice</li>
-        </worsenedByChemicals>
       </li>
     </modExtensions>
     <comps>
       <li Class="TraumaOfTheRim.HediffCompProperties_Trauma">
-        <daysToCrystallize>20</daysToCrystallize>
       </li>
       <li Class="HediffCompProperties_SeverityPerDay">
-        <severityPerDay>0.07</severityPerDay>
+        <severityPerDay>0</severityPerDay>
       </li>
     </comps>
     <stages>
@@ -417,20 +392,13 @@
         <helpedByChemicals>
           <li>Trauma_Chem_Antipsychotic</li>
         </helpedByChemicals>
-        <worsenedByChemicals>
-          <li>Psychite</li>
-          <li>GoJuice</li>
-          <li>WakeUp</li>
-          <li>Alcohol</li>
-        </worsenedByChemicals>
       </li>
     </modExtensions>
     <comps>
       <li Class="TraumaOfTheRim.HediffCompProperties_Trauma">
-        <daysToCrystallize>22</daysToCrystallize>
       </li>
       <li Class="HediffCompProperties_SeverityPerDay">
-        <severityPerDay>0.05</severityPerDay>
+        <severityPerDay>0</severityPerDay>
       </li>
     </comps>
     <stages>
@@ -506,20 +474,13 @@
         <helpedByChemicals>
           <li>Trauma_Chem_Stabilizer</li>
         </helpedByChemicals>
-        <worsenedByChemicals>
-          <li>Trauma_Chem_Antidepressant</li>
-          <li>WakeUp</li>
-          <li>Psychite</li>
-          <li>GoJuice</li>
-        </worsenedByChemicals>
       </li>
     </modExtensions>
     <comps>
       <li Class="TraumaOfTheRim.HediffCompProperties_Trauma">
-        <daysToCrystallize>25</daysToCrystallize>
       </li>
       <li Class="HediffCompProperties_SeverityPerDay">
-        <severityPerDay>0.05</severityPerDay>
+        <severityPerDay>0</severityPerDay>
       </li>
     </comps>
     <stages>
@@ -594,18 +555,13 @@
         <helpedByChemicals>
           <li>Trauma_Chem_Antipsychotic</li>
         </helpedByChemicals>
-        <worsenedByChemicals>
-          <li>Psychite</li>
-          <li>GoJuice</li>
-        </worsenedByChemicals>
       </li>
     </modExtensions>
     <comps>
       <li Class="TraumaOfTheRim.HediffCompProperties_Trauma">
-        <daysToCrystallize>30</daysToCrystallize>
       </li>
       <li Class="HediffCompProperties_SeverityPerDay">
-        <severityPerDay>0.03</severityPerDay>
+        <severityPerDay>0</severityPerDay>
       </li>
     </comps>
     <stages>
@@ -694,19 +650,13 @@
           <li>Trauma_Chem_Sedative</li>
           <li>Trauma_Chem_Anxiolytic</li>
         </helpedByChemicals>
-        <worsenedByChemicals>
-          <li>WakeUp</li>
-          <li>Psychite</li>
-          <li>GoJuice</li>
-        </worsenedByChemicals>
       </li>
     </modExtensions>
     <comps>
       <li Class="TraumaOfTheRim.HediffCompProperties_Trauma">
-        <daysToCrystallize>22</daysToCrystallize>
       </li>
       <li Class="HediffCompProperties_SeverityPerDay">
-        <severityPerDay>0.05</severityPerDay>
+        <severityPerDay>0</severityPerDay>
       </li>
     </comps>
     <stages>
@@ -763,7 +713,7 @@
     <defaultLabelColor>(0.75, 0.4, 0.35)</defaultLabelColor>
     <scenarioCanAdd>false</scenarioCanAdd>
     <maxSeverity>1.0</maxSeverity>
-    <initialSeverity>0.5</initialSeverity>
+    <initialSeverity>0.25</initialSeverity>
     <isBad>true</isBad>
     <modExtensions>
       <li Class="TraumaOfTheRim.ConditionExtension">
@@ -784,21 +734,14 @@
           <li>Trauma_Chem_Sedative</li>
           <li>Trauma_Chem_Anxiolytic</li>
         </helpedByChemicals>
-        <worsenedByChemicals>
-          <li>WakeUp</li>
-          <li>GoJuice</li>
-          <li>Psychite</li>
-        </worsenedByChemicals>
       </li>
     </modExtensions>
     <comps>
       <!-- Combat shock guerit seul : pas de cristallisation par defaut sauf rechute repetee. -->
       <li Class="TraumaOfTheRim.HediffCompProperties_Trauma">
-        <daysToCrystallize>40</daysToCrystallize>
       </li>
-      <!-- severityPerDay NEGATIF : decay naturel ~ -0.04/jour. -->
       <li Class="HediffCompProperties_SeverityPerDay">
-        <severityPerDay>-0.04</severityPerDay>
+        <severityPerDay>0</severityPerDay>
       </li>
     </comps>
     <stages>
@@ -876,18 +819,13 @@
         <helpedByChemicals>
           <li>Trauma_Chem_Antipsychotic</li>
         </helpedByChemicals>
-        <worsenedByChemicals>
-          <li>Psychite</li>
-          <li>GoJuice</li>
-        </worsenedByChemicals>
       </li>
     </modExtensions>
     <comps>
       <li Class="TraumaOfTheRim.HediffCompProperties_Trauma">
-        <daysToCrystallize>18</daysToCrystallize>
       </li>
       <li Class="HediffCompProperties_SeverityPerDay">
-        <severityPerDay>0.07</severityPerDay>
+        <severityPerDay>0</severityPerDay>
       </li>
     </comps>
     <stages>
@@ -964,17 +902,13 @@
         <helpedByChemicals>
           <li>Trauma_Chem_Antidepressant</li>
         </helpedByChemicals>
-        <worsenedByChemicals>
-          <li>Trauma_Chem_Sedative</li>
-        </worsenedByChemicals>
       </li>
     </modExtensions>
     <comps>
       <li Class="TraumaOfTheRim.HediffCompProperties_Trauma">
-        <daysToCrystallize>28</daysToCrystallize>
       </li>
       <li Class="HediffCompProperties_SeverityPerDay">
-        <severityPerDay>0.03</severityPerDay>
+        <severityPerDay>0</severityPerDay>
       </li>
     </comps>
     <stages>
@@ -1056,19 +990,13 @@
           <li>Trauma_Chem_Antipsychotic</li>
           <li>Trauma_Chem_Sedative</li>
         </helpedByChemicals>
-        <worsenedByChemicals>
-          <li>WakeUp</li>
-          <li>GoJuice</li>
-          <li>Psychite</li>
-        </worsenedByChemicals>
       </li>
     </modExtensions>
     <comps>
       <li Class="TraumaOfTheRim.HediffCompProperties_Trauma">
-        <daysToCrystallize>20</daysToCrystallize>
       </li>
       <li Class="HediffCompProperties_SeverityPerDay">
-        <severityPerDay>0.06</severityPerDay>
+        <severityPerDay>0</severityPerDay>
       </li>
     </comps>
     <stages>

@@ -23,6 +23,9 @@
     <Compile Include="..\Source\Core\*.cs">
       <Link>Core\%(Filename)%(Extension)</Link>
     </Compile>
+    <Compile Include="..\Source\TraumaTaxonomy.cs">
+      <Link>TraumaTaxonomy.cs</Link>
+    </Compile>
 
     <!-- Logique PURE du Psyche Core testable hors-jeu : resolution de node (somme
          ponderee + clamp), propriete derivee de gate, defauts des list-elements.

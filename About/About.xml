@@ -19,15 +19,15 @@
   <!-- Description affichee dans le jeu et sur le Workshop. Le HTML basique passe. -->
   <description>A causal mental-health layer for your colonists, Darkest Dungeon style.
 
-A colonist who lives through something terrible can develop a trauma. Left untreated in time, it crystallizes into a permanent trait (usually an affliction, sometimes a virtue). 12 distinct mental conditions, each triggered by a coherent cause (a near-death blow, the loss of a loved one, grinding misery, an inborn predisposition) rather than at random.
+A colonist who lives through something terrible can develop one of 12 mental conditions, each triggered by a coherent cause rather than at random. Most recover naturally as normal life resumes, and a positive interaction with someone close can help. Only a recurrent condition that remains severe for several days can leave a lasting trait, with positive transformations more common than afflictions.
 
-Heal them with therapy (build a therapy desk, your colonists treat each other) and dedicated drugs, or lean into the dark side: coercion. Beat prisoners to crush their resistance, or run surgical operations (lobotomy, terror conditioning, vivisection for materials, medical experimentation for XP, crude mutilations). Every dark act marks the people involved: the victim hates their tormentor, the surgeon hardens over time into a Mad Scientist.
+Therapy and dedicated drugs are optional safeguards for difficult cases, not a new colony-wide need. Or lean into the dark side: coercion. Beat prisoners to crush their resistance, or run surgical operations (lobotomy, terror conditioning, vivisection for materials, medical experimentation for XP, crude mutilations). Every dark act marks the people involved: the victim hates their tormentor, the surgeon hardens over time into a Mad Scientist.
 
 Includes a hidden personality system that quietly shapes how colonists feel about each other.
 
 This is a core mod: everything is available from the start, no research walls.
 
-Built purely on vanilla, fully additive (Harmony Postfix only), broad compatibility with pawn mods. Requires Harmony.</description>
+Built purely on vanilla, fully additive, with broad compatibility with pawn mods. Requires Harmony.</description>
 
   <modDependencies>
     <li>

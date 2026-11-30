@@ -1,9 +1,9 @@
 # Trauma of the Rim
 
-A mental-health layer for RimWorld 1.6: colonists who live through something
-terrible can develop a trauma that, left untreated, hardens into a permanent
-trait. Heal it with therapy and drugs, or lean into coercion. Built purely on
-vanilla, fully additive.
+A passive mental-health layer for RimWorld 1.6. Most conditions recover through
+normal life and supportive relationships. Recurrent severe episodes can leave a
+lasting trait, while therapy and medication remain optional safeguards. Built
+purely on vanilla, fully additive.
 
 This repository is the source. It is here so other modders can read it, patch
 it, and build addons on top.
@@ -12,10 +12,10 @@ it, and build addons on top.
 
 - 12 mental conditions, each triggered by a coherent cause (a near-death blow,
   the death of someone close, grinding misery, an inborn predisposition).
-- A condition that is not treated in time crystallizes into a permanent trait,
-  usually an affliction, sometimes a virtue.
-- Therapy (a buildable desk, colonists treat each other) and dedicated drugs to
-  heal conditions before they set.
+- Natural recovery and event-driven social support, with no new need to manage.
+- A recurrent condition can leave a permanent trait only after six cumulative
+  days at the severe stage. Positive outcomes are the majority.
+- Optional therapy and dedicated drugs to accelerate or stabilize difficult cases.
 - A dark side: beating prisoners to break them, and surgical operations
   (lobotomy, terror conditioning, vivisection, experimentation, mutilations).
   Every dark act marks the people involved.
@@ -36,7 +36,8 @@ Useful to know before patching or writing an addon:
 
 - Every `defName` is prefixed `Trauma_`. Harmony id and root namespace are
   `fandeline.traumaoftherim`.
-- Strictly additive. Harmony usage is Postfix-only, no destructive patches, no
+- Strictly additive. Harmony patches observe completed events; social support also
+  snapshots opinions before an interaction. No destructive patches and no
   think-tree surgery. Nothing vanilla is redefined.
 - Trauma and personality only apply to pawns that are `Humanlike`, flesh
   (`RaceProps.IsFlesh`), and have `story`/`health`. Never matched on
@@ -52,8 +53,8 @@ Useful to know before patching or writing an addon:
 - New operations: define a `RecipeDef` with `ParentName="Trauma_SurgeryBase"`
   and your own worker class, or reuse the existing ones.
 - New conditions: a `HediffDef` carrying `HediffComp_Trauma` plus a
-  `ConditionExtension` describing its cause family, crystallization timer, and
-  which trait it becomes.
+  `ConditionExtension` describing its cause family, medication affinity, and
+  which lasting trait a severe recurrence can become.
 - Reacting to the mod: its `ThoughtDef`, `HediffDef`, and `TraitDef` are all
   `Trauma_`-prefixed and safe to reference from a `PatchOperation` or a
   `MayRequire` def.
