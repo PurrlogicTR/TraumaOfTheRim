@@ -1,6 +1,6 @@
 # Trauma of the Rim
 
-A passive mental-health layer for RimWorld 1.6. Most conditions recover through
+A passive mental-health layer for RimWorld 1.6 and 1.7. Most conditions recover through
 normal life and supportive relationships. Recurrent severe episodes can leave a
 lasting trait, while therapy and medication remain optional safeguards. Built
 purely on vanilla, fully additive.
@@ -26,7 +26,7 @@ core/systems mod, not gated content).
 
 ## Requirements
 
-- RimWorld 1.6
+- RimWorld 1.6 or 1.7
 - [Harmony](https://github.com/pardeike/HarmonyRimWorld) (declared as a hard
   dependency)
 
@@ -65,7 +65,9 @@ Useful to know before patching or writing an addon:
 
 ```
 About/         mod metadata
-Assemblies/    compiled DLL (committed so the mod runs without building)
+1.6/Assemblies/  compiled DLL for RimWorld 1.6 (committed so the mod runs without building)
+1.7/Assemblies/  compiled DLL for RimWorld 1.7
+Build/         1.6 project and the 1.7 build script
 Defs/          all XML definitions
 Languages/     English keys + French DefInjected
 Patches/       Harmony XML patches (PatchOperations)
@@ -80,9 +82,19 @@ Textures/      icons
 dotnet build Source/TraumaOfTheRim.csproj -c Release
 ```
 
-The DLL is written to `Assemblies/`. Close the game first, it locks the file
-while running. The project references `Krafs.Rimworld.Ref` and `Lib.Harmony`
-through NuGet.
+This builds the RimWorld 1.7 DLL into `1.7/Assemblies/`. It needs the .NET 10 SDK
+and compiles against the installed game and the Harmony mod (override the paths
+with `-p:RimWorldDir=...` and `-p:HarmonyDir=...`). Without the .NET 10 SDK,
+`Build/build-1.7.ps1` produces the same DLL with the compiler of an older SDK.
+
+The RimWorld 1.6 DLL is built from the same sources into `1.6/Assemblies/`:
+
+```
+dotnet build Build/1.6/TraumaOfTheRim.csproj -c Release
+```
+
+That project references `Krafs.Rimworld.Ref` and `Lib.Harmony` through NuGet.
+Close the game first, it locks the DLL while running.
 
 ## License
 
