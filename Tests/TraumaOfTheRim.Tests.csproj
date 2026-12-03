@@ -1,7 +1,8 @@
 <Project Sdk="Microsoft.NET.Sdk">
 
   <PropertyGroup>
-    <!-- Meme cible que le mod : RimWorld 1.6 tourne sur net472. -->
+    <!-- Cible du build 1.6 du mod (net472). La logique pure testee ici est la meme source
+         que le build 1.7 ; les tests ne chargent pas la DLL 1.7 (elle exige .NET 10). -->
     <TargetFramework>net472</TargetFramework>
     <LangVersion>latest</LangVersion>
     <IsPackable>false</IsPackable>
@@ -16,6 +17,9 @@
          Defaut = install non-Steam D:\Games\RimWorld (cf. repack de deploiement). -->
     <RimWorldManaged Condition="'$(RimWorldManaged)' == ''">D:\Games\RimWorld\RimWorldWin64_Data\Managed</RimWorldManaged>
     <RimWorldManaged Condition="!Exists('$(RimWorldManaged)')">C:\Program Files (x86)\Steam\steamapps\common\RimWorld\RimWorldWin64_Data\Managed</RimWorldManaged>
+    <!-- Copie locale du dossier Managed 1.6 (non suivie), pour un PC ou seule la 1.7 est
+         installee : la 1.7 n'a plus de dossier Managed. -->
+    <RimWorldManaged Condition="!Exists('$(RimWorldManaged)')">$(MSBuildThisFileDirectory)lib\1.6-managed</RimWorldManaged>
   </PropertyGroup>
 
   <ItemGroup>
@@ -55,8 +59,7 @@
 
   <!-- DLL RUNTIME reelles de RimWorld (corps executables). Verse fournit Def ;
        UnityEngine.CoreModule fournit Mathf. Copiees a cote des tests (Private=true)
-       pour que le runner les charge. Le build du MOD n'utilise PAS ce csproj : il
-       reference Krafs.Rimworld.Ref et reste intact. -->
+       pour que le runner les charge. Le build du MOD n'utilise PAS ce csproj. -->
   <ItemGroup>
     <Reference Include="UnityEngine.CoreModule">
       <HintPath>$(RimWorldManaged)\UnityEngine.CoreModule.dll</HintPath>
