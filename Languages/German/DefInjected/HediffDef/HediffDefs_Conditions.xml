@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- 1. PTSD / Trauma de combat -->
+  <Trauma_PTSD.label>Kampftrauma</Trauma_PTSD.label>
+  <Trauma_PTSD.description>Eine tiefe, bleibende Wunde davon, das Unüberlebbare überlebt zu haben. Der Geist bleibt in Alarmbereitschaft vor einer Bedrohung, die längst vorüber ist. Plötzliche Erinnerungen, Hypervigilanz, ein Körper, der sich weigert aufzugeben.</Trauma_PTSD.description>
+  <Trauma_PTSD.stages.0.label>frisch</Trauma_PTSD.stages.0.label>
+  <Trauma_PTSD.stages.1.label>verankert</Trauma_PTSD.stages.1.label>
+  <Trauma_PTSD.stages.2.label>schwer</Trauma_PTSD.stages.2.label>
+
+  <!-- 2. Dépression majeure -->
+  <Trauma_Depression.label>schwere Depression</Trauma_Depression.label>
+  <Trauma_Depression.description>Ein schweres, anhaltendes Grau, das alles erstickt. Energie, Freude und Hoffnung verdunsten. Ignoriert sinkt sie tiefer, und im schlimmsten Fall richtet sie sich auf die dunkelste Weise nach innen.</Trauma_Depression.description>
+  <Trauma_Depression.stages.0.label>frisch</Trauma_Depression.stages.0.label>
+  <Trauma_Depression.stages.1.label>verankert</Trauma_Depression.stages.1.label>
+  <Trauma_Depression.stages.2.label>schwer</Trauma_Depression.stages.2.label>
+
+  <!-- 3. Anxiété généralisée -->
+  <Trauma_Anxiety.label>generalisierte Angststörung</Trauma_Anxiety.label>
+  <Trauma_Anxiety.description>Ein ständiges Summen der Furcht ohne klare Quelle. Der Körper bleibt angespannt, der Geist kreist endlos um das Schlimmste. Erschöpfend, Tag für Tag zu tragen.</Trauma_Anxiety.description>
+  <Trauma_Anxiety.stages.0.label>frisch</Trauma_Anxiety.stages.0.label>
+  <Trauma_Anxiety.stages.1.label>verankert</Trauma_Anxiety.stages.1.label>
+  <Trauma_Anxiety.stages.2.label>schwer</Trauma_Anxiety.stages.2.label>
+
+  <!-- 4. Trouble panique -->
+  <Trauma_Panic.label>Panikstörung</Trauma_Panic.label>
+  <Trauma_Panic.description>Wellen verheerender Angst, die ohne Vorwarnung zuschlagen. Das Herz rast, der Atem versagt, die Welt schrumpft auf das Bedürfnis zu fliehen. Zwischen den Anfällen die Furcht vor dem nächsten.</Trauma_Panic.description>
+  <Trauma_Panic.stages.0.label>frisch</Trauma_Panic.stages.0.label>
+  <Trauma_Panic.stages.1.label>verankert</Trauma_Panic.stages.1.label>
+  <Trauma_Panic.stages.2.label>schwer</Trauma_Panic.stages.2.label>
+
+  <!-- 5. Paranoïa -->
+  <Trauma_Paranoia.label>Paranoia</Trauma_Paranoia.label>
+  <Trauma_Paranoia.description>Eine zersetzende Gewissheit, dass die anderen Schaden wollen. Vertrauen bröckelt, jede Geste gilt als Bedrohung, und die Wände rücken näher. Isolation nährt sie, und sie nährt sich von Isolation.</Trauma_Paranoia.description>
+  <Trauma_Paranoia.stages.0.label>frisch</Trauma_Paranoia.stages.0.label>
+  <Trauma_Paranoia.stages.1.label>verankert</Trauma_Paranoia.stages.1.label>
+  <Trauma_Paranoia.stages.2.label>schwer</Trauma_Paranoia.stages.2.label>
+
+  <!-- 6. Trouble bipolaire -->
+  <Trauma_Bipolar.label>bipolare Störung</Trauma_Bipolar.label>
+  <Trauma_Bipolar.description>Stimmung pendelt zwischen erdrückenden Tiefs und leichtsinnigen, hemmungslosen Hochs. Die Tiefs leeren jeden Willen; die Hochs brennen heiß und gefährlich. Stabilität ist das Schwerste, was zu halten ist.</Trauma_Bipolar.description>
+  <Trauma_Bipolar.stages.0.label>frisch</Trauma_Bipolar.stages.0.label>
+  <Trauma_Bipolar.stages.1.label>verankert</Trauma_Bipolar.stages.1.label>
+  <Trauma_Bipolar.stages.2.label>schwer</Trauma_Bipolar.stages.2.label>
+
+  <!-- 7. Épisodes dissociatifs -->
+  <Trauma_Dissociation.label>dissoziative Episoden</Trauma_Dissociation.label>
+  <Trauma_Dissociation.description>Das Selbst löst sich von der Welt. Geräusche und Bilder wirken fern, unwirklich, als geschähen sie jemand anderem. Der Körper bewegt sich weiter, während die Person ganz weit weg ist.</Trauma_Dissociation.description>
+  <Trauma_Dissociation.stages.0.label>frisch</Trauma_Dissociation.stages.0.label>
+  <Trauma_Dissociation.stages.1.label>verankert</Trauma_Dissociation.stages.1.label>
+  <Trauma_Dissociation.stages.2.label>schwer</Trauma_Dissociation.stages.2.label>
+
+  <!-- 8. Cauchemars chroniques -->
+  <Trauma_Nightmares.label>chronische Albträume</Trauma_Nightmares.label>
+  <Trauma_Nightmares.description>Der Schlaf bringt keine Ruhe, nur dieselben Schrecken, Nacht für Nacht aufs Neue durchgespielt. Erschöpft aufwachen, die Dunkelheit fürchten, der Körper erholt sich nie wirklich. Schlechter Schlaf nährt schlechte Tage, die noch schlechteren Schlaf nähren.</Trauma_Nightmares.description>
+  <Trauma_Nightmares.stages.0.label>frisch</Trauma_Nightmares.stages.0.label>
+  <Trauma_Nightmares.stages.1.label>verankert</Trauma_Nightmares.stages.1.label>
+  <Trauma_Nightmares.stages.2.label>schwer</Trauma_Nightmares.stages.2.label>
+
+  <!-- 9. Choc de combat -->
+  <Trauma_CombatShock.label>Kampfschock</Trauma_CombatShock.label>
+  <Trauma_CombatShock.description>Die rohen Nachwirkungen der Gewalt, die noch durch den Körper rasen. Die Hände zittern, die Ohren pfeifen, der Geist kämpft weiter in einer Schlacht, die längst vorbei ist. Es klingt mit Ruhe und Sicherheit ab, es sei denn, die Kämpfe beginnen von Neuem.</Trauma_CombatShock.description>
+  <Trauma_CombatShock.stages.0.label>am Abklingen</Trauma_CombatShock.stages.0.label>
+  <Trauma_CombatShock.stages.1.label>erschüttert</Trauma_CombatShock.stages.1.label>
+  <Trauma_CombatShock.stages.2.label>zitternd</Trauma_CombatShock.stages.2.label>
+
+  <!-- 10. Terreur du vide -->
+  <Trauma_VoidTerror.label>Schrecken der Leere</Trauma_VoidTerror.label>
+  <Trauma_VoidTerror.description>Eine Wunde davon, etwas erblickt zu haben, das der Geist niemals fassen sollte. Seine Gestalt bleibt hinter den Augen. Die Vernunft bietet keine Zuflucht, und gewöhnliche Medizin rührt kaum daran.</Trauma_VoidTerror.description>
+  <Trauma_VoidTerror.stages.0.label>heimgesucht</Trauma_VoidTerror.stages.0.label>
+  <Trauma_VoidTerror.stages.1.label>zerfallend</Trauma_VoidTerror.stages.1.label>
+  <Trauma_VoidTerror.stages.2.label>gebrochen</Trauma_VoidTerror.stages.2.label>
+
+  <!-- 11. Culpabilité du survivant -->
+  <Trauma_SurvivorGuilt.label>Überlebensschuld</Trauma_SurvivorGuilt.label>
+  <Trauma_SurvivorGuilt.description>Die unerträgliche Last, gelebt zu haben, als die anderen es nicht taten. Ihre Gesichter kehren in den stillen Momenten zurück und stellen eine Frage ohne Antwort. Es lässt langsam nach, mit der Zeit und der Zuwendung anderer.</Trauma_SurvivorGuilt.description>
+  <Trauma_SurvivorGuilt.stages.0.label>frisch</Trauma_SurvivorGuilt.stages.0.label>
+  <Trauma_SurvivorGuilt.stages.1.label>verankert</Trauma_SurvivorGuilt.stages.1.label>
+  <Trauma_SurvivorGuilt.stages.2.label>schwer</Trauma_SurvivorGuilt.stages.2.label>
+
+  <!-- 12. Ferveur destructrice -->
+  <Trauma_Fervor.label>zerstörerischer Eifer</Trauma_Fervor.label>
+  <Trauma_Fervor.description>Eine glühende Überzeugung, die ihre Grenzen überschritten hat. Der Geist fühlt sich klar, gerecht und unaufhaltsam, während die Hände nach dem Untergang greifen. Von innen fühlt es sich nicht wie Leiden an, was es gefährlich macht.</Trauma_Fervor.description>
+  <Trauma_Fervor.stages.0.label>entflammend</Trauma_Fervor.stages.0.label>
+  <Trauma_Fervor.stages.1.label>in Flammen</Trauma_Fervor.stages.1.label>
+  <Trauma_Fervor.stages.2.label>lodernd</Trauma_Fervor.stages.2.label>
+
+</LanguageData>

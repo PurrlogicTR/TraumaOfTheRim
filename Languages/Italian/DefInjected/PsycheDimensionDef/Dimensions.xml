@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+
+  <!-- Psyche Core - le 6 dimensioni (Fase 5: IT). -->
+
+  <Psyche_Dimension_Openness.label>apertura</Psyche_Dimension_Openness.label>
+  <Psyche_Dimension_Openness.description>Apertura all'esperienza: immaginazione, curiosità e gusto per il pensiero astratto.</Psyche_Dimension_Openness.description>
+
+  <Psyche_Dimension_Conscientiousness.label>coscienziosità</Psyche_Dimension_Conscientiousness.label>
+  <Psyche_Dimension_Conscientiousness.description>Coscienziosità: impegno, ordine e autodisciplina.</Psyche_Dimension_Conscientiousness.description>
+
+  <Psyche_Dimension_Extraversion.label>estroversione</Psyche_Dimension_Extraversion.label>
+  <Psyche_Dimension_Extraversion.description>Estroversione: socievolezza, sicurezza di sé ed entusiasmo rivolto agli altri.</Psyche_Dimension_Extraversion.description>
+
+  <Psyche_Dimension_Agreeableness.label>gradevolezza</Psyche_Dimension_Agreeableness.label>
+  <Psyche_Dimension_Agreeableness.description>Gradevolezza: compassione, cooperazione e umiltà.</Psyche_Dimension_Agreeableness.description>
+
+  <Psyche_Dimension_Neuroticism.label>nevroticismo</Psyche_Dimension_Neuroticism.label>
+  <Psyche_Dimension_Neuroticism.description>Nevroticismo: ansia, volatilità e pessimismo.</Psyche_Dimension_Neuroticism.description>
+
+  <Psyche_Dimension_Wound.label>ferita</Psyche_Dimension_Wound.label>
+  <Psyche_Dimension_Wound.description>La ferita: fiducia, autostima e ancoraggio. La dimensione che il motore del trauma forgia e legge.</Psyche_Dimension_Wound.description>
+
+</LanguageData>

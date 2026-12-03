@@ -11,19 +11,18 @@ namespace TraumaOfTheRim
     // A l'ingestion : pour chaque hediff du pawn portant une ConditionExtension, on regarde
     // si le <chemical> de CE medoc figure dans la condition :
     //   - helpedByChemicals   -> on ALLEGE la severity (delta negatif)
-    //   - worsenedByChemicals  -> on AGGRAVE la severity (delta positif)
+    // Un produit non adapte ne fait rien : les couts vanilla et la tolerance suffisent.
     // La source de verite est la CONDITION (data-driven cote HediffDef), pas le doer : un
     // seul medoc agit differemment selon ce que porte le pawn, sans table locale a maintenir.
     //
-    // Signature confirmee (RimWorld 1.6.4850) :
+    // Signature confirmee (decompile 1.6.4850) :
     //   protected abstract void DoIngestionOutcomeSpecial(Pawn pawn, Thing ingested, int ingestedCount)
     public class IngestionOutcomeDoer_TraumaModulate : IngestionOutcomeDoer
     {
         // Famille du medoc. Croisee avec les listes de la condition. Rempli en XML.
         public ChemicalDef chemical;
 
-        // Amplitude par dose. Le signe vient de la liste qui matche (aide = -, aggrave = +),
-        // donc on garde des magnitudes positives ici et on applique le signe au moment du calcul.
+        // L'ancien champ d'aggravation reste chargeable pour compatibilite XML.
         public float helpSeverityPerDose = 0.15f;
         public float worsenSeverityPerDose = 0.10f;
 
@@ -60,21 +59,17 @@ namespace TraumaOfTheRim
                 {
                     delta -= helpSeverityPerDose * count * scale;
                 }
-                if (ext.worsenedByChemicals != null && ext.worsenedByChemicals.Contains(chemical))
-                {
-                    delta += worsenSeverityPerDose * count * scale;
-                }
-
                 if (delta == 0f)
                 {
                     continue;
                 }
 
-                // Le setter de Severity clamp sur def.minSeverity/maxSeverity (confirme sur le jeu).
-                h.Severity = h.Severity + delta;
+                bool innate = ext.causeFamily == TraumaCauseFamily.Innate;
+                float minimum = innate ? h.def.initialSeverity : 0f;
+                h.Severity = Mathf.Max(minimum, h.Severity + delta);
 
                 // Allegement qui resorbe la condition : on retire le hediff comme le fait la therapie.
-                if (delta < 0f && h.Severity <= RemovalThreshold)
+                if (!innate && delta < 0f && h.Severity <= RemovalThreshold)
                 {
                     pawn.health.RemoveHediff(h);
                 }

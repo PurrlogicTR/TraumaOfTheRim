@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+
+  <Trauma_Vivisected.label>vivisecado</Trauma_Vivisected.label>
+  <Trauma_Vivisected.description>Abierto y desollado aún con vida. Lo que queda apenas funciona.</Trauma_Vivisected.description>
+
+  <Trauma_AcidScars.label>cicatrices de ácido</Trauma_AcidScars.label>
+  <Trauma_AcidScars.description>El rostro fue corroído por el ácido. Las cicatrices son permanentes.</Trauma_AcidScars.description>
+
+  <Trauma_Crippled.label>lisiado</Trauma_Crippled.label>
+  <Trauma_Crippled.description>Huesos rotos a propósito y soldados torcidos. La movilidad nunca vuelve del todo.</Trauma_Crippled.description>
+
+</LanguageData>

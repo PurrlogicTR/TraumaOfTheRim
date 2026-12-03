@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+
+  <Trauma_Op_Vivisect.label>생체 해부하기</Trauma_Op_Vivisect.label>
+  <Trauma_Op_Vivisect.description>살아 있는 대상을 절개하여 쓸 만한 물질을 채취합니다. 불구로 만들거나 죽이며, 뉴트로아민과 케미퓨얼을 얻습니다. 이 작업으로 엄청난 것을 배웁니다.</Trauma_Op_Vivisect.description>
+  <Trauma_Op_Vivisect.jobString>생체 해부 진행 중.</Trauma_Op_Vivisect.jobString>
+
+  <Trauma_Op_Experiment.label>의학 실험</Trauma_Op_Experiment.label>
+  <Trauma_Op_Experiment.description>포획한 신체에 거친 실험을 진행합니다. 외과의가 엄청난 것을 배우고 대상은 부상을 입지만 살아남습니다. 반복 가능합니다.</Trauma_Op_Experiment.description>
+  <Trauma_Op_Experiment.jobString>대상에게 실험 진행 중.</Trauma_Op_Experiment.jobString>
+
+  <Trauma_Op_AcidFace.label>산으로 얼굴 훼손하기</Trauma_Op_AcidFace.label>
+  <Trauma_Op_AcidFace.description>대상의 얼굴을 산으로 태웁니다. 영구적인 흉터와 오래가는 트라우마를 남깁니다.</Trauma_Op_AcidFace.description>
+  <Trauma_Op_AcidFace.jobString>산으로 얼굴을 태우는 중.</Trauma_Op_AcidFace.jobString>
+
+  <Trauma_Op_Cripple.label>불구로 만들기</Trauma_Op_Cripple.label>
+  <Trauma_Op_Cripple.description>대상의 다리를 부러뜨려 비뚤어진 채로 다시 붙게 둡니다. 오래가는 운동 능력 손실과 트라우마를 남깁니다.</Trauma_Op_Cripple.description>
+  <Trauma_Op_Cripple.jobString>다리를 훼손하는 중.</Trauma_Op_Cripple.jobString>
+
+</LanguageData>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Trauma_PsychCrisis : événement storyteller -->
+  <Trauma_PsychCrisis.label>психологический кризис</Trauma_PsychCrisis.label>
+  <Trauma_PsychCrisis.letterLabel>Психологический кризис</Trauma_PsychCrisis.letterLabel>
+  <Trauma_PsychCrisis.letterText>Груз прошлого настигает {PAWN_labelShort}. В колонии разражается кризис.</Trauma_PsychCrisis.letterText>
+
+</LanguageData>

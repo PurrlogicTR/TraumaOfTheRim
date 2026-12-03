@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Trauma_Acute : trauma acuto transitorio -->
+  <Trauma_Acute.label>trauma acuto</Trauma_Acute.label>
+  <Trauma_Acute.description>Una ferita psicologica fresca. Ancora viva e instabile. Senza trattamento, può cronicizzarsi in qualcosa di permanente; curata in tempo, svanisce.</Trauma_Acute.description>
+  <Trauma_Acute.stages.0.label>recente</Trauma_Acute.stages.0.label>
+  <Trauma_Acute.stages.1.label>radicato</Trauma_Acute.stages.1.label>
+  <Trauma_Acute.stages.2.label>grave</Trauma_Acute.stages.2.label>
+
+  <!-- Trauma_Hediff_Tranquil : effetto droga sedativo -->
+  <Trauma_Hediff_Tranquil.label>tranquil</Trauma_Hediff_Tranquil.label>
+  <Trauma_Hediff_Tranquil.description>Un leggero velo calmante. La mente è più difficile da scuotere finché l'effetto dura.</Trauma_Hediff_Tranquil.description>
+
+  <!-- Trauma_Hediff_AntidepressantActive : effetto prolungato antidepressivo -->
+  <Trauma_Hediff_AntidepressantActive.label>antidepressivo</Trauma_Hediff_AntidepressantActive.label>
+  <Trauma_Hediff_AntidepressantActive.description>Antidepressivo nel sangue. Finché persiste, allevia progressivamente gli stati depressivi.</Trauma_Hediff_AntidepressantActive.description>
+
+  <!-- Trauma_Hediff_StabilizerActive : effetto prolungato stabilizzatore -->
+  <Trauma_Hediff_StabilizerActive.label>stabilizzatore dell'umore</Trauma_Hediff_StabilizerActive.label>
+  <Trauma_Hediff_StabilizerActive.description>Stabilizzatore dell'umore nel sangue. Finché persiste, smorza progressivamente i cicli dell'umore.</Trauma_Hediff_StabilizerActive.description>
+
+</LanguageData>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+
+  <Trauma_Vivisected.label>생체 해부됨</Trauma_Vivisected.label>
+  <Trauma_Vivisected.description>살아 있는 채로 절개되어 적출당했습니다. 남은 것은 간신히 기능합니다.</Trauma_Vivisected.description>
+
+  <Trauma_AcidScars.label>산성 흉터</Trauma_AcidScars.label>
+  <Trauma_AcidScars.description>얼굴이 산에 녹아내렸습니다. 흉터는 영구적입니다.</Trauma_AcidScars.description>
+
+  <Trauma_Crippled.label>불구가 됨</Trauma_Crippled.label>
+  <Trauma_Crippled.description>고의로 뼈가 부러진 뒤 비뚤어진 채로 다시 붙었습니다. 운동 능력은 결코 온전히 돌아오지 않습니다.</Trauma_Crippled.description>
+
+</LanguageData>

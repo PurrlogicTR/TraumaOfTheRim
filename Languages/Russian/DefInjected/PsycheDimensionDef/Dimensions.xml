@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+
+  <!-- Psyche Core - 6 измерений (Фаза 5: RU). -->
+
+  <Psyche_Dimension_Openness.label>открытость</Psyche_Dimension_Openness.label>
+  <Psyche_Dimension_Openness.description>Открытость опыту: воображение, любознательность и склонность к абстрактному мышлению.</Psyche_Dimension_Openness.description>
+
+  <Psyche_Dimension_Conscientiousness.label>добросовестность</Psyche_Dimension_Conscientiousness.label>
+  <Psyche_Dimension_Conscientiousness.description>Добросовестность: усердие, порядок и самодисциплина.</Psyche_Dimension_Conscientiousness.description>
+
+  <Psyche_Dimension_Extraversion.label>экстраверсия</Psyche_Dimension_Extraversion.label>
+  <Psyche_Dimension_Extraversion.description>Экстраверсия: общительность, напористость и обращённый вовне запал.</Psyche_Dimension_Extraversion.description>
+
+  <Psyche_Dimension_Agreeableness.label>доброжелательность</Psyche_Dimension_Agreeableness.label>
+  <Psyche_Dimension_Agreeableness.description>Доброжелательность: сострадание, готовность к сотрудничеству и скромность.</Psyche_Dimension_Agreeableness.description>
+
+  <Psyche_Dimension_Neuroticism.label>нейротизм</Psyche_Dimension_Neuroticism.label>
+  <Psyche_Dimension_Neuroticism.description>Нейротизм: тревожность, вспыльчивость и пессимизм.</Psyche_Dimension_Neuroticism.description>
+
+  <Psyche_Dimension_Wound.label>рана</Psyche_Dimension_Wound.label>
+  <Psyche_Dimension_Wound.description>Рана: доверие, самооценка и заземлённость. Измерение, которое куёт и считывает механизм травмы.</Psyche_Dimension_Wound.description>
+
+</LanguageData>

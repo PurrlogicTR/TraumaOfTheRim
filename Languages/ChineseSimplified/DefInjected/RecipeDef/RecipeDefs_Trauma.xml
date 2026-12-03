@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Trauma_Op_NeuralImplant -->
+  <Trauma_Op_NeuralImplant.label>安装神经植入体</Trauma_Op_NeuralImplant.label>
+  <Trauma_Op_NeuralImplant.description>植入一个能在对象身上引发可控创伤反应的神经装置。结果难以预料。</Trauma_Op_NeuralImplant.description>
+  <Trauma_Op_NeuralImplant.jobString>正在安装神经植入体。</Trauma_Op_NeuralImplant.jobString>
+
+</LanguageData>

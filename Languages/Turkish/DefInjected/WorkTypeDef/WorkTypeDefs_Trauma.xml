@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Trauma_Therapy : métier de thérapeute -->
+  <Trauma_Therapy.labelShort>terapi</Trauma_Therapy.labelShort>
+  <Trauma_Therapy.pawnLabel>terapist</Trauma_Therapy.pawnLabel>
+  <Trauma_Therapy.gerundLabel>terapi yapmak</Trauma_Therapy.gerundLabel>
+  <Trauma_Therapy.description>Travma yaşamış kolonistlerle terapi seansları yürüterek ruhsal yüklerini hafifletmek. İyi bir terapistin hem tıbbi bilgiye hem de sosyal becerilere ihtiyacı vardır.</Trauma_Therapy.description>
+  <Trauma_Therapy.verb>terapi yapmak</Trauma_Therapy.verb>
+
+</LanguageData>

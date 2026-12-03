@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+
+  <Trauma_Thought_WasInterrogated.stages.0.label>допрошен</Trauma_Thought_WasInterrogated.stages.0.label>
+  <Trauma_Thought_WasInterrogated.stages.0.description>Они разобрали меня вопросами. Я всё ещё это чувствую.</Trauma_Thought_WasInterrogated.stages.0.description>
+
+  <Trauma_Thought_GotImplant.stages.0.label>что-то в моей голове</Trauma_Thought_GotImplant.stages.0.label>
+  <Trauma_Thought_GotImplant.stages.0.description>Они вживили в меня что-то. Я уже не вполне чувствую себя собой.</Trauma_Thought_GotImplant.stages.0.description>
+
+  <Trauma_Thought_DidInterrogation.stages.0.label>я сломал человека</Trauma_Thought_DidInterrogation.stages.0.label>
+  <Trauma_Thought_DidInterrogation.stages.0.description>Сегодня я сломал человека, намеренно. Это стоит у меня поперёк горла.</Trauma_Thought_DidInterrogation.stages.0.description>
+
+  <Trauma_Thought_DidImplant.stages.0.label>я экспериментировал над человеком</Trauma_Thought_DidImplant.stages.0.label>
+  <Trauma_Thought_DidImplant.stages.0.description>Я ковырялся в том, что делает человека самим собой. Это было гадко.</Trauma_Thought_DidImplant.stages.0.description>
+
+  <Trauma_Thought_DidTherapy.stages.0.label>я помог кому-то исцелиться</Trauma_Thought_DidTherapy.stages.0.label>
+  <Trauma_Thought_DidTherapy.stages.0.description>Сегодня я помог кому-то вернуться с края. Это важно.</Trauma_Thought_DidTherapy.stages.0.description>
+
+</LanguageData>

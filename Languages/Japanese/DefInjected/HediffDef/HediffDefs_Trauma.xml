@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Trauma_Acute : trauma aigu transitoire -->
+  <Trauma_Acute.label>急性トラウマ</Trauma_Acute.label>
+  <Trauma_Acute.description>新しい心理的な傷。まだ生々しく不安定だ。治療しなければ永続的な何かへと固着しかねないが、早めに手当てすれば消えていく。</Trauma_Acute.description>
+  <Trauma_Acute.stages.0.label>新しい</Trauma_Acute.stages.0.label>
+  <Trauma_Acute.stages.1.label>根を張った</Trauma_Acute.stages.1.label>
+  <Trauma_Acute.stages.2.label>重度</Trauma_Acute.stages.2.label>
+
+  <!-- Trauma_Hediff_Tranquil : effet drogue sédatif -->
+  <Trauma_Hediff_Tranquil.label>鎮静</Trauma_Hediff_Tranquil.label>
+  <Trauma_Hediff_Tranquil.description>かすかに心を和らげる覆い。効果が続く間は、心が揺るがされにくくなる。</Trauma_Hediff_Tranquil.description>
+
+  <!-- Trauma_Hediff_AntidepressantActive : effet prolongé antidépresseur -->
+  <Trauma_Hediff_AntidepressantActive.label>抗うつ薬</Trauma_Hediff_AntidepressantActive.label>
+  <Trauma_Hediff_AntidepressantActive.description>血中に抗うつ薬がある。残っている間、抑うつ状態を徐々に和らげる。</Trauma_Hediff_AntidepressantActive.description>
+
+  <!-- Trauma_Hediff_StabilizerActive : effet prolongé stabilisateur -->
+  <Trauma_Hediff_StabilizerActive.label>気分安定薬</Trauma_Hediff_StabilizerActive.label>
+  <Trauma_Hediff_StabilizerActive.description>血中に気分安定薬がある。残っている間、気分の循環を徐々に和らげる。</Trauma_Hediff_StabilizerActive.description>
+
+</LanguageData>

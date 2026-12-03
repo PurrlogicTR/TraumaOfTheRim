@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+
+  <Trauma_Aura_Optimist.stages.0.label>blisko kogoś optymistycznego</Trauma_Aura_Optimist.stages.0.label>
+  <Trauma_Aura_Optimist.stages.0.description>Przebywanie z otwarcie optymistycznym kolonistą podnosi na duchu.</Trauma_Aura_Optimist.stages.0.description>
+
+  <Trauma_Aura_Pessimist.stages.0.label>blisko kogoś pesymistycznego</Trauma_Aura_Pessimist.stages.0.label>
+  <Trauma_Aura_Pessimist.stages.0.description>Przebywanie z wiecznie pesymistycznym kolonistą dołuje.</Trauma_Aura_Pessimist.stages.0.description>
+
+</LanguageData>

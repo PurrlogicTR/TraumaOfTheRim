@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Trauma_PsychCrisis : événement storyteller -->
+  <Trauma_PsychCrisis.label>psikolojik kriz</Trauma_PsychCrisis.label>
+  <Trauma_PsychCrisis.letterLabel>Psikolojik kriz</Trauma_PsychCrisis.letterLabel>
+  <Trauma_PsychCrisis.letterText>Geçmişin ağırlığı {PAWN_labelShort} adlı kişiye yetişiyor. Kolonide bir kriz patlak veriyor.</Trauma_PsychCrisis.letterText>
+
+</LanguageData>

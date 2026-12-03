@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Trauma_Therapy : profissao de terapeuta -->
+  <Trauma_Therapy.labelShort>terapia</Trauma_Therapy.labelShort>
+  <Trauma_Therapy.pawnLabel>terapeuta</Trauma_Therapy.pawnLabel>
+  <Trauma_Therapy.gerundLabel>fazendo terapia</Trauma_Therapy.gerundLabel>
+  <Trauma_Therapy.description>Conduzir sessões de terapia com os colonos traumatizados para aliviar o fardo mental deles. Um bom terapeuta precisa tanto de conhecimento médico quanto de habilidades sociais.</Trauma_Therapy.description>
+  <Trauma_Therapy.verb>fazer terapia</Trauma_Therapy.verb>
+
+</LanguageData>

@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Onglet "Psyche" de la fiche du colon (labelKey de l'ITab). -->
+  <Trauma_TabPsyche>Psique</Trauma_TabPsyche>
+
+  <!-- Pharmacologie : libelles de l'infobulle de stats des medocs psychiatriques. -->
+  <Trauma_PsychiatricAction>Acción psiquiátrica</Trauma_PsychiatricAction>
+  <Trauma_PsychiatricActionDesc>Este medicamento actúa sobre los trastornos psiquiátricos. Su efecto depende de lo que padezca el paciente: alivia algunas afecciones y puede agravar otras. Consulta cada afección para saber qué fármacos la ayudan o la perjudican.</Trauma_PsychiatricActionDesc>
+
+  <!-- Alerte break imminent + incident crise. Cles consommees par le C# (Alert, IncidentWorker). -->
+  <Trauma_AlertBreakImminent>Crisis mental inminente</Trauma_AlertBreakImminent>
+  <Trauma_AlertBreakImminentDesc>{0} está al borde de un colapso provocado por su trauma.</Trauma_AlertBreakImminentDesc>
+  <Trauma_CrisisReason>El trauma de {0} resurge con violencia.</Trauma_CrisisReason>
+  <Trauma_CalmAttempt>Intentar calmar</Trauma_CalmAttempt>
+  <Trauma_HadTherapyLabel>tuvo una sesión de terapia</Trauma_HadTherapyLabel>
+
+  <!-- Strings UI de l'onglet Psyche (TraumaCardUtility) -->
+  <Trauma_UI_NoConditions>No hay trastornos mentales activos.</Trauma_UI_NoConditions>
+  <Trauma_UI_MoreInfo>Más información</Trauma_UI_MoreInfo>
+  <Trauma_UI_Severity>Gravedad </Trauma_UI_Severity>
+  <Trauma_UI_HardensIn>  -  se endurece en ~</Trauma_UI_HardensIn>
+  <Trauma_UI_Days>d</Trauma_UI_Days>
+  <Trauma_UI_HelpedBy>Aliviado por</Trauma_UI_HelpedBy>
+  <Trauma_UI_WorsenedBy>Agravado por</Trauma_UI_WorsenedBy>
+  <Trauma_UI_DetailSeverity>Gravedad: </Trauma_UI_DetailSeverity>
+  <Trauma_UI_DetailHardensIn>Se endurece en un rasgo permanente en ~</Trauma_UI_DetailHardensIn>
+  <Trauma_UI_DetailHardensSuffix> días si no se trata.</Trauma_UI_DetailHardensSuffix>
+
+  <!-- Lettres d'emergence d'une condition (modele causal) -->
+  <Trauma_Letter_Label>Trauma psíquico: {0}</Trauma_Letter_Label>
+  <Trauma_Letter_Text>{0} {1}. {2} se está instalando.</Trauma_Letter_Text>
+  <Trauma_Cause_NearDeath>rozó la muerte</Trauma_Cause_NearDeath>
+  <Trauma_Cause_Loss>no logra superar la pérdida de un ser querido</Trauma_Cause_Loss>
+  <Trauma_Cause_Misery>se hunde tras días de desesperación</Trauma_Cause_Misery>
+  <Trauma_Cause_Stress>se quiebra bajo una tensión que no cesa</Trauma_Cause_Stress>
+  <Trauma_Cause_Social>se encierra en la desconfianza</Trauma_Cause_Social>
+
+  <!-- Need de stabilite psychique (onglet Besoins) -->
+  <Trauma_Need_Stability_Breakdown>Presión en aumento - desesperación {0}, tensión {1}, desconfianza {2}</Trauma_Need_Stability_Breakdown>
+
+  <!-- Personnalite (Module B) : axes, poles, bloc de l'onglet Psyche, notification de bascule -->
+  <Trauma_Pers_Header>Personalidad</Trauma_Pers_Header>
+  <Trauma_Pers_Balanced>equilibrado</Trauma_Pers_Balanced>
+  <Trauma_Pers_Pending>Leyendo la personalidad...</Trauma_Pers_Pending>
+
+  <Trauma_Pers_Resilience>Resiliencia</Trauma_Pers_Resilience>
+  <Trauma_Pers_Resilience_Neg>Frágil</Trauma_Pers_Resilience_Neg>
+  <Trauma_Pers_Resilience_Pos>Curtido</Trauma_Pers_Resilience_Pos>
+
+  <Trauma_Pers_Temperament>Temperamento</Trauma_Pers_Temperament>
+  <Trauma_Pers_Temperament_Neg>Tranquilo</Trauma_Pers_Temperament_Neg>
+  <Trauma_Pers_Temperament_Pos>Iracundo</Trauma_Pers_Temperament_Pos>
+
+  <Trauma_Pers_Sociability>Sociabilidad</Trauma_Pers_Sociability>
+  <Trauma_Pers_Sociability_Neg>Solitario</Trauma_Pers_Sociability_Neg>
+  <Trauma_Pers_Sociability_Pos>Sociable</Trauma_Pers_Sociability_Pos>
+
+  <Trauma_Pers_Optimism>Optimismo</Trauma_Pers_Optimism>
+  <Trauma_Pers_Optimism_Neg>Pesimista</Trauma_Pers_Optimism_Neg>
+  <Trauma_Pers_Optimism_Pos>Optimista</Trauma_Pers_Optimism_Pos>
+
+  <Trauma_Personality_Shift>{0} ha cambiado: {1}.</Trauma_Personality_Shift>
+
+  <!-- Dimensions psychologiques (Module C) : tags + récap compatibilité -->
+  <Trauma_Psy_Empathy>Empatía</Trauma_Psy_Empathy>
+  <Trauma_Psy_Honesty>Honestidad</Trauma_Psy_Honesty>
+  <Trauma_Psy_Ambition>Ambición</Trauma_Psy_Ambition>
+  <Trauma_Psy_Empathy_Pos>Compasivo</Trauma_Psy_Empathy_Pos>
+  <Trauma_Psy_Empathy_Neg>Brutal</Trauma_Psy_Empathy_Neg>
+  <Trauma_Psy_Honesty_Pos>Honesto</Trauma_Psy_Honesty_Pos>
+  <Trauma_Psy_Honesty_Neg>Manipulador</Trauma_Psy_Honesty_Neg>
+  <Trauma_Psy_Ambition_Pos>Ambicioso</Trauma_Psy_Ambition_Pos>
+  <Trauma_Psy_Ambition_Neg>Despreocupado</Trauma_Psy_Ambition_Neg>
+  <Trauma_Psy_Tags>Psique:</Trauma_Psy_Tags>
+  <Trauma_Psy_Affinity>Conecta con {0}</Trauma_Psy_Affinity>
+  <Trauma_Psy_Clash>Choca con {0}</Trauma_Psy_Clash>
+
+  <!-- Module D : Mad Scientist surgeon arc -->
+  <Trauma_MadScience_LetterLabel>{0} ha cambiado</Trauma_MadScience_LetterLabel>
+  <Trauma_MadScience_LetterText>Las operaciones están dejando su huella en {0}. Manos más firmes, y un corazón más frío.</Trauma_MadScience_LetterText>
+  <Trauma_MadScience_BreakReason>{0} se desmorona por un instante.</Trauma_MadScience_BreakReason>
+  <Trauma_MadScience_Mastery>Maestría del cirujano</Trauma_MadScience_Mastery>
+  <Trauma_MadScience_OpsLine>Operaciones: {0}</Trauma_MadScience_OpsLine>
+  <Trauma_MadScience_Tier1>Clínico</Trauma_MadScience_Tier1>
+  <Trauma_MadScience_Tier2>A sangre fría</Trauma_MadScience_Tier2>
+  <Trauma_MadScience_Tier3>Trastornado</Trauma_MadScience_Tier3>
+
+  <!-- Module D (Slice 2) : conditionnement -->
+  <Trauma_Terrorized_LetterLabel>{0} está aterrorizado</Trauma_Terrorized_LetterLabel>
+  <Trauma_Terrorized_LetterText>{0} ha sido quebrado por un terror prolongado. Ahora dócil, y lento, y nunca del todo presente.</Trauma_Terrorized_LetterText>
+
+  <!-- Onglets de la fiche du colon + alerte double systeme de personnalite -->
+  <Trauma_Tab_Personality>Personalidad</Trauma_Tab_Personality>
+  <Trauma_Tab_Conditions>Trastornos</Trauma_Tab_Conditions>
+  <Trauma_AlertRimpsyche>Dos sistemas de personalidad</Trauma_AlertRimpsyche>
+  <Trauma_AlertRimpsycheDesc>Rimpsyche está activo junto con la capa de personalidad de Trauma of the Rim. Ambos sistemas moldean a tus colonos a la vez, lo que puede resultar redundante. Para evitar el solapamiento, desactiva la capa de personalidad de Trauma of the Rim en sus opciones del mod.</Trauma_AlertRimpsycheDesc>
+
+  <!-- Strings UI de l'onglet Psyche (lecture de personnalite) -->
+  <Psyche_UI_NotableTraits>Rasgos destacados</Psyche_UI_NotableTraits>
+  <Psyche_UI_Balanced>equilibrado</Psyche_UI_Balanced>
+  <Psyche_UI_Int_Slight>ligeramente</Psyche_UI_Int_Slight>
+  <Psyche_UI_Int_Moderate>bastante</Psyche_UI_Int_Moderate>
+  <Psyche_UI_Int_Marked>muy</Psyche_UI_Int_Marked>
+  <Psyche_UI_Int_Extreme>extremadamente</Psyche_UI_Int_Extreme>
+
+</LanguageData>

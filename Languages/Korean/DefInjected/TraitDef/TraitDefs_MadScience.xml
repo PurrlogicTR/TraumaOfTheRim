@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+
+  <!-- Trauma_MadScience : arc du chirurgien. degreeDatas dans l'ordre du XML (1/2/3). -->
+  <Trauma_MadScience.degreeDatas.0.label>임상적</Trauma_MadScience.degreeDatas.0.label>
+  <Trauma_MadScience.degreeDatas.0.description>[PAWN_nameDef]은(는) 충분히 많이 절개해 본 끝에 더는 움찔하지 않습니다. 작업은 조금 더 빨라지고, 대화는 조금 더 차가워집니다.</Trauma_MadScience.degreeDatas.0.description>
+
+  <Trauma_MadScience.degreeDatas.1.label>냉혈한</Trauma_MadScience.degreeDatas.1.label>
+  <Trauma_MadScience.degreeDatas.1.description>[PAWN_nameDef]은(는) 더 이상 수술대 위에서 한 사람을 보지 않고, 그저 풀어야 할 문제를 봅니다. 안정된 손, 굳건한 신경, 그리고 남들이 느끼는 냉기.</Trauma_MadScience.degreeDatas.1.description>
+
+  <Trauma_MadScience.degreeDatas.2.label>광기 어린</Trauma_MadScience.degreeDatas.2.label>
+  <Trauma_MadScience.degreeDatas.2.description>[PAWN_nameDef]은(는) 메스 앞에서는 탁월하지만, 더는 온전히 거기 있지 않습니다. 이제 [PAWN_objective]에게 의미가 남은 것은 작업뿐입니다.</Trauma_MadScience.degreeDatas.2.description>
+
+</LanguageData>

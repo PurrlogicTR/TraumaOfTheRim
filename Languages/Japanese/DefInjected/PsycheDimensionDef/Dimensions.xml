@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+
+  <!-- Psyche Core - 6つの次元 (Phase 5 : JP)。 -->
+
+  <Psyche_Dimension_Openness.label>開放性</Psyche_Dimension_Openness.label>
+  <Psyche_Dimension_Openness.description>経験への開放性：想像力、好奇心、そして抽象的な思考を好む傾向。</Psyche_Dimension_Openness.description>
+
+  <Psyche_Dimension_Conscientiousness.label>誠実性</Psyche_Dimension_Conscientiousness.label>
+  <Psyche_Dimension_Conscientiousness.description>誠実性：勤勉さ、秩序、そして自己規律。</Psyche_Dimension_Conscientiousness.description>
+
+  <Psyche_Dimension_Extraversion.label>外向性</Psyche_Dimension_Extraversion.label>
+  <Psyche_Dimension_Extraversion.description>外向性：社交性、自己主張、そして外へ向かう活力。</Psyche_Dimension_Extraversion.description>
+
+  <Psyche_Dimension_Agreeableness.label>協調性</Psyche_Dimension_Agreeableness.label>
+  <Psyche_Dimension_Agreeableness.description>協調性：思いやり、協力、そして謙虚さ。</Psyche_Dimension_Agreeableness.description>
+
+  <Psyche_Dimension_Neuroticism.label>神経症的傾向</Psyche_Dimension_Neuroticism.label>
+  <Psyche_Dimension_Neuroticism.description>神経症的傾向：不安、感情の起伏、そして悲観。</Psyche_Dimension_Neuroticism.description>
+
+  <Psyche_Dimension_Wound.label>心の傷</Psyche_Dimension_Wound.label>
+  <Psyche_Dimension_Wound.description>心の傷：信頼、自尊心、そして自我の安定。トラウマのエンジンが形づくり、読み取る次元。</Psyche_Dimension_Wound.description>
+
+</LanguageData>

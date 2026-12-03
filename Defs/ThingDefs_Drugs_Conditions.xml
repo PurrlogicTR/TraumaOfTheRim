@@ -13,11 +13,8 @@
         severity un peu chaque tick tant qu'il dure. Plus realiste (un antidepresseur
         agit sur plusieurs jours).
 
-    Dans les deux cas le SENS de l'effet (allege ou aggrave) vient de la condition :
-    chaque HediffDef Trauma_* declare helpedByChemicals / worsenedByChemicals via sa
-    ConditionExtension. Le medoc ne fait que fournir son <chemical> ; c'est la condition
-    portee par le pawn qui decide du signe. Un meme cachet calme l'anxiete ET peut creuser
-    la depression si le pawn porte les deux, sans une ligne de C# de plus.
+    Chaque HediffDef Trauma_* declare helpedByChemicals via sa ConditionExtension.
+    Un traitement adapte aide ; un produit inadapte reste sans effet psychiatrique.
 
     Tolerance / addiction / overdose : geres par CompProperties_Drug vanilla. On reste
     minimal (medocs propres, addiction nulle), overdose legere conservee pour le risque

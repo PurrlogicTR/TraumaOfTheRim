@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Trauma_Flashback -->
+  <Trauma_Flashback.label>flashback</Trauma_Flashback.label>
+  <Trauma_Flashback.beginLetterLabel>Flashback</Trauma_Flashback.beginLetterLabel>
+  <Trauma_Flashback.beginLetter>Flashback ogarnia {0}. Przeżywając scenę na nowo, {0} brutalnie rzuca się na {1}.</Trauma_Flashback.beginLetter>
+  <Trauma_Flashback.baseInspectLine>Stan psychiczny: przeżywa scenę na nowo</Trauma_Flashback.baseInspectLine>
+
+  <!-- Trauma_SelfHarmCrisis -->
+  <Trauma_SelfHarmCrisis.label>kryzys</Trauma_SelfHarmCrisis.label>
+  <Trauma_SelfHarmCrisis.beginLetterLabel>Załamanie psychiczne: kryzys</Trauma_SelfHarmCrisis.beginLetterLabel>
+  <Trauma_SelfHarmCrisis.beginLetter>{0} jest w ostrym kryzysie i sam(a) się rani. Interweniuj natychmiast: zatrzymaj go lub powal na ziemię, by to przerwać.</Trauma_SelfHarmCrisis.beginLetter>
+  <Trauma_SelfHarmCrisis.baseInspectLine>Stan psychiczny: kryzys</Trauma_SelfHarmCrisis.baseInspectLine>
+
+</LanguageData>

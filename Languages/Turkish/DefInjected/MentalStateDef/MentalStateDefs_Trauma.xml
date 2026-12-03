@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Trauma_Flashback -->
+  <Trauma_Flashback.label>geriye dönüş</Trauma_Flashback.label>
+  <Trauma_Flashback.beginLetterLabel>Geriye dönüş</Trauma_Flashback.beginLetterLabel>
+  <Trauma_Flashback.beginLetter>{0} adlı kişiyi bir geriye dönüş ele geçiriyor. Sahneyi yeniden yaşayan {0}, {1} adlı kişiye şiddetle saldırıyor.</Trauma_Flashback.beginLetter>
+  <Trauma_Flashback.baseInspectLine>Ruhsal durum: sahneyi yeniden yaşıyor</Trauma_Flashback.baseInspectLine>
+
+  <!-- Trauma_SelfHarmCrisis -->
+  <Trauma_SelfHarmCrisis.label>kriz</Trauma_SelfHarmCrisis.label>
+  <Trauma_SelfHarmCrisis.beginLetterLabel>Ruhsal çöküş: kriz</Trauma_SelfHarmCrisis.beginLetterLabel>
+  <Trauma_SelfHarmCrisis.beginLetter>{0} ağır bir sıkıntı içinde ve kendine zarar veriyor. Şimdi müdahale edin: durdurmak için tutuklayın ya da yere serin.</Trauma_SelfHarmCrisis.beginLetter>
+  <Trauma_SelfHarmCrisis.baseInspectLine>Ruhsal durum: kriz</Trauma_SelfHarmCrisis.baseInspectLine>
+
+</LanguageData>

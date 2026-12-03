@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+
+  <!-- Trauma_MadScience : arc du chirurgien. degreeDatas dans l'ordre du XML (1/2/3). -->
+  <Trauma_MadScience.degreeDatas.0.label>клинический</Trauma_MadScience.degreeDatas.0.label>
+  <Trauma_MadScience.degreeDatas.0.description>[PAWN_nameDef] достаточно нарезал, чтобы больше не дрогнуть. Работа идёт чуть быстрее, а общение становится чуть холоднее.</Trauma_MadScience.degreeDatas.0.description>
+
+  <Trauma_MadScience.degreeDatas.1.label>хладнокровный</Trauma_MadScience.degreeDatas.1.label>
+  <Trauma_MadScience.degreeDatas.1.description>[PAWN_nameDef] больше не видит человека на столе, лишь задачу для решения. Твёрдые руки, крепкие нервы и холод, который другие ощущают.</Trauma_MadScience.degreeDatas.1.description>
+
+  <Trauma_MadScience.degreeDatas.2.label>сорвавшийся</Trauma_MadScience.degreeDatas.2.label>
+  <Trauma_MadScience.degreeDatas.2.description>[PAWN_nameDef] блистателен со скальпелем и уже не вполне здесь. Работа - единственное, что ещё имеет смысл для [PAWN_objective].</Trauma_MadScience.degreeDatas.2.description>
+
+</LanguageData>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+
+  <!-- Trauma_MadScience : arco del chirurgo. degreeDatas nell'ordine dell'XML (1/2/3). -->
+  <Trauma_MadScience.degreeDatas.0.label>clinico</Trauma_MadScience.degreeDatas.0.label>
+  <Trauma_MadScience.degreeDatas.0.description>[PAWN_nameDef] ha sezionato abbastanza da non battere più ciglio. Il lavoro va un po' più veloce, gli scambi diventano un po' più freddi.</Trauma_MadScience.degreeDatas.0.description>
+
+  <Trauma_MadScience.degreeDatas.1.label>a sangue freddo</Trauma_MadScience.degreeDatas.1.label>
+  <Trauma_MadScience.degreeDatas.1.description>[PAWN_nameDef] non vede più una persona sul tavolo, solo un problema da risolvere. Mani ferme, nervi saldi, e una freddezza che gli altri avvertono.</Trauma_MadScience.degreeDatas.1.description>
+
+  <Trauma_MadScience.degreeDatas.2.label>squilibrato</Trauma_MadScience.degreeDatas.2.label>
+  <Trauma_MadScience.degreeDatas.2.description>[PAWN_nameDef] è brillante con il bisturi, e non più del tutto presente. Il lavoro è l'unica cosa che ancora abbia senso per [PAWN_objective].</Trauma_MadScience.degreeDatas.2.description>
+
+</LanguageData>

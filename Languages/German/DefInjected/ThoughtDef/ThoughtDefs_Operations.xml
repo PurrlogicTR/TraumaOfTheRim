@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+
+  <Trauma_Thought_WasInterrogated.stages.0.label>verhört</Trauma_Thought_WasInterrogated.stages.0.label>
+  <Trauma_Thought_WasInterrogated.stages.0.description>Sie haben mich mit Fragen zerlegt. Ich spüre es noch.</Trauma_Thought_WasInterrogated.stages.0.description>
+
+  <Trauma_Thought_GotImplant.stages.0.label>etwas in meinem Kopf</Trauma_Thought_GotImplant.stages.0.label>
+  <Trauma_Thought_GotImplant.stages.0.description>Sie haben etwas in mich eingesetzt. Ich fühle mich nicht mehr ganz wie ich selbst.</Trauma_Thought_GotImplant.stages.0.description>
+
+  <Trauma_Thought_DidInterrogation.stages.0.label>ich habe jemanden gebrochen</Trauma_Thought_DidInterrogation.stages.0.label>
+  <Trauma_Thought_DidInterrogation.stages.0.description>Ich habe heute einen Menschen gebrochen, mit Absicht. Das liegt mir schwer im Magen.</Trauma_Thought_DidInterrogation.stages.0.description>
+
+  <Trauma_Thought_DidImplant.stages.0.label>ich habe an jemandem experimentiert</Trauma_Thought_DidImplant.stages.0.label>
+  <Trauma_Thought_DidImplant.stages.0.description>Ich habe an dem herumgebastelt, was jemanden zu sich selbst macht. Das war krank.</Trauma_Thought_DidImplant.stages.0.description>
+
+  <Trauma_Thought_DidTherapy.stages.0.label>ich habe jemandem zur Genesung verholfen</Trauma_Thought_DidTherapy.stages.0.label>
+  <Trauma_Thought_DidTherapy.stages.0.description>Ich habe heute jemandem geholfen, vom Abgrund zurückzukommen. Das zählt.</Trauma_Thought_DidTherapy.stages.0.description>
+
+</LanguageData>

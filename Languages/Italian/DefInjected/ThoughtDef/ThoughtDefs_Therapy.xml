@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Trauma_HadTherapy : ricordo positivo dopo una seduta -->
+  <Trauma_HadTherapy.stages.0.label>ha avuto una seduta di terapia</Trauma_HadTherapy.stages.0.label>
+  <Trauma_HadTherapy.stages.0.description>Qualcuno si è seduto con me e mi ha aiutato a portarlo. Mi sento più leggero.</Trauma_HadTherapy.stages.0.description>
+
+</LanguageData>

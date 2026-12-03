@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+
+  <Trauma_Lobotomized.label>zlobotomizowany</Trauma_Lobotomized.label>
+  <Trauma_Lobotomized.description>Wycięto kawałek tego umysłu. To, co zostało, jest powolne, otępiałe i łatwe do prowadzenia. Uszkodzenia nie goją się.</Trauma_Lobotomized.description>
+
+  <Trauma_ConditioningProgress.label>warunkowany</Trauma_ConditioningProgress.label>
+  <Trauma_ConditioningProgress.description>Powtarzany terror przekształca jego reakcje. Posunięty wystarczająco daleko, utrwala coś na stałe.</Trauma_ConditioningProgress.description>
+  <Trauma_ConditioningProgress.stages.0.label>zachwiany</Trauma_ConditioningProgress.stages.0.label>
+  <Trauma_ConditioningProgress.stages.1.label>ustępujący</Trauma_ConditioningProgress.stages.1.label>
+
+</LanguageData>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+
+  <Trauma_Vivisected.label>生体解剖された</Trauma_Vivisected.label>
+  <Trauma_Vivisected.description>生きたまま切り開かれ、摘出された。残されたものはかろうじて機能するだけだ。</Trauma_Vivisected.description>
+
+  <Trauma_AcidScars.label>酸の傷痕</Trauma_AcidScars.label>
+  <Trauma_AcidScars.description>顔が酸に蝕まれた。傷痕は永続的だ。</Trauma_AcidScars.description>
+
+  <Trauma_Crippled.label>不具にされた</Trauma_Crippled.label>
+  <Trauma_Crippled.description>意図的に折られ、歪んだまま接合された骨。可動性は決して本当には戻らない。</Trauma_Crippled.description>
+
+</LanguageData>

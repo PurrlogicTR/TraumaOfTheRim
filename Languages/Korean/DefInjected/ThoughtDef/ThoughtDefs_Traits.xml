@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Trauma_HollowedMood : malus de fond permanent lié au trait Hollowed -->
+  <Trauma_HollowedMood.stages.0.label>텅 빔</Trauma_HollowedMood.stages.0.label>
+  <Trauma_HollowedMood.stages.0.description>이제 아무것도 진정 바닥까지 닿지 않는다. 색은 거기 있지만, 내려앉지 않는다.</Trauma_HollowedMood.stages.0.description>
+
+</LanguageData>

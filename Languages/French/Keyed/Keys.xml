@@ -3,10 +3,12 @@
 
   <!-- Onglet Psyche -->
   <Trauma_TabPsyche>Psyché</Trauma_TabPsyche>
+  <Trauma_Tab_Personality>Personnalité</Trauma_Tab_Personality>
+  <Trauma_Tab_Conditions>Conditions</Trauma_Tab_Conditions>
 
   <!-- Pharmacologie -->
   <Trauma_PsychiatricAction>Action psychiatrique</Trauma_PsychiatricAction>
-  <Trauma_PsychiatricActionDesc>Ce médicament agit sur les troubles psychiatriques. Son effet dépend de ce dont souffre le patient : il soulage certaines conditions et peut en aggraver d'autres. Consultez chaque condition pour savoir quels traitements aident ou nuisent.</Trauma_PsychiatricActionDesc>
+  <Trauma_PsychiatricActionDesc>Ce médicament peut soulager les conditions psychiatriques adaptées. Un traitement inadapté reste sans effet psychiatrique.</Trauma_PsychiatricActionDesc>
 
   <!-- Alertes et incidents -->
   <Trauma_AlertBreakImminent>Rupture imminente</Trauma_AlertBreakImminent>
@@ -15,9 +17,22 @@
   <Trauma_CalmAttempt>Essayer de calmer</Trauma_CalmAttempt>
   <Trauma_HadTherapyLabel>a eu une séance de thérapie</Trauma_HadTherapyLabel>
 
+  <!-- Coexistence Rimpsyche : alerte + note dans les options -->
+  <Trauma_AlertRimpsyche>Deux systèmes de personnalité</Trauma_AlertRimpsyche>
+  <Trauma_AlertRimpsycheDesc>Rimpsyche tourne en même temps que la couche personnalité de Trauma of the Rim. Les deux systèmes façonnent vos colons en parallèle, ce qui peut faire doublon. Pour éviter le chevauchement, désactivez la couche personnalité de Trauma of the Rim dans ses options.</Trauma_AlertRimpsycheDesc>
+
   <!-- Strings UI de l'onglet Psyché (TraumaCardUtility) -->
   <Trauma_UI_NoConditions>Aucune condition mentale active.</Trauma_UI_NoConditions>
   <Trauma_UI_MoreInfo>Plus d'infos</Trauma_UI_MoreInfo>
+  <Trauma_UI_StableNoConditions>Stable
+Aucune condition mentale active.</Trauma_UI_StableNoConditions>
+  <Trauma_UI_Recovering>Récupère naturellement</Trauma_UI_Recovering>
+  <Trauma_UI_InnateCondition>Prédisposition innée</Trauma_UI_InnateCondition>
+  <Trauma_UI_Stabilized>Stabilisé</Trauma_UI_Stabilized>
+  <Trauma_UI_SupportedBy>Soutenu par {0}</Trauma_UI_SupportedBy>
+  <Trauma_UI_Cause>Cause : {0}</Trauma_UI_Cause>
+  <Trauma_UI_ScarRisk>transformation possible dans {0} jours graves</Trauma_UI_ScarRisk>
+  <Trauma_UI_DetailScarRisk>Il s'agit d'une récidive. Elle peut laisser un trait durable après encore {0} jours cumulés au stade grave.</Trauma_UI_DetailScarRisk>
   <Trauma_UI_Severity>Gravité </Trauma_UI_Severity>
   <Trauma_UI_HardensIn>  -  durcit dans ~</Trauma_UI_HardensIn>
   <Trauma_UI_Days>j</Trauma_UI_Days>
@@ -35,6 +50,13 @@
   <Trauma_Cause_Misery>sombre après des jours de détresse</Trauma_Cause_Misery>
   <Trauma_Cause_Stress>craque sous une tension qui dure</Trauma_Cause_Stress>
   <Trauma_Cause_Social>s'enferme dans la défiance</Trauma_Cause_Social>
+  <Trauma_Cause_NeuralImplant>a subi un implant neural</Trauma_Cause_NeuralImplant>
+  <Trauma_Cause_Mutilation>a été volontairement mutilé</Trauma_Cause_Mutilation>
+
+  <Trauma_Letter_EntrenchedLabel>Condition mentale : {0}</Trauma_Letter_EntrenchedLabel>
+  <Trauma_Letter_EntrenchedText>La condition « {1} » de {0} est devenue visible. La vie normale peut encore la résorber, tandis que le soutien ou la thérapie accéléreront la récupération.</Trauma_Letter_EntrenchedText>
+  <Trauma_Letter_SevereLabel>Récidive grave : {0}</Trauma_Letter_SevereLabel>
+  <Trauma_Letter_SevereText>La récidive « {1} » de {0} est devenue grave. Si elle reste aussi intense, elle peut laisser un trait durable. Le soutien social, la thérapie ou une stabilisation peuvent encore l'éviter.</Trauma_Letter_SevereText>
 
   <!-- Need de stabilite psychique (onglet Besoins) -->
   <Trauma_Need_Stability_Breakdown>Pression montante - détresse {0}, tension {1}, défiance {2}</Trauma_Need_Stability_Breakdown>
@@ -89,5 +111,14 @@
   <!-- Module D (Slice 2) : conditionnement -->
   <Trauma_Terrorized_LetterLabel>{0} est terrorisé</Trauma_Terrorized_LetterLabel>
   <Trauma_Terrorized_LetterText>{0} a été brisé par une terreur prolongée. Docile désormais, et lent, jamais vraiment présent.</Trauma_Terrorized_LetterText>
+
+  <!-- Carte de personnalité riche (Phase 4) : chrome de l'onglet Psyché. Les libellés de
+       pôles des facettes/nodes viennent des Defs (FR via DefInjected en Phase 5). -->
+  <Psyche_UI_NotableTraits>Traits marquants</Psyche_UI_NotableTraits>
+  <Psyche_UI_Balanced>équilibré</Psyche_UI_Balanced>
+  <Psyche_UI_Int_Slight>un peu</Psyche_UI_Int_Slight>
+  <Psyche_UI_Int_Moderate>plutôt</Psyche_UI_Int_Moderate>
+  <Psyche_UI_Int_Marked>très</Psyche_UI_Int_Marked>
+  <Psyche_UI_Int_Extreme>extrêmement</Psyche_UI_Int_Extreme>
 
 </LanguageData>

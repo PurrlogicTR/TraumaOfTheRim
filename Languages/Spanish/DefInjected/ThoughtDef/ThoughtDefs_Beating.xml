@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <Trauma_Thought_WasBeaten.stages.0.label>recibí una paliza</Trauma_Thought_WasBeaten.stages.0.label>
+  <Trauma_Thought_WasBeaten.stages.0.description>Me dieron una paliza cuando no podía defenderme. Me duele todo.</Trauma_Thought_WasBeaten.stages.0.description>
+
+  <Trauma_Thought_BeatenBy.stages.0.label>me dio una paliza</Trauma_Thought_BeatenBy.stages.0.label>
+  <Trauma_Thought_BeatenBy.stages.0.description>Ese me dio una paliza cuando era un prisionero indefenso. No lo olvidaré.</Trauma_Thought_BeatenBy.stages.0.description>
+
+  <Trauma_Thought_BeatSomeone.stages.0.label>di una paliza a un prisionero</Trauma_Thought_BeatSomeone.stages.0.label>
+  <Trauma_Thought_BeatSomeone.stages.0.description>Hoy di una paliza a un prisionero indefenso. A mí también me marca.</Trauma_Thought_BeatSomeone.stages.0.description>
+
+  <Trauma_Thought_EnjoyedBeating.stages.0.label>disfruté dándole la paliza</Trauma_Thought_EnjoyedBeating.stages.0.label>
+  <Trauma_Thought_EnjoyedBeating.stages.0.description>Golpear a ese prisionero sentaba bien.</Trauma_Thought_EnjoyedBeating.stages.0.description>
+
+</LanguageData>

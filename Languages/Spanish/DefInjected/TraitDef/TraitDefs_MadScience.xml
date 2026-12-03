@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+
+  <!-- Trauma_MadScience : arc du chirurgien. degreeDatas dans l'ordre du XML (1/2/3). -->
+  <Trauma_MadScience.degreeDatas.0.label>clínico</Trauma_MadScience.degreeDatas.0.label>
+  <Trauma_MadScience.degreeDatas.0.description>[PAWN_nameDef] ha despedazado lo suficiente como para ya no inmutarse. El trabajo va un poco más rápido, los tratos se vuelven un poco más fríos.</Trauma_MadScience.degreeDatas.0.description>
+
+  <Trauma_MadScience.degreeDatas.1.label>de sangre fría</Trauma_MadScience.degreeDatas.1.label>
+  <Trauma_MadScience.degreeDatas.1.description>[PAWN_nameDef] ya no ve a una persona sobre la mesa, solo un problema que resolver. Manos firmes, nervios de acero, y una frialdad que los demás perciben.</Trauma_MadScience.degreeDatas.1.description>
+
+  <Trauma_MadScience.degreeDatas.2.label>trastornado</Trauma_MadScience.degreeDatas.2.label>
+  <Trauma_MadScience.degreeDatas.2.description>[PAWN_nameDef] es brillante con el bisturí, y ya no está del todo presente. El trabajo es lo único que aún tiene sentido para [PAWN_objective].</Trauma_MadScience.degreeDatas.2.description>
+
+</LanguageData>

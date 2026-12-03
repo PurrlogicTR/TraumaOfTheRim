@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Trauma_Empath : trait de personnalité normal, meilleur thérapeute -->
+  <Trauma_Empath.degreeDatas.0.label>Empath</Trauma_Empath.degreeDatas.0.label>
+  <Trauma_Empath.degreeDatas.0.description>[PAWN_nameDef] liest andere mühelos und trägt ihren Schmerz, ohne daran zu zerbrechen. Eine natürliche Gabe, Geister zu heilen, und unter Druck ein wenig standfester.</Trauma_Empath.degreeDatas.0.description>
+
+</LanguageData>

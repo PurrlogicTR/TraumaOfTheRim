@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <Trauma_Thought_WasBeaten.stages.0.label>pobity</Trauma_Thought_WasBeaten.stages.0.label>
+  <Trauma_Thought_WasBeaten.stages.0.description>Pobili mnie, gdy nie mogłem się bronić. Boli mnie wszędzie.</Trauma_Thought_WasBeaten.stages.0.description>
+
+  <Trauma_Thought_BeatenBy.stages.0.label>pobił mnie</Trauma_Thought_BeatenBy.stages.0.label>
+  <Trauma_Thought_BeatenBy.stages.0.description>Ten mnie pobił, gdy byłem bezbronnym więźniem. Nie zapomnę tego.</Trauma_Thought_BeatenBy.stages.0.description>
+
+  <Trauma_Thought_BeatSomeone.stages.0.label>pobiłem więźnia</Trauma_Thought_BeatSomeone.stages.0.label>
+  <Trauma_Thought_BeatSomeone.stages.0.description>Pobiłem dziś bezbronnego więźnia. To i mnie naznacza.</Trauma_Thought_BeatSomeone.stages.0.description>
+
+  <Trauma_Thought_EnjoyedBeating.stages.0.label>sprawiło mi przyjemność, że go pobiłem</Trauma_Thought_EnjoyedBeating.stages.0.label>
+  <Trauma_Thought_EnjoyedBeating.stages.0.description>Tłuczenie tego więźnia sprawiało dobre uczucie.</Trauma_Thought_EnjoyedBeating.stages.0.description>
+
+</LanguageData>

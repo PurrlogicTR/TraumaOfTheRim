@@ -1,5 +1,6 @@
 using System.Collections.Generic;
 using RimWorld;
+using UnityEngine;
 using Verse;
 
 namespace TraumaOfTheRim
@@ -8,11 +9,11 @@ namespace TraumaOfTheRim
     // (ex. Trauma_Hediff_AntidepressantActive) via IngestionOutcomeDoer_GiveHediff.
     public class HediffCompProperties_TraumaModulate : HediffCompProperties
     {
-        // Famille du medoc. Croisee avec helpedByChemicals / worsenedByChemicals de la condition.
+        // Famille du medoc. Croisee avec helpedByChemicals de la condition.
         public ChemicalDef chemical;
 
-        // Magnitudes PAR JOUR (etalees sur la duree de vie du hediff actif). Le signe vient
-        // de la liste qui matche cote condition (aide = -, aggrave = +).
+        // Magnitudes PAR JOUR. Les anciens champs d'aggravation restent lisibles pour
+        // compatibilite de sauvegarde/XML, mais un mauvais traitement n'est plus punitif.
         public float helpSeverityPerDay = 0.30f;
         public float worsenSeverityPerDay = 0.20f;
 
@@ -51,15 +52,20 @@ namespace TraumaOfTheRim
                 return;
             }
 
+            if (Pawn.health.hediffSet.hediffs.Count == 0)
+            {
+                return;
+            }
+
             float dayFraction = delta / TicksPerDay;
             // Tolerance : l'effet therapeutique prolonge faiblit aussi avec l'accoutumance.
             float scale = TraumaPharma.EffectScale(Pawn, chemical);
 
-            // Snapshot : ne pas muter la collection pendant l'iteration.
-            List<Hediff> snapshot = new List<Hediff>(Pawn.health.hediffSet.hediffs);
-            for (int i = 0; i < snapshot.Count; i++)
+            // La boucle n'ecrit que h.Severity (pas d'add/remove de hediff) : pas besoin de copie defensive.
+            List<Hediff> hediffs = Pawn.health.hediffSet.hediffs;
+            for (int i = 0; i < hediffs.Count; i++)
             {
-                Hediff h = snapshot[i];
+                Hediff h = hediffs[i];
                 ConditionExtension ext = h.def?.GetModExtension<ConditionExtension>();
                 if (ext == null)
                 {
@@ -71,20 +77,16 @@ namespace TraumaOfTheRim
                 {
                     perDay -= Props.helpSeverityPerDay;
                 }
-                if (ext.worsenedByChemicals != null && ext.worsenedByChemicals.Contains(chemical))
-                {
-                    perDay += Props.worsenSeverityPerDay;
-                }
 
                 if (perDay == 0f)
                 {
                     continue;
                 }
 
-                // Le setter de Severity clamp sur def.minSeverity/maxSeverity.
-                // On laisse les conditions se retirer via leurs propres comps (SeverityPerDay,
-                // CompShouldRemove) plutot que de retirer ici en plein tick.
-                h.Severity = h.Severity + perDay * dayFraction * scale;
+                float minimum = ext.causeFamily == TraumaCauseFamily.Innate
+                    ? h.def.initialSeverity
+                    : 0f;
+                h.Severity = Mathf.Max(minimum, h.Severity + perDay * dayFraction * scale);
             }
         }
     }

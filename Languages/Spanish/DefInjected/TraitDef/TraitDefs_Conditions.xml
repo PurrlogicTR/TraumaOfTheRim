@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Trauma_Shellshocked : séquelle de PTSD / choc de combat -->
+  <Trauma_Shellshocked.degreeDatas.0.label>traumatizado por el combate</Trauma_Shellshocked.degreeDatas.0.label>
+  <Trauma_Shellshocked.degreeDatas.0.description>[PAWN_nameDef] se trae la guerra consigo. Los ruidos fuertes y los movimientos bruscos aún ponen en guardia, y la crisis llega más rápido que en la mayoría.</Trauma_Shellshocked.degreeDatas.0.description>
+
+  <!-- Trauma_Hollowed : séquelle de dépression / deuil / dissociation -->
+  <Trauma_Hollowed.degreeDatas.0.label>vacío</Trauma_Hollowed.degreeDatas.0.label>
+  <Trauma_Hollowed.degreeDatas.0.description>Algo se apagó en [PAWN_nameDef] y nunca volvió. Los días se atraviesan desde lejos, como observando la propia vida desde el fondo de un largo pasillo.</Trauma_Hollowed.degreeDatas.0.description>
+
+  <!-- Trauma_Volatile : séquelle de paranoïa / bipolaire / ferveur / terreur du vide -->
+  <Trauma_Volatile.degreeDatas.0.label>inestable</Trauma_Volatile.degreeDatas.0.label>
+  <Trauma_Volatile.degreeDatas.0.description>[PAWN_nameDef] se enciende rápido. La frontera entre la calma y la crisis es delgada ahora, y los que están alrededor han aprendido a leer el ambiente antes de hablar.</Trauma_Volatile.degreeDatas.0.description>
+
+</LanguageData>

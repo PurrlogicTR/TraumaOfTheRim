@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Trauma_HollowedMood : malus de fond permanent lié au trait Hollowed -->
+  <Trauma_HollowedMood.stages.0.label>wydrążony</Trauma_HollowedMood.stages.0.label>
+  <Trauma_HollowedMood.stages.0.description>Nic już naprawdę nie dociera do dna. Barwy są, ale nie lądują.</Trauma_HollowedMood.stages.0.description>
+
+</LanguageData>

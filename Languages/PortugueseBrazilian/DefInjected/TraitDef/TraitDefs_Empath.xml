@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Trauma_Empath : traco de personalidade normal, melhor terapeuta -->
+  <Trauma_Empath.degreeDatas.0.label>empata</Trauma_Empath.degreeDatas.0.label>
+  <Trauma_Empath.degreeDatas.0.description>[PAWN_nameDef] lê os outros com facilidade e carrega a dor deles sem se quebrar. Um dom natural para consertar mentes, e um pouco mais firme sob pressão.</Trauma_Empath.degreeDatas.0.description>
+
+</LanguageData>

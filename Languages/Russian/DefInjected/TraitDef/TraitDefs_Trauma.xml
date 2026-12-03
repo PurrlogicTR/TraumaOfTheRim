@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Trauma_Disposition : vertu (degree +1) et affliction (degree -1) -->
+  <!-- degreeDatas.0 = premier dans le XML = degree +1 "steeled" -->
+  <Trauma_Disposition.degreeDatas.0.label>закалённый</Trauma_Disposition.degreeDatas.0.label>
+  <Trauma_Disposition.degreeDatas.0.description>[PAWN_nameDef] прошёл через то, что сломало бы кого угодно. Это испытание выковало внутреннюю стойкость, ведомую немногим.</Trauma_Disposition.degreeDatas.0.description>
+  <!-- degreeDatas.1 = second dans le XML = degree -1 "shaken" -->
+  <Trauma_Disposition.degreeDatas.1.label>пошатнувшийся</Trauma_Disposition.degreeDatas.1.label>
+  <Trauma_Disposition.degreeDatas.1.description>[PAWN_nameDef] так и не переварил случившееся. Новая хрупкость заняла место былой уверенности.</Trauma_Disposition.degreeDatas.1.description>
+
+</LanguageData>

@@ -13,7 +13,7 @@
       - canBinge=false       -> jamais binge en mental break (ce ne sont pas des drogues sociales/dures).
 
     Le ChemicalDef sert ici de CLE de famille : il est croise par
-    IngestionOutcomeDoer_TraumaModulate contre helpedByChemicals / worsenedByChemicals
+    IngestionOutcomeDoer_TraumaModulate contre helpedByChemicals
     declares cote condition (ConditionExtension sur chaque HediffDef Trauma_*).
 
     Tolerance/addiction/overdose restent geres par le CompProperties_Drug vanilla cote
@@ -59,9 +59,7 @@
   <!--
     Famille sedative. Rattachee a la drogue Trauma_Drug_Tranquil deja existante
     (voir patch ThingDefs_Drugs_Conditions.xml : on lui ajoute le doer de modulation
-    sans toucher a sa definition). Sert de cle pour les conditions aidees par le sedatif
-    (cauchemars, choc de combat, ferveur) ou aggravees par lui en usage solo (depression,
-    survivor's guilt : "masque sans soigner").
+    sans toucher a sa definition). Sert de cle pour les conditions aidees par le sedatif.
   -->
   <ChemicalDef>
     <defName>Trauma_Chem_Sedative</defName>

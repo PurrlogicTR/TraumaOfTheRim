@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+
+  <Trauma_Aura_Optimist.stages.0.label>vicino a qualcuno di ottimista</Trauma_Aura_Optimist.stages.0.label>
+  <Trauma_Aura_Optimist.stages.0.description>Stare accanto a un colono apertamente ottimista solleva il morale.</Trauma_Aura_Optimist.stages.0.description>
+
+  <Trauma_Aura_Pessimist.stages.0.label>vicino a qualcuno di pessimista</Trauma_Aura_Pessimist.stages.0.label>
+  <Trauma_Aura_Pessimist.stages.0.description>Stare accanto a un colono costantemente pessimista deprime il morale.</Trauma_Aura_Pessimist.stages.0.description>
+
+</LanguageData>

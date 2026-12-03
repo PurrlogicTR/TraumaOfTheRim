@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+
+  <Trauma_Op_Lobotomy.label>lobotomizzare</Trauma_Op_Lobotomy.label>
+  <Trauma_Op_Lobotomy.description>Recidere una parte del cervello per spezzare la volontà in via definitiva. Lascia un guscio docile e lento. Alta probabilità di morte.</Trauma_Op_Lobotomy.description>
+  <Trauma_Op_Lobotomy.jobString>Lobotomia in corso.</Trauma_Op_Lobotomy.jobString>
+
+  <Trauma_Op_Condition.label>condizionare con il terrore</Trauma_Op_Condition.label>
+  <Trauma_Op_Condition.description>Spezzare qualcuno con un terrore prolungato. Sedute ripetute lo rendono durevolmente sottomesso e docile.</Trauma_Op_Condition.description>
+  <Trauma_Op_Condition.jobString>Condizionamento con il terrore.</Trauma_Op_Condition.jobString>
+
+</LanguageData>

@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Onglet "Psyche" de la fiche du colon (labelKey de l'ITab). -->
+  <Trauma_TabPsyche>Психика</Trauma_TabPsyche>
+
+  <!-- Pharmacologie : libelles de l'infobulle de stats des medocs psychiatriques. -->
+  <Trauma_PsychiatricAction>Психиатрическое действие</Trauma_PsychiatricAction>
+  <Trauma_PsychiatricActionDesc>Этот препарат действует на психиатрические расстройства. Его эффект зависит от того, чем страдает пациент: одни состояния он облегчает, а другие может усугубить. Смотрите каждое состояние, чтобы узнать, какие средства помогают, а какие вредят.</Trauma_PsychiatricActionDesc>
+
+  <!-- Alerte break imminent + incident crise. Cles consommees par le C# (Alert, IncidentWorker). -->
+  <Trauma_AlertBreakImminent>Скорый психический срыв</Trauma_AlertBreakImminent>
+  <Trauma_AlertBreakImminentDesc>{0} на грани срыва, вызванного травмой.</Trauma_AlertBreakImminentDesc>
+  <Trauma_CrisisReason>Травма {0} с яростью всплывает наружу.</Trauma_CrisisReason>
+  <Trauma_CalmAttempt>Попытаться успокоить</Trauma_CalmAttempt>
+  <Trauma_HadTherapyLabel>прошёл сеанс терапии</Trauma_HadTherapyLabel>
+
+  <!-- Strings UI de l'onglet Psyche (TraumaCardUtility) -->
+  <Trauma_UI_NoConditions>Нет активных психических состояний.</Trauma_UI_NoConditions>
+  <Trauma_UI_MoreInfo>Подробнее</Trauma_UI_MoreInfo>
+  <Trauma_UI_Severity>Тяжесть </Trauma_UI_Severity>
+  <Trauma_UI_HardensIn>  -  закрепится через ~</Trauma_UI_HardensIn>
+  <Trauma_UI_Days>д</Trauma_UI_Days>
+  <Trauma_UI_HelpedBy>Помогает</Trauma_UI_HelpedBy>
+  <Trauma_UI_WorsenedBy>Усугубляет</Trauma_UI_WorsenedBy>
+  <Trauma_UI_DetailSeverity>Тяжесть: </Trauma_UI_DetailSeverity>
+  <Trauma_UI_DetailHardensIn>Закрепится в постоянную черту через ~</Trauma_UI_DetailHardensIn>
+  <Trauma_UI_DetailHardensSuffix> дней без лечения.</Trauma_UI_DetailHardensSuffix>
+
+  <!-- Lettres d'emergence d'une condition (modele causal) -->
+  <Trauma_Letter_Label>Психическая травма: {0}</Trauma_Letter_Label>
+  <Trauma_Letter_Text>{0} {1}. {2} пускает корни.</Trauma_Letter_Text>
+  <Trauma_Cause_NearDeath>заглянул в глаза смерти</Trauma_Cause_NearDeath>
+  <Trauma_Cause_Loss>не может пережить потерю близкого</Trauma_Cause_Loss>
+  <Trauma_Cause_Misery>идёт ко дну после дней отчаяния</Trauma_Cause_Misery>
+  <Trauma_Cause_Stress>надламывается под непрекращающимся напряжением</Trauma_Cause_Stress>
+  <Trauma_Cause_Social>замыкается в недоверии</Trauma_Cause_Social>
+
+  <!-- Need de stabilite psychique (onglet Besoins) -->
+  <Trauma_Need_Stability_Breakdown>Нарастающее давление - отчаяние {0}, напряжение {1}, недоверие {2}</Trauma_Need_Stability_Breakdown>
+
+  <!-- Personnalite (Module B) : axes, poles, bloc de l'onglet Psyche, notification de bascule -->
+  <Trauma_Pers_Header>Личность</Trauma_Pers_Header>
+  <Trauma_Pers_Balanced>уравновешенный</Trauma_Pers_Balanced>
+  <Trauma_Pers_Pending>Чтение личности...</Trauma_Pers_Pending>
+
+  <Trauma_Pers_Resilience>Стойкость</Trauma_Pers_Resilience>
+  <Trauma_Pers_Resilience_Neg>Хрупкий</Trauma_Pers_Resilience_Neg>
+  <Trauma_Pers_Resilience_Pos>Закалённый</Trauma_Pers_Resilience_Pos>
+
+  <Trauma_Pers_Temperament>Темперамент</Trauma_Pers_Temperament>
+  <Trauma_Pers_Temperament_Neg>Спокойный</Trauma_Pers_Temperament_Neg>
+  <Trauma_Pers_Temperament_Pos>Вспыльчивый</Trauma_Pers_Temperament_Pos>
+
+  <Trauma_Pers_Sociability>Общительность</Trauma_Pers_Sociability>
+  <Trauma_Pers_Sociability_Neg>Замкнутый</Trauma_Pers_Sociability_Neg>
+  <Trauma_Pers_Sociability_Pos>Общительный</Trauma_Pers_Sociability_Pos>
+
+  <Trauma_Pers_Optimism>Оптимизм</Trauma_Pers_Optimism>
+  <Trauma_Pers_Optimism_Neg>Пессимист</Trauma_Pers_Optimism_Neg>
+  <Trauma_Pers_Optimism_Pos>Оптимист</Trauma_Pers_Optimism_Pos>
+
+  <Trauma_Personality_Shift>{0} изменился: {1}.</Trauma_Personality_Shift>
+
+  <!-- Dimensions psychologiques (Module C) : tags + récap compatibilité -->
+  <Trauma_Psy_Empathy>Эмпатия</Trauma_Psy_Empathy>
+  <Trauma_Psy_Honesty>Честность</Trauma_Psy_Honesty>
+  <Trauma_Psy_Ambition>Амбиции</Trauma_Psy_Ambition>
+  <Trauma_Psy_Empathy_Pos>Сострадательный</Trauma_Psy_Empathy_Pos>
+  <Trauma_Psy_Empathy_Neg>Жестокий</Trauma_Psy_Empathy_Neg>
+  <Trauma_Psy_Honesty_Pos>Честный</Trauma_Psy_Honesty_Pos>
+  <Trauma_Psy_Honesty_Neg>Манипулятор</Trauma_Psy_Honesty_Neg>
+  <Trauma_Psy_Ambition_Pos>Амбициозный</Trauma_Psy_Ambition_Pos>
+  <Trauma_Psy_Ambition_Neg>Беззаботный</Trauma_Psy_Ambition_Neg>
+  <Trauma_Psy_Tags>Психика:</Trauma_Psy_Tags>
+  <Trauma_Psy_Affinity>Сходится с {0}</Trauma_Psy_Affinity>
+  <Trauma_Psy_Clash>Конфликтует с {0}</Trauma_Psy_Clash>
+
+  <!-- Module D : Mad Scientist surgeon arc -->
+  <Trauma_MadScience_LetterLabel>{0} изменился</Trauma_MadScience_LetterLabel>
+  <Trauma_MadScience_LetterText>Операции оставляют свой след на {0}. Руки твёрже, а сердце холоднее.</Trauma_MadScience_LetterText>
+  <Trauma_MadScience_BreakReason>{0} на миг срывается.</Trauma_MadScience_BreakReason>
+  <Trauma_MadScience_Mastery>Мастерство хирурга</Trauma_MadScience_Mastery>
+  <Trauma_MadScience_OpsLine>Операций: {0}</Trauma_MadScience_OpsLine>
+  <Trauma_MadScience_Tier1>Клинический</Trauma_MadScience_Tier1>
+  <Trauma_MadScience_Tier2>Хладнокровный</Trauma_MadScience_Tier2>
+  <Trauma_MadScience_Tier3>Сорвавшийся</Trauma_MadScience_Tier3>
+
+  <!-- Module D (Slice 2) : conditionnement -->
+  <Trauma_Terrorized_LetterLabel>{0} в ужасе</Trauma_Terrorized_LetterLabel>
+  <Trauma_Terrorized_LetterText>{0} был сломлен затяжным ужасом. Теперь покорный, медлительный и будто не вполне здесь.</Trauma_Terrorized_LetterText>
+
+  <!-- Psyche (Phase 5) : onglets, alerte Rimpsyche, lecture de personnalite -->
+  <Trauma_Tab_Personality>Личность</Trauma_Tab_Personality>
+  <Trauma_Tab_Conditions>Состояния</Trauma_Tab_Conditions>
+  <Trauma_AlertRimpsyche>Две системы личности</Trauma_AlertRimpsyche>
+  <Trauma_AlertRimpsycheDesc>Rimpsyche работает одновременно со слоем личности Trauma of the Rim. Обе системы формируют ваших колонистов параллельно, из-за чего может возникать дублирование. Чтобы избежать наложения, отключите слой личности Trauma of the Rim в настройках мода.</Trauma_AlertRimpsycheDesc>
+  <Psyche_UI_NotableTraits>Заметные черты</Psyche_UI_NotableTraits>
+  <Psyche_UI_Balanced>уравновешенный</Psyche_UI_Balanced>
+  <Psyche_UI_Int_Slight>слегка</Psyche_UI_Int_Slight>
+  <Psyche_UI_Int_Moderate>довольно</Psyche_UI_Int_Moderate>
+  <Psyche_UI_Int_Marked>очень</Psyche_UI_Int_Marked>
+  <Psyche_UI_Int_Extreme>крайне</Psyche_UI_Int_Extreme>
+
+</LanguageData>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Trauma_Flashback -->
+  <Trauma_Flashback.label>フラッシュバック</Trauma_Flashback.label>
+  <Trauma_Flashback.beginLetterLabel>フラッシュバック</Trauma_Flashback.beginLetterLabel>
+  <Trauma_Flashback.beginLetter>フラッシュバックが{0}を捉える。その光景を再び生き、{0}は{1}に激しく襲いかかる。</Trauma_Flashback.beginLetter>
+  <Trauma_Flashback.baseInspectLine>精神状態：その光景を再体験している</Trauma_Flashback.baseInspectLine>
+
+  <!-- Trauma_SelfHarmCrisis -->
+  <Trauma_SelfHarmCrisis.label>危機</Trauma_SelfHarmCrisis.label>
+  <Trauma_SelfHarmCrisis.beginLetterLabel>精神崩壊：危機</Trauma_SelfHarmCrisis.beginLetterLabel>
+  <Trauma_SelfHarmCrisis.beginLetter>{0}は激しい苦痛のなかにあり、自らを傷つけている。今すぐ介入せよ。止めるか、取り押さえてこれを食い止めよ。</Trauma_SelfHarmCrisis.beginLetter>
+  <Trauma_SelfHarmCrisis.baseInspectLine>精神状態：危機</Trauma_SelfHarmCrisis.baseInspectLine>
+
+</LanguageData>

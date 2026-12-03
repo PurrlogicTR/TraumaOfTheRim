@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+
+  <Trauma_Tolerance_Anxiolytic.label>抗焦虑药耐受</Trauma_Tolerance_Anxiolytic.label>
+  <Trauma_Tolerance_Anxiolytic.description>身体已习惯了抗焦虑药。每一剂的效果都略减一分；要达到同样的缓解需要用得更多。停药后会逐渐消退。</Trauma_Tolerance_Anxiolytic.description>
+
+  <Trauma_Tolerance_Antipsychotic.label>抗精神病药耐受</Trauma_Tolerance_Antipsychotic.label>
+  <Trauma_Tolerance_Antipsychotic.description>身体已习惯了抗精神病药。每一剂的效果都略减一分；要达到同样的效果需要用得更多。停药后会逐渐消退。</Trauma_Tolerance_Antipsychotic.description>
+
+  <Trauma_Tolerance_Antidepressant.label>抗抑郁药耐受</Trauma_Tolerance_Antidepressant.label>
+  <Trauma_Tolerance_Antidepressant.description>身体已习惯了抗抑郁药。每一疗程的效果都略减一分；要达到同样的提振需要用得更多。停药后会逐渐消退。</Trauma_Tolerance_Antidepressant.description>
+
+  <Trauma_Tolerance_Stabilizer.label>情绪稳定剂耐受</Trauma_Tolerance_Stabilizer.label>
+  <Trauma_Tolerance_Stabilizer.description>身体已习惯了情绪稳定剂。每一疗程的效果都略减一分；要达到同样的平抑需要用得更多。停药后会逐渐消退。</Trauma_Tolerance_Stabilizer.description>
+
+</LanguageData>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Trauma_Shellshocked : sequela di PTSD / shock da combattimento -->
+  <Trauma_Shellshocked.degreeDatas.0.label>traumatizzato dai combattimenti</Trauma_Shellshocked.degreeDatas.0.label>
+  <Trauma_Shellshocked.degreeDatas.0.description>[PAWN_nameDef] si porta dietro la guerra. I rumori forti e i movimenti improvvisi lo mettono ancora sul chi va là, e il crollo arriva più in fretta che per la maggior parte.</Trauma_Shellshocked.degreeDatas.0.description>
+
+  <!-- Trauma_Hollowed : sequela di depressione / lutto / dissociazione -->
+  <Trauma_Hollowed.degreeDatas.0.label>svuotato</Trauma_Hollowed.degreeDatas.0.label>
+  <Trauma_Hollowed.degreeDatas.0.description>Qualcosa si è spento in [PAWN_nameDef] e non è mai tornato. Le giornate si attraversano a distanza, come osservando la propria vita dal fondo di un lungo corridoio.</Trauma_Hollowed.degreeDatas.0.description>
+
+  <!-- Trauma_Volatile : sequela di paranoia / bipolare / fervore / terrore del vuoto -->
+  <Trauma_Volatile.degreeDatas.0.label>instabile</Trauma_Volatile.degreeDatas.0.label>
+  <Trauma_Volatile.degreeDatas.0.description>[PAWN_nameDef] si infiamma in fretta. Il confine tra la calma e la crisi è sottile ormai, e chi gli sta intorno ha imparato a leggere l'aria prima di parlare.</Trauma_Volatile.degreeDatas.0.description>
+
+</LanguageData>

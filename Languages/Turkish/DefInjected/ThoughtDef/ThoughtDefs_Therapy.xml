@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Trauma_HadTherapy : souvenir positif après une séance -->
+  <Trauma_HadTherapy.stages.0.label>bir terapi seansı gördü</Trauma_HadTherapy.stages.0.label>
+  <Trauma_HadTherapy.stages.0.description>Biri benimle oturdu ve bunu taşımama yardım etti. Daha hafif hissediyorum.</Trauma_HadTherapy.stages.0.description>
+
+</LanguageData>

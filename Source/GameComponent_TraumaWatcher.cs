@@ -1,6 +1,8 @@
 using System.Collections.Generic;
 using System.Linq;
+using Psyche;
 using RimWorld;
+using TraumaOfTheRim.Core;
 using UnityEngine;
 using Verse;
 using Verse.AI;
@@ -44,7 +46,7 @@ namespace TraumaOfTheRim
     //   - social  : plusieurs relations toxiques             -> paranoia
     // Quand une jauge franchit le seuil (accumulationThreshold, en jours) de la condition
     // mappee, la condition emerge (avec notification). Anti-cascade : l'accumulation est
-    // fortement ralentie quand le colon porte deja 2 conditions.
+    // fortement ralentie quand le colon porte deja une condition acquise.
     public class GameComponent_TraumaWatcher : GameComponent
     {
         private const int TickInterval = 2500;            // ~1 heure de jeu
@@ -55,19 +57,31 @@ namespace TraumaOfTheRim
         private const int StrongNegativeCount = 2;         // nb minimum de relations toxiques
         private const int AllyOpinion = 20;                // opinion >= : relation amicale (contrepoids)
         private const float RecoverFactor = 0.5f;          // les jauges retombent a demi-vitesse
-        private const float CappedAccumulationFactor = 0.25f; // accumulation ralentie a 2 conditions
+        private const float CappedAccumulationFactor = 0.25f;
         private const float MentalBreakStressDays = 1.5f;  // bump stress par crise mentale vanilla
         private const int RefractoryTicks = 8 * 60000;     // periode blanche : 8 jours
 
-        // --- Derive de personnalite (Module B) : la psyche se forge par le vecu. ---
-        private const float DriftEmergeResilience = -0.05f;   // une condition surgit : on s'effrite
-        private const float DriftEmergeGauge = -0.04f;        // pousse l'axe lie a la jauge cause
-        private const float DriftCrystAfflResil = -0.10f;     // cicatrice figee : durcit en mauvais
-        private const float DriftCrystAfflOptim = -0.05f;
-        private const float DriftCrystVirtueResil = 0.12f;    // surmonte : on en sort plus fort
-        private const float DriftCrystVirtueOptim = 0.06f;
-        private const float DriftMentalBreak = 0.04f;         // chaque craquage rend plus volatile
-        private const float DriftTherapy = 0.03f;             // une seance reussie reconsolide
+        // --- Derive de personnalite : la psyche se forge par le vecu (Mutate sur facettes,
+        // derive correlee intra-dimension geree par le Core). Magnitudes -1..+1. ---
+        // Emergence d'une condition : on perd pied (Ancrage-) et l'angoisse monte (Anxiete+).
+        private const float DriftEmergeGrounding = -0.05f;
+        private const float DriftEmergeAnxiety = 0.04f;
+        // Marque specifique au canal causal.
+        private const float DriftEmergeMiseryEsteem = -0.03f;     // la misere ronge l'estime
+        private const float DriftEmergeSocialTrust = -0.04f;      // l'isolement nourrit la mefiance
+        private const float DriftEmergeStressVolatility = 0.03f;  // le stress effrite le calme
+        // Cristallisation affliction : le pole abime durcit (EstimeDeSoi-, Confiance-, Anxiete+).
+        private const float DriftCrystAfflEsteem = -0.10f;
+        private const float DriftCrystAfflTrust = -0.06f;
+        private const float DriftCrystAfflAnxiety = 0.05f;
+        // Cristallisation vertu : on en sort plus solide (compose ResistanceChoc).
+        private const float DriftCrystVirtueEsteem = 0.10f;
+        private const float DriftCrystVirtueGrounding = 0.06f;
+        private const float DriftCrystVirtueAnxiety = -0.06f;
+        // Chaque craquage rend plus volatile ; une seance reussie reconsolide.
+        private const float DriftMentalBreakVolatility = 0.04f;
+        private const float DriftTherapyEsteem = 0.03f;
+        private const float DriftTherapyGrounding = 0.03f;
 
         private static readonly float DayStep = TickInterval / 60000f;
 
@@ -76,17 +90,31 @@ namespace TraumaOfTheRim
         private List<GaugeSet> gaugeValuesWork;
         private List<TraumaCooldown> cooldowns = new List<TraumaCooldown>();
 
-        private Dictionary<Pawn, PersonalityProfile> personalities = new Dictionary<Pawn, PersonalityProfile>();
-        private List<Pawn> persKeysWork;
-        private List<PersonalityProfile> persValuesWork;
+        // Compteur d'operations sombres realisees PAR ce colon en tant que chirurgien
+        // (arc Mad Scientist). Etat de gameplay, pas une facette : vit ici, pas dans le
+        // Core neutre. Monte la maitrise + cristallise le trait Trauma_MadScience.
+        private Dictionary<Pawn, int> surgeonOps = new Dictionary<Pawn, int>();
+        private List<Pawn> surgeonKeysWork;
+        private List<int> surgeonValuesWork;
+
+        // Familles deja vecues par colon. Un premier episode reste temporaire ; une
+        // recidive de la meme famille peut seule laisser une sequelle durable.
+        private Dictionary<Pawn, int> experiencedFamilyMasks = new Dictionary<Pawn, int>();
+        private List<Pawn> familyMaskKeysWork;
+        private List<int> familyMaskValuesWork;
 
         // Cache jauge -> conditions mappees (construit une fois, partage).
         private static Dictionary<AccumulationGauge, List<HediffDef>> conditionsByGauge;
 
-        public GameComponent_TraumaWatcher(Game game) { }
+        // Cache de l'instance courante : evite un scan de la liste des composants a chaque
+        // appel de Get(). Une nouvelle partie construit une nouvelle instance, ce qui
+        // reassigne ce champ -> jamais d'instance perimee d'une partie a l'autre.
+        private static GameComponent_TraumaWatcher cached;
+
+        public GameComponent_TraumaWatcher(Game game) { cached = this; }
 
         public static GameComponent_TraumaWatcher Get() =>
-            Current.Game?.GetComponent<GameComponent_TraumaWatcher>();
+            cached ?? (cached = Current.Game?.GetComponent<GameComponent_TraumaWatcher>());
 
         public override void GameComponentTick()
         {
@@ -110,13 +138,11 @@ namespace TraumaOfTheRim
                 gauges[p] = g;
             }
 
-            // Seed paresseux du profil AVANT toute modulation (couvre les anciennes
-            // sauvegardes ; contexte tick = synchronise, sur en multijoueur).
-            if (TraumaMod.Settings.enablePersonality) GetOrCreateProfile(p);
+            // La psyche (CompPsyche) se seed paresseusement au premier acces de node
+            // ci-dessous (synchronise par pion via thingIDNumber, sur en multijoueur).
 
-            // Anti-cascade : si le colon porte deja 2 conditions, on ralentit fortement
-            // la montee des autres jauges (pas de cascade infinie, pas de burst au deblocage).
-            float factor = TraumaTriggers.CountConditions(p) >= 2 ? CappedAccumulationFactor : 1f;
+            // Anti-cascade : une condition acquise ralentit fortement les autres jauges.
+            float factor = TraumaTriggers.CountAcquiredConditions(p) >= 1 ? CappedAccumulationFactor : 1f;
 
             float mood = p.needs.mood.CurLevelPercentage;
             Integrate(ref g.misery, mood < MiseryMoodCeiling, factor);
@@ -151,11 +177,16 @@ namespace TraumaOfTheRim
         private static bool IsSociallyStrained(Pawn p)
         {
             if (p.relations == null || p.Map?.mapPawns == null) return false;
-            List<Pawn> others = p.Map.mapPawns.FreeColonistsSpawned.Where(o => o != p).ToList();
-            if (others.Count == 0) return false;
 
-            int toxic = others.Count(o => p.relations.OpinionOf(o) <= StrongNegativeOpinion);
-            int allies = others.Count(o => p.relations.OpinionOf(o) >= AllyOpinion);
+            int toxic = 0;
+            int allies = 0;
+            foreach (Pawn o in p.Map.mapPawns.FreeColonistsSpawned)
+            {
+                if (o == p) continue;
+                int opinion = p.relations.OpinionOf(o);
+                if (opinion <= StrongNegativeOpinion) toxic++;
+                else if (opinion >= AllyOpinion) allies++;
+            }
             return toxic >= StrongNegativeCount && toxic > allies;
         }
 
@@ -166,8 +197,8 @@ namespace TraumaOfTheRim
 
             ConditionExtension ext = cond.GetModExtension<ConditionExtension>();
             float threshold = ext != null ? ext.accumulationThreshold : 7f;
-            // Personnalite (Module B) : Fragile emerge plus vite, Endurci plus lentement.
-            threshold *= PersonalityModulation.AccumulationThresholdFactor(GetProfile(p), gauge);
+            // Personnalite : Fragile emerge plus vite, Endurci plus lentement.
+            threshold *= PersonalityModulation.AccumulationThresholdFactor(p, gauge);
             if (value < threshold) return;
 
             if (TraumaTriggers.ApplyCondition(p, cond, causeKey))
@@ -192,109 +223,142 @@ namespace TraumaOfTheRim
             g.stress += MentalBreakStressDays;
         }
 
-        // --- Personnalite (Module B) ---------------------------------------
-        public PersonalityProfile GetProfile(Pawn p) =>
-            p != null && personalities.TryGetValue(p, out PersonalityProfile prof) ? prof : null;
-
-        public PersonalityProfile GetOrCreateProfile(Pawn p)
+        // --- Personnalite : derive par le vecu (Mutate sur facettes du Core) ----
+        // Mute une facette du pion (gate enablePersonality + null-safe). La derive
+        // correlee intra-dimension et la notification d'extreme sont gerees par le Core
+        // (PsycheApi.Mutate + PsychePersonalityNotifier). Aucun stockage perso ici.
+        public void DriftFacet(Pawn p, PsycheFacetDef facet, float delta)
         {
-            if (!PersonalityModulation.IsSubject(p)) return null;
-            if (!personalities.TryGetValue(p, out PersonalityProfile prof))
-            {
-                prof = PersonalitySeeder.Generate(p);
-                personalities[p] = prof;
-            }
-            return prof;
+            if (facet == null || delta == 0f) return;
+            // IsSubject porte le gate complet (enablePersonality + humanlike charnel adulte
+            // colon) : restaure le filtre que l'ancien GetOrCreateProfile appliquait. Pas de
+            // derive sur les enfants (Biotech) ni les non-colons.
+            if (!PersonalityModulation.IsSubject(p)) return;
+            p.Mutate(facet, delta, correlated: true);
         }
 
-        // Decale un axe, applique le clamp, et signale au joueur tout franchissement
-        // d'un pole extreme (une fois, avec hysteresis cote profil).
-        public void Nudge(Pawn p, PersonalityAxis axis, float delta)
-        {
-            if (p == null || !TraumaMod.Settings.enablePersonality) return;
-            PersonalityProfile prof = GetOrCreateProfile(p);
-            if (prof == null) return;
-
-            string crossed = prof.Nudge(axis, delta);
-            if (crossed != null)
-            {
-                Messages.Message(
-                    "Trauma_Personality_Shift".Translate(p.LabelShortCap, PersonalityText.PoleLabelFromKey(crossed)),
-                    p, MessageTypeDefOf.NeutralEvent);
-            }
-        }
-
-        // Dimensions psychologiques (Module C) : decale une dimension, signale le tag franchi.
-        public void NudgeDim(Pawn p, PsychDimension dim, float delta)
-        {
-            if (p == null || !TraumaMod.Settings.enablePersonality) return;
-            PersonalityProfile prof = GetOrCreateProfile(p);
-            if (prof == null) return;
-
-            string crossed = prof.NudgeDim(dim, delta);
-            if (crossed != null)
-            {
-                Messages.Message(
-                    "Trauma_Personality_Shift".Translate(p.LabelShortCap, PsychText.TagLabelFromKey(crossed)),
-                    p, MessageTypeDefOf.NeutralEvent);
-            }
-        }
-
-        public float DimLevel(Pawn p, PsychDimension dim) => GetProfile(p)?.GetDim(dim) ?? 0f;
-
-        // Une condition vient d'emerger : la psyche encaisse (Resilience -) et l'axe
-        // lie au canal causal recule.
+        // Une condition vient d'emerger : on perd pied (Ancrage-) et l'angoisse monte,
+        // avec une marque propre au canal causal.
         public void OnConditionEmerged(Pawn p, HediffDef def)
         {
             if (p == null || !TraumaMod.Settings.enablePersonality) return;
-            Nudge(p, PersonalityAxis.Resilience, DriftEmergeResilience);
+            DriftFacet(p, TraumaPsycheDefOf.Psyche_Facet_Grounding, DriftEmergeGrounding);
+            DriftFacet(p, TraumaPsycheDefOf.Psyche_Facet_Anxiety, DriftEmergeAnxiety);
 
             AccumulationGauge gauge = def?.GetModExtension<ConditionExtension>()?.gauge ?? AccumulationGauge.None;
             switch (gauge)
             {
-                case AccumulationGauge.Misery: Nudge(p, PersonalityAxis.Optimism, DriftEmergeGauge); break;
-                case AccumulationGauge.Social: Nudge(p, PersonalityAxis.Sociability, DriftEmergeGauge); break;
-                case AccumulationGauge.Stress: Nudge(p, PersonalityAxis.Temperament, -DriftEmergeGauge); break;
+                case AccumulationGauge.Misery:
+                    DriftFacet(p, TraumaPsycheDefOf.Psyche_Facet_SelfEsteem, DriftEmergeMiseryEsteem); break;
+                case AccumulationGauge.Social:
+                    DriftFacet(p, TraumaPsycheDefOf.Psyche_Facet_Trust, DriftEmergeSocialTrust); break;
+                case AccumulationGauge.Stress:
+                    DriftFacet(p, TraumaPsycheDefOf.Psyche_Facet_Volatility, DriftEmergeStressVolatility); break;
             }
         }
 
-        // Un trauma a cristallise : affliction -> on durcit en mauvais ; vertu -> on
-        // en ressort plus solide et plus lumineux. C'est l'arc de personnage visible.
+        // Un trauma a cristallise : affliction -> le pole abime durcit ; vertu -> on en
+        // ressort plus solide (les facettes qui composent ResistanceChoc remontent).
+        // C'est l'arc de personnage visible.
         public void OnCrystallized(Pawn p, bool virtue)
         {
             if (p == null || !TraumaMod.Settings.enablePersonality) return;
             if (virtue)
             {
-                Nudge(p, PersonalityAxis.Resilience, DriftCrystVirtueResil);
-                Nudge(p, PersonalityAxis.Optimism, DriftCrystVirtueOptim);
+                DriftFacet(p, TraumaPsycheDefOf.Psyche_Facet_SelfEsteem, DriftCrystVirtueEsteem);
+                DriftFacet(p, TraumaPsycheDefOf.Psyche_Facet_Grounding, DriftCrystVirtueGrounding);
+                DriftFacet(p, TraumaPsycheDefOf.Psyche_Facet_Anxiety, DriftCrystVirtueAnxiety);
             }
             else
             {
-                Nudge(p, PersonalityAxis.Resilience, DriftCrystAfflResil);
-                Nudge(p, PersonalityAxis.Optimism, DriftCrystAfflOptim);
+                DriftFacet(p, TraumaPsycheDefOf.Psyche_Facet_SelfEsteem, DriftCrystAfflEsteem);
+                DriftFacet(p, TraumaPsycheDefOf.Psyche_Facet_Trust, DriftCrystAfflTrust);
+                DriftFacet(p, TraumaPsycheDefOf.Psyche_Facet_Anxiety, DriftCrystAfflAnxiety);
             }
         }
 
-        public void OnMentalBreak(Pawn p) => Nudge(p, PersonalityAxis.Temperament, DriftMentalBreak);
+        public void OnMentalBreak(Pawn p) =>
+            DriftFacet(p, TraumaPsycheDefOf.Psyche_Facet_Volatility, DriftMentalBreakVolatility);
 
-        public void OnTherapy(Pawn p) => Nudge(p, PersonalityAxis.Resilience, DriftTherapy);
+        public void OnTherapy(Pawn p)
+        {
+            DriftFacet(p, TraumaPsycheDefOf.Psyche_Facet_SelfEsteem, DriftTherapyEsteem);
+            DriftFacet(p, TraumaPsycheDefOf.Psyche_Facet_Grounding, DriftTherapyGrounding);
+        }
+
+        public bool RegisterEpisode(Pawn p, TraumaCauseFamily family)
+        {
+            if (p == null || family == TraumaCauseFamily.Innate) return false;
+
+            int bit = 1 << (int)family;
+            experiencedFamilyMasks.TryGetValue(p, out int mask);
+            bool recurrence = (mask & bit) != 0;
+            experiencedFamilyMasks[p] = mask | bit;
+            return recurrence;
+        }
+
+        // API publique optionnelle lue par Purpose of the Rim par reflexion.
+        // Accomplir un arc soutient une recuperation en cours sans creer de dependance.
+        public void GrantExternalResilience(Pawn p)
+        {
+            HediffComp_Trauma comp = ActiveAcquiredCondition(p)?.TryGetComp<HediffComp_Trauma>();
+            if (comp == null) return;
+
+            comp.GrantExternalResilience();
+            OnTherapy(p);
+        }
+
+        // API publique optionnelle lue par Purpose of the Rim par reflexion.
+        // Un cauchemar ajoute des jours a la jauge de stress, comme une crise mentale :
+        // l'anxiete n'emerge qu'au passage horaire suivant, si le seuil est franchi.
+        public void AddExternalStress(Pawn p, float stressAmount)
+        {
+            float days = TraumaExternalStressPolicy.ClampDays(stressAmount);
+            if (days <= 0f || !TraumaTriggers.IsEligible(p)) return;
+
+            if (!gauges.TryGetValue(p, out GaugeSet g))
+            {
+                g = new GaugeSet();
+                gauges[p] = g;
+            }
+            g.stress += days;
+        }
+
+        private static Hediff ActiveAcquiredCondition(Pawn p)
+        {
+            List<Hediff> hediffs = p?.health?.hediffSet?.hediffs;
+            if (hediffs == null) return null;
+
+            for (int i = 0; i < hediffs.Count; i++)
+            {
+                ConditionExtension ext = hediffs[i].def.GetModExtension<ConditionExtension>();
+                if (ext != null && ext.causeFamily != TraumaCauseFamily.Innate)
+                    return hediffs[i];
+            }
+            return null;
+        }
 
         // --- Module D : arc Mad Scientist ----------------------------------
         // Un colon vient de realiser une de NOS operations en tant que chirurgien.
         // Monte son compteur (maitrise + folie), pousse l'Empathie, et fait monter le
         // trait Trauma_MadScience aux paliers franchis.
+        // Compteur d'operations sombres d'un chirurgien (0 si jamais opere / non suivi).
+        public int GetSurgeonOps(Pawn p) =>
+            p != null && surgeonOps.TryGetValue(p, out int ops) ? ops : 0;
+
         public void OnSurgeonOperated(Pawn surgeon, SurgeryOpKind kind, Pawn patient = null)
         {
-            if (surgeon == null || !TraumaMod.Settings.enablePersonality) return;
-            PersonalityProfile prof = GetOrCreateProfile(surgeon);
-            if (prof == null) return;
+            if (!PersonalityModulation.IsSubject(surgeon)) return;
 
-            int before = MadScience.DegreeForOps(prof.opsDone);
-            prof.opsDone += MadScience.Corruption(kind);
-            int after = MadScience.DegreeForOps(prof.opsDone);
+            surgeonOps.TryGetValue(surgeon, out int ops);
+            int before = MadScience.DegreeForOps(ops);
+            ops += MadScience.Corruption(kind);
+            surgeonOps[surgeon] = ops;
+            int after = MadScience.DegreeForOps(ops);
 
-            float emp = MadScience.EmpathyDelta(kind);
-            if (emp != 0f) NudgeDim(surgeon, PsychDimension.Empathy, emp);
+            // Lien vers l'Agreabilite : chaque op sombre erode la Compassion (le remords
+            // s'eteint avec l'endurcissement).
+            DriftFacet(surgeon, TraumaPsycheDefOf.Psyche_Facet_Compassion, MadScience.EmpathyDelta(kind));
 
             if (after > before) ApplyMadScienceDegree(surgeon, after);
 
@@ -305,7 +369,7 @@ namespace TraumaOfTheRim
 
         private void ApplyOperationMoods(Pawn surgeon, Pawn patient, SurgeryOpKind kind)
         {
-            bool stillFeelsIt = DimLevel(surgeon, PsychDimension.Empathy) > MadScience.BrutalGuiltFloor;
+            bool stillFeelsIt = surgeon.Node(TraumaPsycheDefOf.Psyche_Node_Compassion) > MadScience.BrutalGuiltFloor;
             switch (kind)
             {
                 case SurgeryOpKind.Conditioning:
@@ -468,12 +532,17 @@ namespace TraumaOfTheRim
 
             cooldowns.RemoveAll(c => c.pawn == null || c.pawn.Discarded || c.expireTick <= now);
 
-            // La personnalite SURVIT aux transitions de map (caravane, etc.) : on ne
-            // purge qu'a la mort/destruction reelle du pawn.
-            List<Pawn> staleProfiles = personalities.Keys
+            // Le compteur chirurgien SURVIT aux transitions de map (caravane, etc.) : on
+            // ne purge qu'a la mort/destruction reelle du pawn.
+            List<Pawn> staleSurgeons = surgeonOps.Keys
                 .Where(p => p == null || p.Dead || p.Discarded)
                 .ToList();
-            foreach (Pawn p in staleProfiles) personalities.Remove(p);
+            foreach (Pawn p in staleSurgeons) surgeonOps.Remove(p);
+
+            List<Pawn> staleHistories = experiencedFamilyMasks.Keys
+                .Where(p => p == null || p.Dead || p.Discarded)
+                .ToList();
+            foreach (Pawn p in staleHistories) experiencedFamilyMasks.Remove(p);
         }
 
         public override void ExposeData()
@@ -482,14 +551,17 @@ namespace TraumaOfTheRim
             Scribe_Collections.Look(ref gauges, "traumaGauges",
                 LookMode.Reference, LookMode.Deep, ref gaugeKeysWork, ref gaugeValuesWork);
             Scribe_Collections.Look(ref cooldowns, "traumaCooldowns", LookMode.Deep);
-            Scribe_Collections.Look(ref personalities, "traumaPersonalities",
-                LookMode.Reference, LookMode.Deep, ref persKeysWork, ref persValuesWork);
+            Scribe_Collections.Look(ref surgeonOps, "traumaSurgeonOps",
+                LookMode.Reference, LookMode.Value, ref surgeonKeysWork, ref surgeonValuesWork);
+            Scribe_Collections.Look(ref experiencedFamilyMasks, "traumaExperiencedFamilies",
+                LookMode.Reference, LookMode.Value, ref familyMaskKeysWork, ref familyMaskValuesWork);
 
             if (Scribe.mode == LoadSaveMode.PostLoadInit)
             {
                 if (gauges == null) gauges = new Dictionary<Pawn, GaugeSet>();
                 if (cooldowns == null) cooldowns = new List<TraumaCooldown>();
-                if (personalities == null) personalities = new Dictionary<Pawn, PersonalityProfile>();
+                if (surgeonOps == null) surgeonOps = new Dictionary<Pawn, int>();
+                if (experiencedFamilyMasks == null) experiencedFamilyMasks = new Dictionary<Pawn, int>();
             }
         }
 

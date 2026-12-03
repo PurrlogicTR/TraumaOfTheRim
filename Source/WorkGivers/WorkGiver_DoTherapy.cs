@@ -48,11 +48,16 @@ namespace TraumaOfTheRim
         public override Job JobOnThing(Pawn pawn, Thing t, bool forced = false)
             => JobMaker.MakeJob(TraumaDefOf.Trauma_TherapySession, t);
 
-        // Cible : un colon portant au moins une condition mentale active.
+        // Cible uniquement les cas installes et hors cooldown. Les episodes legers
+        // recuperent naturellement sans consommer de travail de colon.
         private static bool NeedsTherapy(Pawn p)
         {
             HediffSet hs = p.health?.hediffSet;
-            return hs != null && hs.hediffs.Any(h => h.def.HasModExtension<ConditionExtension>());
+            return hs != null && hs.hediffs.Any(h =>
+            {
+                HediffComp_Trauma comp = h.TryGetComp<HediffComp_Trauma>();
+                return comp != null && comp.CanReceiveTherapy;
+            });
         }
     }
 }

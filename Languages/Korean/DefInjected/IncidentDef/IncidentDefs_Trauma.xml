@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Trauma_PsychCrisis : événement storyteller -->
+  <Trauma_PsychCrisis.label>심리적 위기</Trauma_PsychCrisis.label>
+  <Trauma_PsychCrisis.letterLabel>심리적 위기</Trauma_PsychCrisis.letterLabel>
+  <Trauma_PsychCrisis.letterText>과거의 무게가 {PAWN_labelShort}을(를) 따라잡습니다. 정착지에 위기가 터집니다.</Trauma_PsychCrisis.letterText>
+
+</LanguageData>

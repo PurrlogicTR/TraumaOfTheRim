@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Trauma_MoodLoss : malus di morale del trauma acuto -->
+  <Trauma_MoodLoss.stages.0.label>trauma che corrode</Trauma_MoodLoss.stages.0.label>
+  <Trauma_MoodLoss.stages.0.description>Qualcosa mi divora. Non riesco a liberarmene.</Trauma_MoodLoss.stages.0.description>
+  <Trauma_MoodLoss.stages.1.label>ricordi intrusivi</Trauma_MoodLoss.stages.1.label>
+  <Trauma_MoodLoss.stages.1.description>Le immagini tornano senza preavviso. Sto perdendo la presa.</Trauma_MoodLoss.stages.1.description>
+  <Trauma_MoodLoss.stages.2.label>mente spezzata</Trauma_MoodLoss.stages.2.label>
+  <Trauma_MoodLoss.stages.2.description>Non riesco più a reggere. Tutto crolla dentro.</Trauma_MoodLoss.stages.2.description>
+
+</LanguageData>

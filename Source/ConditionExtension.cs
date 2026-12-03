@@ -7,7 +7,7 @@ namespace TraumaOfTheRim
     // Identite / classification d'une condition mentale, posee sur le HediffDef
     // via <modExtensions>. Lue par PLUSIEURS systemes sans instance de comp :
     //   - HediffComp_Trauma (cristallisation : quel trait, quel degre)
-    //   - la pharmacologie (drugTags : quels medocs aident/aggravent)
+    //   - la pharmacologie (drugTags : quels medocs aident)
     //   - l'onglet Psyche (conditionCategory : regroupement d'affichage)
     // Acces : hediffDef.GetModExtension<ConditionExtension>().
     public class ConditionExtension : DefModExtension
@@ -50,9 +50,9 @@ namespace TraumaOfTheRim
         public TraitDef negativeTrait;
         public int negativeDegree = -1;
 
-        // Pharmacologie : produits (par ChemicalDef) qui ALLEGENT ou AGGRAVENT
-        // cette condition. Lu par IngestionOutcomeDoer_TraumaModulate (Module pharmaco)
-        // et par l'onglet Psyche pour afficher les + et les -.
+        // Pharmacologie : produits (par ChemicalDef) qui allegent cette condition.
+        // worsenedByChemicals reste chargeable pour les anciens patchs XML, mais la
+        // boucle passive ignore volontairement les mauvais traitements.
         public List<ChemicalDef> helpedByChemicals = new List<ChemicalDef>();
         public List<ChemicalDef> worsenedByChemicals = new List<ChemicalDef>();
     }

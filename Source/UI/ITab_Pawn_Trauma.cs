@@ -5,16 +5,27 @@ using Verse;
 
 namespace TraumaOfTheRim
 {
-    // Onglet "Psyche" de la fiche d'un colon : liste ses conditions mentales,
-    // leur stade, le temps avant cristallisation, et les traitements qui aident/aggravent.
-    // Injecte sur tous les humanlikes par TraumaTabInjector (compat HAR).
+    // Onglet "Psyche" de la fiche d'un colon. Deux vues SEPAREES, choisies par un
+    // selecteur en tete : "Personnalite" (carte compacte : dimensions + traits marquants)
+    // et "Conditions" (les troubles mentaux, leur stade, cristallisation, traitements).
+    // Chaque vue occupe toute la hauteur du corps. Injecte par TraumaTabInjector.
     public class ITab_Pawn_Trauma : ITab
     {
+        private enum Mode { Personality, Conditions }
+
+        private Mode mode = Mode.Conditions;
         private Vector2 scrollPos = Vector2.zero;
+
+        private const float ToggleH = 28f;
+
+        private static readonly Color SegActive = new Color(0.28f, 0.28f, 0.32f);
+        private static readonly Color SegInactive = new Color(0.14f, 0.14f, 0.16f);
+        private static readonly Color SegBorder = new Color(0.35f, 0.35f, 0.38f);
+        private static readonly Color SegInactiveText = new Color(0.62f, 0.62f, 0.62f);
 
         public ITab_Pawn_Trauma()
         {
-            size = new Vector2(520f, 480f);
+            size = new Vector2(540f, 560f);
             labelKey = "Trauma_TabPsyche";
             tutorTag = "TraumaPsyche";
         }
@@ -40,17 +51,51 @@ namespace TraumaOfTheRim
 
             Rect inner = new Rect(0f, 20f, size.x, size.y - 20f).ContractedBy(10f);
 
-            // Bloc personnalite en tete, conditions dessous.
-            float persH = PersonalityCardUtility.Draw(inner, pawn);
-            if (persH > 0f)
+            // Le selecteur n'apparait que si le pion a une personnalite a montrer ;
+            // sinon (non-colon avec une condition) on affiche directement les conditions.
+            bool subject = PersonalityModulation.IsSubject(pawn);
+            float top = inner.y;
+            if (subject)
             {
-                Rect divider = new Rect(inner.x, inner.y + persH + 4f, inner.width, 1f);
-                Widgets.DrawLineHorizontal(divider.x, divider.y, divider.width);
-                persH += 10f;
+                DrawModeToggle(new Rect(inner.x, inner.y, inner.width, ToggleH));
+                top = inner.y + ToggleH + 10f;
+            }
+            else
+            {
+                mode = Mode.Conditions;
             }
 
-            Rect conditionsRect = new Rect(inner.x, inner.y + persH, inner.width, inner.height - persH);
-            TraumaCardUtility.Draw(conditionsRect, pawn, ref scrollPos);
+            Rect body = new Rect(inner.x, top, inner.width, inner.yMax - top);
+            if (mode == Mode.Personality)
+            {
+                PersonalityCardUtility.Draw(body, pawn);
+            }
+            else
+            {
+                TraumaCardUtility.Draw(body, pawn, ref scrollPos);
+            }
+        }
+
+        private void DrawModeToggle(Rect r)
+        {
+            float bw = r.width / 2f;
+            if (DrawSegment(new Rect(r.x, r.y, bw, r.height), "Trauma_Tab_Conditions".Translate(), mode == Mode.Conditions))
+                mode = Mode.Conditions;
+            if (DrawSegment(new Rect(r.x + bw, r.y, bw, r.height), "Trauma_Tab_Personality".Translate(), mode == Mode.Personality))
+                mode = Mode.Personality;
+        }
+
+        private static bool DrawSegment(Rect r, string label, bool active)
+        {
+            Widgets.DrawBoxSolid(r, active ? SegActive : SegInactive);
+            GUI.color = SegBorder;
+            Widgets.DrawBox(r);
+            GUI.color = active ? Color.white : SegInactiveText;
+            Text.Anchor = TextAnchor.MiddleCenter;
+            Widgets.Label(r, label);
+            Text.Anchor = TextAnchor.UpperLeft;
+            GUI.color = Color.white;
+            return Widgets.ButtonInvisible(r);
         }
     }
 }

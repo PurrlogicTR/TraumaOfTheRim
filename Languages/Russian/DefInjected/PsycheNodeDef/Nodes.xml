@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+
+  <!-- Psyche Core - 35 узлов (Фаза 5: RU). label + нижний/верхний полюса. -->
+
+  <Psyche_Node_Talkativeness.label>разговорчивость</Psyche_Node_Talkativeness.label>
+  <Psyche_Node_Talkativeness.lowLabel>Немногословный</Psyche_Node_Talkativeness.lowLabel>
+  <Psyche_Node_Talkativeness.highLabel>Болтливый</Psyche_Node_Talkativeness.highLabel>
+
+  <Psyche_Node_Tact.label>такт</Psyche_Node_Tact.label>
+  <Psyche_Node_Tact.lowLabel>Резкий</Psyche_Node_Tact.lowLabel>
+  <Psyche_Node_Tact.highLabel>Дипломатичный</Psyche_Node_Tact.highLabel>
+
+  <Psyche_Node_Presence.label>харизма</Psyche_Node_Presence.label>
+  <Psyche_Node_Presence.lowLabel>Незаметный</Psyche_Node_Presence.lowLabel>
+  <Psyche_Node_Presence.highLabel>Харизматичный</Psyche_Node_Presence.highLabel>
+
+  <Psyche_Node_Dominance.label>доминирование</Psyche_Node_Dominance.label>
+  <Psyche_Node_Dominance.lowLabel>Покорный</Psyche_Node_Dominance.lowLabel>
+  <Psyche_Node_Dominance.highLabel>Властный</Psyche_Node_Dominance.highLabel>
+
+  <Psyche_Node_Warmth.label>теплота</Psyche_Node_Warmth.label>
+  <Psyche_Node_Warmth.lowLabel>Отчуждённый</Psyche_Node_Warmth.lowLabel>
+  <Psyche_Node_Warmth.highLabel>Тёплый</Psyche_Node_Warmth.highLabel>
+
+  <Psyche_Node_Loyalty.label>верность</Psyche_Node_Loyalty.label>
+  <Psyche_Node_Loyalty.lowLabel>Ветреный</Psyche_Node_Loyalty.lowLabel>
+  <Psyche_Node_Loyalty.highLabel>Верный</Psyche_Node_Loyalty.highLabel>
+
+  <Psyche_Node_Industriousness.label>трудолюбие</Psyche_Node_Industriousness.label>
+  <Psyche_Node_Industriousness.lowLabel>Ленивый</Psyche_Node_Industriousness.lowLabel>
+  <Psyche_Node_Industriousness.highLabel>Неутомимый</Psyche_Node_Industriousness.highLabel>
+
+  <Psyche_Node_Organization.label>организованность</Psyche_Node_Organization.label>
+  <Psyche_Node_Organization.lowLabel>Хаотичный</Psyche_Node_Organization.lowLabel>
+  <Psyche_Node_Organization.highLabel>Методичный</Psyche_Node_Organization.highLabel>
+
+  <Psyche_Node_Focus.label>сосредоточенность</Psyche_Node_Focus.label>
+  <Psyche_Node_Focus.lowLabel>Рассеянный</Psyche_Node_Focus.lowLabel>
+  <Psyche_Node_Focus.highLabel>Сосредоточенный</Psyche_Node_Focus.highLabel>
+
+  <Psyche_Node_Perseverance.label>упорство</Psyche_Node_Perseverance.label>
+  <Psyche_Node_Perseverance.lowLabel>Пасующий</Psyche_Node_Perseverance.lowLabel>
+  <Psyche_Node_Perseverance.highLabel>Упорный</Psyche_Node_Perseverance.highLabel>
+
+  <Psyche_Node_Ambition.label>амбиции</Psyche_Node_Ambition.label>
+  <Psyche_Node_Ambition.lowLabel>Беззаботный</Psyche_Node_Ambition.lowLabel>
+  <Psyche_Node_Ambition.highLabel>Амбициозный</Psyche_Node_Ambition.highLabel>
+
+  <Psyche_Node_Boldness.label>смелость</Psyche_Node_Boldness.label>
+  <Psyche_Node_Boldness.lowLabel>Осторожный</Psyche_Node_Boldness.lowLabel>
+  <Psyche_Node_Boldness.highLabel>Дерзкий</Psyche_Node_Boldness.highLabel>
+
+  <Psyche_Node_Inventiveness.label>изобретательность</Psyche_Node_Inventiveness.label>
+  <Psyche_Node_Inventiveness.lowLabel>Прагматичный</Psyche_Node_Inventiveness.lowLabel>
+  <Psyche_Node_Inventiveness.highLabel>Изобретательный</Psyche_Node_Inventiveness.highLabel>
+
+  <Psyche_Node_Deliberation.label>рассудительность</Psyche_Node_Deliberation.label>
+  <Psyche_Node_Deliberation.lowLabel>Импульсивный</Psyche_Node_Deliberation.lowLabel>
+  <Psyche_Node_Deliberation.highLabel>Рассудительный</Psyche_Node_Deliberation.highLabel>
+
+  <Psyche_Node_Optimism.label>оптимизм</Psyche_Node_Optimism.label>
+  <Psyche_Node_Optimism.lowLabel>Мрачный</Psyche_Node_Optimism.lowLabel>
+  <Psyche_Node_Optimism.highLabel>Светлый</Psyche_Node_Optimism.highLabel>
+
+  <Psyche_Node_Stability.label>устойчивость</Psyche_Node_Stability.label>
+  <Psyche_Node_Stability.lowLabel>Неустойчивый</Psyche_Node_Stability.lowLabel>
+  <Psyche_Node_Stability.highLabel>Устойчивый</Psyche_Node_Stability.highLabel>
+
+  <Psyche_Node_Tension.label>напряжение</Psyche_Node_Tension.label>
+  <Psyche_Node_Tension.lowLabel>Расслабленный</Psyche_Node_Tension.lowLabel>
+  <Psyche_Node_Tension.highLabel>Напряжённый</Psyche_Node_Tension.highLabel>
+
+  <Psyche_Node_Irritability.label>раздражительность</Psyche_Node_Irritability.label>
+  <Psyche_Node_Irritability.lowLabel>Спокойный</Psyche_Node_Irritability.lowLabel>
+  <Psyche_Node_Irritability.highLabel>Вспыхивающий с пол-оборота</Psyche_Node_Irritability.highLabel>
+
+  <Psyche_Node_Spontaneity.label>спонтанность</Psyche_Node_Spontaneity.label>
+  <Psyche_Node_Spontaneity.lowLabel>Зажатый</Psyche_Node_Spontaneity.lowLabel>
+  <Psyche_Node_Spontaneity.highLabel>Спонтанный</Psyche_Node_Spontaneity.highLabel>
+
+  <Psyche_Node_Compassion.label>сострадание</Psyche_Node_Compassion.label>
+  <Psyche_Node_Compassion.lowLabel>Жестокий</Psyche_Node_Compassion.lowLabel>
+  <Psyche_Node_Compassion.highLabel>Сострадательный</Psyche_Node_Compassion.highLabel>
+
+  <Psyche_Node_Morality.label>нравственность</Psyche_Node_Morality.label>
+  <Psyche_Node_Morality.lowLabel>Беспринципный</Psyche_Node_Morality.lowLabel>
+  <Psyche_Node_Morality.highLabel>Порядочный</Psyche_Node_Morality.highLabel>
+
+  <Psyche_Node_Honesty.label>честность</Psyche_Node_Honesty.label>
+  <Psyche_Node_Honesty.lowLabel>Манипулятор</Psyche_Node_Honesty.lowLabel>
+  <Psyche_Node_Honesty.highLabel>Прямой</Psyche_Node_Honesty.highLabel>
+
+  <Psyche_Node_Selfishness.label>эгоизм</Psyche_Node_Selfishness.label>
+  <Psyche_Node_Selfishness.lowLabel>Бескорыстный</Psyche_Node_Selfishness.lowLabel>
+  <Psyche_Node_Selfishness.highLabel>Эгоистичный</Psyche_Node_Selfishness.highLabel>
+
+  <Psyche_Node_Bravery.label>храбрость</Psyche_Node_Bravery.label>
+  <Psyche_Node_Bravery.lowLabel>Трусливый</Psyche_Node_Bravery.lowLabel>
+  <Psyche_Node_Bravery.highLabel>Храбрый</Psyche_Node_Bravery.highLabel>
+
+  <Psyche_Node_Aggression.label>агрессивность</Psyche_Node_Aggression.label>
+  <Psyche_Node_Aggression.lowLabel>Миролюбивый</Psyche_Node_Aggression.lowLabel>
+  <Psyche_Node_Aggression.highLabel>Агрессивный</Psyche_Node_Aggression.highLabel>
+
+  <Psyche_Node_Composure.label>хладнокровие</Psyche_Node_Composure.label>
+  <Psyche_Node_Composure.lowLabel>Паникёр</Psyche_Node_Composure.lowLabel>
+  <Psyche_Node_Composure.highLabel>Невозмутимый</Psyche_Node_Composure.highLabel>
+
+  <Psyche_Node_Distrust.label>недоверие</Psyche_Node_Distrust.label>
+  <Psyche_Node_Distrust.lowLabel>Наивный</Psyche_Node_Distrust.lowLabel>
+  <Psyche_Node_Distrust.highLabel>Параноик</Psyche_Node_Distrust.highLabel>
+
+  <Psyche_Node_SelfWorth.label>самооценка</Psyche_Node_SelfWorth.label>
+  <Psyche_Node_SelfWorth.lowLabel>Сломленный</Psyche_Node_SelfWorth.lowLabel>
+  <Psyche_Node_SelfWorth.highLabel>Уверенный в себе</Psyche_Node_SelfWorth.highLabel>
+
+  <Psyche_Node_Detachment.label>отстранённость</Psyche_Node_Detachment.label>
+  <Psyche_Node_Detachment.lowLabel>Присутствующий</Psyche_Node_Detachment.lowLabel>
+  <Psyche_Node_Detachment.highLabel>Диссоциированный</Psyche_Node_Detachment.highLabel>
+
+  <Psyche_Node_GuiltProneness.label>чувство вины</Psyche_Node_GuiltProneness.label>
+  <Psyche_Node_GuiltProneness.lowLabel>Непробиваемый</Psyche_Node_GuiltProneness.lowLabel>
+  <Psyche_Node_GuiltProneness.highLabel>Терзаемый</Psyche_Node_GuiltProneness.highLabel>
+
+  <Psyche_Node_ShockVulnerability.label>уязвимость к потрясению</Psyche_Node_ShockVulnerability.label>
+  <Psyche_Node_ShockVulnerability.lowLabel>Бронированный</Psyche_Node_ShockVulnerability.lowLabel>
+  <Psyche_Node_ShockVulnerability.highLabel>Оголённый</Psyche_Node_ShockVulnerability.highLabel>
+
+  <Psyche_Node_ShockResistance.label>устойчивость к потрясению</Psyche_Node_ShockResistance.label>
+  <Psyche_Node_ShockResistance.lowLabel>Хрупкий</Psyche_Node_ShockResistance.lowLabel>
+  <Psyche_Node_ShockResistance.highLabel>Закалённый</Psyche_Node_ShockResistance.highLabel>
+
+  <Psyche_Node_Repression.label>подавление</Psyche_Node_Repression.label>
+  <Psyche_Node_Repression.lowLabel>Открытый</Psyche_Node_Repression.lowLabel>
+  <Psyche_Node_Repression.highLabel>Замкнувшийся в себе</Psyche_Node_Repression.highLabel>
+
+  <Psyche_Node_FightOrFlight.label>бей или беги</Psyche_Node_FightOrFlight.label>
+  <Psyche_Node_FightOrFlight.lowLabel>Бегство</Psyche_Node_FightOrFlight.lowLabel>
+  <Psyche_Node_FightOrFlight.highLabel>Схватка</Psyche_Node_FightOrFlight.highLabel>
+
+  <Psyche_Node_Rumination.label>руминация</Psyche_Node_Rumination.label>
+  <Psyche_Node_Rumination.lowLabel>Смотрящий вперёд</Psyche_Node_Rumination.lowLabel>
+  <Psyche_Node_Rumination.highLabel>Пережёвывающий мысли</Psyche_Node_Rumination.highLabel>
+
+</LanguageData>

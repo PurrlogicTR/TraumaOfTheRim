@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Trauma_Empath : tratto di personalità normale, terapeuta migliore -->
+  <Trauma_Empath.degreeDatas.0.label>empatico</Trauma_Empath.degreeDatas.0.label>
+  <Trauma_Empath.degreeDatas.0.description>[PAWN_nameDef] legge gli altri con facilità e porta il loro dolore senza spezzarsi. Un dono naturale per riparare le menti, e un po' più solido sotto pressione.</Trauma_Empath.degreeDatas.0.description>
+
+</LanguageData>

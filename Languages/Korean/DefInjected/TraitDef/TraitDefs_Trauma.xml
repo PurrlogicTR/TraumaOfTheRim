@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Trauma_Disposition : vertu (degree +1) et affliction (degree -1) -->
+  <!-- degreeDatas.0 = premier dans le XML = degree +1 "steeled" -->
+  <Trauma_Disposition.degreeDatas.0.label>단련됨</Trauma_Disposition.degreeDatas.0.label>
+  <Trauma_Disposition.degreeDatas.0.description>[PAWN_nameDef]은(는) 누구라도 부서뜨렸을 무언가를 견뎌냈습니다. 그 시련이 소수만이 아는 내면의 강인함을 벼려냈습니다.</Trauma_Disposition.degreeDatas.0.description>
+  <!-- degreeDatas.1 = second dans le XML = degree -1 "shaken" -->
+  <Trauma_Disposition.degreeDatas.1.label>흔들림</Trauma_Disposition.degreeDatas.1.label>
+  <Trauma_Disposition.degreeDatas.1.description>[PAWN_nameDef]은(는) 일어난 일을 결코 제대로 소화하지 못했습니다. 예전의 확신이 있던 자리를 새로운 연약함이 차지했습니다.</Trauma_Disposition.degreeDatas.1.description>
+
+</LanguageData>

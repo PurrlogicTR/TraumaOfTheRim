@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Trauma_Empath : trait de personnalité normal, meilleur thérapeute -->
+  <Trauma_Empath.degreeDatas.0.label>empat</Trauma_Empath.degreeDatas.0.label>
+  <Trauma_Empath.degreeDatas.0.description>[PAWN_nameDef] başkalarını rahatlıkla okur ve kendi kırılmadan onların acısını taşır. Zihinleri onarmak için doğuştan bir yetenek ve baskı altında biraz daha sağlam.</Trauma_Empath.degreeDatas.0.description>
+
+</LanguageData>

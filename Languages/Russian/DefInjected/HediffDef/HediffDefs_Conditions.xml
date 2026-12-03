@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- 1. PTSD / Trauma de combat -->
+  <Trauma_PTSD.label>боевая травма</Trauma_PTSD.label>
+  <Trauma_PTSD.description>Глубокая и стойкая рана, оставленная выживанием в том, чего пережить было нельзя. Разум по-прежнему настороже перед угрозой, которая давно миновала. Внезапные воспоминания, гипербдительность, тело, которое отказывается сдаться.</Trauma_PTSD.description>
+  <Trauma_PTSD.stages.0.label>недавняя</Trauma_PTSD.stages.0.label>
+  <Trauma_PTSD.stages.1.label>укоренившаяся</Trauma_PTSD.stages.1.label>
+  <Trauma_PTSD.stages.2.label>тяжёлая</Trauma_PTSD.stages.2.label>
+
+  <!-- 2. Dépression majeure -->
+  <Trauma_Depression.label>тяжёлая депрессия</Trauma_Depression.label>
+  <Trauma_Depression.description>Тяжёлая, стойкая серость, что душит всё. Энергия, радость и надежда испаряются. Без внимания она углубляется, а на пике обращается внутрь самым тёмным образом.</Trauma_Depression.description>
+  <Trauma_Depression.stages.0.label>недавняя</Trauma_Depression.stages.0.label>
+  <Trauma_Depression.stages.1.label>укоренившаяся</Trauma_Depression.stages.1.label>
+  <Trauma_Depression.stages.2.label>тяжёлая</Trauma_Depression.stages.2.label>
+
+  <!-- 3. Anxiété généralisée -->
+  <Trauma_Anxiety.label>генерализованная тревога</Trauma_Anxiety.label>
+  <Trauma_Anxiety.description>Постоянный гул страха без ясного источника. Тело остаётся напряжённым, а разум по кругу прокручивает наихудшее. Изматывает день за днём.</Trauma_Anxiety.description>
+  <Trauma_Anxiety.stages.0.label>недавняя</Trauma_Anxiety.stages.0.label>
+  <Trauma_Anxiety.stages.1.label>укоренившаяся</Trauma_Anxiety.stages.1.label>
+  <Trauma_Anxiety.stages.2.label>тяжёлая</Trauma_Anxiety.stages.2.label>
+
+  <!-- 4. Trouble panique -->
+  <Trauma_Panic.label>паническое расстройство</Trauma_Panic.label>
+  <Trauma_Panic.description>Волны опустошающего ужаса, бьющие без предупреждения. Сердце колотится, дыхание сбивается, мир сужается до желания бежать. Между приступами - страх перед следующим.</Trauma_Panic.description>
+  <Trauma_Panic.stages.0.label>недавнее</Trauma_Panic.stages.0.label>
+  <Trauma_Panic.stages.1.label>укоренившееся</Trauma_Panic.stages.1.label>
+  <Trauma_Panic.stages.2.label>тяжёлое</Trauma_Panic.stages.2.label>
+
+  <!-- 5. Paranoïa -->
+  <Trauma_Paranoia.label>паранойя</Trauma_Paranoia.label>
+  <Trauma_Paranoia.description>Разъедающая уверенность в том, что другие хотят навредить. Доверие крошится, каждый жест видится угрозой, и стены смыкаются. Изоляция питает её, а она питается изоляцией.</Trauma_Paranoia.description>
+  <Trauma_Paranoia.stages.0.label>недавняя</Trauma_Paranoia.stages.0.label>
+  <Trauma_Paranoia.stages.1.label>укоренившаяся</Trauma_Paranoia.stages.1.label>
+  <Trauma_Paranoia.stages.2.label>тяжёлая</Trauma_Paranoia.stages.2.label>
+
+  <!-- 6. Trouble bipolaire -->
+  <Trauma_Bipolar.label>биполярное расстройство</Trauma_Bipolar.label>
+  <Trauma_Bipolar.description>Настроение мечется между сокрушительными спадами и безрассудными, неудержимыми подъёмами. Спады выкачивают всю волю; подъёмы горят ярко и опасно. Удержать стабильность - самое трудное.</Trauma_Bipolar.description>
+  <Trauma_Bipolar.stages.0.label>недавнее</Trauma_Bipolar.stages.0.label>
+  <Trauma_Bipolar.stages.1.label>укоренившееся</Trauma_Bipolar.stages.1.label>
+  <Trauma_Bipolar.stages.2.label>тяжёлое</Trauma_Bipolar.stages.2.label>
+
+  <!-- 7. Épisodes dissociatifs -->
+  <Trauma_Dissociation.label>диссоциативные эпизоды</Trauma_Dissociation.label>
+  <Trauma_Dissociation.description>«Я» отрывается от мира. Звуки и образы кажутся далёкими, нереальными, словно происходят с кем-то другим. Тело продолжает двигаться, пока человек где-то очень далеко.</Trauma_Dissociation.description>
+  <Trauma_Dissociation.stages.0.label>недавние</Trauma_Dissociation.stages.0.label>
+  <Trauma_Dissociation.stages.1.label>укоренившиеся</Trauma_Dissociation.stages.1.label>
+  <Trauma_Dissociation.stages.2.label>тяжёлые</Trauma_Dissociation.stages.2.label>
+
+  <!-- 8. Cauchemars chroniques -->
+  <Trauma_Nightmares.label>хронические кошмары</Trauma_Nightmares.label>
+  <Trauma_Nightmares.description>Сон не приносит отдыха, лишь те же ужасы, что повторяются ночь за ночью. Просыпаться измождённым, бояться темноты, тело так и не восстанавливается по-настоящему. Плохой сон питает плохие дни, а те питают ещё худший сон.</Trauma_Nightmares.description>
+  <Trauma_Nightmares.stages.0.label>недавние</Trauma_Nightmares.stages.0.label>
+  <Trauma_Nightmares.stages.1.label>укоренившиеся</Trauma_Nightmares.stages.1.label>
+  <Trauma_Nightmares.stages.2.label>тяжёлые</Trauma_Nightmares.stages.2.label>
+
+  <!-- 9. Choc de combat -->
+  <Trauma_CombatShock.label>боевой шок</Trauma_CombatShock.label>
+  <Trauma_CombatShock.description>Сырые последствия насилия, всё ещё гуляющие по телу. Руки дрожат, в ушах звенит, разум продолжает сражаться в уже завершённом бою. Это проходит с отдыхом и безопасностью, если бои не начнутся снова.</Trauma_CombatShock.description>
+  <Trauma_CombatShock.stages.0.label>отходящий</Trauma_CombatShock.stages.0.label>
+  <Trauma_CombatShock.stages.1.label>потрясённый</Trauma_CombatShock.stages.1.label>
+  <Trauma_CombatShock.stages.2.label>трясущийся</Trauma_CombatShock.stages.2.label>
+
+  <!-- 10. Terreur du vide -->
+  <Trauma_VoidTerror.label>ужас бездны</Trauma_VoidTerror.label>
+  <Trauma_VoidTerror.description>Рана, оставленная мельком увиденным тем, что разум не был создан вмещать. Его очертания остаются за глазами. Рассудок не даёт убежища, а обычная медицина почти не касается этого.</Trauma_VoidTerror.description>
+  <Trauma_VoidTerror.stages.0.label>преследуемый</Trauma_VoidTerror.stages.0.label>
+  <Trauma_VoidTerror.stages.1.label>расползающийся</Trauma_VoidTerror.stages.1.label>
+  <Trauma_VoidTerror.stages.2.label>сломленный</Trauma_VoidTerror.stages.2.label>
+
+  <!-- 11. Culpabilité du survivant -->
+  <Trauma_SurvivorGuilt.label>вина выжившего</Trauma_SurvivorGuilt.label>
+  <Trauma_SurvivorGuilt.description>Невыносимая тяжесть того, что выжил, когда другие - нет. Их лица возвращаются в тихие минуты, задавая вопрос без ответа. Это медленно стихает со временем и заботой других.</Trauma_SurvivorGuilt.description>
+  <Trauma_SurvivorGuilt.stages.0.label>недавняя</Trauma_SurvivorGuilt.stages.0.label>
+  <Trauma_SurvivorGuilt.stages.1.label>укоренившаяся</Trauma_SurvivorGuilt.stages.1.label>
+  <Trauma_SurvivorGuilt.stages.2.label>тяжёлая</Trauma_SurvivorGuilt.stages.2.label>
+
+  <!-- 12. Ferveur destructrice -->
+  <Trauma_Fervor.label>разрушительный пыл</Trauma_Fervor.label>
+  <Trauma_Fervor.description>Пылкая убеждённость, перешедшая всякие границы. Разум чувствует себя ясным, правым и неудержимым, пока руки тянутся к разрушению. Изнутри это не похоже на страдание, что и делает его опасным.</Trauma_Fervor.description>
+  <Trauma_Fervor.stages.0.label>разгорающийся</Trauma_Fervor.stages.0.label>
+  <Trauma_Fervor.stages.1.label>в огне</Trauma_Fervor.stages.1.label>
+  <Trauma_Fervor.stages.2.label>пылающий</Trauma_Fervor.stages.2.label>
+
+</LanguageData>

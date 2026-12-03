@@ -1,5 +1,4 @@
 using System.Collections.Generic;
-using System.Linq;
 using System.Text;
 using RimWorld;
 using Verse;
@@ -25,22 +24,44 @@ namespace TraumaOfTheRim
                 if (p.needs?.mood == null) continue;
                 if (p.mindState?.mentalBreaker == null) continue;
                 if (!p.mindState.mentalBreaker.CanDoRandomMentalBreaks) continue;
-                if (!HasTrauma(p)) continue;
-                if (p.mindState.mentalBreaker.BreakExtremeIsImminent) list.Add(p);
+                if (!p.mindState.mentalBreaker.BreakExtremeIsImminent) continue;
+                if (HasTrauma(p)) list.Add(p);
             }
             return list;
         }
 
+        private static HashSet<TraitDef> traumaTraitDefs;
+
+        private static HashSet<TraitDef> TraumaTraitDefs
+        {
+            get
+            {
+                if (traumaTraitDefs == null)
+                {
+                    traumaTraitDefs = new HashSet<TraitDef>();
+                    foreach (TraitDef def in DefDatabase<TraitDef>.AllDefs)
+                        if (def.defName.StartsWith("Trauma_"))
+                            traumaTraitDefs.Add(def);
+                }
+                return traumaTraitDefs;
+            }
+        }
+
         private static bool HasTrauma(Pawn p)
         {
-            if (p.health?.hediffSet?.hediffs != null
-                && p.health.hediffSet.hediffs.Any(h => h.def.HasModExtension<ConditionExtension>()))
-                return true;
+            List<Hediff> hediffs = p.health?.hediffSet?.hediffs;
+            if (hediffs != null)
+                for (int i = 0; i < hediffs.Count; i++)
+                    if (hediffs[i].def.HasModExtension<ConditionExtension>())
+                        return true;
 
             if (p.story?.traits != null)
+            {
+                HashSet<TraitDef> traumaDefs = TraumaTraitDefs;
                 for (int i = 0; i < p.story.traits.allTraits.Count; i++)
-                    if (p.story.traits.allTraits[i].def.defName.StartsWith("Trauma_"))
+                    if (traumaDefs.Contains(p.story.traits.allTraits[i].def))
                         return true;
+            }
 
             return false;
         }

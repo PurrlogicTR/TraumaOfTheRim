@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Trauma_Therapy : métier de thérapeute -->
+  <Trauma_Therapy.labelShort>Therapie</Trauma_Therapy.labelShort>
+  <Trauma_Therapy.pawnLabel>Therapeut</Trauma_Therapy.pawnLabel>
+  <Trauma_Therapy.gerundLabel>Therapie durchführen</Trauma_Therapy.gerundLabel>
+  <Trauma_Therapy.description>Therapiesitzungen mit traumatisierten Siedlern abhalten, um ihre seelische Last zu erleichtern. Ein guter Therapeut braucht sowohl medizinisches Wissen als auch soziale Fähigkeiten.</Trauma_Therapy.description>
+  <Trauma_Therapy.verb>Therapie durchführen</Trauma_Therapy.verb>
+
+</LanguageData>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+
+  <Trauma_Op_Vivisect.label>przeprowadź wiwisekcję</Trauma_Op_Vivisect.label>
+  <Trauma_Op_Vivisect.description>Rozciąć żywy obiekt, by pozyskać użyteczny materiał. Okalecza lub zabija i dostarcza neutroaminy oraz chemicznego paliwa. Praca uczy bardzo wiele.</Trauma_Op_Vivisect.description>
+  <Trauma_Op_Vivisect.jobString>Trwa wiwisekcja.</Trauma_Op_Vivisect.jobString>
+
+  <Trauma_Op_Experiment.label>eksperyment medyczny</Trauma_Op_Experiment.label>
+  <Trauma_Op_Experiment.description>Przeprowadzić brutalne eksperymenty na uwięzionym ciele. Bardzo wiele uczy chirurga i pozostawia obiekt ranny, lecz żywy. Powtarzalne.</Trauma_Op_Experiment.description>
+  <Trauma_Op_Experiment.jobString>Eksperyment na obiekcie.</Trauma_Op_Experiment.jobString>
+
+  <Trauma_Op_AcidFace.label>okalecz twarz kwasem</Trauma_Op_AcidFace.label>
+  <Trauma_Op_AcidFace.description>Spalić twarz obiektu kwasem. Trwałe blizny i długotrwała trauma.</Trauma_Op_AcidFace.description>
+  <Trauma_Op_AcidFace.jobString>Wypalanie twarzy kwasem.</Trauma_Op_AcidFace.jobString>
+
+  <Trauma_Op_Cripple.label>okalecz</Trauma_Op_Cripple.label>
+  <Trauma_Op_Cripple.description>Połamać nogi obiektu i pozwolić im krzywo zrosnąć. Trwała utrata sprawności i trauma.</Trauma_Op_Cripple.description>
+  <Trauma_Op_Cripple.jobString>Okaleczanie nóg.</Trauma_Op_Cripple.jobString>
+
+</LanguageData>

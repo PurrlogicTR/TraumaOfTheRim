@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Trauma_Acute : trauma aigu transitoire -->
+  <Trauma_Acute.label>급성 트라우마</Trauma_Acute.label>
+  <Trauma_Acute.description>아직 아물지 않은 새로운 심리적 상처. 여전히 생생하고 불안정합니다. 치료하지 않으면 영구적인 무언가로 굳을 수 있지만, 제때 치료하면 사라집니다.</Trauma_Acute.description>
+  <Trauma_Acute.stages.0.label>초기</Trauma_Acute.stages.0.label>
+  <Trauma_Acute.stages.1.label>고착됨</Trauma_Acute.stages.1.label>
+  <Trauma_Acute.stages.2.label>심각함</Trauma_Acute.stages.2.label>
+
+  <!-- Trauma_Hediff_Tranquil : effet drogue sédatif -->
+  <Trauma_Hediff_Tranquil.label>트랭퀼</Trauma_Hediff_Tranquil.label>
+  <Trauma_Hediff_Tranquil.description>가벼운 진정의 장막. 효과가 지속되는 동안 정신을 흔들기가 더 어렵습니다.</Trauma_Hediff_Tranquil.description>
+
+  <!-- Trauma_Hediff_AntidepressantActive : effet prolongé antidépresseur -->
+  <Trauma_Hediff_AntidepressantActive.label>항우울제</Trauma_Hediff_AntidepressantActive.label>
+  <Trauma_Hediff_AntidepressantActive.description>혈중에 항우울제가 있습니다. 지속되는 동안 우울 증상을 점진적으로 완화합니다.</Trauma_Hediff_AntidepressantActive.description>
+
+  <!-- Trauma_Hediff_StabilizerActive : effet prolongé stabilisateur -->
+  <Trauma_Hediff_StabilizerActive.label>기분 안정제</Trauma_Hediff_StabilizerActive.label>
+  <Trauma_Hediff_StabilizerActive.description>혈중에 기분 안정제가 있습니다. 지속되는 동안 기분의 기복을 점진적으로 누그러뜨립니다.</Trauma_Hediff_StabilizerActive.description>
+
+</LanguageData>

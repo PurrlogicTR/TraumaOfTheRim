@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- 1. PTSD / Trauma de combate -->
+  <Trauma_PTSD.label>trauma de combate</Trauma_PTSD.label>
+  <Trauma_PTSD.description>Uma ferida profunda e duradoura deixada por ter sobrevivido ao insobrevivível. A mente permanece em alerta diante de uma ameaça que já passou. Lembranças súbitas, hipervigilância, um corpo que se recusa a render-se.</Trauma_PTSD.description>
+  <Trauma_PTSD.stages.0.label>recente</Trauma_PTSD.stages.0.label>
+  <Trauma_PTSD.stages.1.label>enraizado</Trauma_PTSD.stages.1.label>
+  <Trauma_PTSD.stages.2.label>severo</Trauma_PTSD.stages.2.label>
+
+  <!-- 2. Depressao maior -->
+  <Trauma_Depression.label>depressão maior</Trauma_Depression.label>
+  <Trauma_Depression.description>Um cinza pesado e duradouro que sufoca tudo. A energia, a alegria e a esperança se evaporam. Ignorada, ela se aprofunda, e no seu pior se volta contra si mesma do modo mais sombrio.</Trauma_Depression.description>
+  <Trauma_Depression.stages.0.label>recente</Trauma_Depression.stages.0.label>
+  <Trauma_Depression.stages.1.label>enraizada</Trauma_Depression.stages.1.label>
+  <Trauma_Depression.stages.2.label>severa</Trauma_Depression.stages.2.label>
+
+  <!-- 3. Ansiedade generalizada -->
+  <Trauma_Anxiety.label>ansiedade generalizada</Trauma_Anxiety.label>
+  <Trauma_Anxiety.description>Um zumbido constante de medo sem fonte clara. O corpo permanece tenso, a mente gira em círculos em torno do pior. Exaustivo de carregar dia após dia.</Trauma_Anxiety.description>
+  <Trauma_Anxiety.stages.0.label>recente</Trauma_Anxiety.stages.0.label>
+  <Trauma_Anxiety.stages.1.label>enraizada</Trauma_Anxiety.stages.1.label>
+  <Trauma_Anxiety.stages.2.label>severa</Trauma_Anxiety.stages.2.label>
+
+  <!-- 4. Transtorno de panico -->
+  <Trauma_Panic.label>transtorno de pânico</Trauma_Panic.label>
+  <Trauma_Panic.description>Ondas de terror devastador que atingem sem aviso. O coração dispara, a respiração falha, o mundo se reduz à necessidade de fugir. Entre as crises, o medo da próxima.</Trauma_Panic.description>
+  <Trauma_Panic.stages.0.label>recente</Trauma_Panic.stages.0.label>
+  <Trauma_Panic.stages.1.label>enraizado</Trauma_Panic.stages.1.label>
+  <Trauma_Panic.stages.2.label>severo</Trauma_Panic.stages.2.label>
+
+  <!-- 5. Paranoia -->
+  <Trauma_Paranoia.label>paranoia</Trauma_Paranoia.label>
+  <Trauma_Paranoia.description>Uma certeza corrosiva de que os outros querem fazer mal. A confiança se desfaz, cada gesto soa como ameaça, e as paredes se aproximam. O isolamento a alimenta, e ela se alimenta do isolamento.</Trauma_Paranoia.description>
+  <Trauma_Paranoia.stages.0.label>recente</Trauma_Paranoia.stages.0.label>
+  <Trauma_Paranoia.stages.1.label>enraizada</Trauma_Paranoia.stages.1.label>
+  <Trauma_Paranoia.stages.2.label>severa</Trauma_Paranoia.stages.2.label>
+
+  <!-- 6. Transtorno bipolar -->
+  <Trauma_Bipolar.label>transtorno bipolar</Trauma_Bipolar.label>
+  <Trauma_Bipolar.description>Humor que oscila entre baixas esmagadoras e altas imprudentes e desenfreadas. As baixas esvaziam toda a vontade; as altas queimam intensas e perigosas. A estabilidade é a coisa mais difícil de manter.</Trauma_Bipolar.description>
+  <Trauma_Bipolar.stages.0.label>recente</Trauma_Bipolar.stages.0.label>
+  <Trauma_Bipolar.stages.1.label>enraizado</Trauma_Bipolar.stages.1.label>
+  <Trauma_Bipolar.stages.2.label>severo</Trauma_Bipolar.stages.2.label>
+
+  <!-- 7. Episodios dissociativos -->
+  <Trauma_Dissociation.label>episódios dissociativos</Trauma_Dissociation.label>
+  <Trauma_Dissociation.description>O eu se desprende do mundo. Sons e imagens parecem distantes, irreais, como se acontecessem com outra pessoa. O corpo continua a se mover enquanto a pessoa está em algum lugar muito longe.</Trauma_Dissociation.description>
+  <Trauma_Dissociation.stages.0.label>recentes</Trauma_Dissociation.stages.0.label>
+  <Trauma_Dissociation.stages.1.label>enraizados</Trauma_Dissociation.stages.1.label>
+  <Trauma_Dissociation.stages.2.label>severos</Trauma_Dissociation.stages.2.label>
+
+  <!-- 8. Pesadelos cronicos -->
+  <Trauma_Nightmares.label>pesadelos crônicos</Trauma_Nightmares.label>
+  <Trauma_Nightmares.description>O sono não traz nenhum descanso, apenas os mesmos terrores repetidos noite após noite. Acordar exausto, temer a escuridão, o corpo nunca se recupera de verdade. Um sono ruim alimenta dias ruins que alimentam um sono ainda pior.</Trauma_Nightmares.description>
+  <Trauma_Nightmares.stages.0.label>recentes</Trauma_Nightmares.stages.0.label>
+  <Trauma_Nightmares.stages.1.label>enraizados</Trauma_Nightmares.stages.1.label>
+  <Trauma_Nightmares.stages.2.label>severos</Trauma_Nightmares.stages.2.label>
+
+  <!-- 9. Choque de combate -->
+  <Trauma_CombatShock.label>choque de combate</Trauma_CombatShock.label>
+  <Trauma_CombatShock.description>As sequelas cruas da violência que ainda correm pelo corpo. As mãos tremem, os ouvidos zunem, a mente continua a lutar numa batalha já encerrada. Isso se dissipa com o descanso e a segurança, a menos que os combates recomecem.</Trauma_CombatShock.description>
+  <Trauma_CombatShock.stages.0.label>prestes a baixar</Trauma_CombatShock.stages.0.label>
+  <Trauma_CombatShock.stages.1.label>abalado</Trauma_CombatShock.stages.1.label>
+  <Trauma_CombatShock.stages.2.label>trêmulo</Trauma_CombatShock.stages.2.label>
+
+  <!-- 10. Terror do vazio -->
+  <Trauma_VoidTerror.label>terror do vazio</Trauma_VoidTerror.label>
+  <Trauma_VoidTerror.description>Uma ferida deixada por ter vislumbrado algo que a mente jamais deveria conter. A forma permanece atrás dos olhos. A razão não oferece refúgio, e a medicina comum mal a alcança.</Trauma_VoidTerror.description>
+  <Trauma_VoidTerror.stages.0.label>assombrado</Trauma_VoidTerror.stages.0.label>
+  <Trauma_VoidTerror.stages.1.label>em desfazimento</Trauma_VoidTerror.stages.1.label>
+  <Trauma_VoidTerror.stages.2.label>quebrado</Trauma_VoidTerror.stages.2.label>
+
+  <!-- 11. Culpa do sobrevivente -->
+  <Trauma_SurvivorGuilt.label>culpa do sobrevivente</Trauma_SurvivorGuilt.label>
+  <Trauma_SurvivorGuilt.description>O peso insuportável de ter vivido quando os outros não viveram. Seus rostos voltam nos momentos de calma, fazendo uma pergunta sem resposta. Isso se atenua lentamente, com o tempo e o cuidado dos outros.</Trauma_SurvivorGuilt.description>
+  <Trauma_SurvivorGuilt.stages.0.label>recente</Trauma_SurvivorGuilt.stages.0.label>
+  <Trauma_SurvivorGuilt.stages.1.label>enraizada</Trauma_SurvivorGuilt.stages.1.label>
+  <Trauma_SurvivorGuilt.stages.2.label>severa</Trauma_SurvivorGuilt.stages.2.label>
+
+  <!-- 12. Fervor destrutivo -->
+  <Trauma_Fervor.label>fervor destrutivo</Trauma_Fervor.label>
+  <Trauma_Fervor.description>Uma convicção ardente que ultrapassou seus limites. A mente se sente lúcida, justa e imparável, enquanto as mãos alcançam a ruína. Por dentro não parece sofrimento, o que o torna perigoso.</Trauma_Fervor.description>
+  <Trauma_Fervor.stages.0.label>se inflamando</Trauma_Fervor.stages.0.label>
+  <Trauma_Fervor.stages.1.label>em chamas</Trauma_Fervor.stages.1.label>
+  <Trauma_Fervor.stages.2.label>incandescente</Trauma_Fervor.stages.2.label>
+
+</LanguageData>

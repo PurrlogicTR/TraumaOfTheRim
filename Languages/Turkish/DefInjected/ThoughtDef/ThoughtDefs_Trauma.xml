@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Trauma_MoodLoss : malus de moral du trauma aigu -->
+  <Trauma_MoodLoss.stages.0.label>kemiren travma</Trauma_MoodLoss.stages.0.label>
+  <Trauma_MoodLoss.stages.0.description>İçimi bir şey yiyip bitiriyor. Ondan kurtulamıyorum.</Trauma_MoodLoss.stages.0.description>
+  <Trauma_MoodLoss.stages.1.label>rahatsız edici anılar</Trauma_MoodLoss.stages.1.label>
+  <Trauma_MoodLoss.stages.1.description>Görüntüler habersiz geri dönüyor. Tutuşumu kaybediyorum.</Trauma_MoodLoss.stages.1.description>
+  <Trauma_MoodLoss.stages.2.label>kırılmış zihin</Trauma_MoodLoss.stages.2.label>
+  <Trauma_MoodLoss.stages.2.description>Artık tutunamıyorum. İçeride her şey çöküyor.</Trauma_MoodLoss.stages.2.description>
+
+</LanguageData>

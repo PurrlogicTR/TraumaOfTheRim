@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Scheda "Psiche" del colono (labelKey dell'ITab). -->
+  <Trauma_TabPsyche>Psiche</Trauma_TabPsyche>
+
+  <!-- Farmacologia: etichette del tooltip statistiche dei farmaci psichiatrici. -->
+  <Trauma_PsychiatricAction>Azione psichiatrica</Trauma_PsychiatricAction>
+  <Trauma_PsychiatricActionDesc>Questo farmaco agisce sui disturbi psichiatrici. Il suo effetto dipende da ciò di cui soffre il paziente: allevia alcune condizioni e può aggravarne altre. Consulta ogni condizione per sapere quali farmaci aiutano o nuocciono.</Trauma_PsychiatricActionDesc>
+
+  <!-- Allarme crisi imminente + incidente crisi. Chiavi consumate dal C# (Alert, IncidentWorker). -->
+  <Trauma_AlertBreakImminent>Crisi mentale imminente</Trauma_AlertBreakImminent>
+  <Trauma_AlertBreakImminentDesc>{0} è sull'orlo di un crollo causato dal trauma.</Trauma_AlertBreakImminentDesc>
+  <Trauma_CrisisReason>Il trauma di {0} riemerge violentemente.</Trauma_CrisisReason>
+  <Trauma_CalmAttempt>Prova a calmare</Trauma_CalmAttempt>
+  <Trauma_HadTherapyLabel>ha avuto una seduta di terapia</Trauma_HadTherapyLabel>
+
+  <!-- Stringhe UI della scheda Psiche (TraumaCardUtility) -->
+  <Trauma_UI_NoConditions>Nessuna condizione mentale attiva.</Trauma_UI_NoConditions>
+  <Trauma_UI_MoreInfo>Più info</Trauma_UI_MoreInfo>
+  <Trauma_UI_Severity>Gravità </Trauma_UI_Severity>
+  <Trauma_UI_HardensIn>  -  si cronicizza tra ~</Trauma_UI_HardensIn>
+  <Trauma_UI_Days>g</Trauma_UI_Days>
+  <Trauma_UI_HelpedBy>Alleviato da</Trauma_UI_HelpedBy>
+  <Trauma_UI_WorsenedBy>Aggravato da</Trauma_UI_WorsenedBy>
+  <Trauma_UI_DetailSeverity>Gravità: </Trauma_UI_DetailSeverity>
+  <Trauma_UI_DetailHardensIn>Si cronicizza in un tratto permanente tra ~</Trauma_UI_DetailHardensIn>
+  <Trauma_UI_DetailHardensSuffix> giorni se non trattato.</Trauma_UI_DetailHardensSuffix>
+
+  <!-- Lettere di emergenza di una condizione (modello causale) -->
+  <Trauma_Letter_Label>Trauma psichico: {0}</Trauma_Letter_Label>
+  <Trauma_Letter_Text>{0} {1}. {2} sta mettendo radici.</Trauma_Letter_Text>
+  <Trauma_Cause_NearDeath>ha sfiorato la morte</Trauma_Cause_NearDeath>
+  <Trauma_Cause_Loss>non riesce a superare la perdita di una persona cara</Trauma_Cause_Loss>
+  <Trauma_Cause_Misery>sprofonda dopo giorni di disperazione</Trauma_Cause_Misery>
+  <Trauma_Cause_Stress>cede sotto una tensione che dura</Trauma_Cause_Stress>
+  <Trauma_Cause_Social>si chiude nella diffidenza</Trauma_Cause_Social>
+
+  <!-- Bisogno di stabilità psichica (scheda Bisogni) -->
+  <Trauma_Need_Stability_Breakdown>Pressione crescente - disperazione {0}, tensione {1}, diffidenza {2}</Trauma_Need_Stability_Breakdown>
+
+  <!-- Personalità (Modulo B): assi, poli, blocco della scheda Psiche, notifica di cambiamento -->
+  <Trauma_Pers_Header>Personalità</Trauma_Pers_Header>
+  <Trauma_Pers_Balanced>equilibrato</Trauma_Pers_Balanced>
+  <Trauma_Pers_Pending>Lettura della personalità...</Trauma_Pers_Pending>
+
+  <Trauma_Pers_Resilience>Resilienza</Trauma_Pers_Resilience>
+  <Trauma_Pers_Resilience_Neg>Fragile</Trauma_Pers_Resilience_Neg>
+  <Trauma_Pers_Resilience_Pos>Temprato</Trauma_Pers_Resilience_Pos>
+
+  <Trauma_Pers_Temperament>Temperamento</Trauma_Pers_Temperament>
+  <Trauma_Pers_Temperament_Neg>Calmo</Trauma_Pers_Temperament_Neg>
+  <Trauma_Pers_Temperament_Pos>Collerico</Trauma_Pers_Temperament_Pos>
+
+  <Trauma_Pers_Sociability>Socievolezza</Trauma_Pers_Sociability>
+  <Trauma_Pers_Sociability_Neg>Solitario</Trauma_Pers_Sociability_Neg>
+  <Trauma_Pers_Sociability_Pos>Socievole</Trauma_Pers_Sociability_Pos>
+
+  <Trauma_Pers_Optimism>Ottimismo</Trauma_Pers_Optimism>
+  <Trauma_Pers_Optimism_Neg>Pessimista</Trauma_Pers_Optimism_Neg>
+  <Trauma_Pers_Optimism_Pos>Ottimista</Trauma_Pers_Optimism_Pos>
+
+  <Trauma_Personality_Shift>{0} è cambiato: {1}.</Trauma_Personality_Shift>
+
+  <!-- Dimensioni psicologiche (Modulo C): tag + riepilogo compatibilità -->
+  <Trauma_Psy_Empathy>Empatia</Trauma_Psy_Empathy>
+  <Trauma_Psy_Honesty>Onestà</Trauma_Psy_Honesty>
+  <Trauma_Psy_Ambition>Ambizione</Trauma_Psy_Ambition>
+  <Trauma_Psy_Empathy_Pos>Compassionevole</Trauma_Psy_Empathy_Pos>
+  <Trauma_Psy_Empathy_Neg>Brutale</Trauma_Psy_Empathy_Neg>
+  <Trauma_Psy_Honesty_Pos>Onesto</Trauma_Psy_Honesty_Pos>
+  <Trauma_Psy_Honesty_Neg>Manipolatore</Trauma_Psy_Honesty_Neg>
+  <Trauma_Psy_Ambition_Pos>Ambizioso</Trauma_Psy_Ambition_Pos>
+  <Trauma_Psy_Ambition_Neg>Accomodante</Trauma_Psy_Ambition_Neg>
+  <Trauma_Psy_Tags>Psiche:</Trauma_Psy_Tags>
+  <Trauma_Psy_Affinity>In sintonia con {0}</Trauma_Psy_Affinity>
+  <Trauma_Psy_Clash>In contrasto con {0}</Trauma_Psy_Clash>
+
+  <!-- Modulo D: arco dello scienziato pazzo (chirurgo) -->
+  <Trauma_MadScience_LetterLabel>{0} è cambiato</Trauma_MadScience_LetterLabel>
+  <Trauma_MadScience_LetterText>Le operazioni lasciano il segno su {0}. Mani più ferme, e un cuore più freddo.</Trauma_MadScience_LetterText>
+  <Trauma_MadScience_BreakReason>{0} si lascia andare per un istante.</Trauma_MadScience_BreakReason>
+  <Trauma_MadScience_Mastery>Maestria del chirurgo</Trauma_MadScience_Mastery>
+  <Trauma_MadScience_OpsLine>Operazioni: {0}</Trauma_MadScience_OpsLine>
+  <Trauma_MadScience_Tier1>Clinico</Trauma_MadScience_Tier1>
+  <Trauma_MadScience_Tier2>A sangue freddo</Trauma_MadScience_Tier2>
+  <Trauma_MadScience_Tier3>Squilibrato</Trauma_MadScience_Tier3>
+
+  <!-- Modulo D (Slice 2): condizionamento -->
+  <Trauma_Terrorized_LetterLabel>{0} è terrorizzato</Trauma_Terrorized_LetterLabel>
+  <Trauma_Terrorized_LetterText>{0} è stato spezzato da un terrore prolungato. Ora docile, e lento, mai del tutto presente.</Trauma_Terrorized_LetterText>
+
+  <!-- Strato personalità Psiche: schede, allarme Rimpsyche, lettura tratti UI -->
+  <Trauma_Tab_Personality>Personalità</Trauma_Tab_Personality>
+  <Trauma_Tab_Conditions>Condizioni</Trauma_Tab_Conditions>
+  <Trauma_AlertRimpsyche>Due sistemi di personalità</Trauma_AlertRimpsyche>
+  <Trauma_AlertRimpsycheDesc>Rimpsyche è attivo insieme allo strato di personalità di Trauma of the Rim. Entrambi i sistemi plasmano i tuoi coloni in parallelo, cosa che può risultare ridondante. Per evitare la sovrapposizione, disattiva lo strato di personalità di Trauma of the Rim nelle sue opzioni del mod.</Trauma_AlertRimpsycheDesc>
+  <Psyche_UI_NotableTraits>Tratti salienti</Psyche_UI_NotableTraits>
+  <Psyche_UI_Balanced>equilibrato</Psyche_UI_Balanced>
+  <Psyche_UI_Int_Slight>un po'</Psyche_UI_Int_Slight>
+  <Psyche_UI_Int_Moderate>piuttosto</Psyche_UI_Int_Moderate>
+  <Psyche_UI_Int_Marked>molto</Psyche_UI_Int_Marked>
+  <Psyche_UI_Int_Extreme>estremamente</Psyche_UI_Int_Extreme>
+
+</LanguageData>

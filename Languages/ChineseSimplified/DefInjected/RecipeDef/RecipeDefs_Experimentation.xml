@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+
+  <Trauma_Op_Vivisect.label>实施活体解剖</Trauma_Op_Vivisect.label>
+  <Trauma_Op_Vivisect.description>剖开一名活着的对象以采集可用的材料。会致残或致死，并产出复合胺与化合燃料。这项工作能学到极多东西。</Trauma_Op_Vivisect.description>
+  <Trauma_Op_Vivisect.jobString>正在进行活体解剖。</Trauma_Op_Vivisect.jobString>
+
+  <Trauma_Op_Experiment.label>医学实验</Trauma_Op_Experiment.label>
+  <Trauma_Op_Experiment.description>在一具被囚禁的身体上进行粗暴的实验。让外科医生学到极多东西，并使对象受伤但仍存活。可重复进行。</Trauma_Op_Experiment.description>
+  <Trauma_Op_Experiment.jobString>正在对对象进行实验。</Trauma_Op_Experiment.jobString>
+
+  <Trauma_Op_AcidFace.label>用酸液毁容</Trauma_Op_AcidFace.label>
+  <Trauma_Op_AcidFace.description>用酸液灼烧对象的面部。留下永久疤痕与持久创伤。</Trauma_Op_AcidFace.description>
+  <Trauma_Op_AcidFace.jobString>正在用酸液灼烧面部。</Trauma_Op_AcidFace.jobString>
+
+  <Trauma_Op_Cripple.label>致残</Trauma_Op_Cripple.label>
+  <Trauma_Op_Cripple.description>打断对象的双腿并任其歪斜地重新接合。造成持久的行动能力丧失与创伤。</Trauma_Op_Cripple.description>
+  <Trauma_Op_Cripple.jobString>正在残害双腿。</Trauma_Op_Cripple.jobString>
+
+</LanguageData>

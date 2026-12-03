@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Trauma_MoodLoss : malus de moral du trauma aigu -->
+  <Trauma_MoodLoss.stages.0.label>啃噬人的创伤</Trauma_MoodLoss.stages.0.label>
+  <Trauma_MoodLoss.stages.0.description>有什么东西在吞噬我。我没法摆脱它。</Trauma_MoodLoss.stages.0.description>
+  <Trauma_MoodLoss.stages.1.label>侵入性的记忆</Trauma_MoodLoss.stages.1.label>
+  <Trauma_MoodLoss.stages.1.description>那些画面毫无预兆地回来。我快要失控了。</Trauma_MoodLoss.stages.1.description>
+  <Trauma_MoodLoss.stages.2.label>心智崩裂</Trauma_MoodLoss.stages.2.label>
+  <Trauma_MoodLoss.stages.2.description>我再也撑不住了。一切都在内心崩塌。</Trauma_MoodLoss.stages.2.description>
+
+</LanguageData>

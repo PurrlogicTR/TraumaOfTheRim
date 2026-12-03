@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+
+  <!-- Psyche Core - 35 düğüm (Phase 5: TR). label + alt/üst kutuplar. -->
+
+  <Psyche_Node_Talkativeness.label>konuşkanlık</Psyche_Node_Talkativeness.label>
+  <Psyche_Node_Talkativeness.lowLabel>Suskun</Psyche_Node_Talkativeness.lowLabel>
+  <Psyche_Node_Talkativeness.highLabel>Geveze</Psyche_Node_Talkativeness.highLabel>
+
+  <Psyche_Node_Tact.label>incelik</Psyche_Node_Tact.label>
+  <Psyche_Node_Tact.lowLabel>Ters</Psyche_Node_Tact.lowLabel>
+  <Psyche_Node_Tact.highLabel>Diplomatik</Psyche_Node_Tact.highLabel>
+
+  <Psyche_Node_Presence.label>varlık</Psyche_Node_Presence.label>
+  <Psyche_Node_Presence.lowLabel>Silik</Psyche_Node_Presence.lowLabel>
+  <Psyche_Node_Presence.highLabel>Karizmatik</Psyche_Node_Presence.highLabel>
+
+  <Psyche_Node_Dominance.label>baskınlık</Psyche_Node_Dominance.label>
+  <Psyche_Node_Dominance.lowLabel>Boyun eğen</Psyche_Node_Dominance.lowLabel>
+  <Psyche_Node_Dominance.highLabel>Baskın</Psyche_Node_Dominance.highLabel>
+
+  <Psyche_Node_Warmth.label>sıcaklık</Psyche_Node_Warmth.label>
+  <Psyche_Node_Warmth.lowLabel>Mesafeli</Psyche_Node_Warmth.lowLabel>
+  <Psyche_Node_Warmth.highLabel>Sıcakkanlı</Psyche_Node_Warmth.highLabel>
+
+  <Psyche_Node_Loyalty.label>sadakat</Psyche_Node_Loyalty.label>
+  <Psyche_Node_Loyalty.lowLabel>Vefasız</Psyche_Node_Loyalty.lowLabel>
+  <Psyche_Node_Loyalty.highLabel>Sadık</Psyche_Node_Loyalty.highLabel>
+
+  <Psyche_Node_Industriousness.label>çalışkanlık</Psyche_Node_Industriousness.label>
+  <Psyche_Node_Industriousness.lowLabel>Üşengeç</Psyche_Node_Industriousness.lowLabel>
+  <Psyche_Node_Industriousness.highLabel>Yılmaz</Psyche_Node_Industriousness.highLabel>
+
+  <Psyche_Node_Organization.label>düzenlilik</Psyche_Node_Organization.label>
+  <Psyche_Node_Organization.lowLabel>Dağınık</Psyche_Node_Organization.lowLabel>
+  <Psyche_Node_Organization.highLabel>Titiz</Psyche_Node_Organization.highLabel>
+
+  <Psyche_Node_Focus.label>odaklanma</Psyche_Node_Focus.label>
+  <Psyche_Node_Focus.lowLabel>Dağınık dikkatli</Psyche_Node_Focus.lowLabel>
+  <Psyche_Node_Focus.highLabel>Odaklı</Psyche_Node_Focus.highLabel>
+
+  <Psyche_Node_Perseverance.label>azim</Psyche_Node_Perseverance.label>
+  <Psyche_Node_Perseverance.lowLabel>Yarıda bırakan</Psyche_Node_Perseverance.lowLabel>
+  <Psyche_Node_Perseverance.highLabel>Pes etmeyen</Psyche_Node_Perseverance.highLabel>
+
+  <Psyche_Node_Ambition.label>hırs</Psyche_Node_Ambition.label>
+  <Psyche_Node_Ambition.lowLabel>Umursamaz</Psyche_Node_Ambition.lowLabel>
+  <Psyche_Node_Ambition.highLabel>Hırslı</Psyche_Node_Ambition.highLabel>
+
+  <Psyche_Node_Boldness.label>cesaret</Psyche_Node_Boldness.label>
+  <Psyche_Node_Boldness.lowLabel>Temkinli</Psyche_Node_Boldness.lowLabel>
+  <Psyche_Node_Boldness.highLabel>Gözü pek</Psyche_Node_Boldness.highLabel>
+
+  <Psyche_Node_Inventiveness.label>yaratıcılık</Psyche_Node_Inventiveness.label>
+  <Psyche_Node_Inventiveness.lowLabel>Pratik</Psyche_Node_Inventiveness.lowLabel>
+  <Psyche_Node_Inventiveness.highLabel>Yenilikçi</Psyche_Node_Inventiveness.highLabel>
+
+  <Psyche_Node_Deliberation.label>düşünme</Psyche_Node_Deliberation.label>
+  <Psyche_Node_Deliberation.lowLabel>Fevri</Psyche_Node_Deliberation.lowLabel>
+  <Psyche_Node_Deliberation.highLabel>Düşünceli</Psyche_Node_Deliberation.highLabel>
+
+  <Psyche_Node_Optimism.label>iyimserlik</Psyche_Node_Optimism.label>
+  <Psyche_Node_Optimism.lowLabel>Karanlık</Psyche_Node_Optimism.lowLabel>
+  <Psyche_Node_Optimism.highLabel>Aydınlık</Psyche_Node_Optimism.highLabel>
+
+  <Psyche_Node_Stability.label>denge</Psyche_Node_Stability.label>
+  <Psyche_Node_Stability.lowLabel>İstikrarsız</Psyche_Node_Stability.lowLabel>
+  <Psyche_Node_Stability.highLabel>İstikrarlı</Psyche_Node_Stability.highLabel>
+
+  <Psyche_Node_Tension.label>gerginlik</Psyche_Node_Tension.label>
+  <Psyche_Node_Tension.lowLabel>Rahat</Psyche_Node_Tension.lowLabel>
+  <Psyche_Node_Tension.highLabel>Gergin</Psyche_Node_Tension.highLabel>
+
+  <Psyche_Node_Irritability.label>sinirlilik</Psyche_Node_Irritability.label>
+  <Psyche_Node_Irritability.lowLabel>Sakin</Psyche_Node_Irritability.lowLabel>
+  <Psyche_Node_Irritability.highLabel>Çabuk parlayan</Psyche_Node_Irritability.highLabel>
+
+  <Psyche_Node_Spontaneity.label>doğallık</Psyche_Node_Spontaneity.label>
+  <Psyche_Node_Spontaneity.lowLabel>Ölçülü</Psyche_Node_Spontaneity.lowLabel>
+  <Psyche_Node_Spontaneity.highLabel>İçinden geldiği gibi</Psyche_Node_Spontaneity.highLabel>
+
+  <Psyche_Node_Compassion.label>şefkat</Psyche_Node_Compassion.label>
+  <Psyche_Node_Compassion.lowLabel>Acımasız</Psyche_Node_Compassion.lowLabel>
+  <Psyche_Node_Compassion.highLabel>Şefkatli</Psyche_Node_Compassion.highLabel>
+
+  <Psyche_Node_Morality.label>ahlak</Psyche_Node_Morality.label>
+  <Psyche_Node_Morality.lowLabel>Vicdansız</Psyche_Node_Morality.lowLabel>
+  <Psyche_Node_Morality.highLabel>Erdemli</Psyche_Node_Morality.highLabel>
+
+  <Psyche_Node_Honesty.label>dürüstlük</Psyche_Node_Honesty.label>
+  <Psyche_Node_Honesty.lowLabel>Manipülatif</Psyche_Node_Honesty.lowLabel>
+  <Psyche_Node_Honesty.highLabel>Açık sözlü</Psyche_Node_Honesty.highLabel>
+
+  <Psyche_Node_Selfishness.label>bencillik</Psyche_Node_Selfishness.label>
+  <Psyche_Node_Selfishness.lowLabel>Özgeci</Psyche_Node_Selfishness.lowLabel>
+  <Psyche_Node_Selfishness.highLabel>Bencil</Psyche_Node_Selfishness.highLabel>
+
+  <Psyche_Node_Bravery.label>yiğitlik</Psyche_Node_Bravery.label>
+  <Psyche_Node_Bravery.lowLabel>Korkak</Psyche_Node_Bravery.lowLabel>
+  <Psyche_Node_Bravery.highLabel>Yürekli</Psyche_Node_Bravery.highLabel>
+
+  <Psyche_Node_Aggression.label>saldırganlık</Psyche_Node_Aggression.label>
+  <Psyche_Node_Aggression.lowLabel>Barışçıl</Psyche_Node_Aggression.lowLabel>
+  <Psyche_Node_Aggression.highLabel>Saldırgan</Psyche_Node_Aggression.highLabel>
+
+  <Psyche_Node_Composure.label>soğukkanlılık</Psyche_Node_Composure.label>
+  <Psyche_Node_Composure.lowLabel>Panikçi</Psyche_Node_Composure.lowLabel>
+  <Psyche_Node_Composure.highLabel>Sarsılmaz</Psyche_Node_Composure.highLabel>
+
+  <Psyche_Node_Distrust.label>güvensizlik</Psyche_Node_Distrust.label>
+  <Psyche_Node_Distrust.lowLabel>Saf</Psyche_Node_Distrust.lowLabel>
+  <Psyche_Node_Distrust.highLabel>Paranoyak</Psyche_Node_Distrust.highLabel>
+
+  <Psyche_Node_SelfWorth.label>öz saygı</Psyche_Node_SelfWorth.label>
+  <Psyche_Node_SelfWorth.lowLabel>Yıkılmış</Psyche_Node_SelfWorth.lowLabel>
+  <Psyche_Node_SelfWorth.highLabel>Kendinden emin</Psyche_Node_SelfWorth.highLabel>
+
+  <Psyche_Node_Detachment.label>kopukluk</Psyche_Node_Detachment.label>
+  <Psyche_Node_Detachment.lowLabel>Anda olan</Psyche_Node_Detachment.lowLabel>
+  <Psyche_Node_Detachment.highLabel>Kopmuş</Psyche_Node_Detachment.highLabel>
+
+  <Psyche_Node_GuiltProneness.label>suçluluk</Psyche_Node_GuiltProneness.label>
+  <Psyche_Node_GuiltProneness.lowLabel>Etkilenmez</Psyche_Node_GuiltProneness.lowLabel>
+  <Psyche_Node_GuiltProneness.highLabel>Vicdan azabı çeken</Psyche_Node_GuiltProneness.highLabel>
+
+  <Psyche_Node_ShockVulnerability.label>şoka yatkınlık</Psyche_Node_ShockVulnerability.label>
+  <Psyche_Node_ShockVulnerability.lowLabel>Zırhlı</Psyche_Node_ShockVulnerability.lowLabel>
+  <Psyche_Node_ShockVulnerability.highLabel>Açık yara gibi</Psyche_Node_ShockVulnerability.highLabel>
+
+  <Psyche_Node_ShockResistance.label>şoka direnç</Psyche_Node_ShockResistance.label>
+  <Psyche_Node_ShockResistance.lowLabel>Kırılgan</Psyche_Node_ShockResistance.lowLabel>
+  <Psyche_Node_ShockResistance.highLabel>Pişmiş</Psyche_Node_ShockResistance.highLabel>
+
+  <Psyche_Node_Repression.label>bastırma</Psyche_Node_Repression.label>
+  <Psyche_Node_Repression.lowLabel>Dışavuran</Psyche_Node_Repression.lowLabel>
+  <Psyche_Node_Repression.highLabel>İçine atan</Psyche_Node_Repression.highLabel>
+
+  <Psyche_Node_FightOrFlight.label>savaş ya da kaç</Psyche_Node_FightOrFlight.label>
+  <Psyche_Node_FightOrFlight.lowLabel>Kaçış</Psyche_Node_FightOrFlight.lowLabel>
+  <Psyche_Node_FightOrFlight.highLabel>Savaş</Psyche_Node_FightOrFlight.highLabel>
+
+  <Psyche_Node_Rumination.label>saplantı</Psyche_Node_Rumination.label>
+  <Psyche_Node_Rumination.lowLabel>İleriye bakan</Psyche_Node_Rumination.lowLabel>
+  <Psyche_Node_Rumination.highLabel>Kafasına takan</Psyche_Node_Rumination.highLabel>
+
+</LanguageData>

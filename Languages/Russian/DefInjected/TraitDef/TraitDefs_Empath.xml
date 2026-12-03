@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Trauma_Empath : trait de personnalité normal, meilleur thérapeute -->
+  <Trauma_Empath.degreeDatas.0.label>эмпат</Trauma_Empath.degreeDatas.0.label>
+  <Trauma_Empath.degreeDatas.0.description>[PAWN_nameDef] с лёгкостью читает других и несёт их боль, не ломаясь. Природный дар врачевать разум и чуть больше стойкости под давлением.</Trauma_Empath.degreeDatas.0.description>
+
+</LanguageData>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+
+  <!-- Psyche Core - die 6 Dimensionen (Phase 5: DE). -->
+
+  <Psyche_Dimension_Openness.label>Offenheit</Psyche_Dimension_Openness.label>
+  <Psyche_Dimension_Openness.description>Offenheit für Erfahrungen: Fantasie, Neugier und Vorliebe für abstraktes Denken.</Psyche_Dimension_Openness.description>
+
+  <Psyche_Dimension_Conscientiousness.label>Gewissenhaftigkeit</Psyche_Dimension_Conscientiousness.label>
+  <Psyche_Dimension_Conscientiousness.description>Gewissenhaftigkeit: Fleiß, Ordnung und Selbstdisziplin.</Psyche_Dimension_Conscientiousness.description>
+
+  <Psyche_Dimension_Extraversion.label>Extraversion</Psyche_Dimension_Extraversion.label>
+  <Psyche_Dimension_Extraversion.description>Extraversion: Geselligkeit, Durchsetzungskraft und ein auf andere gerichteter Schwung.</Psyche_Dimension_Extraversion.description>
+
+  <Psyche_Dimension_Agreeableness.label>Verträglichkeit</Psyche_Dimension_Agreeableness.label>
+  <Psyche_Dimension_Agreeableness.description>Verträglichkeit: Mitgefühl, Kooperation und Bescheidenheit.</Psyche_Dimension_Agreeableness.description>
+
+  <Psyche_Dimension_Neuroticism.label>Neurotizismus</Psyche_Dimension_Neuroticism.label>
+  <Psyche_Dimension_Neuroticism.description>Neurotizismus: Angst, Reizbarkeit und Pessimismus.</Psyche_Dimension_Neuroticism.description>
+
+  <Psyche_Dimension_Wound.label>Wunde</Psyche_Dimension_Wound.label>
+  <Psyche_Dimension_Wound.description>Die Wunde: Vertrauen, Selbstwert und Verankerung. Die Dimension, die die Trauma-Engine formt und ausliest.</Psyche_Dimension_Wound.description>
+
+</LanguageData>

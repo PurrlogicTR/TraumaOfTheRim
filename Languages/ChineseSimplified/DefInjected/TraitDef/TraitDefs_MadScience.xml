@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+
+  <!-- Trauma_MadScience : arc du chirurgien. degreeDatas dans l'ordre du XML (1/2/3). -->
+  <Trauma_MadScience.degreeDatas.0.label>冷静熟练</Trauma_MadScience.degreeDatas.0.label>
+  <Trauma_MadScience.degreeDatas.0.description>[PAWN_nameDef] 切割得够多了，已经不再眨眼。工作变得稍快了些，与人的往来也变得稍冷了些。</Trauma_MadScience.degreeDatas.0.description>
+
+  <Trauma_MadScience.degreeDatas.1.label>冷血</Trauma_MadScience.degreeDatas.1.label>
+  <Trauma_MadScience.degreeDatas.1.description>[PAWN_nameDef] 看台上躺着的不再是一个人，而只是一个待解的难题。双手稳定，神经坚韧，还带着一股旁人能察觉到的冷意。</Trauma_MadScience.degreeDatas.1.description>
+
+  <Trauma_MadScience.degreeDatas.2.label>癫狂</Trauma_MadScience.degreeDatas.2.label>
+  <Trauma_MadScience.degreeDatas.2.description>[PAWN_nameDef] 在手术刀下才华横溢，神思却已不太在场。工作是唯一对 [PAWN_objective] 仍有意义的东西。</Trauma_MadScience.degreeDatas.2.description>
+
+</LanguageData>

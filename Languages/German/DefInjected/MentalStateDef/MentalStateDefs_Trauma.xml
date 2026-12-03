@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Trauma_Flashback -->
+  <Trauma_Flashback.label>Flashback</Trauma_Flashback.label>
+  <Trauma_Flashback.beginLetterLabel>Flashback</Trauma_Flashback.beginLetterLabel>
+  <Trauma_Flashback.beginLetter>Ein Flashback ergreift {0}. {0} durchlebt die Szene erneut und geht gewaltsam auf {1} los.</Trauma_Flashback.beginLetter>
+  <Trauma_Flashback.baseInspectLine>Geisteszustand: durchlebt die Szene erneut</Trauma_Flashback.baseInspectLine>
+
+  <!-- Trauma_SelfHarmCrisis -->
+  <Trauma_SelfHarmCrisis.label>Krise</Trauma_SelfHarmCrisis.label>
+  <Trauma_SelfHarmCrisis.beginLetterLabel>Nervenzusammenbruch: Krise</Trauma_SelfHarmCrisis.beginLetterLabel>
+  <Trauma_SelfHarmCrisis.beginLetter>{0} ist in akuter Not und fügt sich Verletzungen zu. Greif jetzt ein: festnehmen oder zu Boden bringen, um das zu stoppen.</Trauma_SelfHarmCrisis.beginLetter>
+  <Trauma_SelfHarmCrisis.baseInspectLine>Geisteszustand: Krise</Trauma_SelfHarmCrisis.baseInspectLine>
+
+</LanguageData>

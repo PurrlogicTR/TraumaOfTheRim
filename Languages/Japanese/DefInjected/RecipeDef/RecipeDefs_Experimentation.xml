@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+
+  <Trauma_Op_Vivisect.label>生体解剖を行う</Trauma_Op_Vivisect.label>
+  <Trauma_Op_Vivisect.description>生きた被験者を切り開き、利用できる素材を採取する。傷つけるか殺すかし、ニュートロアミンとケムフューエルが得られる。この作業からは膨大なことが学べる。</Trauma_Op_Vivisect.description>
+  <Trauma_Op_Vivisect.jobString>生体解剖を実施中。</Trauma_Op_Vivisect.jobString>
+
+  <Trauma_Op_Experiment.label>医学実験</Trauma_Op_Experiment.label>
+  <Trauma_Op_Experiment.description>捕らえた身体に対して粗暴な実験を行う。外科医は膨大なことを学び、被験者は傷つくが生き残る。繰り返し可能。</Trauma_Op_Experiment.description>
+  <Trauma_Op_Experiment.jobString>被験者への実験。</Trauma_Op_Experiment.jobString>
+
+  <Trauma_Op_AcidFace.label>酸で顔を損壊する</Trauma_Op_AcidFace.label>
+  <Trauma_Op_AcidFace.description>被験者の顔を酸で焼く。永続的な傷痕と長く続くトラウマ。</Trauma_Op_AcidFace.description>
+  <Trauma_Op_AcidFace.jobString>酸による顔の焼灼。</Trauma_Op_AcidFace.jobString>
+
+  <Trauma_Op_Cripple.label>不具にする</Trauma_Op_Cripple.label>
+  <Trauma_Op_Cripple.description>被験者の脚を折り、歪んだまま接合させる。長く続く可動性の喪失とトラウマ。</Trauma_Op_Cripple.description>
+  <Trauma_Op_Cripple.jobString>脚の損壊。</Trauma_Op_Cripple.jobString>
+
+</LanguageData>

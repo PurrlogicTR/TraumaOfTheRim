@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Trauma_Flashback -->
+  <Trauma_Flashback.label>闪回</Trauma_Flashback.label>
+  <Trauma_Flashback.beginLetterLabel>闪回</Trauma_Flashback.beginLetterLabel>
+  <Trauma_Flashback.beginLetter>一段闪回攫住了 {0}。在重历那一幕的过程中，{0} 猛烈地袭击了 {1}。</Trauma_Flashback.beginLetter>
+  <Trauma_Flashback.baseInspectLine>精神状态：重历过往</Trauma_Flashback.baseInspectLine>
+
+  <!-- Trauma_SelfHarmCrisis -->
+  <Trauma_SelfHarmCrisis.label>危机发作</Trauma_SelfHarmCrisis.label>
+  <Trauma_SelfHarmCrisis.beginLetterLabel>精神崩溃：危机发作</Trauma_SelfHarmCrisis.beginLetterLabel>
+  <Trauma_SelfHarmCrisis.beginLetter>{0} 陷入剧烈的痛苦之中并开始自残。立即介入：制止他或将其击倒以终止这一切。</Trauma_SelfHarmCrisis.beginLetter>
+  <Trauma_SelfHarmCrisis.baseInspectLine>精神状态：危机发作</Trauma_SelfHarmCrisis.baseInspectLine>
+
+</LanguageData>

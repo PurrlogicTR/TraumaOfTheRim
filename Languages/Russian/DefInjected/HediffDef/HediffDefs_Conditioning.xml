@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+
+  <Trauma_Lobotomized.label>лоботомированный</Trauma_Lobotomized.label>
+  <Trauma_Lobotomized.description>Часть этого разума удалена. То, что осталось, медлительно, притуплено и легко поддаётся управлению. Повреждение не заживает.</Trauma_Lobotomized.description>
+
+  <Trauma_ConditioningProgress.label>обработанный</Trauma_ConditioningProgress.label>
+  <Trauma_ConditioningProgress.description>Повторяющийся ужас перекраивает его реакции. Если зайти достаточно далеко, закрепляется нечто постоянное.</Trauma_ConditioningProgress.description>
+  <Trauma_ConditioningProgress.stages.0.label>пошатнувшийся</Trauma_ConditioningProgress.stages.0.label>
+  <Trauma_ConditioningProgress.stages.1.label>сдающийся</Trauma_ConditioningProgress.stages.1.label>
+
+</LanguageData>

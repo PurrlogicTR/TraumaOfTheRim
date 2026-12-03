@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Psyche Core - les 35 nodes (Phase 5 : FR). label + pôles bas/haut. -->
+
+  <Psyche_Node_Talkativeness.label>bavardage</Psyche_Node_Talkativeness.label>
+  <Psyche_Node_Talkativeness.lowLabel>Taciturne</Psyche_Node_Talkativeness.lowLabel>
+  <Psyche_Node_Talkativeness.highLabel>Loquace</Psyche_Node_Talkativeness.highLabel>
+
+  <Psyche_Node_Tact.label>tact</Psyche_Node_Tact.label>
+  <Psyche_Node_Tact.lowLabel>Cassant</Psyche_Node_Tact.lowLabel>
+  <Psyche_Node_Tact.highLabel>Diplomate</Psyche_Node_Tact.highLabel>
+
+  <Psyche_Node_Presence.label>présence</Psyche_Node_Presence.label>
+  <Psyche_Node_Presence.lowLabel>Effacé</Psyche_Node_Presence.lowLabel>
+  <Psyche_Node_Presence.highLabel>Charismatique</Psyche_Node_Presence.highLabel>
+
+  <Psyche_Node_Dominance.label>dominance</Psyche_Node_Dominance.label>
+  <Psyche_Node_Dominance.lowLabel>Soumis</Psyche_Node_Dominance.lowLabel>
+  <Psyche_Node_Dominance.highLabel>Dominateur</Psyche_Node_Dominance.highLabel>
+
+  <Psyche_Node_Warmth.label>chaleur</Psyche_Node_Warmth.label>
+  <Psyche_Node_Warmth.lowLabel>Distant</Psyche_Node_Warmth.lowLabel>
+  <Psyche_Node_Warmth.highLabel>Chaleureux</Psyche_Node_Warmth.highLabel>
+
+  <Psyche_Node_Loyalty.label>loyauté</Psyche_Node_Loyalty.label>
+  <Psyche_Node_Loyalty.lowLabel>Volage</Psyche_Node_Loyalty.lowLabel>
+  <Psyche_Node_Loyalty.highLabel>Loyal</Psyche_Node_Loyalty.highLabel>
+
+  <Psyche_Node_Industriousness.label>application</Psyche_Node_Industriousness.label>
+  <Psyche_Node_Industriousness.lowLabel>Indolent</Psyche_Node_Industriousness.lowLabel>
+  <Psyche_Node_Industriousness.highLabel>Acharné</Psyche_Node_Industriousness.highLabel>
+
+  <Psyche_Node_Organization.label>organisation</Psyche_Node_Organization.label>
+  <Psyche_Node_Organization.lowLabel>Chaotique</Psyche_Node_Organization.lowLabel>
+  <Psyche_Node_Organization.highLabel>Méthodique</Psyche_Node_Organization.highLabel>
+
+  <Psyche_Node_Focus.label>concentration</Psyche_Node_Focus.label>
+  <Psyche_Node_Focus.lowLabel>Dispersé</Psyche_Node_Focus.lowLabel>
+  <Psyche_Node_Focus.highLabel>Concentré</Psyche_Node_Focus.highLabel>
+
+  <Psyche_Node_Perseverance.label>persévérance</Psyche_Node_Perseverance.label>
+  <Psyche_Node_Perseverance.lowLabel>Lâcheur</Psyche_Node_Perseverance.lowLabel>
+  <Psyche_Node_Perseverance.highLabel>Tenace</Psyche_Node_Perseverance.highLabel>
+
+  <Psyche_Node_Ambition.label>ambition</Psyche_Node_Ambition.label>
+  <Psyche_Node_Ambition.lowLabel>Nonchalant</Psyche_Node_Ambition.lowLabel>
+  <Psyche_Node_Ambition.highLabel>Ambitieux</Psyche_Node_Ambition.highLabel>
+
+  <Psyche_Node_Boldness.label>audace</Psyche_Node_Boldness.label>
+  <Psyche_Node_Boldness.lowLabel>Prudent</Psyche_Node_Boldness.lowLabel>
+  <Psyche_Node_Boldness.highLabel>Audacieux</Psyche_Node_Boldness.highLabel>
+
+  <Psyche_Node_Inventiveness.label>inventivité</Psyche_Node_Inventiveness.label>
+  <Psyche_Node_Inventiveness.lowLabel>Pragmatique</Psyche_Node_Inventiveness.lowLabel>
+  <Psyche_Node_Inventiveness.highLabel>Inventif</Psyche_Node_Inventiveness.highLabel>
+
+  <Psyche_Node_Deliberation.label>réflexion</Psyche_Node_Deliberation.label>
+  <Psyche_Node_Deliberation.lowLabel>Impulsif</Psyche_Node_Deliberation.lowLabel>
+  <Psyche_Node_Deliberation.highLabel>Réfléchi</Psyche_Node_Deliberation.highLabel>
+
+  <Psyche_Node_Optimism.label>optimisme</Psyche_Node_Optimism.label>
+  <Psyche_Node_Optimism.lowLabel>Sombre</Psyche_Node_Optimism.lowLabel>
+  <Psyche_Node_Optimism.highLabel>Lumineux</Psyche_Node_Optimism.highLabel>
+
+  <Psyche_Node_Stability.label>stabilité</Psyche_Node_Stability.label>
+  <Psyche_Node_Stability.lowLabel>Instable</Psyche_Node_Stability.lowLabel>
+  <Psyche_Node_Stability.highLabel>Stable</Psyche_Node_Stability.highLabel>
+
+  <Psyche_Node_Tension.label>tension</Psyche_Node_Tension.label>
+  <Psyche_Node_Tension.lowLabel>Détendu</Psyche_Node_Tension.lowLabel>
+  <Psyche_Node_Tension.highLabel>Tendu</Psyche_Node_Tension.highLabel>
+
+  <Psyche_Node_Irritability.label>irritabilité</Psyche_Node_Irritability.label>
+  <Psyche_Node_Irritability.lowLabel>Calme</Psyche_Node_Irritability.lowLabel>
+  <Psyche_Node_Irritability.highLabel>Soupe au lait</Psyche_Node_Irritability.highLabel>
+
+  <Psyche_Node_Spontaneity.label>spontanéité</Psyche_Node_Spontaneity.label>
+  <Psyche_Node_Spontaneity.lowLabel>Bridé</Psyche_Node_Spontaneity.lowLabel>
+  <Psyche_Node_Spontaneity.highLabel>Spontané</Psyche_Node_Spontaneity.highLabel>
+
+  <Psyche_Node_Compassion.label>compassion</Psyche_Node_Compassion.label>
+  <Psyche_Node_Compassion.lowLabel>Brutal</Psyche_Node_Compassion.lowLabel>
+  <Psyche_Node_Compassion.highLabel>Compatissant</Psyche_Node_Compassion.highLabel>
+
+  <Psyche_Node_Morality.label>moralité</Psyche_Node_Morality.label>
+  <Psyche_Node_Morality.lowLabel>Sans foi</Psyche_Node_Morality.lowLabel>
+  <Psyche_Node_Morality.highLabel>Intègre</Psyche_Node_Morality.highLabel>
+
+  <Psyche_Node_Honesty.label>honnêteté</Psyche_Node_Honesty.label>
+  <Psyche_Node_Honesty.lowLabel>Manipulateur</Psyche_Node_Honesty.lowLabel>
+  <Psyche_Node_Honesty.highLabel>Franc</Psyche_Node_Honesty.highLabel>
+
+  <Psyche_Node_Selfishness.label>égoïsme</Psyche_Node_Selfishness.label>
+  <Psyche_Node_Selfishness.lowLabel>Altruiste</Psyche_Node_Selfishness.lowLabel>
+  <Psyche_Node_Selfishness.highLabel>Égoïste</Psyche_Node_Selfishness.highLabel>
+
+  <Psyche_Node_Bravery.label>bravoure</Psyche_Node_Bravery.label>
+  <Psyche_Node_Bravery.lowLabel>Peureux</Psyche_Node_Bravery.lowLabel>
+  <Psyche_Node_Bravery.highLabel>Brave</Psyche_Node_Bravery.highLabel>
+
+  <Psyche_Node_Aggression.label>agressivité</Psyche_Node_Aggression.label>
+  <Psyche_Node_Aggression.lowLabel>Pacifique</Psyche_Node_Aggression.lowLabel>
+  <Psyche_Node_Aggression.highLabel>Agressif</Psyche_Node_Aggression.highLabel>
+
+  <Psyche_Node_Composure.label>sang-froid</Psyche_Node_Composure.label>
+  <Psyche_Node_Composure.lowLabel>Paniqueur</Psyche_Node_Composure.lowLabel>
+  <Psyche_Node_Composure.highLabel>Imperturbable</Psyche_Node_Composure.highLabel>
+
+  <Psyche_Node_Distrust.label>méfiance</Psyche_Node_Distrust.label>
+  <Psyche_Node_Distrust.lowLabel>Naïf</Psyche_Node_Distrust.lowLabel>
+  <Psyche_Node_Distrust.highLabel>Paranoïaque</Psyche_Node_Distrust.highLabel>
+
+  <Psyche_Node_SelfWorth.label>estime de soi</Psyche_Node_SelfWorth.label>
+  <Psyche_Node_SelfWorth.lowLabel>Brisé</Psyche_Node_SelfWorth.lowLabel>
+  <Psyche_Node_SelfWorth.highLabel>Assuré</Psyche_Node_SelfWorth.highLabel>
+
+  <Psyche_Node_Detachment.label>détachement</Psyche_Node_Detachment.label>
+  <Psyche_Node_Detachment.lowLabel>Présent</Psyche_Node_Detachment.lowLabel>
+  <Psyche_Node_Detachment.highLabel>Dissocié</Psyche_Node_Detachment.highLabel>
+
+  <Psyche_Node_GuiltProneness.label>culpabilité</Psyche_Node_GuiltProneness.label>
+  <Psyche_Node_GuiltProneness.lowLabel>Imperméable</Psyche_Node_GuiltProneness.lowLabel>
+  <Psyche_Node_GuiltProneness.highLabel>Rongé</Psyche_Node_GuiltProneness.highLabel>
+
+  <Psyche_Node_ShockVulnerability.label>vulnérabilité au choc</Psyche_Node_ShockVulnerability.label>
+  <Psyche_Node_ShockVulnerability.lowLabel>Blindé</Psyche_Node_ShockVulnerability.lowLabel>
+  <Psyche_Node_ShockVulnerability.highLabel>À vif</Psyche_Node_ShockVulnerability.highLabel>
+
+  <Psyche_Node_ShockResistance.label>résistance au choc</Psyche_Node_ShockResistance.label>
+  <Psyche_Node_ShockResistance.lowLabel>Fragile</Psyche_Node_ShockResistance.lowLabel>
+  <Psyche_Node_ShockResistance.highLabel>Endurci</Psyche_Node_ShockResistance.highLabel>
+
+  <Psyche_Node_Repression.label>refoulement</Psyche_Node_Repression.label>
+  <Psyche_Node_Repression.lowLabel>Expansif</Psyche_Node_Repression.lowLabel>
+  <Psyche_Node_Repression.highLabel>Refoulé</Psyche_Node_Repression.highLabel>
+
+  <Psyche_Node_FightOrFlight.label>fuite ou lutte</Psyche_Node_FightOrFlight.label>
+  <Psyche_Node_FightOrFlight.lowLabel>Fuite</Psyche_Node_FightOrFlight.lowLabel>
+  <Psyche_Node_FightOrFlight.highLabel>Lutte</Psyche_Node_FightOrFlight.highLabel>
+
+  <Psyche_Node_Rumination.label>rumination</Psyche_Node_Rumination.label>
+  <Psyche_Node_Rumination.lowLabel>Tourné vers l'avant</Psyche_Node_Rumination.lowLabel>
+  <Psyche_Node_Rumination.highLabel>Ruminant</Psyche_Node_Rumination.highLabel>
+
+</LanguageData>

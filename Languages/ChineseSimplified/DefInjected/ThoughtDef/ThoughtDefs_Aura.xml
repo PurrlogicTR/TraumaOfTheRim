@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+
+  <Trauma_Aura_Optimist.stages.0.label>身边有乐观的人</Trauma_Aura_Optimist.stages.0.label>
+  <Trauma_Aura_Optimist.stages.0.description>与一名公开乐观的殖民者相处会提振心情。</Trauma_Aura_Optimist.stages.0.description>
+
+  <Trauma_Aura_Pessimist.stages.0.label>身边有悲观的人</Trauma_Aura_Pessimist.stages.0.label>
+  <Trauma_Aura_Pessimist.stages.0.description>与一名总是悲观的殖民者相处会压低心情。</Trauma_Aura_Pessimist.stages.0.description>
+
+</LanguageData>

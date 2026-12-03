@@ -3,10 +3,12 @@
 
   <!-- Onglet "Psyche" de la fiche du colon (labelKey de l'ITab). -->
   <Trauma_TabPsyche>Psyche</Trauma_TabPsyche>
+  <Trauma_Tab_Personality>Personality</Trauma_Tab_Personality>
+  <Trauma_Tab_Conditions>Conditions</Trauma_Tab_Conditions>
 
   <!-- Pharmacologie : libelles de l'infobulle de stats des medocs psychiatriques. -->
   <Trauma_PsychiatricAction>Psychiatric action</Trauma_PsychiatricAction>
-  <Trauma_PsychiatricActionDesc>This medication acts on psychiatric conditions. Its effect depends on what the patient is suffering from: it eases some conditions and can worsen others. See each condition for which drugs help or harm it.</Trauma_PsychiatricActionDesc>
+  <Trauma_PsychiatricActionDesc>This medication can ease matching psychiatric conditions. An unsuitable treatment has no psychiatric effect.</Trauma_PsychiatricActionDesc>
 
   <!-- Alerte break imminent + incident crise. Cles consommees par le C# (Alert, IncidentWorker). -->
   <Trauma_AlertBreakImminent>Mental break imminent</Trauma_AlertBreakImminent>
@@ -15,8 +17,21 @@
   <Trauma_CalmAttempt>Try to calm down</Trauma_CalmAttempt>
   <Trauma_HadTherapyLabel>had a therapy session</Trauma_HadTherapyLabel>
 
+  <!-- Coexistence Rimpsyche : alerte + note dans les options (cles consommees par le C#). -->
+  <Trauma_AlertRimpsyche>Two personality systems</Trauma_AlertRimpsyche>
+  <Trauma_AlertRimpsycheDesc>Rimpsyche is active alongside Trauma of the Rim's personality layer. Both systems shape your colonists at once, which can feel redundant. To avoid the overlap, disable Trauma of the Rim's personality layer in its mod settings.</Trauma_AlertRimpsycheDesc>
+
   <!-- Strings UI de l'onglet Psyche (TraumaCardUtility) -->
   <Trauma_UI_NoConditions>No active mental conditions.</Trauma_UI_NoConditions>
+  <Trauma_UI_StableNoConditions>Stable
+No active mental conditions.</Trauma_UI_StableNoConditions>
+  <Trauma_UI_Recovering>Recovering naturally</Trauma_UI_Recovering>
+  <Trauma_UI_InnateCondition>Innate predisposition</Trauma_UI_InnateCondition>
+  <Trauma_UI_Stabilized>Stabilized</Trauma_UI_Stabilized>
+  <Trauma_UI_SupportedBy>Supported by {0}</Trauma_UI_SupportedBy>
+  <Trauma_UI_Cause>Cause: {0}</Trauma_UI_Cause>
+  <Trauma_UI_ScarRisk>lasting change possible in {0} severe days</Trauma_UI_ScarRisk>
+  <Trauma_UI_DetailScarRisk>This is a recurrence. It can leave a lasting trait after {0} more cumulative days at the severe stage.</Trauma_UI_DetailScarRisk>
   <Trauma_UI_MoreInfo>More info</Trauma_UI_MoreInfo>
   <Trauma_UI_Severity>Severity </Trauma_UI_Severity>
   <Trauma_UI_HardensIn>  -  hardens in ~</Trauma_UI_HardensIn>
@@ -35,6 +50,12 @@
   <Trauma_Cause_Misery>is sinking after days of despair</Trauma_Cause_Misery>
   <Trauma_Cause_Stress>is cracking under lasting strain</Trauma_Cause_Stress>
   <Trauma_Cause_Social>is closing off in mistrust</Trauma_Cause_Social>
+  <Trauma_Cause_NeuralImplant>was subjected to a neural implant</Trauma_Cause_NeuralImplant>
+  <Trauma_Cause_Mutilation>was deliberately mutilated</Trauma_Cause_Mutilation>
+  <Trauma_Letter_EntrenchedLabel>Mental condition: {0}</Trauma_Letter_EntrenchedLabel>
+  <Trauma_Letter_EntrenchedText>{0}'s {1} has become noticeable. Normal life can still resolve it, while support or therapy will speed recovery.</Trauma_Letter_EntrenchedText>
+  <Trauma_Letter_SevereLabel>Severe recurrence: {0}</Trauma_Letter_SevereLabel>
+  <Trauma_Letter_SevereText>{0}'s recurrent {1} has become severe. If it remains this intense, it may leave a lasting trait. Social support, therapy, or stabilization can still prevent that.</Trauma_Letter_SevereText>
 
   <!-- Need de stabilite psychique (onglet Besoins) -->
   <Trauma_Need_Stability_Breakdown>Building pressure - despair {0}, strain {1}, mistrust {2}</Trauma_Need_Stability_Breakdown>
@@ -89,5 +110,14 @@
   <!-- Module D (Slice 2) : conditionnement -->
   <Trauma_Terrorized_LetterLabel>{0} is terrorized</Trauma_Terrorized_LetterLabel>
   <Trauma_Terrorized_LetterText>{0} has been broken by sustained terror. Compliant now, and slow, and never quite present.</Trauma_Terrorized_LetterText>
+
+  <!-- Rich personality card (Phase 4): Psyche tab chrome. Facet/node pole labels come
+       from the Defs (English now; French via DefInjected in Phase 5). -->
+  <Psyche_UI_NotableTraits>Notable traits</Psyche_UI_NotableTraits>
+  <Psyche_UI_Balanced>balanced</Psyche_UI_Balanced>
+  <Psyche_UI_Int_Slight>slightly</Psyche_UI_Int_Slight>
+  <Psyche_UI_Int_Moderate>moderately</Psyche_UI_Int_Moderate>
+  <Psyche_UI_Int_Marked>markedly</Psyche_UI_Int_Marked>
+  <Psyche_UI_Int_Extreme>extremely</Psyche_UI_Int_Extreme>
 
 </LanguageData>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <Trauma_Thought_WasBeaten.stages.0.label>구타당함</Trauma_Thought_WasBeaten.stages.0.label>
+  <Trauma_Thought_WasBeaten.stages.0.description>저항할 수 없는데도 그들이 나를 구타했다. 온몸이 아프다.</Trauma_Thought_WasBeaten.stages.0.description>
+
+  <Trauma_Thought_BeatenBy.stages.0.label>나를 구타함</Trauma_Thought_BeatenBy.stages.0.label>
+  <Trauma_Thought_BeatenBy.stages.0.description>저 사람은 내가 무방비한 죄수일 때 나를 구타했다. 잊지 않겠다.</Trauma_Thought_BeatenBy.stages.0.description>
+
+  <Trauma_Thought_BeatSomeone.stages.0.label>죄수를 구타함</Trauma_Thought_BeatSomeone.stages.0.label>
+  <Trauma_Thought_BeatSomeone.stages.0.description>오늘 무방비한 죄수를 구타했다. 나에게도 흔적을 남긴다.</Trauma_Thought_BeatSomeone.stages.0.description>
+
+  <Trauma_Thought_EnjoyedBeating.stages.0.label>구타가 즐거웠음</Trauma_Thought_EnjoyedBeating.stages.0.label>
+  <Trauma_Thought_EnjoyedBeating.stages.0.description>저 죄수를 패는 건 기분이 좋았다.</Trauma_Thought_EnjoyedBeating.stages.0.description>
+
+</LanguageData>

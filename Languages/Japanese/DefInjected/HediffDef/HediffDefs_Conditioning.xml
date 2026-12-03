@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+
+  <Trauma_Lobotomized.label>ロボトミー済み</Trauma_Lobotomized.label>
+  <Trauma_Lobotomized.description>この精神の一部が取り除かれた。残されたものは鈍く、感情を欠き、たやすく従う。この損傷は治癒しない。</Trauma_Lobotomized.description>
+
+  <Trauma_ConditioningProgress.label>条件付け中</Trauma_ConditioningProgress.label>
+  <Trauma_ConditioningProgress.description>繰り返される恐怖が反応を作り変えていく。十分に押し進めれば、永続的な何かが定着する。</Trauma_ConditioningProgress.description>
+  <Trauma_ConditioningProgress.stages.0.label>動揺している</Trauma_ConditioningProgress.stages.0.label>
+  <Trauma_ConditioningProgress.stages.1.label>屈しかけている</Trauma_ConditioningProgress.stages.1.label>
+
+</LanguageData>

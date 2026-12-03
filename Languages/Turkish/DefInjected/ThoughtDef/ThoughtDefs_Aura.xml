@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+
+  <Trauma_Aura_Optimist.stages.0.label>iyimser birinin yanında</Trauma_Aura_Optimist.stages.0.label>
+  <Trauma_Aura_Optimist.stages.0.description>Açıkça iyimser bir kolonistle vakit geçirmek morali yükseltir.</Trauma_Aura_Optimist.stages.0.description>
+
+  <Trauma_Aura_Pessimist.stages.0.label>karamsar birinin yanında</Trauma_Aura_Pessimist.stages.0.label>
+  <Trauma_Aura_Pessimist.stages.0.description>Sürekli karamsar bir kolonistle vakit geçirmek morali düşürür.</Trauma_Aura_Pessimist.stages.0.description>
+
+</LanguageData>

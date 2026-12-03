@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+
+  <Trauma_Thought_WasInterrogated.stages.0.label>sorguya çekildim</Trauma_Thought_WasInterrogated.stages.0.label>
+  <Trauma_Thought_WasInterrogated.stages.0.description>Beni sorularla parçaladılar. Hâlâ hissediyorum.</Trauma_Thought_WasInterrogated.stages.0.description>
+
+  <Trauma_Thought_GotImplant.stages.0.label>kafamda bir şey var</Trauma_Thought_GotImplant.stages.0.label>
+  <Trauma_Thought_GotImplant.stages.0.description>İçime bir şey koydular. Artık tam olarak kendim gibi hissetmiyorum.</Trauma_Thought_GotImplant.stages.0.description>
+
+  <Trauma_Thought_DidInterrogation.stages.0.label>birini kırdım</Trauma_Thought_DidInterrogation.stages.0.label>
+  <Trauma_Thought_DidInterrogation.stages.0.description>Bugün bir insanı bilerek kırdım. Bu içime oturuyor.</Trauma_Thought_DidInterrogation.stages.0.description>
+
+  <Trauma_Thought_DidImplant.stages.0.label>biri üzerinde deney yaptım</Trauma_Thought_DidImplant.stages.0.label>
+  <Trauma_Thought_DidImplant.stages.0.description>Birini o kişi yapan şeyle oynadım. İğrençti.</Trauma_Thought_DidImplant.stages.0.description>
+
+  <Trauma_Thought_DidTherapy.stages.0.label>birinin iyileşmesine yardım ettim</Trauma_Thought_DidTherapy.stages.0.label>
+  <Trauma_Thought_DidTherapy.stages.0.description>Bugün birinin uçurumun kenarından dönmesine yardım ettim. Bunun bir anlamı var.</Trauma_Thought_DidTherapy.stages.0.description>
+
+</LanguageData>

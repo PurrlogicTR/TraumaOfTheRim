@@ -1,0 +1,44 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!-- RimWorld 1.6 build: .NET Framework 4.7.2 and Harmony 2. Same sources as the
+       1.7 project (Source/), output in 1.6/Assemblies.
+       dotnet build Build/1.6/TraumaOfTheRim.csproj -c Release -->
+  <PropertyGroup>
+    <TargetFramework>net472</TargetFramework>
+    <LangVersion>12</LangVersion>
+
+    <AssemblyName>TraumaOfTheRim</AssemblyName>
+    <RootNamespace>TraumaOfTheRim</RootNamespace>
+
+    <OutputPath>..\..\1.6\Assemblies\</OutputPath>
+    <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+    <AppendRuntimeIdentifierToOutputPath>false</AppendRuntimeIdentifierToOutputPath>
+
+    <DebugType>embedded</DebugType>
+    <DebugSymbols>true</DebugSymbols>
+    <Deterministic>true</Deterministic>
+
+    <GenerateDependencyFile>false</GenerateDependencyFile>
+    <CopyLocalLockFileAssemblies>false</CopyLocalLockFileAssemblies>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Include="..\..\Source\**\*.cs" Exclude="..\..\Source\obj\**;..\..\Source\bin\**" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Krafs.Rimworld.Ref" Version="1.6.4850">
+      <PrivateAssets>all</PrivateAssets>
+    </PackageReference>
+
+    <!-- Compile against Harmony, never ship 0Harmony.dll: the Harmony mod provides it. -->
+    <PackageReference Include="Lib.Harmony" Version="2.4.2" ExcludeAssets="runtime">
+      <Private>false</Private>
+    </PackageReference>
+
+    <PackageReference Include="Microsoft.NETFramework.ReferenceAssemblies" Version="1.0.3">
+      <PrivateAssets>all</PrivateAssets>
+    </PackageReference>
+  </ItemGroup>
+
+</Project>

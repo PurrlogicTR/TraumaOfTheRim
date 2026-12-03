@@ -28,7 +28,7 @@ namespace TraumaOfTheRim
         // via MutilationExtension, pas besoin de DefOf).
         public static HediffDef Trauma_Vivisected;
 
-        // Effet de la drogue Tranquil (sa presence = "sous traitement").
+        // Effet de la drogue Tranquil (sa presence stabilise la condition).
         public static HediffDef Trauma_Hediff_Tranquil;
 
         // Le trait permanent issu de la cristallisation (degree +1 vertu / -1 affliction).

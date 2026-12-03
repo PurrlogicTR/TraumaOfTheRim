@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Trauma_Acute : trauma aigu transitoire -->
+  <Trauma_Acute.label>острая травма</Trauma_Acute.label>
+  <Trauma_Acute.description>Свежая психологическая рана. Ещё живая и нестабильная. Без лечения она может затвердеть во что-то постоянное; вылеченная вовремя - сходит на нет.</Trauma_Acute.description>
+  <Trauma_Acute.stages.0.label>недавняя</Trauma_Acute.stages.0.label>
+  <Trauma_Acute.stages.1.label>укоренившаяся</Trauma_Acute.stages.1.label>
+  <Trauma_Acute.stages.2.label>тяжёлая</Trauma_Acute.stages.2.label>
+
+  <!-- Trauma_Hediff_Tranquil : effet drogue sédatif -->
+  <Trauma_Hediff_Tranquil.label>транквил</Trauma_Hediff_Tranquil.label>
+  <Trauma_Hediff_Tranquil.description>Лёгкая успокаивающая пелена. Разум труднее поколебать, пока действует эффект.</Trauma_Hediff_Tranquil.description>
+
+  <!-- Trauma_Hediff_AntidepressantActive : effet prolongé antidépresseur -->
+  <Trauma_Hediff_AntidepressantActive.label>антидепрессант</Trauma_Hediff_AntidepressantActive.label>
+  <Trauma_Hediff_AntidepressantActive.description>Антидепрессант в крови. Пока он сохраняется, он постепенно облегчает депрессивные состояния.</Trauma_Hediff_AntidepressantActive.description>
+
+  <!-- Trauma_Hediff_StabilizerActive : effet prolongé stabilisateur -->
+  <Trauma_Hediff_StabilizerActive.label>стабилизатор настроения</Trauma_Hediff_StabilizerActive.label>
+  <Trauma_Hediff_StabilizerActive.description>Стабилизатор настроения в крови. Пока он сохраняется, он постепенно сглаживает перепады настроения.</Trauma_Hediff_StabilizerActive.description>
+
+</LanguageData>

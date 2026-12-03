@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+
+  <Trauma_Thought_WasInterrogated.stages.0.label>interrogato</Trauma_Thought_WasInterrogated.stages.0.label>
+  <Trauma_Thought_WasInterrogated.stages.0.description>Mi hanno smontato a colpi di domande. Lo sento ancora.</Trauma_Thought_WasInterrogated.stages.0.description>
+
+  <Trauma_Thought_GotImplant.stages.0.label>qualcosa nella mia testa</Trauma_Thought_GotImplant.stages.0.label>
+  <Trauma_Thought_GotImplant.stages.0.description>Hanno messo qualcosa dentro di me. Non mi sento più del tutto me stesso.</Trauma_Thought_GotImplant.stages.0.description>
+
+  <Trauma_Thought_DidInterrogation.stages.0.label>ho spezzato qualcuno</Trauma_Thought_DidInterrogation.stages.0.label>
+  <Trauma_Thought_DidInterrogation.stages.0.description>Oggi ho spezzato una persona, di proposito. Mi resta sullo stomaco.</Trauma_Thought_DidInterrogation.stages.0.description>
+
+  <Trauma_Thought_DidImplant.stages.0.label>ho sperimentato su qualcuno</Trauma_Thought_DidImplant.stages.0.label>
+  <Trauma_Thought_DidImplant.stages.0.description>Ho armeggiato con ciò che rende qualcuno se stesso. Era malsano.</Trauma_Thought_DidImplant.stages.0.description>
+
+  <Trauma_Thought_DidTherapy.stages.0.label>ho aiutato qualcuno a guarire</Trauma_Thought_DidTherapy.stages.0.label>
+  <Trauma_Thought_DidTherapy.stages.0.description>Oggi ho aiutato qualcuno a tornare dall'orlo del baratro. Conta qualcosa.</Trauma_Thought_DidTherapy.stages.0.description>
+
+</LanguageData>

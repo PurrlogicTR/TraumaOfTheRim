@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+
+  <Trauma_Thought_Medicated.stages.0.label>spokój z leków</Trauma_Thought_Medicated.stages.0.label>
+  <Trauma_Thought_Medicated.stages.0.description>Napięcie opadło. Mały chemiczny spokój.</Trauma_Thought_Medicated.stages.0.description>
+
+  <Trauma_Thought_OverMedicated.stages.0.label>przeleczony</Trauma_Thought_OverMedicated.stages.0.label>
+  <Trauma_Thought_OverMedicated.stages.0.description>Za dużo tabletek, za blisko siebie. Zamglony, wygaszony, otępiały.</Trauma_Thought_OverMedicated.stages.0.description>
+
+</LanguageData>

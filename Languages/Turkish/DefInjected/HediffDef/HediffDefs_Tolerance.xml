@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+
+  <Trauma_Tolerance_Anxiolytic.label>anksiyolitik toleransı</Trauma_Tolerance_Anxiolytic.label>
+  <Trauma_Tolerance_Anxiolytic.description>Beden anksiyolitiklere alıştı. Her doz biraz daha az etki eder; aynı rahatlama için daha fazlası gerekir. İlaç bırakılınca azalır.</Trauma_Tolerance_Anxiolytic.description>
+
+  <Trauma_Tolerance_Antipsychotic.label>antipsikotik toleransı</Trauma_Tolerance_Antipsychotic.label>
+  <Trauma_Tolerance_Antipsychotic.description>Beden antipsikotiklere alıştı. Her doz biraz daha az etki eder; aynı sonuç için daha fazlası gerekir. İlaç bırakılınca azalır.</Trauma_Tolerance_Antipsychotic.description>
+
+  <Trauma_Tolerance_Antidepressant.label>antidepresan toleransı</Trauma_Tolerance_Antidepressant.label>
+  <Trauma_Tolerance_Antidepressant.description>Beden antidepresanlara alıştı. Her kür biraz daha az etki eder; aynı toparlanma için daha fazlası gerekir. İlaç bırakılınca azalır.</Trauma_Tolerance_Antidepressant.description>
+
+  <Trauma_Tolerance_Stabilizer.label>duygudurum dengeleyici toleransı</Trauma_Tolerance_Stabilizer.label>
+  <Trauma_Tolerance_Stabilizer.description>Beden dengeleyicilere alıştı. Her kür biraz daha az etki eder; aynı düzleme için daha fazlası gerekir. İlaç bırakılınca azalır.</Trauma_Tolerance_Stabilizer.description>
+
+</LanguageData>

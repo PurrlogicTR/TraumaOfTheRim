@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Trauma_TherapyEffectivenessFactor -->
+  <Trauma_TherapyEffectivenessFactor.label>セラピー効果係数</Trauma_TherapyEffectivenessFactor.label>
+  <Trauma_TherapyEffectivenessFactor.description>この建造物で行われるセラピーの進行速度と緩和にかかる乗数。品質が高いほど結果が向上する。</Trauma_TherapyEffectivenessFactor.description>
+
+</LanguageData>

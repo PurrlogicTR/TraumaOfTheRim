@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- 1. PTSD / Trauma de combat -->
+  <Trauma_PTSD.label>savaş travması</Trauma_PTSD.label>
+  <Trauma_PTSD.description>Hayatta kalınamayacak olandan sağ çıkmanın bıraktığı derin ve kalıcı bir yara. Zihin, çoktan geçmiş bir tehdide karşı tetikte kalır. Ani anılar, aşırı tetikte olma hali, teslim olmayı reddeden bir beden.</Trauma_PTSD.description>
+  <Trauma_PTSD.stages.0.label>yeni</Trauma_PTSD.stages.0.label>
+  <Trauma_PTSD.stages.1.label>yerleşmiş</Trauma_PTSD.stages.1.label>
+  <Trauma_PTSD.stages.2.label>şiddetli</Trauma_PTSD.stages.2.label>
+
+  <!-- 2. Dépression majeure -->
+  <Trauma_Depression.label>majör depresyon</Trauma_Depression.label>
+  <Trauma_Depression.description>Her şeyi boğan ağır ve kalıcı bir grilik. Enerji, neşe ve umut buharlaşır. Görmezden gelinirse derinleşir ve en kötü halinde içe dönerek en karanlık biçimini alır.</Trauma_Depression.description>
+  <Trauma_Depression.stages.0.label>yeni</Trauma_Depression.stages.0.label>
+  <Trauma_Depression.stages.1.label>yerleşmiş</Trauma_Depression.stages.1.label>
+  <Trauma_Depression.stages.2.label>şiddetli</Trauma_Depression.stages.2.label>
+
+  <!-- 3. Anxiété généralisée -->
+  <Trauma_Anxiety.label>yaygın anksiyete</Trauma_Anxiety.label>
+  <Trauma_Anxiety.description>Belirgin bir kaynağı olmayan sürekli bir korku uğultusu. Beden gergin kalır, zihin durmadan en kötüsünün etrafında döner. Gün be gün taşıması yıpratıcı.</Trauma_Anxiety.description>
+  <Trauma_Anxiety.stages.0.label>yeni</Trauma_Anxiety.stages.0.label>
+  <Trauma_Anxiety.stages.1.label>yerleşmiş</Trauma_Anxiety.stages.1.label>
+  <Trauma_Anxiety.stages.2.label>şiddetli</Trauma_Anxiety.stages.2.label>
+
+  <!-- 4. Trouble panique -->
+  <Trauma_Panic.label>panik bozukluğu</Trauma_Panic.label>
+  <Trauma_Panic.description>Habersiz vuran yıkıcı dehşet dalgaları. Kalp çarpar, nefes kesilir, dünya kaçma ihtiyacına indirgenir. Nöbetler arasında ise bir sonrakinin korkusu.</Trauma_Panic.description>
+  <Trauma_Panic.stages.0.label>yeni</Trauma_Panic.stages.0.label>
+  <Trauma_Panic.stages.1.label>yerleşmiş</Trauma_Panic.stages.1.label>
+  <Trauma_Panic.stages.2.label>şiddetli</Trauma_Panic.stages.2.label>
+
+  <!-- 5. Paranoïa -->
+  <Trauma_Paranoia.label>paranoya</Trauma_Paranoia.label>
+  <Trauma_Paranoia.description>Başkalarının zarar vermek istediğine dair aşındırıcı bir kesinlik. Güven çatırdar, her hareket bir tehdit gibi görünür ve duvarlar yaklaşır. Yalnızlık onu besler, o da yalnızlıkla beslenir.</Trauma_Paranoia.description>
+  <Trauma_Paranoia.stages.0.label>yeni</Trauma_Paranoia.stages.0.label>
+  <Trauma_Paranoia.stages.1.label>yerleşmiş</Trauma_Paranoia.stages.1.label>
+  <Trauma_Paranoia.stages.2.label>şiddetli</Trauma_Paranoia.stages.2.label>
+
+  <!-- 6. Trouble bipolaire -->
+  <Trauma_Bipolar.label>bipolar bozukluk</Trauma_Bipolar.label>
+  <Trauma_Bipolar.description>Ezici düşüşler ile pervasız, dizginsiz yükselişler arasında savrulan bir ruh hali. Düşüşler tüm iradeyi boşaltır; yükselişler güçlü ve tehlikeli bir biçimde yanar. Dengeyi tutmak en zor şeydir.</Trauma_Bipolar.description>
+  <Trauma_Bipolar.stages.0.label>yeni</Trauma_Bipolar.stages.0.label>
+  <Trauma_Bipolar.stages.1.label>yerleşmiş</Trauma_Bipolar.stages.1.label>
+  <Trauma_Bipolar.stages.2.label>şiddetli</Trauma_Bipolar.stages.2.label>
+
+  <!-- 7. Épisodes dissociatifs -->
+  <Trauma_Dissociation.label>disosiyatif ataklar</Trauma_Dissociation.label>
+  <Trauma_Dissociation.description>Benlik dünyadan kopar. Sesler ve görüntüler uzak, gerçek dışı, sanki başkasının başına geliyormuş gibi görünür. Kişi çok uzaklarda bir yerdeyken beden hareket etmeye devam eder.</Trauma_Dissociation.description>
+  <Trauma_Dissociation.stages.0.label>yeni</Trauma_Dissociation.stages.0.label>
+  <Trauma_Dissociation.stages.1.label>yerleşmiş</Trauma_Dissociation.stages.1.label>
+  <Trauma_Dissociation.stages.2.label>şiddetli</Trauma_Dissociation.stages.2.label>
+
+  <!-- 8. Cauchemars chroniques -->
+  <Trauma_Nightmares.label>kronik kâbuslar</Trauma_Nightmares.label>
+  <Trauma_Nightmares.description>Uyku hiç dinlenme getirmez, sadece her gece yeniden oynanan aynı dehşetleri. Yorgun uyanmak, karanlıktan korkmak, asla gerçekten toparlanmayan bir beden. Kötü uyku kötü günleri besler, o da daha beter bir uykuyu besler.</Trauma_Nightmares.description>
+  <Trauma_Nightmares.stages.0.label>yeni</Trauma_Nightmares.stages.0.label>
+  <Trauma_Nightmares.stages.1.label>yerleşmiş</Trauma_Nightmares.stages.1.label>
+  <Trauma_Nightmares.stages.2.label>şiddetli</Trauma_Nightmares.stages.2.label>
+
+  <!-- 9. Choc de combat -->
+  <Trauma_CombatShock.label>savaş şoku</Trauma_CombatShock.label>
+  <Trauma_CombatShock.description>Bedende hâlâ dolaşan ham şiddet kalıntıları. Eller titrer, kulaklar çınlar, zihin çoktan biten bir muharebede savaşmaya devam eder. Dinlenme ve güvenlikle hafifler, savaşlar yeniden başlamadıkça.</Trauma_CombatShock.description>
+  <Trauma_CombatShock.stages.0.label>yatışmakta</Trauma_CombatShock.stages.0.label>
+  <Trauma_CombatShock.stages.1.label>sarsılmış</Trauma_CombatShock.stages.1.label>
+  <Trauma_CombatShock.stages.2.label>titreyen</Trauma_CombatShock.stages.2.label>
+
+  <!-- 10. Terreur du vide -->
+  <Trauma_VoidTerror.label>boşluk dehşeti</Trauma_VoidTerror.label>
+  <Trauma_VoidTerror.description>Zihnin asla içinde tutmaması gereken bir şeyi görmenin bıraktığı bir yara. Onun biçimi gözlerin ardında kalır. Akıl hiçbir sığınak sunmaz ve sıradan tıp ona ancak ucundan dokunur.</Trauma_VoidTerror.description>
+  <Trauma_VoidTerror.stages.0.label>musallat olunmuş</Trauma_VoidTerror.stages.0.label>
+  <Trauma_VoidTerror.stages.1.label>dağılmakta</Trauma_VoidTerror.stages.1.label>
+  <Trauma_VoidTerror.stages.2.label>kırılmış</Trauma_VoidTerror.stages.2.label>
+
+  <!-- 11. Culpabilité du survivant -->
+  <Trauma_SurvivorGuilt.label>hayatta kalma suçluluğu</Trauma_SurvivorGuilt.label>
+  <Trauma_SurvivorGuilt.description>Başkaları kalamazken yaşamış olmanın dayanılmaz ağırlığı. Yüzleri sessiz anlarda geri döner ve yanıtsız bir soru sorar. Zamanla ve başkalarının ilgisiyle yavaşça hafifler.</Trauma_SurvivorGuilt.description>
+  <Trauma_SurvivorGuilt.stages.0.label>yeni</Trauma_SurvivorGuilt.stages.0.label>
+  <Trauma_SurvivorGuilt.stages.1.label>yerleşmiş</Trauma_SurvivorGuilt.stages.1.label>
+  <Trauma_SurvivorGuilt.stages.2.label>şiddetli</Trauma_SurvivorGuilt.stages.2.label>
+
+  <!-- 12. Ferveur destructrice -->
+  <Trauma_Fervor.label>yıkıcı taşkınlık</Trauma_Fervor.label>
+  <Trauma_Fervor.description>Sınırlarını aşmış ateşli bir inanç. Eller yıkıma uzanırken zihin kendini berrak, haklı ve durdurulamaz hisseder. İçeriden acı gibi gelmez, bu da onu tehlikeli kılar.</Trauma_Fervor.description>
+  <Trauma_Fervor.stages.0.label>tutuşmakta</Trauma_Fervor.stages.0.label>
+  <Trauma_Fervor.stages.1.label>alev almış</Trauma_Fervor.stages.1.label>
+  <Trauma_Fervor.stages.2.label>cayır cayır yanan</Trauma_Fervor.stages.2.label>
+
+</LanguageData>

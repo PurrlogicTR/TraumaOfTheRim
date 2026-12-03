@@ -1,0 +1,271 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <!--
+    Psyche Core - seeding par gates pour les traits vanilla.
+
+    Un PsycheGateDef (Source/Psyche/Defs/PsycheGateDef.cs) COMPRIME la plage d'une
+    facette au seeding au lieu de la fixer : la fenetre vaut [center-range,
+    center+range], la variance gaussienne survit dedans (deux psychopathes restent
+    froids mais pas identiques). En conflit sur une meme facette, le rang le plus
+    haut gagne (rank) ; les genes s'appliquent avant les traits.
+
+    Schema : <trait> (TraitDef defName) + <degree> (defaut 0) OU <gene> ;
+    <facets> = liste de GateEntry { <facet> cross-ref, <center>, <range> (defaut
+    0.25), <rank> (defaut 0) }. Le Core indexe par (trait shortHash, degree) : un
+    trait a spectre (Nerves, NaturalMood, Industriousness) a un gate par degre.
+
+    Ces gates traduisent l'intention de seeding de Source/Personality/
+    PersonalitySeeder.cs (les anciens axes resilience/temperament/... -> nudges)
+    vers les 18 facettes, exprimee en compression de plage. Traits resolus en
+    silent-fail cote Core : un defName absent (DLC manquant) est simplement ignore.
+
+    Mapping facette PLAN -> defName : Application=Diligence, Assurance=Assertiveness,
+    Entrain=Enthusiasm, Confiance=Trust, EstimeDeSoi=SelfEsteem, Ancrage=Grounding.
+  -->
+
+  <!-- ============================================================ -->
+  <!-- Psychopath : froid, affect plat, peu gregaire, peu scrupuleux -->
+  <!-- Seeder : empathy bas, sociability -0.15, honesty -0.3         -->
+  <!-- ============================================================ -->
+  <Psyche.PsycheGateDef>
+    <defName>Psyche_Gate_Psychopath</defName>
+    <trait>Psychopath</trait>
+    <degree>0</degree>
+    <facets>
+      <li><facet>Psyche_Facet_Compassion</facet><center>-0.85</center><range>0.15</range><rank>5</rank></li>
+      <li><facet>Psyche_Facet_Sociability</facet><center>-0.25</center><range>0.4</range><rank>2</rank></li>
+      <li><facet>Psyche_Facet_Integrity</facet><center>-0.4</center><range>0.4</range><rank>2</rank></li>
+    </facets>
+  </Psyche.PsycheGateDef>
+
+  <!-- ============================================================ -->
+  <!-- Kind : chaleureux, pose                                       -->
+  <!-- Seeder : empathy +0.45, sociability +0.25, temperament -0.10  -->
+  <!-- ============================================================ -->
+  <Psyche.PsycheGateDef>
+    <defName>Psyche_Gate_Kind</defName>
+    <trait>Kind</trait>
+    <degree>0</degree>
+    <facets>
+      <li><facet>Psyche_Facet_Compassion</facet><center>0.55</center><range>0.35</range><rank>4</rank></li>
+      <li><facet>Psyche_Facet_Sociability</facet><center>0.3</center><range>0.45</range><rank>2</rank></li>
+      <li><facet>Psyche_Facet_Volatility</facet><center>-0.2</center><range>0.45</range><rank>2</rank></li>
+    </facets>
+  </Psyche.PsycheGateDef>
+
+  <!-- ============================================================ -->
+  <!-- Tough : endurci (resilience ++)                               -->
+  <!-- Seeder : resilience +0.25 -> Anxiete bas, EstimeDeSoi/Ancrage haut -->
+  <!-- ============================================================ -->
+  <Psyche.PsycheGateDef>
+    <defName>Psyche_Gate_Tough</defName>
+    <trait>Tough</trait>
+    <degree>0</degree>
+    <facets>
+      <li><facet>Psyche_Facet_Anxiety</facet><center>-0.35</center><range>0.4</range><rank>3</rank></li>
+      <li><facet>Psyche_Facet_SelfEsteem</facet><center>0.35</center><range>0.4</range><rank>2</rank></li>
+      <li><facet>Psyche_Facet_Grounding</facet><center>0.3</center><range>0.4</range><rank>2</rank></li>
+    </facets>
+  </Psyche.PsycheGateDef>
+
+  <!-- ============================================================ -->
+  <!-- Wimp : fragile (resilience en baisse)                         -->
+  <!-- Seeder : resilience -0.30 -> Anxiete haut, EstimeDeSoi bas     -->
+  <!-- ============================================================ -->
+  <Psyche.PsycheGateDef>
+    <defName>Psyche_Gate_Wimp</defName>
+    <trait>Wimp</trait>
+    <degree>0</degree>
+    <facets>
+      <li><facet>Psyche_Facet_Anxiety</facet><center>0.4</center><range>0.4</range><rank>3</rank></li>
+      <li><facet>Psyche_Facet_SelfEsteem</facet><center>-0.35</center><range>0.4</range><rank>2</rank></li>
+    </facets>
+  </Psyche.PsycheGateDef>
+
+  <!-- ============================================================ -->
+  <!-- Nerves (spectre) : nerfs / sang-froid                         -->
+  <!-- Seeder : resilience +- 0.25, temperament -+ 0.20 selon le signe -->
+  <!-- Degres vanilla : Volatile -2, Nervous -1, Steadfast 1, Iron-willed 2 -->
+  <!-- + => Anxiete/Volatilite bas ; - => Anxiete/Volatilite haut     -->
+  <!-- ============================================================ -->
+  <Psyche.PsycheGateDef>
+    <defName>Psyche_Gate_Nerves_IronWilled</defName>
+    <trait>Nerves</trait>
+    <degree>2</degree>
+    <facets>
+      <li><facet>Psyche_Facet_Anxiety</facet><center>-0.5</center><range>0.3</range><rank>3</rank></li>
+      <li><facet>Psyche_Facet_Volatility</facet><center>-0.4</center><range>0.35</range><rank>3</rank></li>
+    </facets>
+  </Psyche.PsycheGateDef>
+
+  <Psyche.PsycheGateDef>
+    <defName>Psyche_Gate_Nerves_Steadfast</defName>
+    <trait>Nerves</trait>
+    <degree>1</degree>
+    <facets>
+      <li><facet>Psyche_Facet_Anxiety</facet><center>-0.3</center><range>0.4</range><rank>2</rank></li>
+      <li><facet>Psyche_Facet_Volatility</facet><center>-0.25</center><range>0.4</range><rank>2</rank></li>
+    </facets>
+  </Psyche.PsycheGateDef>
+
+  <Psyche.PsycheGateDef>
+    <defName>Psyche_Gate_Nerves_Nervous</defName>
+    <trait>Nerves</trait>
+    <degree>-1</degree>
+    <facets>
+      <li><facet>Psyche_Facet_Anxiety</facet><center>0.3</center><range>0.4</range><rank>2</rank></li>
+      <li><facet>Psyche_Facet_Volatility</facet><center>0.25</center><range>0.4</range><rank>2</rank></li>
+    </facets>
+  </Psyche.PsycheGateDef>
+
+  <Psyche.PsycheGateDef>
+    <defName>Psyche_Gate_Nerves_Volatile</defName>
+    <trait>Nerves</trait>
+    <degree>-2</degree>
+    <facets>
+      <li><facet>Psyche_Facet_Anxiety</facet><center>0.5</center><range>0.3</range><rank>3</rank></li>
+      <li><facet>Psyche_Facet_Volatility</facet><center>0.45</center><range>0.3</range><rank>3</rank></li>
+    </facets>
+  </Psyche.PsycheGateDef>
+
+  <!-- ============================================================ -->
+  <!-- NaturalMood (spectre) : optimisme / pessimisme                -->
+  <!-- Seeder : optimism += degree * 0.30                            -->
+  <!-- Degres vanilla : Depressive -2, Pessimist -1, Optimist 1, Sanguine 2 -->
+  <!-- + => Pessimisme bas (sunny) ; - => Pessimisme haut (bleak)     -->
+  <!-- ============================================================ -->
+  <Psyche.PsycheGateDef>
+    <defName>Psyche_Gate_NaturalMood_Sanguine</defName>
+    <trait>NaturalMood</trait>
+    <degree>2</degree>
+    <facets>
+      <li><facet>Psyche_Facet_Pessimism</facet><center>-0.55</center><range>0.3</range><rank>3</rank></li>
+    </facets>
+  </Psyche.PsycheGateDef>
+
+  <Psyche.PsycheGateDef>
+    <defName>Psyche_Gate_NaturalMood_Optimist</defName>
+    <trait>NaturalMood</trait>
+    <degree>1</degree>
+    <facets>
+      <li><facet>Psyche_Facet_Pessimism</facet><center>-0.3</center><range>0.4</range><rank>2</rank></li>
+    </facets>
+  </Psyche.PsycheGateDef>
+
+  <Psyche.PsycheGateDef>
+    <defName>Psyche_Gate_NaturalMood_Pessimist</defName>
+    <trait>NaturalMood</trait>
+    <degree>-1</degree>
+    <facets>
+      <li><facet>Psyche_Facet_Pessimism</facet><center>0.3</center><range>0.4</range><rank>2</rank></li>
+    </facets>
+  </Psyche.PsycheGateDef>
+
+  <Psyche.PsycheGateDef>
+    <defName>Psyche_Gate_NaturalMood_Depressive</defName>
+    <trait>NaturalMood</trait>
+    <degree>-2</degree>
+    <facets>
+      <li><facet>Psyche_Facet_Pessimism</facet><center>0.55</center><range>0.3</range><rank>3</rank></li>
+    </facets>
+  </Psyche.PsycheGateDef>
+
+  <!-- ============================================================ -->
+  <!-- Bloodlust : sang-froid violent                                -->
+  <!-- Seeder : empathy -0.4, temperament +0.20                      -->
+  <!-- ============================================================ -->
+  <Psyche.PsycheGateDef>
+    <defName>Psyche_Gate_Bloodlust</defName>
+    <trait>Bloodlust</trait>
+    <degree>0</degree>
+    <facets>
+      <li><facet>Psyche_Facet_Compassion</facet><center>-0.4</center><range>0.4</range><rank>3</rank></li>
+      <li><facet>Psyche_Facet_Volatility</facet><center>0.3</center><range>0.4</range><rank>2</rank></li>
+    </facets>
+  </Psyche.PsycheGateDef>
+
+  <!-- ============================================================ -->
+  <!-- Abrasive : franc et brut                                      -->
+  <!-- Seeder : sociability -0.20, temperament +0.10, honesty +0.15   -->
+  <!-- => Cooperation bas (cassant), Integrite/franchise haut         -->
+  <!-- ============================================================ -->
+  <Psyche.PsycheGateDef>
+    <defName>Psyche_Gate_Abrasive</defName>
+    <trait>Abrasive</trait>
+    <degree>0</degree>
+    <facets>
+      <li><facet>Psyche_Facet_Cooperation</facet><center>-0.4</center><range>0.4</range><rank>2</rank></li>
+      <li><facet>Psyche_Facet_Integrity</facet><center>0.25</center><range>0.45</range><rank>1</rank></li>
+    </facets>
+  </Psyche.PsycheGateDef>
+
+  <!-- ============================================================ -->
+  <!-- Industriousness (spectre) : application                       -->
+  <!-- Seeder : ambition += degree * 0.2 (porte par Application)      -->
+  <!-- Degres vanilla : Slothful -2, Lazy -1, Hard Worker 1, Industrious 2 -->
+  <!-- ============================================================ -->
+  <Psyche.PsycheGateDef>
+    <defName>Psyche_Gate_Industriousness_Industrious</defName>
+    <trait>Industriousness</trait>
+    <degree>2</degree>
+    <facets>
+      <li><facet>Psyche_Facet_Diligence</facet><center>0.55</center><range>0.3</range><rank>3</rank></li>
+    </facets>
+  </Psyche.PsycheGateDef>
+
+  <Psyche.PsycheGateDef>
+    <defName>Psyche_Gate_Industriousness_HardWorker</defName>
+    <trait>Industriousness</trait>
+    <degree>1</degree>
+    <facets>
+      <li><facet>Psyche_Facet_Diligence</facet><center>0.3</center><range>0.4</range><rank>2</rank></li>
+    </facets>
+  </Psyche.PsycheGateDef>
+
+  <Psyche.PsycheGateDef>
+    <defName>Psyche_Gate_Industriousness_Lazy</defName>
+    <trait>Industriousness</trait>
+    <degree>-1</degree>
+    <facets>
+      <li><facet>Psyche_Facet_Diligence</facet><center>-0.3</center><range>0.4</range><rank>2</rank></li>
+    </facets>
+  </Psyche.PsycheGateDef>
+
+  <Psyche.PsycheGateDef>
+    <defName>Psyche_Gate_Industriousness_Slothful</defName>
+    <trait>Industriousness</trait>
+    <degree>-2</degree>
+    <facets>
+      <li><facet>Psyche_Facet_Diligence</facet><center>-0.55</center><range>0.3</range><rank>3</rank></li>
+    </facets>
+  </Psyche.PsycheGateDef>
+
+  <!-- ============================================================ -->
+  <!-- Greedy : ambitieux, orgueilleux                               -->
+  <!-- Seeder : ambition +0.3 (Application + -Humilite)              -->
+  <!-- ============================================================ -->
+  <Psyche.PsycheGateDef>
+    <defName>Psyche_Gate_Greedy</defName>
+    <trait>Greedy</trait>
+    <degree>0</degree>
+    <facets>
+      <li><facet>Psyche_Facet_Diligence</facet><center>0.3</center><range>0.45</range><rank>1</rank></li>
+      <li><facet>Psyche_Facet_Humility</facet><center>-0.35</center><range>0.4</range><rank>2</rank></li>
+    </facets>
+  </Psyche.PsycheGateDef>
+
+  <!-- ============================================================ -->
+  <!-- Cannibal : froid                                              -->
+  <!-- Seeder : empathy -0.3                                         -->
+  <!-- ============================================================ -->
+  <Psyche.PsycheGateDef>
+    <defName>Psyche_Gate_Cannibal</defName>
+    <trait>Cannibal</trait>
+    <degree>0</degree>
+    <facets>
+      <li><facet>Psyche_Facet_Compassion</facet><center>-0.3</center><range>0.45</range><rank>2</rank></li>
+    </facets>
+  </Psyche.PsycheGateDef>
+
+</Defs>

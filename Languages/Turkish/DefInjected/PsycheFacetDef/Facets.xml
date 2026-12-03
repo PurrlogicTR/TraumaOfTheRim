@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+
+  <!-- Psyche Core - 18 yön (Phase 5: TR). label + alt/üst kutuplar. -->
+
+  <!-- Açıklık -->
+  <Psyche_Facet_Imagination.label>hayal gücü</Psyche_Facet_Imagination.label>
+  <Psyche_Facet_Imagination.lowLabel>Gerçekçi</Psyche_Facet_Imagination.lowLabel>
+  <Psyche_Facet_Imagination.highLabel>Hayalperest</Psyche_Facet_Imagination.highLabel>
+
+  <Psyche_Facet_Curiosity.label>merak</Psyche_Facet_Curiosity.label>
+  <Psyche_Facet_Curiosity.lowLabel>Alışkanlıklarına bağlı</Psyche_Facet_Curiosity.lowLabel>
+  <Psyche_Facet_Curiosity.highLabel>Meraklı</Psyche_Facet_Curiosity.highLabel>
+
+  <Psyche_Facet_Intellect.label>akıl</Psyche_Facet_Intellect.label>
+  <Psyche_Facet_Intellect.lowLabel>Somut</Psyche_Facet_Intellect.lowLabel>
+  <Psyche_Facet_Intellect.highLabel>Kuramsal</Psyche_Facet_Intellect.highLabel>
+
+  <!-- Özdisiplin -->
+  <Psyche_Facet_Diligence.label>çalışkanlık</Psyche_Facet_Diligence.label>
+  <Psyche_Facet_Diligence.lowLabel>Üşengeç</Psyche_Facet_Diligence.lowLabel>
+  <Psyche_Facet_Diligence.highLabel>Gayretli</Psyche_Facet_Diligence.highLabel>
+
+  <Psyche_Facet_Order.label>düzen</Psyche_Facet_Order.label>
+  <Psyche_Facet_Order.lowLabel>Dağınık</Psyche_Facet_Order.lowLabel>
+  <Psyche_Facet_Order.highLabel>Titiz</Psyche_Facet_Order.highLabel>
+
+  <Psyche_Facet_Integrity.label>dürüstlük</Psyche_Facet_Integrity.label>
+  <Psyche_Facet_Integrity.lowLabel>Kararsız</Psyche_Facet_Integrity.lowLabel>
+  <Psyche_Facet_Integrity.highLabel>Disiplinli</Psyche_Facet_Integrity.highLabel>
+
+  <!-- Dışadönüklük -->
+  <Psyche_Facet_Sociability.label>sosyallik</Psyche_Facet_Sociability.label>
+  <Psyche_Facet_Sociability.lowLabel>Yalnız</Psyche_Facet_Sociability.lowLabel>
+  <Psyche_Facet_Sociability.highLabel>Girişken</Psyche_Facet_Sociability.highLabel>
+
+  <Psyche_Facet_Assertiveness.label>atılganlık</Psyche_Facet_Assertiveness.label>
+  <Psyche_Facet_Assertiveness.lowLabel>Çekingen</Psyche_Facet_Assertiveness.lowLabel>
+  <Psyche_Facet_Assertiveness.highLabel>Atılgan</Psyche_Facet_Assertiveness.highLabel>
+
+  <Psyche_Facet_Enthusiasm.label>coşku</Psyche_Facet_Enthusiasm.label>
+  <Psyche_Facet_Enthusiasm.lowLabel>Ağırbaşlı</Psyche_Facet_Enthusiasm.lowLabel>
+  <Psyche_Facet_Enthusiasm.highLabel>Taşkın</Psyche_Facet_Enthusiasm.highLabel>
+
+  <!-- Uyumluluk -->
+  <Psyche_Facet_Compassion.label>şefkat</Psyche_Facet_Compassion.label>
+  <Psyche_Facet_Compassion.lowLabel>Soğuk</Psyche_Facet_Compassion.lowLabel>
+  <Psyche_Facet_Compassion.highLabel>Şefkatli</Psyche_Facet_Compassion.highLabel>
+
+  <Psyche_Facet_Cooperation.label>iş birliği</Psyche_Facet_Cooperation.label>
+  <Psyche_Facet_Cooperation.lowLabel>Rekabetçi</Psyche_Facet_Cooperation.lowLabel>
+  <Psyche_Facet_Cooperation.highLabel>Uzlaşmacı</Psyche_Facet_Cooperation.highLabel>
+
+  <Psyche_Facet_Humility.label>alçakgönüllülük</Psyche_Facet_Humility.label>
+  <Psyche_Facet_Humility.lowLabel>Kibirli</Psyche_Facet_Humility.lowLabel>
+  <Psyche_Facet_Humility.highLabel>Alçakgönüllü</Psyche_Facet_Humility.highLabel>
+
+  <!-- Nevrotiklik -->
+  <Psyche_Facet_Anxiety.label>kaygı</Psyche_Facet_Anxiety.label>
+  <Psyche_Facet_Anxiety.lowLabel>Dingin</Psyche_Facet_Anxiety.lowLabel>
+  <Psyche_Facet_Anxiety.highLabel>Kaygılı</Psyche_Facet_Anxiety.highLabel>
+
+  <Psyche_Facet_Volatility.label>oynaklık</Psyche_Facet_Volatility.label>
+  <Psyche_Facet_Volatility.lowLabel>Sakin</Psyche_Facet_Volatility.lowLabel>
+  <Psyche_Facet_Volatility.highLabel>Öfkeli</Psyche_Facet_Volatility.highLabel>
+
+  <Psyche_Facet_Pessimism.label>karamsarlık</Psyche_Facet_Pessimism.label>
+  <Psyche_Facet_Pessimism.lowLabel>İyimser</Psyche_Facet_Pessimism.lowLabel>
+  <Psyche_Facet_Pessimism.highLabel>Karamsar</Psyche_Facet_Pessimism.highLabel>
+
+  <!-- Yara -->
+  <Psyche_Facet_Trust.label>güven</Psyche_Facet_Trust.label>
+  <Psyche_Facet_Trust.lowLabel>Şüpheci</Psyche_Facet_Trust.lowLabel>
+  <Psyche_Facet_Trust.highLabel>Güvenen</Psyche_Facet_Trust.highLabel>
+
+  <Psyche_Facet_SelfEsteem.label>öz saygı</Psyche_Facet_SelfEsteem.label>
+  <Psyche_Facet_SelfEsteem.lowLabel>Değersiz hisseden</Psyche_Facet_SelfEsteem.lowLabel>
+  <Psyche_Facet_SelfEsteem.highLabel>Kendinden emin</Psyche_Facet_SelfEsteem.highLabel>
+
+  <Psyche_Facet_Grounding.label>anda kalma</Psyche_Facet_Grounding.label>
+  <Psyche_Facet_Grounding.lowLabel>Kopuk</Psyche_Facet_Grounding.lowLabel>
+  <Psyche_Facet_Grounding.highLabel>Anda olan</Psyche_Facet_Grounding.highLabel>
+
+</LanguageData>

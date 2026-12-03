@@ -5,21 +5,11 @@ using TraumaOfTheRim.Core;
 
 namespace TraumaOfTheRim
 {
-    // Coeur runtime du systeme de trauma.
-    // - A la creation : tire la polarite (logique pure + RNG du jeu) et arme un timer.
-    // - A chaque intervalle de tick : decremente le timer, lit l'etat de traitement
-    //   (presence du hediff de la drogue Tranquil), et fait avancer la machine d'etat pure.
-    //   Heal fait redescendre la severity (le hediff finit par disparaitre).
-    //   Crystallize fige le trauma en trait permanent puis retire le hediff aigu.
+    // Coeur runtime du systeme de trauma passif : recuperation naturelle, soutien
+    // social ponctuel et sequelle reservee aux recidives durablement graves.
     public class HediffComp_Trauma : HediffComp
     {
-        // 60000 ticks = 1 jour de jeu.
         private const int TicksPerDay = 60000;
-
-        // Vitesse de descente de severity par tick sous traitement.
-        private const float HealSeverityPerTick = 0.0005f;
-
-        // Seuil sous lequel on considere le hediff "gueri" et on le retire.
         private const float HealRemovalThreshold = 0.001f;
 
         // DefName vanilla confirme (Data/Core/Defs/InspirationDefs/Inspirations.xml).
@@ -31,57 +21,162 @@ namespace TraumaOfTheRim
         private const float DissociationDegenChance = 0.35f;
 
         private TraumaPolarity polarity;
+        // Conserve pour charger les anciennes sauvegardes. La nouvelle boucle ne
+        // cristallise plus selon l'age total de la condition.
         private int ticksRemaining;
         private bool initialized;
-
-        public HediffCompProperties_Trauma Props => (HediffCompProperties_Trauma)props;
+        private bool recurrenceEligible;
+        private int severeTicks;
+        private int supportedUntilTick;
+        private int nextSocialSupportTick;
+        private int nextTherapyTick;
+        private Pawn supporter;
+        private string causeKey;
+        private bool entrenchedNoticeSent;
+        private bool severeNoticeSent;
 
         public override void CompPostMake()
         {
             base.CompPostMake();
 
-            // Biais de personnalite (Module B) : un colon solide et lumineux a de
-            // vraies chances de cristalliser en vertu. Null-safe (pas de game/profil
-            // pendant la generation du monde -> chance de base).
-            PersonalityProfile prof = GameComponent_TraumaWatcher.Get()?.GetProfile(Pawn);
-            float virtueChance = PersonalityModulation.VirtueChance(prof, TraumaMod.Settings.virtueChance);
+            float virtueChance = PersonalityModulation.VirtueChance(Pawn, TraumaMod.Settings.virtueChance);
             polarity = TraumaRoll.Resolve(virtueChance, new RimRandomSource());
-            // Rythme par condition (props) sinon reglage global.
-            float days = Props.daysToCrystallize > 0f ? Props.daysToCrystallize : TraumaMod.Settings.crystallizeDays;
-            ticksRemaining = Mathf.RoundToInt(days * TicksPerDay);
+            ticksRemaining = 0;
             initialized = true;
         }
 
         public override void CompPostTickInterval(ref float severityAdjustment, int delta)
         {
-            ticksRemaining -= delta;
-
-            bool underTreatment = Pawn.health.hediffSet.HasHediff(TraumaDefOf.Trauma_Hediff_Tranquil);
-            TraumaStep step = TraumaProgression.Step(new TraumaState(ticksRemaining, underTreatment));
+            bool stabilized = IsStabilized;
+            TraumaStep step = IsInnate
+                ? TraumaStep.Persist
+                : TraumaProgression.Step(new TraumaState(ticksRemaining, stabilized));
 
             switch (step)
             {
                 case TraumaStep.Heal:
-                    severityAdjustment -= HealSeverityPerTick * delta;
-                    if (parent.Severity <= HealRemovalThreshold)
-                    {
-                        Pawn.health.RemoveHediff(parent);
-                    }
+                    float recoveryPerDay = TraumaRecoveryPolicy.RecoveryPerDay(IsSupported);
+                    severityAdjustment -= recoveryPerDay * delta / TicksPerDay;
                     break;
-
-                case TraumaStep.Crystallize:
-                    // Une voie alternative : degenerer en dissociation plutot que cristalliser.
-                    if (TryDegenerateToDissociation())
-                    {
-                        Pawn.health.RemoveHediff(parent);
-                        return;
-                    }
-                    Crystallize();
-                    Pawn.health.RemoveHediff(parent);
-                    return;
-
                 case TraumaStep.Persist:
                     break;
+            }
+
+            bool severe = parent.CurStageIndex >= 2;
+            severeTicks = TraumaScarPolicy.AccumulateSevereTicks(
+                severeTicks, recurrenceEligible && severe && !stabilized, delta);
+
+            NotifyIfNeeded();
+
+            if (TraumaScarPolicy.CanCrystallize(recurrenceEligible, severeTicks))
+            {
+                if (!TryDegenerateToDissociation())
+                {
+                    Crystallize();
+                }
+                Pawn.health.RemoveHediff(parent);
+                return;
+            }
+
+            if (parent.Severity + severityAdjustment <= HealRemovalThreshold)
+            {
+                Pawn.health.RemoveHediff(parent);
+            }
+        }
+
+        public void ConfigureEpisode(bool isRecurrence, string episodeCauseKey)
+        {
+            recurrenceEligible = isRecurrence;
+            causeKey = episodeCauseKey;
+            parent.Severity = TraumaRecoveryPolicy.InitialSeverity(parent.Severity, isRecurrence);
+        }
+
+        public void ApplyRepeatedShock(TraumaCauseFamily incomingFamily, string episodeCauseKey)
+        {
+            ConditionExtension ext = parent.def.GetModExtension<ConditionExtension>();
+            bool compatible = ext != null
+                && TraumaRecurrencePolicy.IsCompatible(ext.causeFamily, incomingFamily);
+            if (causeKey.NullOrEmpty() || compatible)
+            {
+                causeKey = episodeCauseKey;
+            }
+
+            if (!recurrenceEligible
+                && compatible)
+            {
+                recurrenceEligible = true;
+                parent.Severity = TraumaRecoveryPolicy.InitialSeverity(parent.Severity, true);
+            }
+
+            parent.Severity += TraumaRecoveryPolicy.RepeatedShockSeverity(IsStabilized);
+        }
+
+        public bool TryGrantSocialSupport(Pawn from)
+        {
+            int now = Find.TickManager.TicksGame;
+            if (IsInnate || from == null || now < nextSocialSupportTick) return false;
+
+            supporter = from;
+            supportedUntilTick = Mathf.Max(supportedUntilTick, now + TraumaRecoveryPolicy.SocialSupportTicks);
+            nextSocialSupportTick = now + TraumaRecoveryPolicy.SocialSupportTicks;
+            return true;
+        }
+
+        public bool CanReceiveTherapy
+        {
+            get
+            {
+                int now = Find.TickManager.TicksGame;
+                return !IsInnate
+                       && parent.Severity >= TraumaRecoveryPolicy.TherapyMinSeverity
+                       && now >= nextTherapyTick;
+            }
+        }
+
+        public void ApplyTherapy(Pawn therapist, float effectiveness)
+        {
+            int now = Find.TickManager.TicksGame;
+            float relief = TraumaRecoveryPolicy.TherapyRelief * Mathf.Clamp(effectiveness, 0.75f, 1.5f);
+            parent.Severity = Mathf.Max(0f, parent.Severity - relief);
+            supporter = therapist;
+            supportedUntilTick = Mathf.Max(supportedUntilTick, now + TraumaRecoveryPolicy.TherapySupportTicks);
+            nextTherapyTick = now + TraumaRecoveryPolicy.TherapyCooldownTicks;
+
+            if (parent.Severity <= HealRemovalThreshold)
+            {
+                Pawn.health.RemoveHediff(parent);
+            }
+        }
+
+        public void GrantExternalResilience()
+        {
+            int now = Find.TickManager.TicksGame;
+            supportedUntilTick = Mathf.Max(supportedUntilTick, now + TraumaRecoveryPolicy.TherapySupportTicks);
+            parent.Severity = Mathf.Max(0f, parent.Severity - TraumaRecoveryPolicy.TherapyRelief);
+            if (parent.Severity <= HealRemovalThreshold)
+            {
+                Pawn.health.RemoveHediff(parent);
+            }
+        }
+
+        private void NotifyIfNeeded()
+        {
+            if (!entrenchedNoticeSent && parent.CurStageIndex >= 1)
+            {
+                entrenchedNoticeSent = true;
+                Find.LetterStack.ReceiveLetter(
+                    "Trauma_Letter_EntrenchedLabel".Translate(parent.LabelCap),
+                    "Trauma_Letter_EntrenchedText".Translate(Pawn.LabelShortCap, parent.LabelCap),
+                    LetterDefOf.NeutralEvent, new LookTargets(Pawn));
+            }
+
+            if (!severeNoticeSent && recurrenceEligible && parent.CurStageIndex >= 2)
+            {
+                severeNoticeSent = true;
+                Find.LetterStack.ReceiveLetter(
+                    "Trauma_Letter_SevereLabel".Translate(parent.LabelCap),
+                    "Trauma_Letter_SevereText".Translate(Pawn.LabelShortCap, parent.LabelCap),
+                    LetterDefOf.NegativeEvent, new LookTargets(Pawn));
             }
         }
 
@@ -162,16 +257,24 @@ namespace TraumaOfTheRim
             handler.TryStartInspiration(inspirationDef);
         }
 
-        // Lu par l'onglet Psyche (ITab).
-        public float DaysUntilCrystallize => ticksRemaining / (float)TicksPerDay;
+        public bool IsSupported => Find.TickManager.TicksGame < supportedUntilTick;
+        public bool IsStabilized => Pawn.health.hediffSet.HasHediff(TraumaDefOf.Trauma_Hediff_Tranquil);
+        public bool IsInnate => parent.def.GetModExtension<ConditionExtension>()?.causeFamily == TraumaCauseFamily.Innate;
+        public bool IsRecurrence => recurrenceEligible;
+        public Pawn Supporter => IsSupported ? supporter : null;
+        public string CauseLabel => causeKey.NullOrEmpty() ? null : causeKey.Translate();
+        public float DaysUntilCrystallize => recurrenceEligible
+            ? Mathf.Max(0f, TraumaScarPolicy.RequiredSevereTicks - severeTicks) / TicksPerDay
+            : -1f;
         public TraumaPolarity Polarity => polarity;
 
         // Hooks de debug (utilises par les DebugActions du dev mode).
         public string DebugSummary()
         {
-            bool treated = Pawn.health.hediffSet.HasHediff(TraumaDefOf.Trauma_Hediff_Tranquil);
+            bool treated = IsStabilized;
             return $"polarity={polarity}, severity={parent.Severity:F2}, stage={parent.CurStageIndex} " +
-                   $"({parent.CurStage?.label}), ticksLeft={ticksRemaining} (~{ticksRemaining / 60000f:F1}d), treated={treated}";
+                   $"({parent.CurStage?.label}), recurrence={recurrenceEligible}, " +
+                   $"severeDays={severeTicks / 60000f:F1}, stabilized={treated}, supported={IsSupported}";
         }
 
         public void DebugForceCrystallize()
@@ -208,6 +311,15 @@ namespace TraumaOfTheRim
             Scribe_Values.Look(ref polarity, "polarity");
             Scribe_Values.Look(ref ticksRemaining, "ticksRemaining");
             Scribe_Values.Look(ref initialized, "initialized");
+            Scribe_Values.Look(ref recurrenceEligible, "recurrenceEligible", false);
+            Scribe_Values.Look(ref severeTicks, "severeTicks", 0);
+            Scribe_Values.Look(ref supportedUntilTick, "supportedUntilTick", 0);
+            Scribe_Values.Look(ref nextSocialSupportTick, "nextSocialSupportTick", 0);
+            Scribe_Values.Look(ref nextTherapyTick, "nextTherapyTick", 0);
+            Scribe_References.Look(ref supporter, "supporter");
+            Scribe_Values.Look(ref causeKey, "causeKey");
+            Scribe_Values.Look(ref entrenchedNoticeSent, "entrenchedNoticeSent", false);
+            Scribe_Values.Look(ref severeNoticeSent, "severeNoticeSent", false);
         }
     }
 }

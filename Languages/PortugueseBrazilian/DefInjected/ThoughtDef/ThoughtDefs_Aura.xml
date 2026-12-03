@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+
+  <Trauma_Aura_Optimist.stages.0.label>perto de alguém otimista</Trauma_Aura_Optimist.stages.0.label>
+  <Trauma_Aura_Optimist.stages.0.description>Conviver com um colono abertamente otimista levanta o ânimo.</Trauma_Aura_Optimist.stages.0.description>
+
+  <Trauma_Aura_Pessimist.stages.0.label>perto de alguém pessimista</Trauma_Aura_Pessimist.stages.0.label>
+  <Trauma_Aura_Pessimist.stages.0.description>Conviver com um colono constantemente pessimista derruba o ânimo.</Trauma_Aura_Pessimist.stages.0.description>
+
+</LanguageData>

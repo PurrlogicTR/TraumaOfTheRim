@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+
+  <Trauma_Thought_Medicated.stages.0.label>药物带来的平静</Trauma_Thought_Medicated.stages.0.label>
+  <Trauma_Thought_Medicated.stages.0.description>紧张感退去了。一份小小的化学式安宁。</Trauma_Thought_Medicated.stages.0.description>
+
+  <Trauma_Thought_OverMedicated.stages.0.label>用药过量</Trauma_Thought_OverMedicated.stages.0.label>
+  <Trauma_Thought_OverMedicated.stages.0.description>药片太多，吃得太密。脑子昏沉、迟钝、毫无生气。</Trauma_Thought_OverMedicated.stages.0.description>
+
+</LanguageData>

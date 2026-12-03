@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+
+  <Trauma_Op_Lobotomy.label>ロボトミーを行う</Trauma_Op_Lobotomy.label>
+  <Trauma_Op_Lobotomy.description>脳の一部を切断し、意志を永久に砕く。従順で鈍い抜け殻が残る。死亡する確率が高い。</Trauma_Op_Lobotomy.description>
+  <Trauma_Op_Lobotomy.jobString>ロボトミーを実施中。</Trauma_Op_Lobotomy.jobString>
+
+  <Trauma_Op_Condition.label>恐怖で条件付けする</Trauma_Op_Condition.label>
+  <Trauma_Op_Condition.description>長く続く恐怖によって誰かを壊す。繰り返される処置は、その者を末永く服従的で従順にする。</Trauma_Op_Condition.description>
+  <Trauma_Op_Condition.jobString>恐怖による条件付け。</Trauma_Op_Condition.jobString>
+
+</LanguageData>

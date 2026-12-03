@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Trauma_Op_NeuralImplant -->
+  <Trauma_Op_NeuralImplant.label>Neuralimplantat einsetzen</Trauma_Op_NeuralImplant.label>
+  <Trauma_Op_NeuralImplant.description>Ein neurales Gerät einpflanzen, das beim Subjekt eine kontrollierte Traumareaktion auslöst. Das Ergebnis ist unberechenbar.</Trauma_Op_NeuralImplant.description>
+  <Trauma_Op_NeuralImplant.jobString>Einsetzen eines Neuralimplantats.</Trauma_Op_NeuralImplant.jobString>
+
+</LanguageData>

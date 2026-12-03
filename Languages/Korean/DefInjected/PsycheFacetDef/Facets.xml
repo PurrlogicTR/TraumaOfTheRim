@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+
+  <!-- Psyche Core - les 18 facettes (Phase 5 : KO). label + pôles bas/haut. -->
+
+  <!-- Ouverture -->
+  <Psyche_Facet_Imagination.label>상상력</Psyche_Facet_Imagination.label>
+  <Psyche_Facet_Imagination.lowLabel>현실적</Psyche_Facet_Imagination.lowLabel>
+  <Psyche_Facet_Imagination.highLabel>몽상가</Psyche_Facet_Imagination.highLabel>
+
+  <Psyche_Facet_Curiosity.label>호기심</Psyche_Facet_Curiosity.label>
+  <Psyche_Facet_Curiosity.lowLabel>틀에 박힌</Psyche_Facet_Curiosity.lowLabel>
+  <Psyche_Facet_Curiosity.highLabel>호기심 많은</Psyche_Facet_Curiosity.highLabel>
+
+  <Psyche_Facet_Intellect.label>지성</Psyche_Facet_Intellect.label>
+  <Psyche_Facet_Intellect.lowLabel>구체적</Psyche_Facet_Intellect.lowLabel>
+  <Psyche_Facet_Intellect.highLabel>사색적</Psyche_Facet_Intellect.highLabel>
+
+  <!-- Conscienciosité -->
+  <Psyche_Facet_Diligence.label>근면</Psyche_Facet_Diligence.label>
+  <Psyche_Facet_Diligence.lowLabel>나태한</Psyche_Facet_Diligence.lowLabel>
+  <Psyche_Facet_Diligence.highLabel>부지런한</Psyche_Facet_Diligence.highLabel>
+
+  <Psyche_Facet_Order.label>질서</Psyche_Facet_Order.label>
+  <Psyche_Facet_Order.lowLabel>덤벙대는</Psyche_Facet_Order.lowLabel>
+  <Psyche_Facet_Order.highLabel>체계적인</Psyche_Facet_Order.highLabel>
+
+  <Psyche_Facet_Integrity.label>절제력</Psyche_Facet_Integrity.label>
+  <Psyche_Facet_Integrity.lowLabel>변덕스러운</Psyche_Facet_Integrity.lowLabel>
+  <Psyche_Facet_Integrity.highLabel>규율 있는</Psyche_Facet_Integrity.highLabel>
+
+  <!-- Extraversion -->
+  <Psyche_Facet_Sociability.label>사교성</Psyche_Facet_Sociability.label>
+  <Psyche_Facet_Sociability.lowLabel>고독한</Psyche_Facet_Sociability.lowLabel>
+  <Psyche_Facet_Sociability.highLabel>사교적인</Psyche_Facet_Sociability.highLabel>
+
+  <Psyche_Facet_Assertiveness.label>자기 주장</Psyche_Facet_Assertiveness.label>
+  <Psyche_Facet_Assertiveness.lowLabel>조심스러운</Psyche_Facet_Assertiveness.lowLabel>
+  <Psyche_Facet_Assertiveness.highLabel>당당한</Psyche_Facet_Assertiveness.highLabel>
+
+  <Psyche_Facet_Enthusiasm.label>활기</Psyche_Facet_Enthusiasm.label>
+  <Psyche_Facet_Enthusiasm.lowLabel>차분한</Psyche_Facet_Enthusiasm.lowLabel>
+  <Psyche_Facet_Enthusiasm.highLabel>들뜬</Psyche_Facet_Enthusiasm.highLabel>
+
+  <!-- Agréabilité -->
+  <Psyche_Facet_Compassion.label>연민</Psyche_Facet_Compassion.label>
+  <Psyche_Facet_Compassion.lowLabel>냉담한</Psyche_Facet_Compassion.lowLabel>
+  <Psyche_Facet_Compassion.highLabel>인정 많은</Psyche_Facet_Compassion.highLabel>
+
+  <Psyche_Facet_Cooperation.label>협력</Psyche_Facet_Cooperation.label>
+  <Psyche_Facet_Cooperation.lowLabel>경쟁적인</Psyche_Facet_Cooperation.lowLabel>
+  <Psyche_Facet_Cooperation.highLabel>순응적인</Psyche_Facet_Cooperation.highLabel>
+
+  <Psyche_Facet_Humility.label>겸손</Psyche_Facet_Humility.label>
+  <Psyche_Facet_Humility.lowLabel>거만한</Psyche_Facet_Humility.lowLabel>
+  <Psyche_Facet_Humility.highLabel>겸손한</Psyche_Facet_Humility.highLabel>
+
+  <!-- Névrosisme -->
+  <Psyche_Facet_Anxiety.label>불안</Psyche_Facet_Anxiety.label>
+  <Psyche_Facet_Anxiety.lowLabel>평온한</Psyche_Facet_Anxiety.lowLabel>
+  <Psyche_Facet_Anxiety.highLabel>불안한</Psyche_Facet_Anxiety.highLabel>
+
+  <Psyche_Facet_Volatility.label>변덕</Psyche_Facet_Volatility.label>
+  <Psyche_Facet_Volatility.lowLabel>차분한</Psyche_Facet_Volatility.lowLabel>
+  <Psyche_Facet_Volatility.highLabel>다혈질의</Psyche_Facet_Volatility.highLabel>
+
+  <Psyche_Facet_Pessimism.label>비관</Psyche_Facet_Pessimism.label>
+  <Psyche_Facet_Pessimism.lowLabel>낙관적인</Psyche_Facet_Pessimism.lowLabel>
+  <Psyche_Facet_Pessimism.highLabel>비관적인</Psyche_Facet_Pessimism.highLabel>
+
+  <!-- Blessure -->
+  <Psyche_Facet_Trust.label>신뢰</Psyche_Facet_Trust.label>
+  <Psyche_Facet_Trust.lowLabel>의심 많은</Psyche_Facet_Trust.lowLabel>
+  <Psyche_Facet_Trust.highLabel>믿음직한</Psyche_Facet_Trust.highLabel>
+
+  <Psyche_Facet_SelfEsteem.label>자존감</Psyche_Facet_SelfEsteem.label>
+  <Psyche_Facet_SelfEsteem.lowLabel>위축된</Psyche_Facet_SelfEsteem.lowLabel>
+  <Psyche_Facet_SelfEsteem.highLabel>자신 있는</Psyche_Facet_SelfEsteem.highLabel>
+
+  <Psyche_Facet_Grounding.label>안정감</Psyche_Facet_Grounding.label>
+  <Psyche_Facet_Grounding.lowLabel>해리된</Psyche_Facet_Grounding.lowLabel>
+  <Psyche_Facet_Grounding.highLabel>현재에 충실한</Psyche_Facet_Grounding.highLabel>
+
+</LanguageData>

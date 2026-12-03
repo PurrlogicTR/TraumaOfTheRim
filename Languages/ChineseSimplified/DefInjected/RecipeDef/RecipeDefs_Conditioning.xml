@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+
+  <Trauma_Op_Lobotomy.label>实施脑叶切除</Trauma_Op_Lobotomy.label>
+  <Trauma_Op_Lobotomy.description>切断一部分大脑，永久性地摧毁其意志。只留下一具顺从而迟钝的躯壳。死亡概率很高。</Trauma_Op_Lobotomy.description>
+  <Trauma_Op_Lobotomy.jobString>正在进行脑叶切除手术。</Trauma_Op_Lobotomy.jobString>
+
+  <Trauma_Op_Condition.label>以恐怖施加调教</Trauma_Op_Condition.label>
+  <Trauma_Op_Condition.description>用持续的恐怖摧垮一个人。反复的施加会让他长久地屈服而顺从。</Trauma_Op_Condition.description>
+  <Trauma_Op_Condition.jobString>正在以恐怖施加调教。</Trauma_Op_Condition.jobString>
+
+</LanguageData>

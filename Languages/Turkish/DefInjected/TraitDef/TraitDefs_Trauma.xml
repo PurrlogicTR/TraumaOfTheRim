@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Trauma_Disposition : vertu (degree +1) et affliction (degree -1) -->
+  <!-- degreeDatas.0 = premier dans le XML = degree +1 "steeled" -->
+  <Trauma_Disposition.degreeDatas.0.label>çelikleşmiş</Trauma_Disposition.degreeDatas.0.label>
+  <Trauma_Disposition.degreeDatas.0.description>[PAWN_nameDef] herkesi kırması gereken bir şeyin içinden geçti. Bu sınav, çok az kişinin bildiği içsel bir dirayet dövdü.</Trauma_Disposition.degreeDatas.0.description>
+  <!-- degreeDatas.1 = second dans le XML = degree -1 "shaken" -->
+  <Trauma_Disposition.degreeDatas.1.label>sarsılmış</Trauma_Disposition.degreeDatas.1.label>
+  <Trauma_Disposition.degreeDatas.1.description>[PAWN_nameDef] yaşananları hiçbir zaman tam olarak hazmedemedi. Eski güvenin yerini yeni bir kırılganlık aldı.</Trauma_Disposition.degreeDatas.1.description>
+
+</LanguageData>

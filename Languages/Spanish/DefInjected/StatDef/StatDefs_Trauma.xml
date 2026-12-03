@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Trauma_TherapyEffectivenessFactor -->
+  <Trauma_TherapyEffectivenessFactor.label>factor de eficacia terapéutica</Trauma_TherapyEffectivenessFactor.label>
+  <Trauma_TherapyEffectivenessFactor.description>Un multiplicador sobre la velocidad de la terapia y el alivio de las sesiones realizadas en este edificio. Una mejor calidad mejora el resultado.</Trauma_TherapyEffectivenessFactor.description>
+
+</LanguageData>

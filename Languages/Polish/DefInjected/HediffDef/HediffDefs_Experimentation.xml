@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+
+  <Trauma_Vivisected.label>poddany wiwisekcji</Trauma_Vivisected.label>
+  <Trauma_Vivisected.description>Rozcięty i obrabowany za życia. To, co zostało, ledwie funkcjonuje.</Trauma_Vivisected.description>
+
+  <Trauma_AcidScars.label>blizny po kwasie</Trauma_AcidScars.label>
+  <Trauma_AcidScars.description>Twarz została wyżarta kwasem. Blizny są trwałe.</Trauma_AcidScars.description>
+
+  <Trauma_Crippled.label>okaleczony</Trauma_Crippled.label>
+  <Trauma_Crippled.description>Kości celowo połamane i krzywo zrośnięte. Sprawność nigdy naprawdę nie wraca.</Trauma_Crippled.description>
+
+</LanguageData>

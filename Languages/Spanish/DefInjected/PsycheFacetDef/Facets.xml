@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+
+  <!-- Psyche Core - las 18 facetas (Phase 5: ES). label + polos bajo/alto. -->
+
+  <!-- Apertura -->
+  <Psyche_Facet_Imagination.label>imaginación</Psyche_Facet_Imagination.label>
+  <Psyche_Facet_Imagination.lowLabel>Con los pies en la tierra</Psyche_Facet_Imagination.lowLabel>
+  <Psyche_Facet_Imagination.highLabel>Soñador</Psyche_Facet_Imagination.highLabel>
+
+  <Psyche_Facet_Curiosity.label>curiosidad</Psyche_Facet_Curiosity.label>
+  <Psyche_Facet_Curiosity.lowLabel>Rutinario</Psyche_Facet_Curiosity.lowLabel>
+  <Psyche_Facet_Curiosity.highLabel>Curioso</Psyche_Facet_Curiosity.highLabel>
+
+  <Psyche_Facet_Intellect.label>intelecto</Psyche_Facet_Intellect.label>
+  <Psyche_Facet_Intellect.lowLabel>Concreto</Psyche_Facet_Intellect.lowLabel>
+  <Psyche_Facet_Intellect.highLabel>Cerebral</Psyche_Facet_Intellect.highLabel>
+
+  <!-- Escrupulosidad -->
+  <Psyche_Facet_Diligence.label>aplicación</Psyche_Facet_Diligence.label>
+  <Psyche_Facet_Diligence.lowLabel>Indolente</Psyche_Facet_Diligence.lowLabel>
+  <Psyche_Facet_Diligence.highLabel>Trabajador</Psyche_Facet_Diligence.highLabel>
+
+  <Psyche_Facet_Order.label>orden</Psyche_Facet_Order.label>
+  <Psyche_Facet_Order.lowLabel>Desordenado</Psyche_Facet_Order.lowLabel>
+  <Psyche_Facet_Order.highLabel>Metódico</Psyche_Facet_Order.highLabel>
+
+  <Psyche_Facet_Integrity.label>integridad</Psyche_Facet_Integrity.label>
+  <Psyche_Facet_Integrity.lowLabel>Inconstante</Psyche_Facet_Integrity.lowLabel>
+  <Psyche_Facet_Integrity.highLabel>Disciplinado</Psyche_Facet_Integrity.highLabel>
+
+  <!-- Extraversión -->
+  <Psyche_Facet_Sociability.label>sociabilidad</Psyche_Facet_Sociability.label>
+  <Psyche_Facet_Sociability.lowLabel>Solitario</Psyche_Facet_Sociability.lowLabel>
+  <Psyche_Facet_Sociability.highLabel>Sociable</Psyche_Facet_Sociability.highLabel>
+
+  <Psyche_Facet_Assertiveness.label>aplomo</Psyche_Facet_Assertiveness.label>
+  <Psyche_Facet_Assertiveness.lowLabel>Reservado</Psyche_Facet_Assertiveness.lowLabel>
+  <Psyche_Facet_Assertiveness.highLabel>Firme</Psyche_Facet_Assertiveness.highLabel>
+
+  <Psyche_Facet_Enthusiasm.label>entusiasmo</Psyche_Facet_Enthusiasm.label>
+  <Psyche_Facet_Enthusiasm.lowLabel>Sosegado</Psyche_Facet_Enthusiasm.lowLabel>
+  <Psyche_Facet_Enthusiasm.highLabel>Exuberante</Psyche_Facet_Enthusiasm.highLabel>
+
+  <!-- Amabilidad -->
+  <Psyche_Facet_Compassion.label>compasión</Psyche_Facet_Compassion.label>
+  <Psyche_Facet_Compassion.lowLabel>Frío</Psyche_Facet_Compassion.lowLabel>
+  <Psyche_Facet_Compassion.highLabel>Compasivo</Psyche_Facet_Compassion.highLabel>
+
+  <Psyche_Facet_Cooperation.label>cooperación</Psyche_Facet_Cooperation.label>
+  <Psyche_Facet_Cooperation.lowLabel>Competitivo</Psyche_Facet_Cooperation.lowLabel>
+  <Psyche_Facet_Cooperation.highLabel>Conciliador</Psyche_Facet_Cooperation.highLabel>
+
+  <Psyche_Facet_Humility.label>humildad</Psyche_Facet_Humility.label>
+  <Psyche_Facet_Humility.lowLabel>Orgulloso</Psyche_Facet_Humility.lowLabel>
+  <Psyche_Facet_Humility.highLabel>Humilde</Psyche_Facet_Humility.highLabel>
+
+  <!-- Neuroticismo -->
+  <Psyche_Facet_Anxiety.label>ansiedad</Psyche_Facet_Anxiety.label>
+  <Psyche_Facet_Anxiety.lowLabel>Sereno</Psyche_Facet_Anxiety.lowLabel>
+  <Psyche_Facet_Anxiety.highLabel>Ansioso</Psyche_Facet_Anxiety.highLabel>
+
+  <Psyche_Facet_Volatility.label>volatilidad</Psyche_Facet_Volatility.label>
+  <Psyche_Facet_Volatility.lowLabel>Plácido</Psyche_Facet_Volatility.lowLabel>
+  <Psyche_Facet_Volatility.highLabel>Colérico</Psyche_Facet_Volatility.highLabel>
+
+  <Psyche_Facet_Pessimism.label>pesimismo</Psyche_Facet_Pessimism.label>
+  <Psyche_Facet_Pessimism.lowLabel>Optimista</Psyche_Facet_Pessimism.lowLabel>
+  <Psyche_Facet_Pessimism.highLabel>Pesimista</Psyche_Facet_Pessimism.highLabel>
+
+  <!-- Herida -->
+  <Psyche_Facet_Trust.label>confianza</Psyche_Facet_Trust.label>
+  <Psyche_Facet_Trust.lowLabel>Desconfiado</Psyche_Facet_Trust.lowLabel>
+  <Psyche_Facet_Trust.highLabel>Confiado</Psyche_Facet_Trust.highLabel>
+
+  <Psyche_Facet_SelfEsteem.label>autoestima</Psyche_Facet_SelfEsteem.label>
+  <Psyche_Facet_SelfEsteem.lowLabel>Menospreciado</Psyche_Facet_SelfEsteem.lowLabel>
+  <Psyche_Facet_SelfEsteem.highLabel>Seguro de sí</Psyche_Facet_SelfEsteem.highLabel>
+
+  <Psyche_Facet_Grounding.label>arraigo</Psyche_Facet_Grounding.label>
+  <Psyche_Facet_Grounding.lowLabel>Desconectado</Psyche_Facet_Grounding.lowLabel>
+  <Psyche_Facet_Grounding.highLabel>Presente</Psyche_Facet_Grounding.highLabel>
+
+</LanguageData>

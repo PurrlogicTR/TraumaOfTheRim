@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- 1. PTSD -->
+  <Trauma_PTSD_Mood.stages.0.label>em estado de alerta</Trauma_PTSD_Mood.stages.0.label>
+  <Trauma_PTSD_Mood.stages.0.description>Não consigo relaxar. Uma parte de mim ainda está lá, esperando que recomece.</Trauma_PTSD_Mood.stages.0.description>
+  <Trauma_PTSD_Mood.stages.1.label>assombrado por aquilo</Trauma_PTSD_Mood.stages.1.label>
+  <Trauma_PTSD_Mood.stages.1.description>As lembranças me pegam de surpresa. Um som, um cheiro, e estou de volta ao pior.</Trauma_PTSD_Mood.stages.1.description>
+  <Trauma_PTSD_Mood.stages.2.label>nunca saiu do combate</Trauma_PTSD_Mood.stages.2.label>
+  <Trauma_PTSD_Mood.stages.2.description>Meu corpo nunca baixou as armas. Estou exausto, caçado pela minha própria mente, sem saída.</Trauma_PTSD_Mood.stages.2.description>
+
+  <!-- 2. Depressao maior -->
+  <Trauma_Depression_Mood.stages.0.label>sobrecarregado</Trauma_Depression_Mood.stages.0.label>
+  <Trauma_Depression_Mood.stages.0.description>Tudo pesa mais do que deveria. Atravessar o dia é uma luta.</Trauma_Depression_Mood.stages.0.description>
+  <Trauma_Depression_Mood.stages.1.label>sem as cores</Trauma_Depression_Mood.stages.1.label>
+  <Trauma_Depression_Mood.stages.1.description>Nada mais me atinge. Faço os gestos e não sinto coisa alguma.</Trauma_Depression_Mood.stages.1.description>
+  <Trauma_Depression_Mood.stages.2.label>se afogando</Trauma_Depression_Mood.stages.2.label>
+  <Trauma_Depression_Mood.stages.2.description>Não há fundo. Já não consigo me lembrar da última vez que alguma coisa importou.</Trauma_Depression_Mood.stages.2.description>
+
+  <!-- 3. Ansiedade generalizada -->
+  <Trauma_Anxiety_Mood.stages.0.label>desconfortável</Trauma_Anxiety_Mood.stages.0.label>
+  <Trauma_Anxiety_Mood.stages.0.description>Algo está errado, eu não saberia dizer o quê. Nunca consigo me assentar.</Trauma_Anxiety_Mood.stages.0.description>
+  <Trauma_Anxiety_Mood.stages.1.label>sempre em guarda</Trauma_Anxiety_Mood.stages.1.label>
+  <Trauma_Anxiety_Mood.stages.1.description>Minha mente corre para todos os piores cenários. Não há interruptor.</Trauma_Anxiety_Mood.stages.1.description>
+  <Trauma_Anxiety_Mood.stages.2.label>com os nervos no limite</Trauma_Anxiety_Mood.stages.2.label>
+  <Trauma_Anxiety_Mood.stages.2.description>O medo constante me esvaziou. Estou cansado de um jeito que o sono não conserta.</Trauma_Anxiety_Mood.stages.2.description>
+
+  <!-- 4. Transtorno de panico -->
+  <Trauma_Panic_Mood.stages.0.label>nervoso</Trauma_Panic_Mood.stages.0.label>
+  <Trauma_Panic_Mood.stages.0.description>Meu coração dispara sem motivo. Nunca sei quando a próxima onda vai atingir.</Trauma_Panic_Mood.stages.0.description>
+  <Trauma_Panic_Mood.stages.1.label>temendo a próxima crise</Trauma_Panic_Mood.stages.1.label>
+  <Trauma_Panic_Mood.stages.1.description>As crises vêm do nada e tomam tudo. Agora tenho medo do próprio medo.</Trauma_Panic_Mood.stages.1.description>
+  <Trauma_Panic_Mood.stages.2.label>à mercê dele</Trauma_Panic_Mood.stages.2.label>
+  <Trauma_Panic_Mood.stages.2.description>O terror me possui. Atinge quando quer e me deixa arrasado a cada vez.</Trauma_Panic_Mood.stages.2.description>
+
+  <!-- 5. Paranoia -->
+  <Trauma_Paranoia_Mood.stages.0.label>desconfiado</Trauma_Paranoia_Mood.stages.0.label>
+  <Trauma_Paranoia_Mood.stages.0.description>Não consigo realmente confiar nas pessoas ao meu redor. Elas escondem alguma coisa, tenho certeza.</Trauma_Paranoia_Mood.stages.0.description>
+  <Trauma_Paranoia_Mood.stages.1.label>vigiando todo mundo</Trauma_Paranoia_Mood.stages.1.label>
+  <Trauma_Paranoia_Mood.stages.1.description>Cada olhar, cada sussurro é dirigido a mim. Preciso ficar um passo à frente deles.</Trauma_Paranoia_Mood.stages.1.description>
+  <Trauma_Paranoia_Mood.stages.2.label>cercado de inimigos</Trauma_Paranoia_Mood.stages.2.label>
+  <Trauma_Paranoia_Mood.stages.2.description>Estão todos em conluio. Ninguém é seguro, nada é o que parece, e estou sozinho contra todos.</Trauma_Paranoia_Mood.stages.2.description>
+
+  <!-- 6. Transtorno bipolar -->
+  <Trauma_Bipolar_Mood.stages.0.label>desequilibrado</Trauma_Bipolar_Mood.stages.0.label>
+  <Trauma_Bipolar_Mood.stages.0.description>Meu humor não quer ficar parado. Um dia toco as estrelas, no outro mal consigo me mexer.</Trauma_Bipolar_Mood.stages.0.description>
+  <Trauma_Bipolar_Mood.stages.1.label>oscilando forte</Trauma_Bipolar_Mood.stages.1.label>
+  <Trauma_Bipolar_Mood.stages.1.description>As baixas me puxam para o fundo e as altas me jogam da beira dos penhascos. Nunca sei para que lado vou cair.</Trauma_Bipolar_Mood.stages.1.description>
+  <Trauma_Bipolar_Mood.stages.2.label>nas profundezas</Trauma_Bipolar_Mood.stages.2.label>
+  <Trauma_Bipolar_Mood.stages.2.description>O esmagamento depois do auge é o pior. Tudo o que fiz lá em cima se paga aqui embaixo.</Trauma_Bipolar_Mood.stages.2.description>
+
+  <!-- 7. Episodios dissociativos -->
+  <Trauma_Dissociation_Mood.stages.0.label>distante</Trauma_Dissociation_Mood.stages.0.label>
+  <Trauma_Dissociation_Mood.stages.0.description>As coisas parecem um pouco irreais, como se eu me observasse de algum outro lugar.</Trauma_Dissociation_Mood.stages.0.description>
+  <Trauma_Dissociation_Mood.stages.1.label>não de todo presente</Trauma_Dissociation_Mood.stages.1.label>
+  <Trauma_Dissociation_Mood.stages.1.description>O mundo ficou plano e distante. Faço as coisas sem nunca estar de fato presente para elas.</Trauma_Dissociation_Mood.stages.1.description>
+  <Trauma_Dissociation_Mood.stages.2.label>desligado</Trauma_Dissociation_Mood.stages.2.label>
+  <Trauma_Dissociation_Mood.stages.2.description>Perdi a noção do que é real. Horas desaparecem e não sei onde estive.</Trauma_Dissociation_Mood.stages.2.description>
+
+  <!-- 8. Pesadelos cronicos -->
+  <Trauma_Nightmares_Mood.stages.0.label>dormi mal</Trauma_Nightmares_Mood.stages.0.label>
+  <Trauma_Nightmares_Mood.stages.0.description>Os sonhos continuam me acordando. Nunca mais me sinto descansado.</Trauma_Nightmares_Mood.stages.0.description>
+  <Trauma_Nightmares_Mood.stages.1.label>temendo o sono</Trauma_Nightmares_Mood.stages.1.label>
+  <Trauma_Nightmares_Mood.stages.1.description>Noite após noite os mesmos horrores voltam. Começo a ter medo de fechar os olhos.</Trauma_Nightmares_Mood.stages.1.description>
+  <Trauma_Nightmares_Mood.stages.2.label>girando em falso</Trauma_Nightmares_Mood.stages.2.label>
+  <Trauma_Nightmares_Mood.stages.2.description>O verdadeiro descanso sumiu. Me arrasto pelos dias, oco e gasto.</Trauma_Nightmares_Mood.stages.2.description>
+
+  <!-- 9. Choque de combate -->
+  <Trauma_CombatShock_Mood.stages.0.label>prestes a baixar</Trauma_CombatShock_Mood.stages.0.label>
+  <Trauma_CombatShock_Mood.stages.0.description>O combate acabou mas meu corpo não acompanhou. Só preciso respirar.</Trauma_CombatShock_Mood.stages.0.description>
+  <Trauma_CombatShock_Mood.stages.1.label>ainda abalado</Trauma_CombatShock_Mood.stages.1.label>
+  <Trauma_CombatShock_Mood.stages.1.description>Minhas mãos não param de tremer. Cada barulho me faz sobressaltar.</Trauma_CombatShock_Mood.stages.1.description>
+  <Trauma_CombatShock_Mood.stages.2.label>ainda dentro dele</Trauma_CombatShock_Mood.stages.2.label>
+  <Trauma_CombatShock_Mood.stages.2.description>A batalha continua a se repetir atrás dos meus olhos. Não consigo me convencer de que estou seguro.</Trauma_CombatShock_Mood.stages.2.description>
+
+  <!-- 10. Terror do vazio -->
+  <Trauma_VoidTerror_Mood.stages.0.label>abalado por aquilo</Trauma_VoidTerror_Mood.stages.0.label>
+  <Trauma_VoidTerror_Mood.stages.0.description>Vi algo lá. Não consigo apagar, e não consigo explicar.</Trauma_VoidTerror_Mood.stages.0.description>
+  <Trauma_VoidTerror_Mood.stages.1.label>marcado pelo vazio</Trauma_VoidTerror_Mood.stages.1.label>
+  <Trauma_VoidTerror_Mood.stages.1.description>A forma permanece. Os outros conseguem ver que algo voltou quebrado em mim.</Trauma_VoidTerror_Mood.stages.1.description>
+  <Trauma_VoidTerror_Mood.stages.2.label>aquilo olhou de volta</Trauma_VoidTerror_Mood.stages.2.label>
+  <Trauma_VoidTerror_Mood.stages.2.description>Aquilo me conhece agora. A razão não me dá nada a que me agarrar, e ninguém pode me seguir aonde estive.</Trauma_VoidTerror_Mood.stages.2.description>
+
+  <!-- 11. Culpa do sobrevivente -->
+  <Trauma_SurvivorGuilt_Mood.stages.0.label>não deveria ter sido eu</Trauma_SurvivorGuilt_Mood.stages.0.label>
+  <Trauma_SurvivorGuilt_Mood.stages.0.description>Eles se foram e eu ainda estou aqui. Não entendo por que mereci viver.</Trauma_SurvivorGuilt_Mood.stages.0.description>
+  <Trauma_SurvivorGuilt_Mood.stages.1.label>assombrado pelos que se foram</Trauma_SurvivorGuilt_Mood.stages.1.label>
+  <Trauma_SurvivorGuilt_Mood.stages.1.description>Vejo os rostos deles no silêncio. Não paro de me perguntar o que eu poderia ter feito de diferente.</Trauma_SurvivorGuilt_Mood.stages.1.description>
+  <Trauma_SurvivorGuilt_Mood.stages.2.label>esmagado por ter sobrevivido</Trauma_SurvivorGuilt_Mood.stages.2.label>
+  <Trauma_SurvivorGuilt_Mood.stages.2.description>Viver parece uma dívida que jamais poderei pagar. As mortes deles pesam sobre mim a cada hora desperto.</Trauma_SurvivorGuilt_Mood.stages.2.description>
+
+  <!-- 12. Fervor destrutivo (atipico: malus fraco depois positivo) -->
+  <Trauma_Fervor_Mood.stages.0.label>agitado</Trauma_Fervor_Mood.stages.0.label>
+  <Trauma_Fervor_Mood.stages.0.description>Algo queima dentro de mim. Não tenho certeza de que seja bom, mas parece um propósito.</Trauma_Fervor_Mood.stages.0.description>
+  <Trauma_Fervor_Mood.stages.1.label>tomado de convicção</Trauma_Fervor_Mood.stages.1.label>
+  <Trauma_Fervor_Mood.stages.1.description>A dúvida sumiu. Sei exatamente o que precisa ser feito, e nada vai se atravessar no meu caminho.</Trauma_Fervor_Mood.stages.1.description>
+  <Trauma_Fervor_Mood.stages.2.label>justo e incandescente</Trauma_Fervor_Mood.stages.2.label>
+  <Trauma_Fervor_Mood.stages.2.description>Nunca estive tão certo, tão vivo. O fogo é meu para espalhar, e é glorioso.</Trauma_Fervor_Mood.stages.2.description>
+
+</LanguageData>

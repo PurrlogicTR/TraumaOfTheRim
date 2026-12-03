@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Trauma_Drug_Antidepressant -->
+  <Trauma_Drug_Antidepressant.label>антидепрессант</Trauma_Drug_Antidepressant.label>
+  <Trauma_Drug_Antidepressant.description>Психиатрическое соединение, что постепенно снимает груз депрессии и горя. Его эффект ощущается днями, а не минутами. Применённый в одиночку против биполярных колебаний, он может ввергнуть колониста в маниакальную фазу.</Trauma_Drug_Antidepressant.description>
+
+  <!-- Trauma_Hediff_AntidepressantActive : déjà dans HediffDefs_Trauma.xml -->
+
+  <!-- Trauma_Drug_Anxiolytic -->
+  <Trauma_Drug_Anxiolytic.label>анксиолитик</Trauma_Drug_Anxiolytic.label>
+  <Trauma_Drug_Anxiolytic.description>Быстродействующее успокоительное. Оно гасит тревогу и панику сразу и притупляет гипербдительность боевой травмы. Малополезно против простой депрессии, которую может незаметно усугубить.</Trauma_Drug_Anxiolytic.description>
+
+  <!-- Trauma_Drug_Antipsychotic -->
+  <Trauma_Drug_Antipsychotic.label>антипсихотик</Trauma_Drug_Antipsychotic.label>
+  <Trauma_Drug_Antipsychotic.description>Соединение, что вновь закрепляет расколотый разум в реальности. Оно притупляет паранойю, ужас бездны и разрушительный пыл. Мало что даёт против простой печали.</Trauma_Drug_Antipsychotic.description>
+
+  <!-- Trauma_Drug_Stabilizer -->
+  <Trauma_Drug_Stabilizer.label>стабилизатор настроения</Trauma_Drug_Stabilizer.label>
+  <Trauma_Drug_Stabilizer.description>Средство медленного высвобождения, что сглаживает пики и провалы биполярного расстройства. Самый действенный рычаг против перепадов настроения. Его действие накапливается за несколько дней.</Trauma_Drug_Stabilizer.description>
+
+</LanguageData>

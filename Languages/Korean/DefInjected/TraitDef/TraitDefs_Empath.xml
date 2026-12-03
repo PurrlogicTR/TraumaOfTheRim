@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Trauma_Empath : trait de personnalité normal, meilleur thérapeute -->
+  <Trauma_Empath.degreeDatas.0.label>공감자</Trauma_Empath.degreeDatas.0.label>
+  <Trauma_Empath.degreeDatas.0.description>[PAWN_nameDef]은(는) 남을 손쉽게 읽어내고, 부서지지 않으면서 그들의 고통을 짊어집니다. 정신을 고치는 타고난 재능이 있으며, 압박 속에서도 조금 더 단단합니다.</Trauma_Empath.degreeDatas.0.description>
+
+</LanguageData>

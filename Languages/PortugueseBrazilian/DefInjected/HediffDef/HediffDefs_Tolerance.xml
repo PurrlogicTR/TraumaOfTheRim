@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+
+  <Trauma_Tolerance_Anxiolytic.label>tolerância a ansiolíticos</Trauma_Tolerance_Anxiolytic.label>
+  <Trauma_Tolerance_Anxiolytic.description>O corpo se acostumou aos ansiolíticos. Cada dose faz um pouco menos efeito; é preciso mais para o mesmo alívio. Diminui com a interrupção.</Trauma_Tolerance_Anxiolytic.description>
+
+  <Trauma_Tolerance_Antipsychotic.label>tolerância a antipsicóticos</Trauma_Tolerance_Antipsychotic.label>
+  <Trauma_Tolerance_Antipsychotic.description>O corpo se acostumou aos antipsicóticos. Cada dose faz um pouco menos efeito; é preciso mais para o mesmo resultado. Diminui com a interrupção.</Trauma_Tolerance_Antipsychotic.description>
+
+  <Trauma_Tolerance_Antidepressant.label>tolerância a antidepressivos</Trauma_Tolerance_Antidepressant.label>
+  <Trauma_Tolerance_Antidepressant.description>O corpo se acostumou aos antidepressivos. Cada ciclo faz um pouco menos efeito; é preciso mais para o mesmo ânimo. Diminui com a interrupção.</Trauma_Tolerance_Antidepressant.description>
+
+  <Trauma_Tolerance_Stabilizer.label>tolerância a estabilizadores de humor</Trauma_Tolerance_Stabilizer.label>
+  <Trauma_Tolerance_Stabilizer.description>O corpo se acostumou aos estabilizadores. Cada ciclo faz um pouco menos efeito; é preciso mais para o mesmo nivelamento. Diminui com a interrupção.</Trauma_Tolerance_Stabilizer.description>
+
+</LanguageData>

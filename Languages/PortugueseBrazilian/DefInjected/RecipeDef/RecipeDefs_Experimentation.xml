@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+
+  <Trauma_Op_Vivisect.label>praticar uma vivissecção</Trauma_Op_Vivisect.label>
+  <Trauma_Op_Vivisect.description>Abrir um sujeito vivo para colher dele matéria utilizável. Mutila ou mata, e fornece neutroamina e chemfuel. O trabalho ensina enormemente.</Trauma_Op_Vivisect.description>
+  <Trauma_Op_Vivisect.jobString>Vivissecção em andamento.</Trauma_Op_Vivisect.jobString>
+
+  <Trauma_Op_Experiment.label>experimentação médica</Trauma_Op_Experiment.label>
+  <Trauma_Op_Experiment.description>Conduzir experimentos grosseiros sobre um corpo cativo. Ensina enormemente ao cirurgião e deixa o sujeito ferido mas vivo. Repetível.</Trauma_Op_Experiment.description>
+  <Trauma_Op_Experiment.jobString>Experimentação sobre o sujeito.</Trauma_Op_Experiment.jobString>
+
+  <Trauma_Op_AcidFace.label>mutilar o rosto com ácido</Trauma_Op_AcidFace.label>
+  <Trauma_Op_AcidFace.description>Queimar o rosto do sujeito com ácido. Cicatrizes permanentes e trauma duradouro.</Trauma_Op_AcidFace.description>
+  <Trauma_Op_AcidFace.jobString>Queimadura do rosto com ácido.</Trauma_Op_AcidFace.jobString>
+
+  <Trauma_Op_Cripple.label>aleijar</Trauma_Op_Cripple.label>
+  <Trauma_Op_Cripple.description>Quebrar as pernas do sujeito e deixá-las soldar tortas. Perda de mobilidade duradoura e trauma.</Trauma_Op_Cripple.description>
+  <Trauma_Op_Cripple.jobString>Mutilação das pernas.</Trauma_Op_Cripple.jobString>
+
+</LanguageData>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Trauma_Shellshocked : séquelle de PTSD / choc de combat -->
+  <Trauma_Shellshocked.degreeDatas.0.label>战斗惊魂</Trauma_Shellshocked.degreeDatas.0.label>
+  <Trauma_Shellshocked.degreeDatas.0.description>[PAWN_nameDef] 把战争一并带回了身上。巨响和骤然的动作仍会让其立刻进入戒备，崩溃也来得比大多数人更快。</Trauma_Shellshocked.degreeDatas.0.description>
+
+  <!-- Trauma_Hollowed : séquelle de dépression / deuil / dissociation -->
+  <Trauma_Hollowed.degreeDatas.0.label>空洞</Trauma_Hollowed.degreeDatas.0.label>
+  <Trauma_Hollowed.degreeDatas.0.description>[PAWN_nameDef] 心里有什么东西熄灭了，再也没有回来。日子像是隔着距离度过，仿佛从一条长廊的尽头观望着自己的人生。</Trauma_Hollowed.degreeDatas.0.description>
+
+  <!-- Trauma_Volatile : séquelle de paranoïa / bipolaire / ferveur / terreur du vide -->
+  <Trauma_Volatile.degreeDatas.0.label>不稳定</Trauma_Volatile.degreeDatas.0.label>
+  <Trauma_Volatile.degreeDatas.0.description>[PAWN_nameDef] 一点就着。如今平静与崩溃之间只隔着一线，身边的人都学会了在开口前先察言观色。</Trauma_Volatile.degreeDatas.0.description>
+
+</LanguageData>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Trauma_Op_NeuralImplant -->
+  <Trauma_Op_NeuralImplant.label>sinir implantı tak</Trauma_Op_NeuralImplant.label>
+  <Trauma_Op_NeuralImplant.description>Denekte kontrollü bir travma tepkisi tetikleyen bir sinir cihazı yerleştirmek. Sonuç öngörülemez.</Trauma_Op_NeuralImplant.description>
+  <Trauma_Op_NeuralImplant.jobString>Sinir implantı takılıyor.</Trauma_Op_NeuralImplant.jobString>
+
+</LanguageData>

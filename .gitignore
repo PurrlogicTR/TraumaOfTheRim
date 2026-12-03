@@ -14,6 +14,9 @@
 Thumbs.db
 .DS_Store
 
+# Copie locale des DLL du jeu pour les tests (jamais suivie)
+Tests/lib/
+
 # NuGet
 *.nupkg
 packages/

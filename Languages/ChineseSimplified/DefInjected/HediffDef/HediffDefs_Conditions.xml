@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- 1. PTSD / Trauma de combat -->
+  <Trauma_PTSD.label>战斗创伤</Trauma_PTSD.label>
+  <Trauma_PTSD.description>从无法幸存之境中活下来所留下的深而持久的伤口。心智仍对早已过去的威胁保持戒备。突如其来的记忆、过度警觉，以及一具拒绝投降的身体。</Trauma_PTSD.description>
+  <Trauma_PTSD.stages.0.label>初发</Trauma_PTSD.stages.0.label>
+  <Trauma_PTSD.stages.1.label>扎根</Trauma_PTSD.stages.1.label>
+  <Trauma_PTSD.stages.2.label>严重</Trauma_PTSD.stages.2.label>
+
+  <!-- 2. Dépression majeure -->
+  <Trauma_Depression.label>重度抑郁</Trauma_Depression.label>
+  <Trauma_Depression.description>一片沉重而持久的灰暗，扼杀着一切。精力、欢愉与希望都蒸发殆尽。若被忽视，它会越陷越深，到最糟时会以最阴暗的方式转向内心。</Trauma_Depression.description>
+  <Trauma_Depression.stages.0.label>初发</Trauma_Depression.stages.0.label>
+  <Trauma_Depression.stages.1.label>扎根</Trauma_Depression.stages.1.label>
+  <Trauma_Depression.stages.2.label>严重</Trauma_Depression.stages.2.label>
+
+  <!-- 3. Anxiété généralisée -->
+  <Trauma_Anxiety.label>广泛性焦虑</Trauma_Anxiety.label>
+  <Trauma_Anxiety.description>一种没有明确来源、挥之不去的恐惧嗡鸣。身体始终紧绷，心智不断围着最坏的可能打转。日复一日地承受，令人精疲力竭。</Trauma_Anxiety.description>
+  <Trauma_Anxiety.stages.0.label>初发</Trauma_Anxiety.stages.0.label>
+  <Trauma_Anxiety.stages.1.label>扎根</Trauma_Anxiety.stages.1.label>
+  <Trauma_Anxiety.stages.2.label>严重</Trauma_Anxiety.stages.2.label>
+
+  <!-- 4. Trouble panique -->
+  <Trauma_Panic.label>惊恐障碍</Trauma_Panic.label>
+  <Trauma_Panic.description>毫无征兆袭来的毁灭性恐惧浪潮。心跳狂乱，呼吸失控，整个世界缩成只剩下逃离的冲动。在发作之间，是对下一次的惶惶不安。</Trauma_Panic.description>
+  <Trauma_Panic.stages.0.label>初发</Trauma_Panic.stages.0.label>
+  <Trauma_Panic.stages.1.label>扎根</Trauma_Panic.stages.1.label>
+  <Trauma_Panic.stages.2.label>严重</Trauma_Panic.stages.2.label>
+
+  <!-- 5. Paranoïa -->
+  <Trauma_Paranoia.label>偏执</Trauma_Paranoia.label>
+  <Trauma_Paranoia.description>一种腐蚀人心的笃信：旁人都想加害于己。信任土崩瓦解，每一个举动都被当成威胁，四面的墙越逼越近。孤立滋养着它，它又靠孤立为生。</Trauma_Paranoia.description>
+  <Trauma_Paranoia.stages.0.label>初发</Trauma_Paranoia.stages.0.label>
+  <Trauma_Paranoia.stages.1.label>扎根</Trauma_Paranoia.stages.1.label>
+  <Trauma_Paranoia.stages.2.label>严重</Trauma_Paranoia.stages.2.label>
+
+  <!-- 6. Trouble bipolaire -->
+  <Trauma_Bipolar.label>双相障碍</Trauma_Bipolar.label>
+  <Trauma_Bipolar.description>情绪在令人窒息的低谷与鲁莽失控的高峰之间剧烈摆荡。低谷抽干一切意志；高峰则炽烈而危险地燃烧。稳定是最难维系的东西。</Trauma_Bipolar.description>
+  <Trauma_Bipolar.stages.0.label>初发</Trauma_Bipolar.stages.0.label>
+  <Trauma_Bipolar.stages.1.label>扎根</Trauma_Bipolar.stages.1.label>
+  <Trauma_Bipolar.stages.2.label>严重</Trauma_Bipolar.stages.2.label>
+
+  <!-- 7. Épisodes dissociatifs -->
+  <Trauma_Dissociation.label>解离发作</Trauma_Dissociation.label>
+  <Trauma_Dissociation.description>自我从世界中抽离。声音与影像显得遥远、不真实，仿佛发生在别人身上。身体仍在动作，而本人却在某个极其遥远的地方。</Trauma_Dissociation.description>
+  <Trauma_Dissociation.stages.0.label>初发</Trauma_Dissociation.stages.0.label>
+  <Trauma_Dissociation.stages.1.label>扎根</Trauma_Dissociation.stages.1.label>
+  <Trauma_Dissociation.stages.2.label>严重</Trauma_Dissociation.stages.2.label>
+
+  <!-- 8. Cauchemars chroniques -->
+  <Trauma_Nightmares.label>慢性噩梦</Trauma_Nightmares.label>
+  <Trauma_Nightmares.description>睡眠带不来任何休息，只有同样的恐怖夜夜重演。醒来时筋疲力尽，畏惧黑暗，身体永远无法真正恢复。糟糕的睡眠喂养糟糕的白昼，糟糕的白昼又喂养更糟糕的睡眠。</Trauma_Nightmares.description>
+  <Trauma_Nightmares.stages.0.label>初发</Trauma_Nightmares.stages.0.label>
+  <Trauma_Nightmares.stages.1.label>扎根</Trauma_Nightmares.stages.1.label>
+  <Trauma_Nightmares.stages.2.label>严重</Trauma_Nightmares.stages.2.label>
+
+  <!-- 9. Choc de combat -->
+  <Trauma_CombatShock.label>战斗休克</Trauma_CombatShock.label>
+  <Trauma_CombatShock.description>暴力的原始余波仍在体内奔涌。双手颤抖，耳中轰鸣，心智还在一场早已结束的战斗中厮杀。在休息与安全中会渐渐消退，除非战斗再度打响。</Trauma_CombatShock.description>
+  <Trauma_CombatShock.stages.0.label>逐渐平复</Trauma_CombatShock.stages.0.label>
+  <Trauma_CombatShock.stages.1.label>受惊</Trauma_CombatShock.stages.1.label>
+  <Trauma_CombatShock.stages.2.label>颤抖不止</Trauma_CombatShock.stages.2.label>
+
+  <!-- 10. Terreur du vide -->
+  <Trauma_VoidTerror.label>虚空恐惧</Trauma_VoidTerror.label>
+  <Trauma_VoidTerror.description>瞥见某种心智本不该容纳之物所留下的创伤。那个形状一直留在眼后挥之不去。理智提供不了庇护，寻常的医药也几乎无从触及。</Trauma_VoidTerror.description>
+  <Trauma_VoidTerror.stages.0.label>萦绕</Trauma_VoidTerror.stages.0.label>
+  <Trauma_VoidTerror.stages.1.label>逐渐瓦解</Trauma_VoidTerror.stages.1.label>
+  <Trauma_VoidTerror.stages.2.label>崩溃</Trauma_VoidTerror.stages.2.label>
+
+  <!-- 11. Culpabilité du survivant -->
+  <Trauma_SurvivorGuilt.label>幸存者内疚</Trauma_SurvivorGuilt.label>
+  <Trauma_SurvivorGuilt.description>在别人没能活下来时自己却活了下来，那是难以承受的重负。他们的面孔在平静的时刻重现，抛出一个无解的诘问。它会缓慢消退，靠时间与旁人的关怀。</Trauma_SurvivorGuilt.description>
+  <Trauma_SurvivorGuilt.stages.0.label>初发</Trauma_SurvivorGuilt.stages.0.label>
+  <Trauma_SurvivorGuilt.stages.1.label>扎根</Trauma_SurvivorGuilt.stages.1.label>
+  <Trauma_SurvivorGuilt.stages.2.label>严重</Trauma_SurvivorGuilt.stages.2.label>
+
+  <!-- 12. Ferveur destructrice -->
+  <Trauma_Fervor.label>毁灭性狂热</Trauma_Fervor.label>
+  <Trauma_Fervor.description>一种冲过了界限的炽热信念。心智自觉清醒、正义且不可阻挡，而双手却伸向毁灭。从内部感受不到丝毫痛苦，这正是它危险之处。</Trauma_Fervor.description>
+  <Trauma_Fervor.stages.0.label>燃起</Trauma_Fervor.stages.0.label>
+  <Trauma_Fervor.stages.1.label>烈火</Trauma_Fervor.stages.1.label>
+  <Trauma_Fervor.stages.2.label>烈焰焚身</Trauma_Fervor.stages.2.label>
+
+</LanguageData>

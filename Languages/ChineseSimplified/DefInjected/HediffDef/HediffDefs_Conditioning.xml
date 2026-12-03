@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+
+  <Trauma_Lobotomized.label>脑叶切除</Trauma_Lobotomized.label>
+  <Trauma_Lobotomized.description>这颗心智的一部分已被切除。剩下的部分迟钝、麻木，且易于驱使。损伤无法痊愈。</Trauma_Lobotomized.description>
+
+  <Trauma_ConditioningProgress.label>受调教</Trauma_ConditioningProgress.label>
+  <Trauma_ConditioningProgress.description>反复的恐怖重塑着他的反应。一旦推得足够远，某种永久性的东西便会成形。</Trauma_ConditioningProgress.description>
+  <Trauma_ConditioningProgress.stages.0.label>动摇</Trauma_ConditioningProgress.stages.0.label>
+  <Trauma_ConditioningProgress.stages.1.label>逐渐屈服</Trauma_ConditioningProgress.stages.1.label>
+
+</LanguageData>

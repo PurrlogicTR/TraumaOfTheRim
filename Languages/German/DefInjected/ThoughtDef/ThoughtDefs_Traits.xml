@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Trauma_HollowedMood : malus de fond permanent lié au trait Hollowed -->
+  <Trauma_HollowedMood.stages.0.label>ausgehöhlt</Trauma_HollowedMood.stages.0.label>
+  <Trauma_HollowedMood.stages.0.description>Nichts dringt mehr wirklich bis auf den Grund. Die Farben sind da, aber sie kommen nicht an.</Trauma_HollowedMood.stages.0.description>
+
+</LanguageData>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+
+  <Trauma_Lobotomized.label>전두엽 절제됨</Trauma_Lobotomized.label>
+  <Trauma_Lobotomized.description>이 정신의 일부가 제거되었습니다. 남은 것은 굼뜨고, 무뎌졌으며, 다루기 쉽습니다. 손상은 회복되지 않습니다.</Trauma_Lobotomized.description>
+
+  <Trauma_ConditioningProgress.label>조건화됨</Trauma_ConditioningProgress.label>
+  <Trauma_ConditioningProgress.description>반복되는 공포가 그의 반응을 다시 빚어냅니다. 충분히 밀어붙이면, 영구적인 무언가가 자리 잡습니다.</Trauma_ConditioningProgress.description>
+  <Trauma_ConditioningProgress.stages.0.label>흔들림</Trauma_ConditioningProgress.stages.0.label>
+  <Trauma_ConditioningProgress.stages.1.label>무너지는 중</Trauma_ConditioningProgress.stages.1.label>
+
+</LanguageData>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Trauma_MoodLoss : malus de moral du trauma aigu -->
+  <Trauma_MoodLoss.stages.0.label>trauma que carcome</Trauma_MoodLoss.stages.0.label>
+  <Trauma_MoodLoss.stages.0.description>Algo me devora. No consigo quitármelo de encima.</Trauma_MoodLoss.stages.0.description>
+  <Trauma_MoodLoss.stages.1.label>recuerdos intrusivos</Trauma_MoodLoss.stages.1.label>
+  <Trauma_MoodLoss.stages.1.description>Las imágenes vuelven sin aviso. Estoy perdiendo el control.</Trauma_MoodLoss.stages.1.description>
+  <Trauma_MoodLoss.stages.2.label>mente quebrada</Trauma_MoodLoss.stages.2.label>
+  <Trauma_MoodLoss.stages.2.description>Ya no consigo aguantar. Todo se derrumba por dentro.</Trauma_MoodLoss.stages.2.description>
+
+</LanguageData>

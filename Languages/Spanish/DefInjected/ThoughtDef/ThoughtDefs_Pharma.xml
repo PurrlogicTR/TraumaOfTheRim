@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+
+  <Trauma_Thought_Medicated.stages.0.label>calma medicada</Trauma_Thought_Medicated.stages.0.label>
+  <Trauma_Thought_Medicated.stages.0.description>La tensión ha bajado. Una pequeña calma química.</Trauma_Thought_Medicated.stages.0.description>
+
+  <Trauma_Thought_OverMedicated.stages.0.label>sobremedicado</Trauma_Thought_OverMedicated.stages.0.label>
+  <Trauma_Thought_OverMedicated.stages.0.description>Demasiadas pastillas, demasiado seguidas. Aturdido, apagado, sin energía.</Trauma_Thought_OverMedicated.stages.0.description>
+
+</LanguageData>

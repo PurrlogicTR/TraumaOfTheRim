@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+
+  <Trauma_Vivisected.label>вивисецированный</Trauma_Vivisected.label>
+  <Trauma_Vivisected.description>Вскрыт и обобран заживо. То, что осталось, едва функционирует.</Trauma_Vivisected.description>
+
+  <Trauma_AcidScars.label>кислотные шрамы</Trauma_AcidScars.label>
+  <Trauma_AcidScars.description>Лицо было разъедено кислотой. Шрамы навсегда.</Trauma_AcidScars.description>
+
+  <Trauma_Crippled.label>искалеченный</Trauma_Crippled.label>
+  <Trauma_Crippled.description>Кости намеренно переломаны и сросшиеся вкривь. Подвижность так и не возвращается по-настоящему.</Trauma_Crippled.description>
+
+</LanguageData>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Trauma_Drug_Antidepressant -->
+  <Trauma_Drug_Antidepressant.label>antidepresan</Trauma_Drug_Antidepressant.label>
+  <Trauma_Drug_Antidepressant.description>Depresyonun ve yasın ağırlığını kademeli olarak kaldıran psikiyatrik bir bileşik. Etkisi dakikalarla değil, günlerle ölçülür. Bipolar dalgalanmalara karşı tek başına kullanıldığında bir kolonisti manik bir evreye sürükleyebilir.</Trauma_Drug_Antidepressant.description>
+
+  <!-- Trauma_Hediff_AntidepressantActive : déjà dans HediffDefs_Trauma.xml -->
+
+  <!-- Trauma_Drug_Anxiolytic -->
+  <Trauma_Drug_Anxiolytic.label>anksiyolitik</Trauma_Drug_Anxiolytic.label>
+  <Trauma_Drug_Anxiolytic.description>Hızlı etkili bir yatıştırıcı. Anksiyeteyi ve paniği o an keser ve savaş travmasının aşırı tetikte olma halini yumuşatır. Basit depresyona karşı pek işe yaramaz, hatta onu sessizce kötüleştirebilir.</Trauma_Drug_Anxiolytic.description>
+
+  <!-- Trauma_Drug_Antipsychotic -->
+  <Trauma_Drug_Antipsychotic.label>antipsikotik</Trauma_Drug_Antipsychotic.label>
+  <Trauma_Drug_Antipsychotic.description>Parçalanmış bir zihni yeniden gerçeğe demirleyen bir bileşik. Paranoyayı, boşluk dehşetini ve yıkıcı taşkınlığı köreltir. Sıradan üzüntüye karşı pek bir şey yapmaz.</Trauma_Drug_Antipsychotic.description>
+
+  <!-- Trauma_Drug_Stabilizer -->
+  <Trauma_Drug_Stabilizer.label>duygudurum dengeleyici</Trauma_Drug_Stabilizer.label>
+  <Trauma_Drug_Stabilizer.description>Bipolar bozukluğun tepe ve çukurlarını düzleyen yavaş salınımlı bir ajan. Ruh hali döngülerine karşı en etkili kaldıraç. Etkisi birkaç gün boyunca birikir.</Trauma_Drug_Stabilizer.description>
+
+</LanguageData>

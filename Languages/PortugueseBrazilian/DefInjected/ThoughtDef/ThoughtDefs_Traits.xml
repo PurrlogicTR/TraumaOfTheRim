@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Trauma_HollowedMood : malus de fundo permanente ligado ao traco Hollowed -->
+  <Trauma_HollowedMood.stages.0.label>esvaziado</Trauma_HollowedMood.stages.0.label>
+  <Trauma_HollowedMood.stages.0.description>Nada mais atinge de verdade o fundo. As cores estão lá, mas não pousam.</Trauma_HollowedMood.stages.0.description>
+
+</LanguageData>

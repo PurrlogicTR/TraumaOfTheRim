@@ -1,6 +1,7 @@
 using System;
 using System.Linq;
 using LudeonTK;
+using Psyche;
 using RimWorld;
 using Verse;
 
@@ -109,7 +110,7 @@ namespace TraumaOfTheRim
             else
             {
                 p.health.AddHediff(TraumaDefOf.Trauma_Hediff_Tranquil);
-                Msg($"Sedation appliquee a {p.LabelShort} (= sous traitement)", p);
+                Msg($"Sedation appliquee a {p.LabelShort} (= stabilise)", p);
             }
         }
 
@@ -237,87 +238,96 @@ namespace TraumaOfTheRim
         }
 
         // ===================================================================
-        // Personnalite (Module B).
+        // Personnalite (Core Psyche) : mute des facettes pour tester la derive.
         // ===================================================================
 
-        [DebugAction(Category, "Personality: dump profile (selected)", actionType = DebugActionType.Action,
+        [DebugAction(Category, "Personality: dump psyche (selected)", actionType = DebugActionType.Action,
             allowedGameStates = AllowedGameStates.PlayingOnMap)]
         private static void DumpPersonality()
         {
             Pawn p = Selected();
-            if (p == null) { Msg("[Trauma] selectionne un pawn d'abord"); return; }
+            if (!PsycheReady(p)) return;
 
-            PersonalityProfile prof = GameComponent_TraumaWatcher.Get()?.GetOrCreateProfile(p);
-            if (prof == null) { Msg("[Trauma] personnalite desactivee ou profil absent"); return; }
-
-            Log.Message($"[Trauma] {p.LabelShort} personnalite: " +
-                $"resilience={prof.resilience:F2} temperament={prof.temperament:F2} " +
-                $"sociability={prof.sociability:F2} optimism={prof.optimism:F2}");
-            Msg($"{p.LabelShort}: profil dans le log (voir aussi onglet Psyche)", p);
+            Log.Message($"[Trauma] {p.LabelShort} psyche: " +
+                $"resist={p.Node(TraumaPsycheDefOf.Psyche_Node_ShockResistance):F2} " +
+                $"stab={p.Node(TraumaPsycheDefOf.Psyche_Node_Stability):F2} " +
+                $"optim={p.Node(TraumaPsycheDefOf.Psyche_Node_Optimism):F2} " +
+                $"irrit={p.Node(TraumaPsycheDefOf.Psyche_Node_Irritability):F2} | " +
+                $"selfEsteem={p.Facet(TraumaPsycheDefOf.Psyche_Facet_SelfEsteem):F2} " +
+                $"trust={p.Facet(TraumaPsycheDefOf.Psyche_Facet_Trust):F2} " +
+                $"grounding={p.Facet(TraumaPsycheDefOf.Psyche_Facet_Grounding):F2}");
+            Msg($"{p.LabelShort}: psyche dans le log (voir aussi onglet Psyche)", p);
         }
 
-        [DebugAction(Category, "Personality: harden +0.3 resilience (selected)", actionType = DebugActionType.Action,
+        [DebugAction(Category, "Personality: harden (shock resistance +) (selected)", actionType = DebugActionType.Action,
             allowedGameStates = AllowedGameStates.PlayingOnMap)]
-        private static void HardenResilience() => NudgeAxis(PersonalityAxis.Resilience, 0.3f);
+        private static void HardenResilience() =>
+            Slam("endurci (+resistance)",
+                ("Psyche_Facet_SelfEsteem", 0.3f), ("Psyche_Facet_Grounding", 0.2f), ("Psyche_Facet_Anxiety", -0.2f));
 
-        // "extreme/make" : delta +-2 -> clampe au fond de la barre en UN clic, quel que
-        // soit le point de depart (outil de test ; en jeu la derive reste progressive).
-        [DebugAction(Category, "Personality: push resilience to extreme (selected)", actionType = DebugActionType.Action,
+        // "extreme/make" : delta +-2 -> clampe au pole en UN clic, quel que soit le point
+        // de depart (outil de test ; en jeu la derive reste progressive).
+        [DebugAction(Category, "Personality: push shock resistance to extreme (selected)", actionType = DebugActionType.Action,
             allowedGameStates = AllowedGameStates.PlayingOnMap)]
-        private static void ExtremeResilience() => NudgeAxis(PersonalityAxis.Resilience, 2f);
+        private static void ExtremeResilience() =>
+            Slam("resistance extreme",
+                ("Psyche_Facet_SelfEsteem", 2f), ("Psyche_Facet_Grounding", 2f), ("Psyche_Facet_Anxiety", -2f));
 
-        [DebugAction(Category, "Personality: spike temperament to extreme (selected)", actionType = DebugActionType.Action,
+        [DebugAction(Category, "Personality: spike volatility to extreme (selected)", actionType = DebugActionType.Action,
             allowedGameStates = AllowedGameStates.PlayingOnMap)]
-        private static void ExtremeTemperament() => NudgeAxis(PersonalityAxis.Temperament, 2f);
+        private static void ExtremeTemperament() =>
+            Slam("volatilite extreme", ("Psyche_Facet_Volatility", 2f));
 
         // Pour tester l'aura : rendre le colon franchement Optimiste (+) ou Pessimiste (-).
         [DebugAction(Category, "Personality: make optimist (aura +) (selected)", actionType = DebugActionType.Action,
             allowedGameStates = AllowedGameStates.PlayingOnMap)]
-        private static void MakeOptimist() => NudgeAxis(PersonalityAxis.Optimism, 2f);
+        private static void MakeOptimist() =>
+            Slam("optimiste (aura +)", ("Psyche_Facet_Pessimism", -2f), ("Psyche_Facet_Anxiety", -2f));
 
         [DebugAction(Category, "Personality: make pessimist (aura -) (selected)", actionType = DebugActionType.Action,
             allowedGameStates = AllowedGameStates.PlayingOnMap)]
-        private static void MakePessimist() => NudgeAxis(PersonalityAxis.Optimism, -2f);
+        private static void MakePessimist() =>
+            Slam("pessimiste (aura -)", ("Psyche_Facet_Pessimism", 2f), ("Psyche_Facet_Anxiety", 2f));
 
-        // --- Dimensions psychologiques (Module C) : tags pour tester compat / lien A ---
+        // --- Caractere : nodes pour tester compat / culpabilite / brutalite ---
         [DebugAction(Category, "Psych: make brutal (selected)", actionType = DebugActionType.Action,
             allowedGameStates = AllowedGameStates.PlayingOnMap)]
-        private static void MakeBrutal() => NudgeDimAxis(PsychDimension.Empathy, -2f);
+        private static void MakeBrutal() => Slam("brutal", ("Psyche_Facet_Compassion", -2f));
 
         [DebugAction(Category, "Psych: make compassionate (selected)", actionType = DebugActionType.Action,
             allowedGameStates = AllowedGameStates.PlayingOnMap)]
-        private static void MakeCompassionate() => NudgeDimAxis(PsychDimension.Empathy, 2f);
+        private static void MakeCompassionate() => Slam("compatissant", ("Psyche_Facet_Compassion", 2f));
 
         [DebugAction(Category, "Psych: make manipulative (selected)", actionType = DebugActionType.Action,
             allowedGameStates = AllowedGameStates.PlayingOnMap)]
-        private static void MakeManipulative() => NudgeDimAxis(PsychDimension.Honesty, -2f);
+        private static void MakeManipulative() =>
+            Slam("manipulateur", ("Psyche_Facet_Integrity", -2f), ("Psyche_Facet_Cooperation", 2f));
 
         [DebugAction(Category, "Psych: make ambitious (selected)", actionType = DebugActionType.Action,
             allowedGameStates = AllowedGameStates.PlayingOnMap)]
-        private static void MakeAmbitious() => NudgeDimAxis(PsychDimension.Ambition, 2f);
+        private static void MakeAmbitious() =>
+            Slam("ambitieux",
+                ("Psyche_Facet_Assertiveness", 2f), ("Psyche_Facet_Diligence", 2f), ("Psyche_Facet_Humility", -2f));
 
-        private static void NudgeDimAxis(PsychDimension dim, float delta)
+        // Mute une serie de facettes (par defName) sur le pion selectionne, avec derive
+        // correlee, puis confirme. Resout par DefDatabase (debug : pas besoin de DefOf).
+        private static void Slam(string label, params (string facet, float delta)[] sets)
         {
             Pawn p = Selected();
-            if (p == null) { Msg("[Trauma] selectionne un pawn d'abord"); return; }
-
-            GameComponent_TraumaWatcher comp = GameComponent_TraumaWatcher.Get();
-            if (comp == null) { Msg("[Trauma] moteur absent"); return; }
-
-            comp.NudgeDim(p, dim, delta);
-            Msg($"{p.LabelShort}: {dim} {(delta >= 0 ? "+" : "")}{delta:F1}", p);
+            if (!PsycheReady(p)) return;
+            foreach ((string facet, float delta) s in sets)
+            {
+                PsycheFacetDef f = DefDatabase<PsycheFacetDef>.GetNamedSilentFail(s.facet);
+                if (f != null) p.Mutate(f, s.delta, correlated: true);
+            }
+            Msg($"{p.LabelShort}: {label}", p);
         }
 
-        private static void NudgeAxis(PersonalityAxis axis, float delta)
+        private static bool PsycheReady(Pawn p)
         {
-            Pawn p = Selected();
-            if (p == null) { Msg("[Trauma] selectionne un pawn d'abord"); return; }
-
-            GameComponent_TraumaWatcher comp = GameComponent_TraumaWatcher.Get();
-            if (comp == null) { Msg("[Trauma] moteur absent"); return; }
-
-            comp.Nudge(p, axis, delta);
-            Msg($"{p.LabelShort}: {axis} {(delta >= 0 ? "+" : "")}{delta:F2}", p);
+            if (p == null) { Msg("[Trauma] selectionne un pawn d'abord"); return false; }
+            if (!p.HasPsyche()) { Msg("[Trauma] pas de psyche sur ce pion"); return false; }
+            return true;
         }
 
         // ===================================================================
@@ -325,7 +335,7 @@ namespace TraumaOfTheRim
         // ===================================================================
 
         // +5 operations sombres d'un coup (passe par le vrai chemin : maitrise + folie
-        // + derive d'empathie). 5 ops = palier 1, 15 = palier 2, 25 = palier 3.
+        // + derive de compassion). 5 ops = palier 1, 15 = palier 2, 25 = palier 3.
         [DebugAction(Category, "Mad Science: +5 surgeon ops (selected)", actionType = DebugActionType.Action,
             allowedGameStates = AllowedGameStates.PlayingOnMap)]
         private static void MadScienceOps()
@@ -337,7 +347,7 @@ namespace TraumaOfTheRim
             if (comp == null) { Msg("[Trauma] moteur absent"); return; }
 
             for (int i = 0; i < 5; i++) comp.OnSurgeonOperated(p, SurgeryOpKind.Vivisection);
-            int ops = comp.GetProfile(p)?.opsDone ?? 0;
+            int ops = comp.GetSurgeonOps(p);
             Msg($"{p.LabelShort}: {ops} ops (palier {MadScience.DegreeForOps(ops)})", p);
         }
 

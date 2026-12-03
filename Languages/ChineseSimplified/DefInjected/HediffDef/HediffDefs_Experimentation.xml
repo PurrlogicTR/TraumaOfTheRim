@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+
+  <Trauma_Vivisected.label>活体解剖</Trauma_Vivisected.label>
+  <Trauma_Vivisected.description>在尚且活着时被剖开并取走器官。剩下的部分勉强还能运作。</Trauma_Vivisected.description>
+
+  <Trauma_AcidScars.label>酸蚀疤痕</Trauma_AcidScars.label>
+  <Trauma_AcidScars.description>面部被酸液灼蚀。疤痕是永久性的。</Trauma_AcidScars.description>
+
+  <Trauma_Crippled.label>致残</Trauma_Crippled.label>
+  <Trauma_Crippled.description>骨头被蓄意打断，又歪斜地重新接合。行动能力再也无法真正恢复。</Trauma_Crippled.description>
+
+</LanguageData>

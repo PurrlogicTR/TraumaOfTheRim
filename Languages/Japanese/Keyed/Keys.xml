@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Onglet "Psyche" de la fiche du colon (labelKey de l'ITab). -->
+  <Trauma_TabPsyche>精神</Trauma_TabPsyche>
+
+  <!-- Pharmacologie : libelles de l'infobulle de stats des medocs psychiatriques. -->
+  <Trauma_PsychiatricAction>精神科的作用</Trauma_PsychiatricAction>
+  <Trauma_PsychiatricActionDesc>この薬は精神的な症状に作用する。その効果は患者が何を患っているかによって変わる。ある症状を和らげる一方で、別の症状を悪化させることもある。どの薬がどの症状に効くか、あるいは害になるかは各症状を参照すること。</Trauma_PsychiatricActionDesc>
+
+  <!-- Alerte break imminent + incident crise. Cles consommees par le C# (Alert, IncidentWorker). -->
+  <Trauma_AlertBreakImminent>精神崩壊が間近</Trauma_AlertBreakImminent>
+  <Trauma_AlertBreakImminentDesc>{0}はトラウマに起因する崩壊の瀬戸際にいる。</Trauma_AlertBreakImminentDesc>
+  <Trauma_CrisisReason>{0}のトラウマが激しく再燃する。</Trauma_CrisisReason>
+  <Trauma_CalmAttempt>落ち着かせる</Trauma_CalmAttempt>
+  <Trauma_HadTherapyLabel>セラピーを受けた</Trauma_HadTherapyLabel>
+
+  <!-- Strings UI de l'onglet Psyche (TraumaCardUtility) -->
+  <Trauma_UI_NoConditions>活動中の精神状態はない。</Trauma_UI_NoConditions>
+  <Trauma_UI_MoreInfo>詳細</Trauma_UI_MoreInfo>
+  <Trauma_UI_Severity>重症度 </Trauma_UI_Severity>
+  <Trauma_UI_HardensIn>  -  固着まで残り約</Trauma_UI_HardensIn>
+  <Trauma_UI_Days>日</Trauma_UI_Days>
+  <Trauma_UI_HelpedBy>効くもの</Trauma_UI_HelpedBy>
+  <Trauma_UI_WorsenedBy>悪化させるもの</Trauma_UI_WorsenedBy>
+  <Trauma_UI_DetailSeverity>重症度： </Trauma_UI_DetailSeverity>
+  <Trauma_UI_DetailHardensIn>治療しなければ永続的な特性へと固着するまで約</Trauma_UI_DetailHardensIn>
+  <Trauma_UI_DetailHardensSuffix>日。</Trauma_UI_DetailHardensSuffix>
+
+  <!-- Lettres d'emergence d'une condition (modele causal) -->
+  <Trauma_Letter_Label>精神的トラウマ：{0}</Trauma_Letter_Label>
+  <Trauma_Letter_Text>{0}は{1}。{2}が根を下ろしつつある。</Trauma_Letter_Text>
+  <Trauma_Cause_NearDeath>死の淵をかすめた</Trauma_Cause_NearDeath>
+  <Trauma_Cause_Loss>身近な者の喪失を乗り越えられずにいる</Trauma_Cause_Loss>
+  <Trauma_Cause_Misery>幾日もの絶望の末に沈み込んでいる</Trauma_Cause_Misery>
+  <Trauma_Cause_Stress>続く緊張の下で崩れかけている</Trauma_Cause_Stress>
+  <Trauma_Cause_Social>不信に閉じこもりつつある</Trauma_Cause_Social>
+
+  <!-- Need de stabilite psychique (onglet Besoins) -->
+  <Trauma_Need_Stability_Breakdown>圧力が高まっている - 絶望{0}、緊張{1}、不信{2}</Trauma_Need_Stability_Breakdown>
+
+  <!-- Personnalite (Module B) : axes, poles, bloc de l'onglet Psyche, notification de bascule -->
+  <Trauma_Pers_Header>性格</Trauma_Pers_Header>
+  <Trauma_Pers_Balanced>均衡</Trauma_Pers_Balanced>
+  <Trauma_Pers_Pending>性格を読み取り中...</Trauma_Pers_Pending>
+
+  <Trauma_Pers_Resilience>回復力</Trauma_Pers_Resilience>
+  <Trauma_Pers_Resilience_Neg>脆い</Trauma_Pers_Resilience_Neg>
+  <Trauma_Pers_Resilience_Pos>鍛えられた</Trauma_Pers_Resilience_Pos>
+
+  <Trauma_Pers_Temperament>気質</Trauma_Pers_Temperament>
+  <Trauma_Pers_Temperament_Neg>穏やか</Trauma_Pers_Temperament_Neg>
+  <Trauma_Pers_Temperament_Pos>短気</Trauma_Pers_Temperament_Pos>
+
+  <Trauma_Pers_Sociability>社交性</Trauma_Pers_Sociability>
+  <Trauma_Pers_Sociability_Neg>孤独好き</Trauma_Pers_Sociability_Neg>
+  <Trauma_Pers_Sociability_Pos>社交的</Trauma_Pers_Sociability_Pos>
+
+  <Trauma_Pers_Optimism>楽観</Trauma_Pers_Optimism>
+  <Trauma_Pers_Optimism_Neg>悲観的</Trauma_Pers_Optimism_Neg>
+  <Trauma_Pers_Optimism_Pos>楽観的</Trauma_Pers_Optimism_Pos>
+
+  <Trauma_Personality_Shift>{0}が変わった：{1}。</Trauma_Personality_Shift>
+
+  <!-- Dimensions psychologiques (Module C) : tags + récap compatibilité -->
+  <Trauma_Psy_Empathy>共感性</Trauma_Psy_Empathy>
+  <Trauma_Psy_Honesty>誠実さ</Trauma_Psy_Honesty>
+  <Trauma_Psy_Ambition>野心</Trauma_Psy_Ambition>
+  <Trauma_Psy_Empathy_Pos>思いやり深い</Trauma_Psy_Empathy_Pos>
+  <Trauma_Psy_Empathy_Neg>冷酷</Trauma_Psy_Empathy_Neg>
+  <Trauma_Psy_Honesty_Pos>正直</Trauma_Psy_Honesty_Pos>
+  <Trauma_Psy_Honesty_Neg>狡猾</Trauma_Psy_Honesty_Neg>
+  <Trauma_Psy_Ambition_Pos>野心的</Trauma_Psy_Ambition_Pos>
+  <Trauma_Psy_Ambition_Neg>おおらか</Trauma_Psy_Ambition_Neg>
+  <Trauma_Psy_Tags>精神：</Trauma_Psy_Tags>
+  <Trauma_Psy_Affinity>{0}と気が合う</Trauma_Psy_Affinity>
+  <Trauma_Psy_Clash>{0}と反りが合わない</Trauma_Psy_Clash>
+
+  <!-- Module D : Mad Scientist surgeon arc -->
+  <Trauma_MadScience_LetterLabel>{0}が変わった</Trauma_MadScience_LetterLabel>
+  <Trauma_MadScience_LetterText>手術が{0}に刻印を残しつつある。より確かな手、そしてより冷たい心。</Trauma_MadScience_LetterText>
+  <Trauma_MadScience_BreakReason>{0}が一瞬、たがが外れる。</Trauma_MadScience_BreakReason>
+  <Trauma_MadScience_Mastery>外科医の熟練</Trauma_MadScience_Mastery>
+  <Trauma_MadScience_OpsLine>手術回数：{0}</Trauma_MadScience_OpsLine>
+  <Trauma_MadScience_Tier1>臨床的</Trauma_MadScience_Tier1>
+  <Trauma_MadScience_Tier2>冷血</Trauma_MadScience_Tier2>
+  <Trauma_MadScience_Tier3>常軌を逸した</Trauma_MadScience_Tier3>
+
+  <!-- Module D (Slice 2) : conditionnement -->
+  <Trauma_Terrorized_LetterLabel>{0}は恐怖に支配された</Trauma_Terrorized_LetterLabel>
+  <Trauma_Terrorized_LetterText>{0}は長く続く恐怖によって壊された。今や従順で、鈍く、決して本当にそこにはいない。</Trauma_Terrorized_LetterText>
+
+  <!-- Onglets de la fiche du colon + alerte double systeme + strings du recap Psyche -->
+  <Trauma_Tab_Personality>性格</Trauma_Tab_Personality>
+  <Trauma_Tab_Conditions>症状</Trauma_Tab_Conditions>
+  <Trauma_AlertRimpsyche>2つの性格システム</Trauma_AlertRimpsyche>
+  <Trauma_AlertRimpsycheDesc>Rimpsycheが、Trauma of the Rimの性格レイヤーと同時に動作している。両方のシステムが並行して入植者を形づくるため、機能が重複しているように感じられることがある。重複を避けるには、Trauma of the RimのMOD設定で性格レイヤーを無効にすること。</Trauma_AlertRimpsycheDesc>
+  <Psyche_UI_NotableTraits>際立った特徴</Psyche_UI_NotableTraits>
+  <Psyche_UI_Balanced>均衡</Psyche_UI_Balanced>
+  <Psyche_UI_Int_Slight>やや</Psyche_UI_Int_Slight>
+  <Psyche_UI_Int_Moderate>かなり</Psyche_UI_Int_Moderate>
+  <Psyche_UI_Int_Marked>非常に</Psyche_UI_Int_Marked>
+  <Psyche_UI_Int_Extreme>極めて</Psyche_UI_Int_Extreme>
+
+</LanguageData>

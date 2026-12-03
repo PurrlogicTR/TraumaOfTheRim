@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+
+  <Trauma_Op_Vivisect.label>провести вивисекцию</Trauma_Op_Vivisect.label>
+  <Trauma_Op_Vivisect.description>Вскрыть живой объект, чтобы собрать с него пригодное сырьё. Калечит или убивает и даёт нейтроамин и химтопливо. Работа учит очень многому.</Trauma_Op_Vivisect.description>
+  <Trauma_Op_Vivisect.jobString>Идёт вивисекция.</Trauma_Op_Vivisect.jobString>
+
+  <Trauma_Op_Experiment.label>медицинский эксперимент</Trauma_Op_Experiment.label>
+  <Trauma_Op_Experiment.description>Проводить грубые опыты над пленённым телом. Очень многому учит хирурга и оставляет объект раненым, но живым. Повторяемо.</Trauma_Op_Experiment.description>
+  <Trauma_Op_Experiment.jobString>Эксперимент над объектом.</Trauma_Op_Experiment.jobString>
+
+  <Trauma_Op_AcidFace.label>изуродовать лицо кислотой</Trauma_Op_AcidFace.label>
+  <Trauma_Op_AcidFace.description>Выжечь лицо объекта кислотой. Постоянные шрамы и стойкая травма.</Trauma_Op_AcidFace.description>
+  <Trauma_Op_AcidFace.jobString>Выжигание лица кислотой.</Trauma_Op_AcidFace.jobString>
+
+  <Trauma_Op_Cripple.label>искалечить</Trauma_Op_Cripple.label>
+  <Trauma_Op_Cripple.description>Переломать объекту ноги и дать им срастись вкривь. Стойкая потеря подвижности и травма.</Trauma_Op_Cripple.description>
+  <Trauma_Op_Cripple.jobString>Калечение ног.</Trauma_Op_Cripple.jobString>
+
+</LanguageData>

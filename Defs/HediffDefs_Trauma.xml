@@ -6,9 +6,8 @@
     Un seul Hediff, deux polarites portees par la severity :
       - basse severity  -> stage "settling" (effet quasi nul, le trauma se resorbe)
       - haute severity   -> stage "acute trauma" (leger malus temporaire)
-    Le HediffComp_Trauma (C#) gere : tirage jackpot-rare a la naissance, timer,
-    cristallisation en TraitDef si non traite. La CHANCE et la DUREE ne sont PAS
-    declarees ici : le comp les lit depuis les ModSettings.
+    Le HediffComp_Trauma gere la recuperation naturelle, le soutien, les recidives
+    et l'eventuelle transformation durable apres six jours graves cumules.
 
     hediffClass = HediffWithComps (requis pour porter des comps).
     isBad : laisse a true (un trauma est presque toujours un cout).
@@ -21,7 +20,7 @@
     <defaultLabelColor>(0.75, 0.55, 0.4)</defaultLabelColor>
     <scenarioCanAdd>false</scenarioCanAdd>
     <maxSeverity>1.0</maxSeverity>
-    <!-- Le trauma nait "frais" (stage bas) et empire avec le temps s'il n'est pas traite. -->
+    <!-- Le trauma nait frais et recupere naturellement si aucun nouveau choc ne l'aggrave. -->
     <initialSeverity>0.15</initialSeverity>
     <isBad>true</isBad>
     <!-- Classification framework : cristallise en Trauma_Disposition (+1 vertu / -1 affliction).
@@ -39,13 +38,11 @@
       </li>
     </modExtensions>
     <comps>
-      <!-- Comp custom : tirage de polarite, timer, cristallisation. -->
+      <!-- Comp custom : recuperation, soutien, recidive et transformation durable. -->
       <li Class="TraumaOfTheRim.HediffCompProperties_Trauma"></li>
-      <!-- Aggravation passive : ~0.08 severity/jour sans soin. La severity monte,
-           le stage grimpe, et le moral plonge via le thought Trauma_MoodLoss.
-           La therapie / la drogue Tranquil appliquent une severity negative pour inverser. -->
+      <!-- Progression passive neutralisee : HediffComp_Trauma applique la recuperation. -->
       <li Class="HediffCompProperties_SeverityPerDay">
-        <severityPerDay>0.08</severityPerDay>
+        <severityPerDay>0</severityPerDay>
       </li>
     </comps>
     <stages>

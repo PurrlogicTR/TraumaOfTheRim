@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Trauma_HollowedMood : malus di fondo permanente legato al tratto Hollowed -->
+  <Trauma_HollowedMood.stages.0.label>svuotato</Trauma_HollowedMood.stages.0.label>
+  <Trauma_HollowedMood.stages.0.description>Niente raggiunge più davvero il fondo. I colori ci sono, ma non attecchiscono.</Trauma_HollowedMood.stages.0.description>
+
+</LanguageData>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+
+  <Trauma_Aura_Optimist.stages.0.label>nahe an jemandem Optimistischem</Trauma_Aura_Optimist.stages.0.label>
+  <Trauma_Aura_Optimist.stages.0.description>Die Nähe zu einem offen optimistischen Siedler hebt die Stimmung.</Trauma_Aura_Optimist.stages.0.description>
+
+  <Trauma_Aura_Pessimist.stages.0.label>nahe an jemandem Pessimistischem</Trauma_Aura_Pessimist.stages.0.label>
+  <Trauma_Aura_Pessimist.stages.0.description>Die Nähe zu einem ständig pessimistischen Siedler drückt die Stimmung.</Trauma_Aura_Pessimist.stages.0.description>
+
+</LanguageData>

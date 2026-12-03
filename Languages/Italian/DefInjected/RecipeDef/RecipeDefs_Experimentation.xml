@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+
+  <Trauma_Op_Vivisect.label>praticare una vivisezione</Trauma_Op_Vivisect.label>
+  <Trauma_Op_Vivisect.description>Aprire un soggetto vivo per raccoglierne materiale utilizzabile. Mutila o uccide, e fornisce neutroammina e chemfuel. Il lavoro insegna moltissimo.</Trauma_Op_Vivisect.description>
+  <Trauma_Op_Vivisect.jobString>Vivisezione in corso.</Trauma_Op_Vivisect.jobString>
+
+  <Trauma_Op_Experiment.label>sperimentazione medica</Trauma_Op_Experiment.label>
+  <Trauma_Op_Experiment.description>Condurre esperimenti grossolani su un corpo prigioniero. Insegna moltissimo al chirurgo e lascia il soggetto ferito ma vivo. Ripetibile.</Trauma_Op_Experiment.description>
+  <Trauma_Op_Experiment.jobString>Sperimentazione sul soggetto.</Trauma_Op_Experiment.jobString>
+
+  <Trauma_Op_AcidFace.label>mutilare il volto con l'acido</Trauma_Op_AcidFace.label>
+  <Trauma_Op_AcidFace.description>Bruciare il volto del soggetto con l'acido. Cicatrici permanenti e trauma duraturo.</Trauma_Op_AcidFace.description>
+  <Trauma_Op_AcidFace.jobString>Ustione del volto con l'acido.</Trauma_Op_AcidFace.jobString>
+
+  <Trauma_Op_Cripple.label>storpiare</Trauma_Op_Cripple.label>
+  <Trauma_Op_Cripple.description>Spezzare le gambe del soggetto e lasciarle risaldare storte. Perdita di mobilità duratura e trauma.</Trauma_Op_Cripple.description>
+  <Trauma_Op_Cripple.jobString>Mutilazione delle gambe.</Trauma_Op_Cripple.jobString>
+
+</LanguageData>

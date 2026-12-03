@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+
+  <Trauma_Tolerance_Anxiolytic.label>толерантность к анксиолитикам</Trauma_Tolerance_Anxiolytic.label>
+  <Trauma_Tolerance_Anxiolytic.description>Тело привыкло к анксиолитикам. Каждая доза действует чуть слабее; для того же облегчения требуется больше. Снижается при отмене.</Trauma_Tolerance_Anxiolytic.description>
+
+  <Trauma_Tolerance_Antipsychotic.label>толерантность к антипсихотикам</Trauma_Tolerance_Antipsychotic.label>
+  <Trauma_Tolerance_Antipsychotic.description>Тело привыкло к антипсихотикам. Каждая доза действует чуть слабее; для того же результата требуется больше. Снижается при отмене.</Trauma_Tolerance_Antipsychotic.description>
+
+  <Trauma_Tolerance_Antidepressant.label>толерантность к антидепрессантам</Trauma_Tolerance_Antidepressant.label>
+  <Trauma_Tolerance_Antidepressant.description>Тело привыкло к антидепрессантам. Каждый курс действует чуть слабее; для того же подъёма требуется больше. Снижается при отмене.</Trauma_Tolerance_Antidepressant.description>
+
+  <Trauma_Tolerance_Stabilizer.label>толерантность к стабилизаторам настроения</Trauma_Tolerance_Stabilizer.label>
+  <Trauma_Tolerance_Stabilizer.description>Тело привыкло к стабилизаторам. Каждый курс действует чуть слабее; для того же выравнивания требуется больше. Снижается при отмене.</Trauma_Tolerance_Stabilizer.description>
+
+</LanguageData>

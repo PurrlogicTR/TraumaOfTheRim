@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- 1. PTSD / Trauma de combat -->
+  <Trauma_PTSD.label>戦闘トラウマ</Trauma_PTSD.label>
+  <Trauma_PTSD.description>生き延びられぬはずのものを生き延びたことが残した、深く長く続く傷。心はすでに過ぎ去った脅威を警戒し続ける。突然蘇る記憶、過度の警戒、決して警戒を解こうとしない身体。</Trauma_PTSD.description>
+  <Trauma_PTSD.stages.0.label>新しい</Trauma_PTSD.stages.0.label>
+  <Trauma_PTSD.stages.1.label>根を張った</Trauma_PTSD.stages.1.label>
+  <Trauma_PTSD.stages.2.label>重度</Trauma_PTSD.stages.2.label>
+
+  <!-- 2. Dépression majeure -->
+  <Trauma_Depression.label>大うつ病</Trauma_Depression.label>
+  <Trauma_Depression.description>すべてを覆い尽くす、重く長く続く灰色。気力、喜び、希望が蒸発していく。放置すれば深まり、最悪のときには最も暗いかたちで内へと向かう。</Trauma_Depression.description>
+  <Trauma_Depression.stages.0.label>新しい</Trauma_Depression.stages.0.label>
+  <Trauma_Depression.stages.1.label>根を張った</Trauma_Depression.stages.1.label>
+  <Trauma_Depression.stages.2.label>重度</Trauma_Depression.stages.2.label>
+
+  <!-- 3. Anxiété généralisée -->
+  <Trauma_Anxiety.label>全般性不安</Trauma_Anxiety.label>
+  <Trauma_Anxiety.description>明確な源のない、絶え間ない恐怖の唸り。身体は張りつめたまま、心は最悪のことをぐるぐると巡り続ける。日々背負うには消耗する。</Trauma_Anxiety.description>
+  <Trauma_Anxiety.stages.0.label>新しい</Trauma_Anxiety.stages.0.label>
+  <Trauma_Anxiety.stages.1.label>根を張った</Trauma_Anxiety.stages.1.label>
+  <Trauma_Anxiety.stages.2.label>重度</Trauma_Anxiety.stages.2.label>
+
+  <!-- 4. Trouble panique -->
+  <Trauma_Panic.label>パニック障害</Trauma_Panic.label>
+  <Trauma_Panic.description>前触れもなく襲いかかる、圧倒的な恐怖の波。心臓は暴走し、呼吸は乱れ、世界は逃げたいという欲求だけに縮こまる。発作と発作の合間には、次の発作への恐れ。</Trauma_Panic.description>
+  <Trauma_Panic.stages.0.label>新しい</Trauma_Panic.stages.0.label>
+  <Trauma_Panic.stages.1.label>根を張った</Trauma_Panic.stages.1.label>
+  <Trauma_Panic.stages.2.label>重度</Trauma_Panic.stages.2.label>
+
+  <!-- 5. Paranoïa -->
+  <Trauma_Paranoia.label>偏執</Trauma_Paranoia.label>
+  <Trauma_Paranoia.description>他人が害をなそうとしているという、蝕むような確信。信頼は崩れ、あらゆる仕草が脅威に見え、壁が迫ってくる。孤立がそれを養い、それが孤立を養う。</Trauma_Paranoia.description>
+  <Trauma_Paranoia.stages.0.label>新しい</Trauma_Paranoia.stages.0.label>
+  <Trauma_Paranoia.stages.1.label>根を張った</Trauma_Paranoia.stages.1.label>
+  <Trauma_Paranoia.stages.2.label>重度</Trauma_Paranoia.stages.2.label>
+
+  <!-- 6. Trouble bipolaire -->
+  <Trauma_Bipolar.label>双極性障害</Trauma_Bipolar.label>
+  <Trauma_Bipolar.description>押しつぶすような底と、無謀で抑えの利かない頂のあいだで揺れる気分。底はあらゆる意志を吸い取り、頂は激しく危険に燃える。安定こそが最も保ちがたい。</Trauma_Bipolar.description>
+  <Trauma_Bipolar.stages.0.label>新しい</Trauma_Bipolar.stages.0.label>
+  <Trauma_Bipolar.stages.1.label>根を張った</Trauma_Bipolar.stages.1.label>
+  <Trauma_Bipolar.stages.2.label>重度</Trauma_Bipolar.stages.2.label>
+
+  <!-- 7. Épisodes dissociatifs -->
+  <Trauma_Dissociation.label>解離エピソード</Trauma_Dissociation.label>
+  <Trauma_Dissociation.description>自己が世界から切り離される。音も光景も遠く、非現実的に感じられ、まるで誰か別の者に起きているかのようだ。本人がはるか遠くにいる間も、身体は動き続ける。</Trauma_Dissociation.description>
+  <Trauma_Dissociation.stages.0.label>新しい</Trauma_Dissociation.stages.0.label>
+  <Trauma_Dissociation.stages.1.label>根を張った</Trauma_Dissociation.stages.1.label>
+  <Trauma_Dissociation.stages.2.label>重度</Trauma_Dissociation.stages.2.label>
+
+  <!-- 8. Cauchemars chroniques -->
+  <Trauma_Nightmares.label>慢性的な悪夢</Trauma_Nightmares.label>
+  <Trauma_Nightmares.description>眠りは安らぎをもたらさず、ただ同じ恐怖が夜ごと繰り返されるだけ。疲れ果てて目を覚まし、闇を恐れ、身体は決して本当には回復しない。眠りの悪さが日々の悪さを養い、それがさらに悪い眠りを養う。</Trauma_Nightmares.description>
+  <Trauma_Nightmares.stages.0.label>新しい</Trauma_Nightmares.stages.0.label>
+  <Trauma_Nightmares.stages.1.label>根を張った</Trauma_Nightmares.stages.1.label>
+  <Trauma_Nightmares.stages.2.label>重度</Trauma_Nightmares.stages.2.label>
+
+  <!-- 9. Choc de combat -->
+  <Trauma_CombatShock.label>戦闘ショック</Trauma_CombatShock.label>
+  <Trauma_CombatShock.description>身体にまだ駆け巡る、暴力の生々しい余波。手は震え、耳は鳴り、心はすでに終わった戦いをなお戦い続ける。戦闘がまた始まらない限り、休息と安全とともに薄れていく。</Trauma_CombatShock.description>
+  <Trauma_CombatShock.stages.0.label>落ち着きつつある</Trauma_CombatShock.stages.0.label>
+  <Trauma_CombatShock.stages.1.label>動揺している</Trauma_CombatShock.stages.1.label>
+  <Trauma_CombatShock.stages.2.label>震えている</Trauma_CombatShock.stages.2.label>
+
+  <!-- 10. Terreur du vide -->
+  <Trauma_VoidTerror.label>虚無の恐怖</Trauma_VoidTerror.label>
+  <Trauma_VoidTerror.description>心が決して内に抱えるはずのなかった何かを垣間見たことが残した傷。その形は目の奥に残り続ける。理性は何の避難所も与えず、ありふれた医療ではほとんど手が届かない。</Trauma_VoidTerror.description>
+  <Trauma_VoidTerror.stages.0.label>取り憑かれた</Trauma_VoidTerror.stages.0.label>
+  <Trauma_VoidTerror.stages.1.label>ほどけかけている</Trauma_VoidTerror.stages.1.label>
+  <Trauma_VoidTerror.stages.2.label>壊れた</Trauma_VoidTerror.stages.2.label>
+
+  <!-- 11. Culpabilité du survivant -->
+  <Trauma_SurvivorGuilt.label>生存者の罪悪感</Trauma_SurvivorGuilt.label>
+  <Trauma_SurvivorGuilt.description>他の者が生き残れなかったのに自分は生きたという、耐えがたい重み。静かな時間に彼らの顔がよぎり、答えのない問いを投げかける。時間と他者の気遣いとともに、ゆっくりと和らいでいく。</Trauma_SurvivorGuilt.description>
+  <Trauma_SurvivorGuilt.stages.0.label>新しい</Trauma_SurvivorGuilt.stages.0.label>
+  <Trauma_SurvivorGuilt.stages.1.label>根を張った</Trauma_SurvivorGuilt.stages.1.label>
+  <Trauma_SurvivorGuilt.stages.2.label>重度</Trauma_SurvivorGuilt.stages.2.label>
+
+  <!-- 12. Ferveur destructrice -->
+  <Trauma_Fervor.label>破壊的な熱狂</Trauma_Fervor.label>
+  <Trauma_Fervor.description>限度を超えてしまった燃えるような信念。心は明晰で、正しく、止められないと感じる一方、手は破滅へと伸びる。内側からは苦しみのようには感じられず、それゆえに危険だ。</Trauma_Fervor.description>
+  <Trauma_Fervor.stages.0.label>火がつきかけている</Trauma_Fervor.stages.0.label>
+  <Trauma_Fervor.stages.1.label>燃えている</Trauma_Fervor.stages.1.label>
+  <Trauma_Fervor.stages.2.label>燃え盛っている</Trauma_Fervor.stages.2.label>
+
+</LanguageData>

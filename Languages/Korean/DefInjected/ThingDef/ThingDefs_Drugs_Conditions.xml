@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Trauma_Drug_Antidepressant -->
+  <Trauma_Drug_Antidepressant.label>항우울제</Trauma_Drug_Antidepressant.label>
+  <Trauma_Drug_Antidepressant.description>우울증과 비탄의 무게를 점진적으로 들어 올리는 정신과적 화합물. 그 효과는 분이 아니라 며칠에 걸쳐 느껴집니다. 양극성 기복에 단독으로 쓰면 정착민을 조증 상태로 몰아넣을 수 있습니다.</Trauma_Drug_Antidepressant.description>
+
+  <!-- Trauma_Hediff_AntidepressantActive : déjà dans HediffDefs_Trauma.xml -->
+
+  <!-- Trauma_Drug_Anxiolytic -->
+  <Trauma_Drug_Anxiolytic.label>항불안제</Trauma_Drug_Anxiolytic.label>
+  <Trauma_Drug_Anxiolytic.description>빠르게 작용하는 진정제. 그 순간의 불안과 공황을 잘라내고 전투 트라우마의 과도한 경계심을 누그러뜨립니다. 단순 우울증에는 거의 쓸모가 없으며, 오히려 조용히 악화시킬 수 있습니다.</Trauma_Drug_Anxiolytic.description>
+
+  <!-- Trauma_Drug_Antipsychotic -->
+  <Trauma_Drug_Antipsychotic.label>항정신병제</Trauma_Drug_Antipsychotic.label>
+  <Trauma_Drug_Antipsychotic.description>분열된 정신을 현실에 다시 붙들어 매는 화합물. 편집증, 공허의 공포, 파괴적 광신을 무디게 합니다. 단순한 슬픔에는 거의 효과가 없습니다.</Trauma_Drug_Antipsychotic.description>
+
+  <!-- Trauma_Drug_Stabilizer -->
+  <Trauma_Drug_Stabilizer.label>기분 안정제</Trauma_Drug_Stabilizer.label>
+  <Trauma_Drug_Stabilizer.description>양극성 장애의 고점과 저점을 평탄하게 만드는 서방형 약제. 기분 기복에 맞서는 가장 효과적인 수단입니다. 그 작용은 며칠에 걸쳐 누적됩니다.</Trauma_Drug_Stabilizer.description>
+
+</LanguageData>

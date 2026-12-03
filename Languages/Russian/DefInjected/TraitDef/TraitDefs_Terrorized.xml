@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+
+  <Trauma_Terrorized.degreeDatas.0.label>в ужасе</Trauma_Terrorized.degreeDatas.0.label>
+  <Trauma_Terrorized.degreeDatas.0.description>Что-то в [PAWN_nameDef] поддалось под страхом и так и не выправилось. [PAWN_pronoun] делает, что велят, и почти не создаёт хлопот, но искра ушла: [PAWN_pronoun] проживает дни на замедленном ходу, с пустым взглядом.</Trauma_Terrorized.degreeDatas.0.description>
+
+</LanguageData>

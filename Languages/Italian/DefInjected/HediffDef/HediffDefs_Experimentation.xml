@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+
+  <Trauma_Vivisected.label>vivisezionato</Trauma_Vivisected.label>
+  <Trauma_Vivisected.description>Aperto e prelevato ancora vivo. Ciò che resta funziona a malapena.</Trauma_Vivisected.description>
+
+  <Trauma_AcidScars.label>cicatrici da acido</Trauma_AcidScars.label>
+  <Trauma_AcidScars.description>Il volto è stato corroso dall'acido. Le cicatrici sono permanenti.</Trauma_AcidScars.description>
+
+  <Trauma_Crippled.label>storpiato</Trauma_Crippled.label>
+  <Trauma_Crippled.description>Ossa spezzate di proposito e risaldate storte. La mobilità non torna mai davvero.</Trauma_Crippled.description>
+
+</LanguageData>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+
+  <!-- Psyche Core - 6 wymiarów (Faza 5: PL). -->
+
+  <Psyche_Dimension_Openness.label>otwartość</Psyche_Dimension_Openness.label>
+  <Psyche_Dimension_Openness.description>Otwartość na doświadczenie: wyobraźnia, ciekawość i zamiłowanie do myślenia abstrakcyjnego.</Psyche_Dimension_Openness.description>
+
+  <Psyche_Dimension_Conscientiousness.label>sumienność</Psyche_Dimension_Conscientiousness.label>
+  <Psyche_Dimension_Conscientiousness.description>Sumienność: pracowitość, porządek i samodyscyplina.</Psyche_Dimension_Conscientiousness.description>
+
+  <Psyche_Dimension_Extraversion.label>ekstrawersja</Psyche_Dimension_Extraversion.label>
+  <Psyche_Dimension_Extraversion.description>Ekstrawersja: towarzyskość, pewność siebie i zapał zwrócony ku innym.</Psyche_Dimension_Extraversion.description>
+
+  <Psyche_Dimension_Agreeableness.label>ugodowość</Psyche_Dimension_Agreeableness.label>
+  <Psyche_Dimension_Agreeableness.description>Ugodowość: współczucie, współpraca i pokora.</Psyche_Dimension_Agreeableness.description>
+
+  <Psyche_Dimension_Neuroticism.label>neurotyczność</Psyche_Dimension_Neuroticism.label>
+  <Psyche_Dimension_Neuroticism.description>Neurotyczność: lęk, chwiejność i pesymizm.</Psyche_Dimension_Neuroticism.description>
+
+  <Psyche_Dimension_Wound.label>rana</Psyche_Dimension_Wound.label>
+  <Psyche_Dimension_Wound.description>Rana: zaufanie, poczucie własnej wartości i zakorzenienie. Wymiar, który silnik traumy kształtuje i odczytuje.</Psyche_Dimension_Wound.description>
+
+</LanguageData>

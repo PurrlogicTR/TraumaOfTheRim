@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Trauma_Therapy : métier de thérapeute -->
+  <Trauma_Therapy.labelShort>терапия</Trauma_Therapy.labelShort>
+  <Trauma_Therapy.pawnLabel>терапевт</Trauma_Therapy.pawnLabel>
+  <Trauma_Therapy.gerundLabel>проведение терапии</Trauma_Therapy.gerundLabel>
+  <Trauma_Therapy.description>Проводить сеансы терапии с травмированными колонистами, чтобы облегчить их душевное бремя. Хорошему терапевту нужны и медицинские знания, и социальные навыки.</Trauma_Therapy.description>
+  <Trauma_Therapy.verb>проводить терапию</Trauma_Therapy.verb>
+
+</LanguageData>

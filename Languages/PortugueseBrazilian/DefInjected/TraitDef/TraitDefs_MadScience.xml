@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+
+  <!-- Trauma_MadScience : arco do cirurgiao. degreeDatas na ordem do XML (1/2/3). -->
+  <Trauma_MadScience.degreeDatas.0.label>clínico</Trauma_MadScience.degreeDatas.0.label>
+  <Trauma_MadScience.degreeDatas.0.description>[PAWN_nameDef] já retalhou o bastante para não vacilar mais. O trabalho corre um pouco mais rápido, as trocas ficam um pouco mais frias.</Trauma_MadScience.degreeDatas.0.description>
+
+  <Trauma_MadScience.degreeDatas.1.label>de sangue-frio</Trauma_MadScience.degreeDatas.1.label>
+  <Trauma_MadScience.degreeDatas.1.description>[PAWN_nameDef] já não vê uma pessoa na mesa, apenas um problema a resolver. Mãos firmes, nervos sólidos, e uma frieza que os outros percebem.</Trauma_MadScience.degreeDatas.1.description>
+
+  <Trauma_MadScience.degreeDatas.2.label>desequilibrado</Trauma_MadScience.degreeDatas.2.label>
+  <Trauma_MadScience.degreeDatas.2.description>[PAWN_nameDef] é brilhante com o bisturi, e já não está de todo presente. O trabalho é a única coisa que ainda faz sentido para [PAWN_objective].</Trauma_MadScience.degreeDatas.2.description>
+
+</LanguageData>

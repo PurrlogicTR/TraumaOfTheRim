@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Aba "Psique" da ficha do colono (labelKey da ITab). -->
+  <Trauma_TabPsyche>Psique</Trauma_TabPsyche>
+
+  <!-- Farmacologia: rotulos da dica de stats dos remedios psiquiatricos. -->
+  <Trauma_PsychiatricAction>Ação psiquiátrica</Trauma_PsychiatricAction>
+  <Trauma_PsychiatricActionDesc>Este medicamento atua sobre transtornos psiquiátricos. Seu efeito depende do que o paciente sofre: alivia algumas condições e pode agravar outras. Consulte cada condição para saber quais remédios ajudam ou prejudicam.</Trauma_PsychiatricActionDesc>
+
+  <!-- Alerta de surto iminente + incidente de crise. Chaves consumidas pelo C# (Alert, IncidentWorker). -->
+  <Trauma_AlertBreakImminent>Surto mental iminente</Trauma_AlertBreakImminent>
+  <Trauma_AlertBreakImminentDesc>{0} está à beira de um colapso provocado pelo trauma.</Trauma_AlertBreakImminentDesc>
+  <Trauma_CrisisReason>O trauma de {0} ressurge com violência.</Trauma_CrisisReason>
+  <Trauma_CalmAttempt>Tentar acalmar</Trauma_CalmAttempt>
+  <Trauma_HadTherapyLabel>teve uma sessão de terapia</Trauma_HadTherapyLabel>
+
+  <!-- Strings de UI da aba Psique (TraumaCardUtility) -->
+  <Trauma_UI_NoConditions>Nenhuma condição mental ativa.</Trauma_UI_NoConditions>
+  <Trauma_UI_MoreInfo>Mais informações</Trauma_UI_MoreInfo>
+  <Trauma_UI_Severity>Gravidade </Trauma_UI_Severity>
+  <Trauma_UI_HardensIn>  -  cristaliza em ~</Trauma_UI_HardensIn>
+  <Trauma_UI_Days>d</Trauma_UI_Days>
+  <Trauma_UI_HelpedBy>Aliviado por</Trauma_UI_HelpedBy>
+  <Trauma_UI_WorsenedBy>Agravado por</Trauma_UI_WorsenedBy>
+  <Trauma_UI_DetailSeverity>Gravidade: </Trauma_UI_DetailSeverity>
+  <Trauma_UI_DetailHardensIn>Cristaliza em um traço permanente em ~</Trauma_UI_DetailHardensIn>
+  <Trauma_UI_DetailHardensSuffix> dias sem tratamento.</Trauma_UI_DetailHardensSuffix>
+
+  <!-- Cartas de emergencia de uma condicao (modelo causal) -->
+  <Trauma_Letter_Label>Trauma psíquico: {0}</Trauma_Letter_Label>
+  <Trauma_Letter_Text>{0} {1}. {2} está criando raízes.</Trauma_Letter_Text>
+  <Trauma_Cause_NearDeath>roçou a morte</Trauma_Cause_NearDeath>
+  <Trauma_Cause_Loss>não consegue superar a perda de alguém próximo</Trauma_Cause_Loss>
+  <Trauma_Cause_Misery>afunda após dias de desespero</Trauma_Cause_Misery>
+  <Trauma_Cause_Stress>desmorona sob uma tensão que não cessa</Trauma_Cause_Stress>
+  <Trauma_Cause_Social>se fecha na desconfiança</Trauma_Cause_Social>
+
+  <!-- Necessidade de estabilidade psiquica (aba Necessidades) -->
+  <Trauma_Need_Stability_Breakdown>Pressão crescente - desespero {0}, tensão {1}, desconfiança {2}</Trauma_Need_Stability_Breakdown>
+
+  <!-- Personalidade (Modulo B): eixos, polos, bloco da aba Psique, notificacao de mudanca -->
+  <Trauma_Pers_Header>Personalidade</Trauma_Pers_Header>
+  <Trauma_Pers_Balanced>equilibrado</Trauma_Pers_Balanced>
+  <Trauma_Pers_Pending>Lendo a personalidade...</Trauma_Pers_Pending>
+
+  <Trauma_Pers_Resilience>Resiliência</Trauma_Pers_Resilience>
+  <Trauma_Pers_Resilience_Neg>Frágil</Trauma_Pers_Resilience_Neg>
+  <Trauma_Pers_Resilience_Pos>Endurecido</Trauma_Pers_Resilience_Pos>
+
+  <Trauma_Pers_Temperament>Temperamento</Trauma_Pers_Temperament>
+  <Trauma_Pers_Temperament_Neg>Calmo</Trauma_Pers_Temperament_Neg>
+  <Trauma_Pers_Temperament_Pos>Esquentado</Trauma_Pers_Temperament_Pos>
+
+  <Trauma_Pers_Sociability>Sociabilidade</Trauma_Pers_Sociability>
+  <Trauma_Pers_Sociability_Neg>Solitário</Trauma_Pers_Sociability_Neg>
+  <Trauma_Pers_Sociability_Pos>Sociável</Trauma_Pers_Sociability_Pos>
+
+  <Trauma_Pers_Optimism>Otimismo</Trauma_Pers_Optimism>
+  <Trauma_Pers_Optimism_Neg>Pessimista</Trauma_Pers_Optimism_Neg>
+  <Trauma_Pers_Optimism_Pos>Otimista</Trauma_Pers_Optimism_Pos>
+
+  <Trauma_Personality_Shift>{0} mudou: {1}.</Trauma_Personality_Shift>
+
+  <!-- Dimensoes psicologicas (Modulo C): tags + resumo de compatibilidade -->
+  <Trauma_Psy_Empathy>Empatia</Trauma_Psy_Empathy>
+  <Trauma_Psy_Honesty>Honestidade</Trauma_Psy_Honesty>
+  <Trauma_Psy_Ambition>Ambição</Trauma_Psy_Ambition>
+  <Trauma_Psy_Empathy_Pos>Compassivo</Trauma_Psy_Empathy_Pos>
+  <Trauma_Psy_Empathy_Neg>Brutal</Trauma_Psy_Empathy_Neg>
+  <Trauma_Psy_Honesty_Pos>Honesto</Trauma_Psy_Honesty_Pos>
+  <Trauma_Psy_Honesty_Neg>Manipulador</Trauma_Psy_Honesty_Neg>
+  <Trauma_Psy_Ambition_Pos>Ambicioso</Trauma_Psy_Ambition_Pos>
+  <Trauma_Psy_Ambition_Neg>Despreocupado</Trauma_Psy_Ambition_Neg>
+  <Trauma_Psy_Tags>Psique:</Trauma_Psy_Tags>
+  <Trauma_Psy_Affinity>Se entende com {0}</Trauma_Psy_Affinity>
+  <Trauma_Psy_Clash>Entra em conflito com {0}</Trauma_Psy_Clash>
+
+  <!-- Modulo D: arco do cirurgiao Cientista Louco -->
+  <Trauma_MadScience_LetterLabel>{0} mudou</Trauma_MadScience_LetterLabel>
+  <Trauma_MadScience_LetterText>As operações deixam sua marca em {0}. Mãos mais firmes, e um coração mais frio.</Trauma_MadScience_LetterText>
+  <Trauma_MadScience_BreakReason>{0} se perde por um instante.</Trauma_MadScience_BreakReason>
+  <Trauma_MadScience_Mastery>Maestria do cirurgião</Trauma_MadScience_Mastery>
+  <Trauma_MadScience_OpsLine>Operações: {0}</Trauma_MadScience_OpsLine>
+  <Trauma_MadScience_Tier1>Clínico</Trauma_MadScience_Tier1>
+  <Trauma_MadScience_Tier2>Sangue-frio</Trauma_MadScience_Tier2>
+  <Trauma_MadScience_Tier3>Desequilibrado</Trauma_MadScience_Tier3>
+
+  <!-- Modulo D (Slice 2): condicionamento -->
+  <Trauma_Terrorized_LetterLabel>{0} está aterrorizado</Trauma_Terrorized_LetterLabel>
+  <Trauma_Terrorized_LetterText>{0} foi quebrado por um terror prolongado. Submisso agora, e lento, e nunca de todo presente.</Trauma_Terrorized_LetterText>
+
+  <!-- Camada de personalidade (Psique): abas, alerta de sobreposicao com o Rimpsyche, strings de UI -->
+  <Trauma_Tab_Personality>Personalidade</Trauma_Tab_Personality>
+  <Trauma_Tab_Conditions>Condições</Trauma_Tab_Conditions>
+  <Trauma_AlertRimpsyche>Dois sistemas de personalidade</Trauma_AlertRimpsyche>
+  <Trauma_AlertRimpsycheDesc>O Rimpsyche está ativo junto com a camada de personalidade do Trauma of the Rim. Os dois sistemas moldam seus colonos ao mesmo tempo, o que pode parecer redundante. Para evitar a sobreposição, desative a camada de personalidade do Trauma of the Rim nas opções do mod.</Trauma_AlertRimpsycheDesc>
+  <Psyche_UI_NotableTraits>Traços marcantes</Psyche_UI_NotableTraits>
+  <Psyche_UI_Balanced>equilibrado</Psyche_UI_Balanced>
+  <Psyche_UI_Int_Slight>um pouco</Psyche_UI_Int_Slight>
+  <Psyche_UI_Int_Moderate>moderadamente</Psyche_UI_Int_Moderate>
+  <Psyche_UI_Int_Marked>muito</Psyche_UI_Int_Marked>
+  <Psyche_UI_Int_Extreme>extremamente</Psyche_UI_Int_Extreme>
+
+</LanguageData>

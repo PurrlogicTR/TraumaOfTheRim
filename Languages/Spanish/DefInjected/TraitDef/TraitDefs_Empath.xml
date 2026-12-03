@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Trauma_Empath : trait de personnalité normal, meilleur thérapeute -->
+  <Trauma_Empath.degreeDatas.0.label>empático</Trauma_Empath.degreeDatas.0.label>
+  <Trauma_Empath.degreeDatas.0.description>[PAWN_nameDef] lee a los demás con facilidad y carga con su dolor sin quebrarse. Un don natural para reparar las mentes, y algo más firme bajo presión.</Trauma_Empath.degreeDatas.0.description>
+
+</LanguageData>

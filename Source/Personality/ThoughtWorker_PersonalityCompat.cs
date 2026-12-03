@@ -14,14 +14,7 @@ namespace TraumaOfTheRim
             if (!TraumaMod.Settings.enablePersonality) return false;
             if (!PersonalityModulation.IsSubject(pawn) || !PersonalityModulation.IsSubject(other)) return false;
 
-            GameComponent_TraumaWatcher watcher = GameComponent_TraumaWatcher.Get();
-            if (watcher == null) return false;
-
-            PersonalityProfile a = watcher.GetProfile(pawn);
-            PersonalityProfile b = watcher.GetProfile(other);
-            if (a == null || b == null) return false;
-
-            int stage = PersonalityCompat.StageFor(PersonalityCompat.Score(a, b));
+            int stage = PersonalityCompat.StageFor(PersonalityCompat.Score(pawn, other));
             return stage < 0 ? (ThoughtState)false : ThoughtState.ActiveAtStage(stage);
         }
     }

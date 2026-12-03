@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+
+  <!-- Psyche Core - 35 个节点 (Phase 5：简体中文)。label + 低/高两极。 -->
+
+  <Psyche_Node_Talkativeness.label>健谈度</Psyche_Node_Talkativeness.label>
+  <Psyche_Node_Talkativeness.lowLabel>寡言</Psyche_Node_Talkativeness.lowLabel>
+  <Psyche_Node_Talkativeness.highLabel>健谈</Psyche_Node_Talkativeness.highLabel>
+
+  <Psyche_Node_Tact.label>圆融</Psyche_Node_Tact.label>
+  <Psyche_Node_Tact.lowLabel>直白刺人</Psyche_Node_Tact.lowLabel>
+  <Psyche_Node_Tact.highLabel>八面玲珑</Psyche_Node_Tact.highLabel>
+
+  <Psyche_Node_Presence.label>存在感</Psyche_Node_Presence.label>
+  <Psyche_Node_Presence.lowLabel>不起眼</Psyche_Node_Presence.lowLabel>
+  <Psyche_Node_Presence.highLabel>富有魅力</Psyche_Node_Presence.highLabel>
+
+  <Psyche_Node_Dominance.label>支配欲</Psyche_Node_Dominance.label>
+  <Psyche_Node_Dominance.lowLabel>顺从</Psyche_Node_Dominance.lowLabel>
+  <Psyche_Node_Dominance.highLabel>专横</Psyche_Node_Dominance.highLabel>
+
+  <Psyche_Node_Warmth.label>亲和</Psyche_Node_Warmth.label>
+  <Psyche_Node_Warmth.lowLabel>疏离</Psyche_Node_Warmth.lowLabel>
+  <Psyche_Node_Warmth.highLabel>温暖</Psyche_Node_Warmth.highLabel>
+
+  <Psyche_Node_Loyalty.label>忠诚</Psyche_Node_Loyalty.label>
+  <Psyche_Node_Loyalty.lowLabel>善变</Psyche_Node_Loyalty.lowLabel>
+  <Psyche_Node_Loyalty.highLabel>忠贞不渝</Psyche_Node_Loyalty.highLabel>
+
+  <Psyche_Node_Industriousness.label>勤勉</Psyche_Node_Industriousness.label>
+  <Psyche_Node_Industriousness.lowLabel>懒散</Psyche_Node_Industriousness.lowLabel>
+  <Psyche_Node_Industriousness.highLabel>拼命</Psyche_Node_Industriousness.highLabel>
+
+  <Psyche_Node_Organization.label>条理性</Psyche_Node_Organization.label>
+  <Psyche_Node_Organization.lowLabel>混乱</Psyche_Node_Organization.lowLabel>
+  <Psyche_Node_Organization.highLabel>井井有条</Psyche_Node_Organization.highLabel>
+
+  <Psyche_Node_Focus.label>专注</Psyche_Node_Focus.label>
+  <Psyche_Node_Focus.lowLabel>心神涣散</Psyche_Node_Focus.lowLabel>
+  <Psyche_Node_Focus.highLabel>专心致志</Psyche_Node_Focus.highLabel>
+
+  <Psyche_Node_Perseverance.label>坚持</Psyche_Node_Perseverance.label>
+  <Psyche_Node_Perseverance.lowLabel>半途而废</Psyche_Node_Perseverance.lowLabel>
+  <Psyche_Node_Perseverance.highLabel>坚韧不拔</Psyche_Node_Perseverance.highLabel>
+
+  <Psyche_Node_Ambition.label>野心</Psyche_Node_Ambition.label>
+  <Psyche_Node_Ambition.lowLabel>随遇而安</Psyche_Node_Ambition.lowLabel>
+  <Psyche_Node_Ambition.highLabel>雄心勃勃</Psyche_Node_Ambition.highLabel>
+
+  <Psyche_Node_Boldness.label>胆识</Psyche_Node_Boldness.label>
+  <Psyche_Node_Boldness.lowLabel>谨慎</Psyche_Node_Boldness.lowLabel>
+  <Psyche_Node_Boldness.highLabel>大胆</Psyche_Node_Boldness.highLabel>
+
+  <Psyche_Node_Inventiveness.label>创造力</Psyche_Node_Inventiveness.label>
+  <Psyche_Node_Inventiveness.lowLabel>务实</Psyche_Node_Inventiveness.lowLabel>
+  <Psyche_Node_Inventiveness.highLabel>富有创意</Psyche_Node_Inventiveness.highLabel>
+
+  <Psyche_Node_Deliberation.label>深思</Psyche_Node_Deliberation.label>
+  <Psyche_Node_Deliberation.lowLabel>冲动</Psyche_Node_Deliberation.lowLabel>
+  <Psyche_Node_Deliberation.highLabel>深思熟虑</Psyche_Node_Deliberation.highLabel>
+
+  <Psyche_Node_Optimism.label>乐观</Psyche_Node_Optimism.label>
+  <Psyche_Node_Optimism.lowLabel>阴郁</Psyche_Node_Optimism.lowLabel>
+  <Psyche_Node_Optimism.highLabel>开朗</Psyche_Node_Optimism.highLabel>
+
+  <Psyche_Node_Stability.label>稳定</Psyche_Node_Stability.label>
+  <Psyche_Node_Stability.lowLabel>不稳定</Psyche_Node_Stability.lowLabel>
+  <Psyche_Node_Stability.highLabel>稳如磐石</Psyche_Node_Stability.highLabel>
+
+  <Psyche_Node_Tension.label>紧绷</Psyche_Node_Tension.label>
+  <Psyche_Node_Tension.lowLabel>放松</Psyche_Node_Tension.lowLabel>
+  <Psyche_Node_Tension.highLabel>绷紧</Psyche_Node_Tension.highLabel>
+
+  <Psyche_Node_Irritability.label>易怒度</Psyche_Node_Irritability.label>
+  <Psyche_Node_Irritability.lowLabel>沉稳</Psyche_Node_Irritability.lowLabel>
+  <Psyche_Node_Irritability.highLabel>一点就着</Psyche_Node_Irritability.highLabel>
+
+  <Psyche_Node_Spontaneity.label>随性</Psyche_Node_Spontaneity.label>
+  <Psyche_Node_Spontaneity.lowLabel>克制</Psyche_Node_Spontaneity.lowLabel>
+  <Psyche_Node_Spontaneity.highLabel>随性而为</Psyche_Node_Spontaneity.highLabel>
+
+  <Psyche_Node_Compassion.label>同情心</Psyche_Node_Compassion.label>
+  <Psyche_Node_Compassion.lowLabel>冷酷</Psyche_Node_Compassion.lowLabel>
+  <Psyche_Node_Compassion.highLabel>富有同情</Psyche_Node_Compassion.highLabel>
+
+  <Psyche_Node_Morality.label>道德感</Psyche_Node_Morality.label>
+  <Psyche_Node_Morality.lowLabel>不择手段</Psyche_Node_Morality.lowLabel>
+  <Psyche_Node_Morality.highLabel>正直</Psyche_Node_Morality.highLabel>
+
+  <Psyche_Node_Honesty.label>坦诚</Psyche_Node_Honesty.label>
+  <Psyche_Node_Honesty.lowLabel>工于心计</Psyche_Node_Honesty.lowLabel>
+  <Psyche_Node_Honesty.highLabel>直率</Psyche_Node_Honesty.highLabel>
+
+  <Psyche_Node_Selfishness.label>自私</Psyche_Node_Selfishness.label>
+  <Psyche_Node_Selfishness.lowLabel>无私</Psyche_Node_Selfishness.lowLabel>
+  <Psyche_Node_Selfishness.highLabel>利己</Psyche_Node_Selfishness.highLabel>
+
+  <Psyche_Node_Bravery.label>勇气</Psyche_Node_Bravery.label>
+  <Psyche_Node_Bravery.lowLabel>胆怯</Psyche_Node_Bravery.lowLabel>
+  <Psyche_Node_Bravery.highLabel>勇敢</Psyche_Node_Bravery.highLabel>
+
+  <Psyche_Node_Aggression.label>攻击性</Psyche_Node_Aggression.label>
+  <Psyche_Node_Aggression.lowLabel>平和</Psyche_Node_Aggression.lowLabel>
+  <Psyche_Node_Aggression.highLabel>好斗</Psyche_Node_Aggression.highLabel>
+
+  <Psyche_Node_Composure.label>沉着</Psyche_Node_Composure.label>
+  <Psyche_Node_Composure.lowLabel>易慌乱</Psyche_Node_Composure.lowLabel>
+  <Psyche_Node_Composure.highLabel>泰然自若</Psyche_Node_Composure.highLabel>
+
+  <Psyche_Node_Distrust.label>猜疑</Psyche_Node_Distrust.label>
+  <Psyche_Node_Distrust.lowLabel>天真</Psyche_Node_Distrust.lowLabel>
+  <Psyche_Node_Distrust.highLabel>疑神疑鬼</Psyche_Node_Distrust.highLabel>
+
+  <Psyche_Node_SelfWorth.label>自我价值感</Psyche_Node_SelfWorth.label>
+  <Psyche_Node_SelfWorth.lowLabel>支离破碎</Psyche_Node_SelfWorth.lowLabel>
+  <Psyche_Node_SelfWorth.highLabel>自信笃定</Psyche_Node_SelfWorth.highLabel>
+
+  <Psyche_Node_Detachment.label>抽离</Psyche_Node_Detachment.label>
+  <Psyche_Node_Detachment.lowLabel>临在</Psyche_Node_Detachment.lowLabel>
+  <Psyche_Node_Detachment.highLabel>解离</Psyche_Node_Detachment.highLabel>
+
+  <Psyche_Node_GuiltProneness.label>内疚倾向</Psyche_Node_GuiltProneness.label>
+  <Psyche_Node_GuiltProneness.lowLabel>毫不动摇</Psyche_Node_GuiltProneness.lowLabel>
+  <Psyche_Node_GuiltProneness.highLabel>饱受煎熬</Psyche_Node_GuiltProneness.highLabel>
+
+  <Psyche_Node_ShockVulnerability.label>受创敏感度</Psyche_Node_ShockVulnerability.label>
+  <Psyche_Node_ShockVulnerability.lowLabel>坚甲护身</Psyche_Node_ShockVulnerability.lowLabel>
+  <Psyche_Node_ShockVulnerability.highLabel>脆弱难当</Psyche_Node_ShockVulnerability.highLabel>
+
+  <Psyche_Node_ShockResistance.label>抗创力</Psyche_Node_ShockResistance.label>
+  <Psyche_Node_ShockResistance.lowLabel>脆弱</Psyche_Node_ShockResistance.lowLabel>
+  <Psyche_Node_ShockResistance.highLabel>坚忍</Psyche_Node_ShockResistance.highLabel>
+
+  <Psyche_Node_Repression.label>压抑</Psyche_Node_Repression.label>
+  <Psyche_Node_Repression.lowLabel>外露</Psyche_Node_Repression.lowLabel>
+  <Psyche_Node_Repression.highLabel>压抑内敛</Psyche_Node_Repression.highLabel>
+
+  <Psyche_Node_FightOrFlight.label>战或逃</Psyche_Node_FightOrFlight.label>
+  <Psyche_Node_FightOrFlight.lowLabel>逃</Psyche_Node_FightOrFlight.lowLabel>
+  <Psyche_Node_FightOrFlight.highLabel>战</Psyche_Node_FightOrFlight.highLabel>
+
+  <Psyche_Node_Rumination.label>反刍</Psyche_Node_Rumination.label>
+  <Psyche_Node_Rumination.lowLabel>向前看</Psyche_Node_Rumination.lowLabel>
+  <Psyche_Node_Rumination.highLabel>耿耿于怀</Psyche_Node_Rumination.highLabel>
+
+</LanguageData>

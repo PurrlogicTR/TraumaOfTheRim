@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Trauma_PsychCrisis : événement storyteller -->
+  <Trauma_PsychCrisis.label>心理危机</Trauma_PsychCrisis.label>
+  <Trauma_PsychCrisis.letterLabel>心理危机</Trauma_PsychCrisis.letterLabel>
+  <Trauma_PsychCrisis.letterText>过去的重负追上了 {PAWN_labelShort}。一场危机在殖民地中爆发。</Trauma_PsychCrisis.letterText>
+
+</LanguageData>
