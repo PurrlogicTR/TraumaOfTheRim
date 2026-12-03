@@ -2,6 +2,7 @@ using System.Collections.Generic;
 using System.Linq;
 using Psyche;
 using RimWorld;
+using TraumaOfTheRim.Core;
 using UnityEngine;
 using Verse;
 using Verse.AI;
@@ -305,6 +306,22 @@ namespace TraumaOfTheRim
 
             comp.GrantExternalResilience();
             OnTherapy(p);
+        }
+
+        // API publique optionnelle lue par Purpose of the Rim par reflexion.
+        // Un cauchemar ajoute des jours a la jauge de stress, comme une crise mentale :
+        // l'anxiete n'emerge qu'au passage horaire suivant, si le seuil est franchi.
+        public void AddExternalStress(Pawn p, float stressAmount)
+        {
+            float days = TraumaExternalStressPolicy.ClampDays(stressAmount);
+            if (days <= 0f || !TraumaTriggers.IsEligible(p)) return;
+
+            if (!gauges.TryGetValue(p, out GaugeSet g))
+            {
+                g = new GaugeSet();
+                gauges[p] = g;
+            }
+            g.stress += days;
         }
 
         private static Hediff ActiveAcquiredCondition(Pawn p)

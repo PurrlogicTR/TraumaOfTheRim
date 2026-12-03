@@ -210,3 +210,44 @@ sans namespace).
   multijoueur).
 - **Stabilité** : `PsycheApi.Version` et les defNames du Core ne changent pas après
   publication.
+
+---
+
+## 9. Hooks Trauma par réflexion (sans dépendance)
+
+Deux méthodes publiques d'instance de `TraumaOfTheRim.GameComponent_TraumaWatcher`
+permettent à un mod tiers d'agir sur la boucle de trauma sans référencer la DLL.
+*Purpose of the Rim* les appelle ainsi (`Source/Compat/TraumaBridge.cs`).
+
+```csharp
+Type t = GenTypes.GetTypeInAnyAssembly("TraumaOfTheRim.GameComponent_TraumaWatcher");
+object watcher = Current.Game.components.FirstOrDefault(c => t.IsInstanceOfType(c));
+
+// void AddExternalStress(Pawn p, float stressAmount)
+t.GetMethod("AddExternalStress").Invoke(watcher, new object[] { pawn, 2.0f });
+
+// void GrantExternalResilience(Pawn p)
+t.GetMethod("GrantExternalResilience").Invoke(watcher, new object[] { pawn });
+```
+
+### `AddExternalStress(Pawn p, float stressAmount)`
+
+- `stressAmount` est en **jours** de stress, ajoutés à la jauge de stress du colon : la
+  même jauge que les besoins vitaux bas et les crises mentales (1,5 jour par crise).
+- Borné à **3 jours par appel** (`TraumaExternalStressPolicy.MaxDaysPerCall`). Une valeur
+  nulle, négative ou `NaN` ne fait rien.
+- Rien n'apparaît tout de suite : l'anxiété n'émerge qu'au passage horaire suivant du
+  watcher, si la jauge a franchi le seuil de la condition. Hors pression, la jauge retombe
+  d'un demi-jour par jour.
+- Ignoré si le pion n'est pas éligible au trauma acquis : colon, humanlike charnel, adulte,
+  vivant.
+
+### `GrantExternalResilience(Pawn p)`
+
+- Soutient une récupération **en cours** : sans condition acquise active, l'appel ne fait
+  rien.
+- Effet d'une séance de thérapie réussie, sans thérapeute ni cooldown : sévérité de la
+  condition −0,12 (retirée si elle tombe à zéro), récupération naturelle doublée pendant
+  4 jours, et la dérive de personnalité d'une thérapie (Estime de soi +0,03, Ancrage +0,03).
+
+Les deux noms et signatures sont figés : pas de surcharge, la résolution se fait par nom.
