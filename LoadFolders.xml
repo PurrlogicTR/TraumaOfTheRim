@@ -4,11 +4,21 @@
   Controle quels dossiers RimWorld charge selon la version du jeu et les mods actifs.
   Sans ce fichier, RimWorld charge le dossier "<version>/" s'il existe, sinon la racine.
 
+  La racine porte tout le contenu commun (Defs, Patches, Languages, Textures) et
+  AUCUNE DLL : chaque version du jeu a la sienne, 1.6/Assemblies (net472, Harmony 2)
+  et 1.7/Assemblies (net10.0, Harmony 3). Sans entree v1.7 explicite, le jeu 1.7
+  chargerait les dossiers de la 1.6.
+
   "/" = la racine du mod. Les chemins sont relatifs a la racine du mod.
   IfModActive = ne charge ce dossier que si le mod liste (par packageId) est actif.
 -->
 <loadFolders>
   <v1.6>
     <li>/</li>
+    <li>1.6</li>
   </v1.6>
+  <v1.7>
+    <li>/</li>
+    <li>1.7</li>
+  </v1.7>
 </loadFolders>
