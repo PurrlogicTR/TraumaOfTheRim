@@ -1,17 +1,21 @@
 <Project Sdk="Microsoft.NET.Sdk">
 
   <PropertyGroup>
-    <!-- RimWorld 1.6 tourne sur .NET Framework 4.7.2. Ne pas changer. -->
-    <TargetFramework>net472</TargetFramework>
-    <LangVersion>latest</LangVersion>
+    <!-- RimWorld 1.7 runs on .NET 10 (Waylith engine). This project needs the .NET 10 SDK;
+         without it, Build/build-1.7.ps1 compiles the same DLL with an older SDK's compiler.
+         The 1.6 build (net472, Harmony 2) lives in Build/1.6. -->
+    <TargetFramework>net10.0</TargetFramework>
+    <!-- C# 12: the language level the fallback compiler (SDK 8) also knows. -->
+    <LangVersion>12</LangVersion>
+    <Nullable>disable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
 
     <!-- Nom de la DLL finale -->
     <AssemblyName>TraumaOfTheRim</AssemblyName>
     <RootNamespace>TraumaOfTheRim</RootNamespace>
 
-    <!-- Le jeu charge les DLL depuis le dossier Assemblies du mod.
-         Le .csproj est dans Source/, on remonte d'un cran. -->
-    <OutputPath>..\Assemblies\</OutputPath>
+    <!-- Le jeu charge la DLL depuis le dossier de version du mod (cf. LoadFolders.xml). -->
+    <OutputPath>..\1.7\Assemblies\</OutputPath>
     <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
     <AppendRuntimeIdentifierToOutputPath>false</AppendRuntimeIdentifierToOutputPath>
 
@@ -23,26 +27,31 @@
     <!-- Pas de .deps.json ni de refs copiees a cote de la DLL -->
     <GenerateDependencyFile>false</GenerateDependencyFile>
     <CopyLocalLockFileAssemblies>false</CopyLocalLockFileAssemblies>
+
+    <!-- Surchargeable : -p:RimWorldDir=... -p:HarmonyDir=... -->
+    <RimWorldDir Condition="'$(RimWorldDir)' == ''">C:\Program Files (x86)\Steam\steamapps\common\RimWorld</RimWorldDir>
+    <HarmonyDir Condition="'$(HarmonyDir)' == ''">$(RimWorldDir)\..\..\workshop\content\294100\2009463077\1.7\Assemblies</HarmonyDir>
   </PropertyGroup>
 
+  <!-- On compile contre le jeu installe et le mod Harmony (Harmony 3), sans jamais les
+       copier dans la sortie. Plus aucune DLL Unity : UnityStubs fournit UnityEngine. -->
   <ItemGroup>
-    <!-- Reference assemblies de RimWorld 1.6 (signatures seules, code strippe).
-         Verifie la derniere 1.6.x stable sur nuget.org avant de figer la version. -->
-    <PackageReference Include="Krafs.Rimworld.Ref" Version="1.6.4850">
-      <PrivateAssets>all</PrivateAssets>
-    </PackageReference>
-
-    <!-- Harmony : on compile contre, mais on n'embarque PAS 0Harmony.dll.
-         Le mod Harmony du Workshop (id 2009463077, declare en dependance dans
-         About.xml) la fournit au runtime. Embarquer une copie casse les autres mods. -->
-    <PackageReference Include="Lib.Harmony" Version="2.4.2" ExcludeAssets="runtime">
+    <Reference Include="Assembly-CSharp">
+      <HintPath>$(RimWorldDir)\Assembly-CSharp.dll</HintPath>
       <Private>false</Private>
-    </PackageReference>
-
-    <!-- Permet a un SDK .NET recent de builder net472 sans .NET Framework installe. -->
-    <PackageReference Include="Microsoft.NETFramework.ReferenceAssemblies" Version="1.0.3">
-      <PrivateAssets>all</PrivateAssets>
-    </PackageReference>
+    </Reference>
+    <Reference Include="UnityStubs">
+      <HintPath>$(RimWorldDir)\UnityStubs.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="Waylith">
+      <HintPath>$(RimWorldDir)\Waylith.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="0Harmony">
+      <HintPath>$(HarmonyDir)\0Harmony.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
   </ItemGroup>
 
 </Project>
