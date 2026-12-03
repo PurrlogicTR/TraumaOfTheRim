@@ -1,3 +1,4 @@
+using System;
 using HarmonyLib;
 using Psyche;
 using TraumaOfTheRim.Core;
@@ -78,7 +79,22 @@ namespace TraumaOfTheRim
         {
             // Id unique et stable, convention auteur.nommod.
             var harmony = new Harmony("fandeline.traumaoftherim");
-            harmony.PatchAll();
+
+            // Une classe de patch a la fois : si une cible a change dans une version du
+            // jeu, ce patch-la echoue avec une erreur nommee et les autres s'appliquent.
+            // (PatchAll() sans argument est obsolete en Harmony 3.)
+            foreach (Type type in AccessTools.GetTypesFromAssembly(typeof(HarmonyInit).Assembly))
+            {
+                if (!type.IsDefined(typeof(HarmonyPatch), false)) continue;
+                try
+                {
+                    harmony.CreateClassProcessor(type).Patch();
+                }
+                catch (Exception e)
+                {
+                    Log.Error($"[Trauma of the Rim] Harmony patch {type.Name} failed: {e}");
+                }
+            }
 
             // Bind le master-switch du Core Psyche sur le toggle de personnalite : les
             // effets de stat et le multiplicateur d'humeur respectent enablePersonality.
