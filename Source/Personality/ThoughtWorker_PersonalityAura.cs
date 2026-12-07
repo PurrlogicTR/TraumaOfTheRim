@@ -23,13 +23,13 @@ namespace TraumaOfTheRim
 
             foreach (Pawn other in p.Map.mapPawns.FreeColonistsSpawned)
             {
-                if (other == p || !PersonalityModulation.IsSubject(other)) continue;
+                if (other == p) continue;
+                // Sortie la moins chere d'abord : la distance avant le sujet et la lecture du node.
+                if (p.Position.DistanceToSquared(other.Position) > RadiusSq) continue;
+                if (!PersonalityModulation.IsSubject(other)) continue;
                 if (PersonalityModulation.Pole(other.Node(TraumaPsycheDefOf.Psyche_Node_Optimism)) != SourcePole) continue;
 
-                if (p.Position.DistanceToSquared(other.Position) <= RadiusSq)
-                {
-                    return ThoughtState.ActiveAtStage(0);
-                }
+                return ThoughtState.ActiveAtStage(0);
             }
             return false;
         }
