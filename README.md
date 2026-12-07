@@ -1,5 +1,7 @@
 # Trauma of the Rim
 
+![](About/Preview.png)
+
 A passive mental-health layer for RimWorld 1.6 and 1.7. Most conditions recover through
 normal life and supportive relationships. Recurrent severe episodes can leave a
 lasting trait, while therapy and medication remain optional safeguards. Built
