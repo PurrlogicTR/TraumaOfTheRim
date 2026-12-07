@@ -11,9 +11,10 @@
        Doit correspondre a l'id Harmony et au RootNamespace du projet C#. -->
   <packageId>fandeline.traumaoftherim</packageId>
 
-  <!-- Versions majeures du jeu supportees. 1.6 = RimWorld 1.6 / Odyssey -->
+  <!-- Versions majeures du jeu supportees. 1.6 = RimWorld 1.6 / Odyssey, 1.7 = Waylith / .NET 10 / Harmony 3 -->
   <supportedVersions>
     <li>1.6</li>
+    <li>1.7</li>
   </supportedVersions>
 
   <!-- Description affichee dans le jeu et sur le Workshop. Le HTML basique passe. -->

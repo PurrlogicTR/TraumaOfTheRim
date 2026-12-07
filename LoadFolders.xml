@@ -1,14 +1,19 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!--
-  LoadFolders.xml (a la racine du mod, optionnel).
-  Controle quels dossiers RimWorld charge selon la version du jeu et les mods actifs.
-  Sans ce fichier, RimWorld charge le dossier "<version>/" s'il existe, sinon la racine.
-
-  "/" = la racine du mod. Les chemins sont relatifs a la racine du mod.
-  IfModActive = ne charge ce dossier que si le mod liste (par packageId) est actif.
+  LoadFolders.xml (a la racine du mod).
+  La racine "/" porte les Defs, Patches, Languages et Textures communs aux deux versions.
+  Chaque version ajoute son propre dossier, qui ne contient que Assemblies :
+    1.6/Assemblies : build net472 + Harmony 2
+    1.7/Assemblies : build net10.0 + Harmony 3
+  La racine n'a PAS de dossier Assemblies, sinon la mauvaise DLL se chargerait.
 -->
 <loadFolders>
   <v1.6>
     <li>/</li>
+    <li>1.6</li>
   </v1.6>
+  <v1.7>
+    <li>/</li>
+    <li>1.7</li>
+  </v1.7>
 </loadFolders>

@@ -1,6 +1,6 @@
 # Trauma of the Rim
 
-RimWorld 1.6 mod targeting .NET Framework 4.7.2. Gameplay code lives in `Source/`, data definitions in `Defs/`, translations in `Languages/`, and the built assembly in `Assemblies/`.
+RimWorld 1.6 and 1.7 mod: the 1.6 build targets .NET Framework 4.7.2 (Harmony 2), the 1.7 build targets net10.0 (Harmony 3), from the same sources (`-p:GameVersion=1.7`). Gameplay code lives in `Source/`, data definitions in `Defs/`, translations in `Languages/`, and the built assemblies in `1.6/Assemblies/` and `1.7/Assemblies/` (see `LoadFolders.xml`).
 
 ## Project rules
 

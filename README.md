@@ -65,7 +65,8 @@ Useful to know before patching or writing an addon:
 
 ```
 About/         mod metadata
-Assemblies/    compiled DLL (committed so the mod runs without building)
+1.6/Assemblies/  DLL for RimWorld 1.6 (net472, Harmony 2), committed
+1.7/Assemblies/  DLL for RimWorld 1.7 (net10.0, Harmony 3), committed
 Defs/          all XML definitions
 Languages/     English keys + French DefInjected
 Patches/       Harmony XML patches (PatchOperations)
@@ -77,12 +78,13 @@ Textures/      icons
 ## Building from source
 
 ```
-dotnet build Source/TraumaOfTheRim.csproj -c Release
+dotnet build Source/TraumaOfTheRim.csproj -c Release                    # RimWorld 1.6 -> 1.6/Assemblies
+dotnet build Source/TraumaOfTheRim.csproj -c Release -p:GameVersion=1.7 # RimWorld 1.7 -> 1.7/Assemblies (.NET 10 SDK)
 ```
 
-The DLL is written to `Assemblies/`. Close the game first, it locks the file
-while running. The project references `Krafs.Rimworld.Ref` and `Lib.Harmony`
-through NuGet.
+The DLL is written to `<version>/Assemblies/`. Close the game first, it locks
+the file while running. The project references `Krafs.Rimworld.Ref` and
+`Lib.Harmony` through NuGet. The same sources build for both versions.
 
 ## License
 
