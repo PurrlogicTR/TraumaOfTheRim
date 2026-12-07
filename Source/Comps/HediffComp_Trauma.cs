@@ -259,7 +259,13 @@ namespace TraumaOfTheRim
 
         public bool IsSupported => Find.TickManager.TicksGame < supportedUntilTick;
         public bool IsStabilized => Pawn.health.hediffSet.HasHediff(TraumaDefOf.Trauma_Hediff_Tranquil);
-        public bool IsInnate => parent.def.GetModExtension<ConditionExtension>()?.causeFamily == TraumaCauseFamily.Innate;
+
+        // Lu a chaque tick d'intervalle du hediff : le Def ne change pas, on ne scanne
+        // ses extensions qu'une fois. Non sauvegarde, recalcule apres chargement.
+        private ConditionExtension conditionExt;
+        private ConditionExtension ConditionExt => conditionExt ?? (conditionExt = parent.def.GetModExtension<ConditionExtension>());
+
+        public bool IsInnate => ConditionExt?.causeFamily == TraumaCauseFamily.Innate;
         public bool IsRecurrence => recurrenceEligible;
         public Pawn Supporter => IsSupported ? supporter : null;
         public string CauseLabel => causeKey.NullOrEmpty() ? null : causeKey.Translate();

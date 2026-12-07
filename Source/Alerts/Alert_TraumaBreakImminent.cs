@@ -16,18 +16,24 @@ namespace TraumaOfTheRim
             defaultLabel = "Trauma_AlertBreakImminent".Translate();
         }
 
+        // Liste vide partagee : cas frequent (aucun colon proche de la rupture), evite une
+        // allocation a chaque GetReport (cadence alerte). Jamais ecrite par les appelants.
+        private static readonly List<Pawn> EmptyCulprits = new List<Pawn>();
+
         private List<Pawn> Culprits()
         {
-            List<Pawn> list = new List<Pawn>();
+            List<Pawn> list = null;
             foreach (Pawn p in PawnsFinder.AllMaps_FreeColonistsSpawned)
             {
                 if (p.needs?.mood == null) continue;
                 if (p.mindState?.mentalBreaker == null) continue;
                 if (!p.mindState.mentalBreaker.CanDoRandomMentalBreaks) continue;
                 if (!p.mindState.mentalBreaker.BreakExtremeIsImminent) continue;
-                if (HasTrauma(p)) list.Add(p);
+                if (!HasTrauma(p)) continue;
+                list ??= new List<Pawn>();
+                list.Add(p);
             }
-            return list;
+            return list ?? EmptyCulprits;
         }
 
         private static HashSet<TraitDef> traumaTraitDefs;
