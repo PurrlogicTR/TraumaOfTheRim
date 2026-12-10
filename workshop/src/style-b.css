@@ -1,0 +1,80 @@
+/* Art direction B: the supply cabinet.
+   A riveted steel medicine cabinet from the colony stores: stenciled paint, amber label plates, perforated bins
+   where the real item sprites sit. Palette: gunmetal, off-white paint, one amber. Type: Big Shoulders Stencil
+   (stenciled crate lettering) and Barlow Semi Condensed (label text). */
+@font-face { font-family: "Stencil"; font-weight: 100 900; src: url("../.fonts/BigShouldersStencilDisplay.ttf"); }
+@font-face { font-family: "Label"; font-weight: 400; src: url("../.fonts/BarlowSemiCondensed-Regular.ttf"); }
+@font-face { font-family: "Label"; font-weight: 500; src: url("../.fonts/BarlowSemiCondensed-Medium.ttf"); }
+@font-face { font-family: "Label"; font-weight: 600; src: url("../.fonts/BarlowSemiCondensed-SemiBold.ttf"); }
+@font-face { font-family: "Label"; font-weight: 700; src: url("../.fonts/BarlowSemiCondensed-Bold.ttf"); }
+
+:root {
+  --steel-deep: oklch(24% 0.012 150);
+  --steel: oklch(31% 0.014 150);
+  --steel-hi: oklch(43% 0.016 150);
+  --recess: oklch(19% 0.01 150);
+  --paint: oklch(90% 0.025 95);
+  --paint-dim: oklch(72% 0.035 95);
+  --amber: oklch(77% 0.13 80);
+  --amber-deep: oklch(50% 0.09 75);
+  --space-sm: 8px; --space-md: 16px; --space-lg: 24px;
+  /* Procedural brushed-steel streaks and grit (SVG turbulence, no image file) */
+  --brush: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='400' height='400'><filter id='b' x='0' y='0' width='100%25' height='100%25'><feTurbulence type='fractalNoise' baseFrequency='.004 .6' numOctaves='2' seed='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 .9  0 0 0 0 .95  0 0 0 0 .88  0 0 0 .2 -.02'/></filter><rect width='400' height='400' filter='url(%23b)'/></svg>");
+  --grit: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='300' height='300'><filter id='g' x='0' y='0' width='100%25' height='100%25'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' seed='5' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .5 -.1'/></filter><rect width='300' height='300' filter='url(%23g)'/></svg>");
+  --stripe: repeating-linear-gradient(135deg, var(--amber) 0 11px, oklch(20% 0.01 150) 11px 22px);
+}
+
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: var(--steel-deep); }
+body { color: var(--paint); font-family: "Label", "Arial Narrow", sans-serif; }
+
+#sheet { position: relative; width: 640px; padding: 0 0 22px; background: var(--grit), var(--brush), linear-gradient(var(--steel), var(--steel-deep)); box-shadow: inset 0 0 0 3px oklch(46% 0.015 150), inset 0 0 0 6px oklch(16% 0.008 150); }
+.rivet { position: absolute; width: 10px; height: 10px; border-radius: 50%; background: radial-gradient(circle at 35% 30%, oklch(66% 0.015 150), oklch(30% 0.012 150) 70%); box-shadow: 0 1px 1px rgba(0, 0, 0, 0.7); }
+.rivet.r1 { top: 14px; left: 14px; } .rivet.r2 { top: 14px; right: 14px; }
+.rivet.r3 { bottom: 14px; left: 14px; } .rivet.r4 { bottom: 14px; right: 14px; }
+
+.top { display: flex; align-items: flex-end; justify-content: space-between; padding: 34px 34px 0 32px; }
+h1 { margin: 0; font: 800 128px/0.8 "Stencil", sans-serif; text-transform: uppercase; letter-spacing: 3px; color: var(--paint); filter: url(#chip); }
+.meta { padding-bottom: 6px; text-align: right; white-space: nowrap; font: 600 13px/1.7 "Label", sans-serif; letter-spacing: 0.16em; text-transform: uppercase; color: var(--paint-dim); }
+.meta b { display: block; margin-bottom: 4px; font: 800 22px/1.05 "Stencil", sans-serif; letter-spacing: 0.1em; color: var(--amber); }
+.hazard { height: 14px; margin: 18px 30px 30px; background: var(--stripe); box-shadow: 0 0 0 2px oklch(16% 0.008 150); }
+
+.grid { display: grid; grid-template-columns: 1fr 1fr; gap: 28px 14px; padding: 0 30px; }
+.bay { position: relative; display: flex; flex-direction: column; padding: 30px 14px 0; background: linear-gradient(oklch(36% 0.015 150), oklch(29% 0.013 150)); box-shadow: inset 0 0 0 2px var(--steel-hi), inset 0 0 0 4px oklch(15% 0.008 150), 0 4px 0 oklch(14% 0.008 150); }
+.plate { position: absolute; top: -13px; left: 10px; padding: 3px 18px 2px 24px; background: var(--amber); color: oklch(22% 0.03 70); font: 800 25px/1.1 "Stencil", sans-serif; letter-spacing: 1.5px; text-transform: uppercase; box-shadow: 0 3px 0 oklch(36% 0.07 70), inset 0 0 0 2px oklch(88% 0.09 85 / 0.5); }
+.plate::before, .plate::after { content: ""; position: absolute; top: 50%; width: 6px; height: 6px; margin-top: -3px; border-radius: 50%; background: oklch(38% 0.07 70); box-shadow: inset 0 1px 1px rgba(0, 0, 0, 0.5); }
+.plate::before { left: 8px; } .plate::after { right: 5px; }
+
+.bin { display: grid; grid-template-columns: 112px 1fr; gap: 12px; align-items: center; margin-top: 12px; }
+.recess { display: flex; align-items: center; justify-content: center; width: 112px; height: 112px; background: radial-gradient(circle, oklch(9% 0.005 150) 0 1.7px, transparent 2.3px) 0 0 / 9px 9px, var(--recess); box-shadow: inset 0 4px 10px rgba(0, 0, 0, 0.75), inset 0 0 0 2px oklch(12% 0.006 150), 0 0 0 2px var(--steel-hi); }
+.recess canvas { filter: drop-shadow(0 5px 4px rgba(0, 0, 0, 0.7)); }
+.speed { display: flex; align-items: center; gap: 7px; font: 800 14px/1 "Stencil", sans-serif; letter-spacing: 0.14em; text-transform: uppercase; color: var(--paint-dim); }
+.speed .pic { color: var(--amber); display: inline-flex; }
+.speed .pic svg { width: 10px; height: 15px; }
+.big { margin-top: 8px; font: 800 60px/0.9 "Stencil", sans-serif; letter-spacing: 0.5px; color: var(--amber); }
+.cap { margin-top: 5px; font: 500 13.5px/1.2 "Label", sans-serif; color: var(--paint); }
+
+.desc { margin: 12px 0 0; font: 400 15px/1.32 "Label", sans-serif; color: var(--paint); }
+.haze { margin: 8px 0 0; font: 400 13.5px/1.32 "Label", sans-serif; color: var(--paint-dim); }
+.treats { margin-top: 12px; }
+.treats h3 { margin: 0 0 6px; padding-bottom: 4px; border-bottom: 2px solid oklch(15% 0.008 150); box-shadow: 0 1px 0 oklch(46% 0.015 150); font: 800 13px/1 "Stencil", sans-serif; letter-spacing: 0.2em; text-transform: uppercase; color: var(--amber); }
+.treats ul { margin: 0; padding: 0; list-style: none; }
+.treats li { display: flex; align-items: center; gap: 9px; margin: 4px 0; font: 600 15.5px/1.1 "Label", sans-serif; color: var(--paint); }
+.g { flex: none; width: 24px; height: 24px; background: var(--paint); -webkit-mask: var(--icon) center / contain no-repeat; mask: var(--icon) center / contain no-repeat; }
+
+.made { display: flex; justify-content: space-between; align-items: baseline; margin: 0 -14px; padding: 7px 14px 6px; background: oklch(17% 0.009 150); box-shadow: inset 0 2px 0 oklch(12% 0.006 150), 0 -1px 0 var(--steel-hi); font: 800 14px/1.1 "Stencil", sans-serif; letter-spacing: 0.12em; text-transform: uppercase; }
+.made span { color: var(--paint-dim); }
+.made b { font-weight: 800; color: var(--paint); }
+.bay .spacer { flex: 1; min-height: 12px; }
+
+.foot { margin: 30px 30px 0; padding: 0 0 6px; }
+.foot .hazard { margin: 0 0 16px; }
+.foot b { display: block; font: 800 25px/1.1 "Stencil", sans-serif; letter-spacing: 0.05em; text-transform: uppercase; color: var(--amber); }
+.foot p { margin: 8px 0 0; font: 400 14.5px/1.4 "Label", sans-serif; color: var(--paint); }
+
+/* Section banner (640x40): a short stenciled steel plate */
+#bar { position: relative; width: 640px; height: 40px; display: flex; align-items: center; gap: 16px; padding: 0 30px; background: var(--grit), var(--brush), linear-gradient(oklch(42% 0.016 150), oklch(30% 0.013 150)); box-shadow: inset 0 0 0 2px oklch(52% 0.016 150), inset 0 0 0 4px oklch(17% 0.009 150); }
+#bar .word { font: 800 31px/1 "Stencil", sans-serif; letter-spacing: 3px; color: var(--paint); filter: url(#chip); margin-top: 1px; }
+#bar .stripe { flex: 1; height: 12px; background: var(--stripe); box-shadow: 0 0 0 2px oklch(16% 0.008 150); }
+#bar .tag { font: 800 14px/1 "Stencil", sans-serif; letter-spacing: 0.16em; text-transform: uppercase; color: var(--amber); }
+#bar .rivet.r1 { top: 15px; left: 11px; } #bar .rivet.r2 { top: 15px; right: 11px; }

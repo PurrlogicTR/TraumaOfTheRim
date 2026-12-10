@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Section banner: CONTENTS (B, the supply cabinet)</title>
+<link rel="stylesheet" href="style-b.css">
+<script src="data.js"></script>
+<style>html, body { background: transparent; }</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <filter id="chip" x="-2%" y="-2%" width="104%" height="104%">
+      <feTurbulence type="fractalNoise" baseFrequency=".85" numOctaves="2" seed="11" result="n"/>
+      <feColorMatrix in="n" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -16 13.2" result="m"/>
+      <feComposite in="SourceGraphic" in2="m" operator="in"/>
+    </filter>
+  </defs>
+</svg>
+<div id="bar">
+  <i class="rivet r1"></i><i class="rivet r2"></i>
+  <span class="word">CONTENTS</span>
+  <span class="stripe"></span>
+  <span class="tag">6 drugs</span>
+</div>
+<script>
+  (async () => { await TTR.ready(); window.__ready = true; })();
+</script>
+</body>
+</html>

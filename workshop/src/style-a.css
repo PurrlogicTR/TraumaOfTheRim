@@ -1,0 +1,84 @@
+/* Art direction A: the colony medic's ledger.
+   A kraft-paper ledger with typed entries, rubber stamps and manila tags that carry the real item sprites.
+   Palette: paper, one brown ink, one stamp red. Type: Bevan (wood-type slab) and Courier Prime (typewriter). */
+@font-face { font-family: "Wood"; src: url("../.fonts/Bevan-Regular.ttf"); }
+@font-face { font-family: "Typed"; font-weight: 400; src: url("../.fonts/CourierPrime-Regular.ttf"); }
+@font-face { font-family: "Typed"; font-weight: 700; src: url("../.fonts/CourierPrime-Bold.ttf"); }
+@font-face { font-family: "Typed"; font-weight: 400; font-style: italic; src: url("../.fonts/CourierPrime-Italic.ttf"); }
+
+:root {
+  --paper: oklch(88% 0.045 85);
+  --paper-light: oklch(94% 0.032 88);
+  --kraft: oklch(78% 0.07 75);
+  --ink: oklch(25% 0.03 65);
+  --ink-soft: oklch(45% 0.04 65);
+  --red: oklch(48% 0.14 35);
+  --hole: #1b2838;
+  --space-sm: 8px; --space-md: 16px; --space-lg: 24px;
+  /* Procedural paper fibre (SVG turbulence, no image file) */
+  --fibre: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='320' height='320'><filter id='n' x='0' y='0' width='100%25' height='100%25'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' seed='7' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 .32  0 0 0 0 .22  0 0 0 0 .1  0 0 0 .22 0'/></filter><rect width='320' height='320' filter='url(%23n)'/></svg>");
+  --cloud: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='640' height='640'><filter id='c' x='0' y='0' width='100%25' height='100%25'><feTurbulence type='fractalNoise' baseFrequency='.006 .01' numOctaves='3' seed='3' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 .45  0 0 0 0 .32  0 0 0 0 .14  0 0 0 .5 -.12'/></filter><rect width='640' height='640' filter='url(%23c)'/></svg>");
+}
+
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: var(--paper); }
+body { color: var(--ink); font-family: "Typed", "Courier New", monospace; }
+
+#sheet { position: relative; width: 640px; padding: 0 0 8px; background: var(--fibre), var(--cloud), var(--paper); overflow: hidden; }
+/* Ledger margin: two thin red rules, as printed on account books */
+#sheet::before { content: ""; position: absolute; top: 0; bottom: 0; left: 44px; width: 4px; border-left: 1px solid oklch(55% 0.12 30 / 0.5); border-right: 1px solid oklch(55% 0.12 30 / 0.5); pointer-events: none; }
+.punch { position: absolute; left: 14px; width: 16px; height: 16px; border-radius: 50%; background: var(--hole); box-shadow: inset 1px 2px 3px rgba(0, 0, 0, 0.7), 0 0 0 1px oklch(62% 0.06 75 / 0.6), 0 1px 0 1px oklch(96% 0.02 90 / 0.5); }
+
+.head { position: relative; padding: 22px 30px 4px 66px; }
+.kicker { font: 700 12px/1.3 "Typed", monospace; letter-spacing: 0.2em; text-transform: uppercase; color: var(--ink-soft); }
+h1 { margin: 6px 0 8px -4px; font: 400 84px/0.86 "Wood", serif; letter-spacing: -2px; color: var(--ink); transform: rotate(-1.2deg); transform-origin: left bottom; filter: url(#ink); }
+.sub { margin: 0; max-width: 330px; font: 400 15px/1.4 "Typed", monospace; color: var(--ink); }
+
+.stamp { display: inline-block; border: 3px double var(--red); color: var(--red); font: 700 14px/1.25 "Typed", monospace; letter-spacing: 0.12em; text-transform: uppercase; text-align: center; padding: 6px 10px 5px; filter: url(#stampink); }
+.head .stamp { position: absolute; right: 28px; bottom: 4px; transform: rotate(-5deg); font-size: 15px; padding: 8px 12px 7px; }
+
+.entry { position: relative; display: grid; grid-template-columns: 150px 1fr; column-gap: 22px; align-items: start; padding: 14px 30px 10px 66px; }
+.entry + .entry::before { content: ""; position: absolute; top: 0; left: 66px; right: 30px; border-top: 2px dotted oklch(45% 0.04 65 / 0.55); }
+.entry.flip { grid-template-columns: 1fr 150px; padding: 14px 40px 10px 66px; }
+.entry.flip .tagwrap { grid-column: 2; grid-row: 1; transform: rotate(2.2deg); }
+.entry.flip .body { grid-column: 1; grid-row: 1; }
+
+/* Manila tag with an eyelet and string; the sprite rests on it with a hard shadow */
+.tagwrap { position: relative; width: 150px; margin-top: 12px; transform: rotate(-2.4deg); filter: drop-shadow(3px 4px 0 oklch(30% 0.04 65 / 0.3)); }
+.tag { position: relative; padding: 30px 8px 10px; background: var(--paper-light) var(--fibre); clip-path: polygon(16% 0, 84% 0, 100% 9%, 100% 100%, 0 100%, 0 9%); text-align: center; }
+.eyelet { position: absolute; top: 9px; left: 50%; width: 13px; height: 13px; margin-left: -6px; border-radius: 50%; background: var(--paper); border: 2px solid oklch(62% 0.08 80); box-shadow: inset 1px 1px 2px rgba(0, 0, 0, 0.4); }
+.string { position: absolute; top: -22px; left: 50%; margin-left: -17px; width: 34px; height: 44px; }
+.no { position: absolute; top: 8px; left: 10px; font: 700 11px/1 "Typed", monospace; letter-spacing: 0.1em; color: var(--ink-soft); }
+.tag canvas { display: block; margin: 4px auto 6px; filter: drop-shadow(4px 5px 0 oklch(30% 0.05 60 / 0.32)); }
+.made { margin-top: 2px; padding-top: 5px; border-top: 1.5px dotted var(--ink-soft); }
+.made small { display: block; font: 700 10px/1 "Typed", monospace; letter-spacing: 0.18em; text-transform: uppercase; color: var(--ink-soft); }
+.made b { display: block; margin-top: 4px; font: 700 14.5px/1.1 "Typed", monospace; color: var(--ink); }
+
+.body h2 { margin: 0; font: 400 31px/1 "Wood", serif; letter-spacing: -0.5px; color: var(--ink); filter: url(#ink); }
+.big { display: flex; align-items: center; gap: 12px; margin-top: 8px; }
+.big b { flex: none; font: 400 52px/0.95 "Wood", serif; letter-spacing: -1px; color: var(--red); filter: url(#ink); }
+.big span { font: 700 12px/1.3 "Typed", monospace; color: var(--ink); max-width: 160px; text-transform: uppercase; letter-spacing: 0.04em; }
+.big em { display: block; margin-bottom: 2px; font-style: normal; color: var(--red); letter-spacing: 0.1em; }
+.big em .pic { display: inline-block; vertical-align: -2px; margin-right: 5px; }
+.big em .pic svg { width: 8px; height: 12px; }
+.desc { margin: 9px 0 0; font: 400 13.5px/1.38 "Typed", monospace; color: var(--ink); }
+.haze { margin: 6px 0 0; font: 400 italic 12.5px/1.36 "Typed", monospace; color: var(--ink-soft); }
+.treats { margin-top: 8px; }
+.treats h3 { margin: 0 0 4px; padding-bottom: 3px; border-bottom: 1.5px solid oklch(45% 0.04 65 / 0.5); font: 700 11px/1 "Typed", monospace; letter-spacing: 0.22em; text-transform: uppercase; color: var(--ink-soft); }
+.treats ul { margin: 0; padding: 0; list-style: none; }
+.treats li { display: flex; align-items: center; gap: 9px; margin: 1px 0; font: 700 14px/1.1 "Typed", monospace; color: var(--ink); }
+.g { flex: none; width: 23px; height: 23px; background: var(--ink); -webkit-mask: var(--icon) center / contain no-repeat; mask: var(--icon) center / contain no-repeat; }
+
+.foot { position: relative; margin: 10px 34px 20px 66px; padding: 15px 20px 11px; background: var(--paper-light) var(--fibre); transform: rotate(0.5deg); box-shadow: 3px 4px 0 oklch(30% 0.04 65 / 0.28); }
+.foot b { display: block; font: 400 20px/1.15 "Wood", serif; color: var(--ink); }
+.foot p { margin: 6px 0 0; font: 400 13px/1.4 "Typed", monospace; color: var(--ink); }
+.tape { position: absolute; width: 84px; height: 24px; background: oklch(82% 0.07 85 / 0.72); clip-path: polygon(0 0, 100% 0, 97% 25%, 100% 50%, 97% 75%, 100% 100%, 0 100%, 3% 75%, 0 50%, 3% 25%); }
+.tape.t1 { top: -12px; left: 18px; transform: rotate(-5deg); }
+.tape.t2 { top: -11px; right: 22px; transform: rotate(4deg); }
+
+/* Section banner (640x40): a strip of kraft label tape, torn at both ends */
+#bar { position: relative; width: 640px; height: 40px; display: flex; align-items: center; padding: 0 26px; gap: 12px; background: var(--fibre), var(--kraft); clip-path: polygon(1.2% 0, 100% 0, 99% 20%, 100% 40%, 99% 60%, 100% 80%, 99% 100%, 1.2% 100%, 0 80%, 1% 60%, 0 40%, 1% 20%); color: var(--ink); }
+#bar .g { width: 26px; height: 26px; }
+#bar .word { font: 400 25px/1 "Wood", serif; letter-spacing: 1px; filter: url(#ink); }
+#bar .rule { flex: 1; border-top: 2px dotted oklch(30% 0.04 65 / 0.7); margin-top: 4px; }
+#bar .stamp { border-width: 2px; font-size: 11px; padding: 3px 7px 2px; transform: rotate(-2deg); }

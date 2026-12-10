@@ -10,17 +10,23 @@ const https = require("https");
 const fs = require("fs");
 const path = require("path");
 const { chromium } = require("playwright-core");
+let sharp = null;
+try { sharp = require("sharp"); } catch (e) { /* optional */ }
 
 const root = path.resolve(__dirname, "..");
 const fontDir = path.join(__dirname, ".fonts");
 const FONTS = {
-  "RussoOne-Regular.ttf": "ofl/russoone/RussoOne-Regular.ttf",
-  "Rajdhani-Bold.ttf": "ofl/rajdhani/Rajdhani-Bold.ttf",
-  "Rajdhani-SemiBold.ttf": "ofl/rajdhani/Rajdhani-SemiBold.ttf",
-  "Arimo-Italic.ttf": "ofl/arimo/Arimo-Italic%5Bwght%5D.ttf",
-  "Arimo-Regular.ttf": "ofl/arimo/Arimo%5Bwght%5D.ttf",
+  "Bevan-Regular.ttf": "ofl/bevan/Bevan-Regular.ttf",
+  "CourierPrime-Regular.ttf": "ofl/courierprime/CourierPrime-Regular.ttf",
+  "CourierPrime-Bold.ttf": "ofl/courierprime/CourierPrime-Bold.ttf",
+  "CourierPrime-Italic.ttf": "ofl/courierprime/CourierPrime-Italic.ttf",
+  "BigShouldersStencilDisplay.ttf": "ofl/bigshouldersstencildisplay/BigShouldersStencilDisplay%5Bwght%5D.ttf",
+  "BarlowSemiCondensed-Regular.ttf": "ofl/barlowsemicondensed/BarlowSemiCondensed-Regular.ttf",
+  "BarlowSemiCondensed-Medium.ttf": "ofl/barlowsemicondensed/BarlowSemiCondensed-Medium.ttf",
+  "BarlowSemiCondensed-SemiBold.ttf": "ofl/barlowsemicondensed/BarlowSemiCondensed-SemiBold.ttf",
+  "BarlowSemiCondensed-Bold.ttf": "ofl/barlowsemicondensed/BarlowSemiCondensed-Bold.ttf",
 };
-const TYPES = { ".html": "text/html", ".css": "text/css", ".png": "image/png", ".ttf": "font/ttf" };
+const TYPES = { ".html": "text/html", ".css": "text/css", ".js": "text/javascript", ".png": "image/png", ".ttf": "font/ttf" };
 
 function download(url, file) {
   return new Promise((ok, ko) => https.get(url, res => {
@@ -66,6 +72,11 @@ async function ensureFonts() {
       const target = page.locator("#sheet, #bar").first();
       const file = path.join(out, name + ".png");
       await target.screenshot({ path: file, omitBackground: name.startsWith("bar-") });
+      // Textured pages compress poorly as truecolor: shrink to a palette when sharp is installed (optional)
+      if (sharp) {
+        const packed = await sharp(file).png({ palette: true, quality: 92, effort: 10, dither: 0.8 }).toBuffer();
+        if (packed.length < fs.statSync(file).size) fs.writeFileSync(file, packed);
+      }
       const box = await target.boundingBox();
       console.log(`${name}.png  ${Math.round(box.width)}x${Math.round(box.height)}  ${fs.statSync(file).size} bytes`);
       await page.close();

@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Trauma of the Rim: Medicine (B, the supply cabinet)</title>
+<link rel="stylesheet" href="style-b.css">
+<script src="data.js"></script>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <!-- Chipped stencil paint: small bare-steel flecks -->
+    <filter id="chip" x="-2%" y="-2%" width="104%" height="104%">
+      <feTurbulence type="fractalNoise" baseFrequency=".85" numOctaves="2" seed="11" result="n"/>
+      <feColorMatrix in="n" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -16 13.2" result="m"/>
+      <feComposite in="SourceGraphic" in2="m" operator="in"/>
+    </filter>
+  </defs>
+</svg>
+
+<div id="sheet">
+  <i class="rivet r1"></i><i class="rivet r2"></i><i class="rivet r3"></i><i class="rivet r4"></i>
+  <header>
+    <div class="top">
+      <h1>Medicine</h1>
+      <div class="meta"><b>Colony<br>pharmacy</b>Drug lab stock<br>6 items<br>12 conditions</div>
+    </div>
+    <div class="hazard"></div>
+  </header>
+  <main class="grid" id="grid"></main>
+  <footer class="foot" id="foot"><div class="hazard"></div></footer>
+</div>
+
+<script>
+  (async () => {
+    const T = window.TTR;
+    await T.ready();
+    const grid = document.getElementById("grid");
+    // Paired so that the two bays of a row have a similar height
+    for (const i of [0, 2, 1, 4, 3, 5]) {
+      const d = T.DRUGS[i];
+      const bay = T.el("section", "bay");
+      bay.append(T.el("div", "plate", d.name));
+
+      const bin = T.el("div", "bin");
+      const recess = T.el("div", "recess"); recess.append(await T.sprite(d, 92));
+      const side = T.el("div");
+      const speed = T.el("div", "speed"); speed.append(T.pictogram(d.speed === "slow" ? "slow" : d.speed === "haze" ? "haze" : "fast"), document.createTextNode(T.SPEED[d.speed]));
+      side.append(speed, T.el("div", "big", d.big), T.el("div", "cap", d.cap));
+      bin.append(recess, side);
+      bay.append(bin, T.el("p", "desc", d.desc));
+      if (d.haze) bay.append(T.el("p", "haze", d.haze));
+      if (d.treats.length) {
+        const treats = T.el("div", "treats"); treats.append(T.el("h3", null, "Treats"));
+        const ul = T.el("ul");
+        for (const key of d.treats) { const li = T.el("li"); li.append(T.glyph(key), T.el("span", null, T.COND[key][1])); ul.append(li); }
+        treats.append(ul); bay.append(treats);
+      }
+      bay.append(T.el("div", "spacer"));
+      const made = T.el("div", "made"); made.append(T.el("span", null, "Made from"), T.el("b", null, d.made));
+      bay.append(made);
+      grid.append(bay);
+    }
+    const foot = document.getElementById("foot");
+    foot.append(T.el("b", null, T.FOOT_HEAD.replace(/\.$/, "")), T.el("p", null, T.FOOT_BODY));
+    await T.done();
+  })().catch(e => { window.__error = String(e); });
+</script>
+</body>
+</html>
