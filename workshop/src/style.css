@@ -1,0 +1,65 @@
+/* Shared look of the Trauma of the Rim Workshop images: dark Steam navy, cream name pills,
+   green octagon badges, as on the Vanilla Expanded pages. Fonts live in ../.fonts (fetched by render.cjs). */
+@font-face { font-family: "Title"; src: url("../.fonts/RussoOne-Regular.ttf"); }
+@font-face { font-family: "Label"; font-weight: 700; src: url("../.fonts/Rajdhani-Bold.ttf"); }
+@font-face { font-family: "Label"; font-weight: 600; src: url("../.fonts/Rajdhani-SemiBold.ttf"); }
+@font-face { font-family: "Body"; font-style: italic; font-weight: 100 900; src: url("../.fonts/Arimo-Italic.ttf"); }
+@font-face { font-family: "Body"; font-style: normal; font-weight: 100 900; src: url("../.fonts/Arimo-Regular.ttf"); }
+
+:root {
+  --bg: #1b2838;
+  --panel: #223449;
+  --line: #2f465f;
+  --pill: #fcffaf;
+  --ink: #16202c;
+  --edge: #0b121b;
+  --text: #ffffff;
+  --dim: #a9bbd0;
+  --good-hi: #8fd35b;
+  --good-lo: #4c9a31;
+}
+
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; }
+body { background: var(--bg); color: var(--text); font-family: "Body", Arial, sans-serif; -webkit-font-smoothing: antialiased; }
+
+#sheet { width: 640px; background: var(--bg); padding: 22px 0 18px; }
+
+/* Title: cream letters, dark outline and a hard shadow */
+h1 {
+  margin: 0; text-align: center; font: 400 58px/1.05 "Title", sans-serif; color: var(--pill);
+  -webkit-text-stroke: 7px var(--edge); paint-order: stroke fill;
+  text-shadow: 0 4px 0 var(--edge);
+  letter-spacing: 1px;
+}
+.sub { margin: 12px 36px 6px; text-align: center; font-style: italic; font-size: 16px; line-height: 1.4; color: #d3deeb; }
+
+.card { display: grid; grid-template-columns: 112px 1fr; column-gap: 18px; padding: 20px 26px 18px; border-top: 1px solid var(--line); }
+.card:first-of-type { margin-top: 14px; }
+.icon { width: 112px; height: 112px; margin-top: 4px; border-radius: 50%; background: radial-gradient(circle at 50% 45%, #2e4863 0%, #243a52 55%, rgba(36, 58, 82, 0) 72%); display: flex; align-items: center; justify-content: center; }
+.icon canvas { filter: drop-shadow(0 3px 3px rgba(0, 0, 0, 0.55)); }
+
+.pill { height: 32px; line-height: 31px; border-radius: 16px; background: var(--pill); color: var(--ink); text-align: center; font: 700 22px/31px "Label", sans-serif; letter-spacing: 0.5px; box-shadow: 0 2px 0 var(--edge); }
+.desc { margin: 9px 6px 0; text-align: center; font-style: italic; font-size: 15.5px; line-height: 1.38; color: var(--text); }
+
+.treats { margin: 12px 0 0; padding: 0 0 0 14px; list-style: none; display: grid; grid-template-columns: 1fr 1fr; gap: 8px 10px; }
+.treats li { display: flex; align-items: center; gap: 7px; font: 600 16px/1 "Label", sans-serif; color: #e6eefa; white-space: nowrap; }
+.oct { width: 36px; height: 36px; flex: none; clip-path: polygon(30% 0, 70% 0, 100% 30%, 100% 70%, 70% 100%, 30% 100%, 0 70%, 0 30%); background: var(--edge); display: flex; align-items: center; justify-content: center; }
+.oct i { width: 32px; height: 32px; clip-path: polygon(30% 0, 70% 0, 100% 30%, 100% 70%, 70% 100%, 30% 100%, 0 70%, 0 30%); background: linear-gradient(var(--good-hi), var(--good-lo)); display: flex; align-items: center; justify-content: center; }
+.oct img { width: 25px; height: 25px; filter: drop-shadow(0 1px 0 rgba(0, 0, 0, 0.45)); }
+
+.facts { margin: 13px 0 0; display: grid; grid-template-columns: repeat(3, auto); justify-content: center; gap: 0; background: var(--panel); border-radius: 8px; }
+.facts div { padding: 6px 14px 7px; text-align: center; border-left: 1px solid var(--line); }
+.facts div:first-child { border-left: 0; }
+.facts dt { margin: 0; font: 600 12px/1.1 "Label", sans-serif; letter-spacing: 1.2px; text-transform: uppercase; color: var(--dim); }
+.facts dd { margin: 3px 0 0; font: 700 17px/1.1 "Label", sans-serif; color: var(--pill); white-space: nowrap; }
+
+.foot { margin: 0; padding: 18px 40px 0; border-top: 1px solid var(--line); text-align: center; font-style: italic; font-size: 14.5px; line-height: 1.45; color: #c3d1e2; }
+.foot b { font-style: normal; font-weight: 700; color: var(--text); }
+
+/* Section banner (640x40) */
+#bar { width: 640px; height: 40px; border-radius: 8px; background: linear-gradient(#fdffc4, #f1f49a); box-shadow: inset 0 -3px 0 #c9cc72; display: flex; align-items: center; padding: 0 8px; gap: 12px; }
+#bar .emblem { width: 30px; height: 30px; margin-top: -2px; flex: none; clip-path: polygon(30% 0, 70% 0, 100% 30%, 100% 70%, 70% 100%, 30% 100%, 0 70%, 0 30%); background: var(--ink); display: flex; align-items: center; justify-content: center; }
+#bar .emblem img { width: 22px; height: 22px; }
+#bar .word { font: 400 22px/1 "Title", sans-serif; letter-spacing: 2px; color: var(--ink); margin-top: -2px; }
+#bar .rule { flex: 1; height: 3px; margin: -2px 6px 0 6px; border-radius: 2px; background: var(--ink); opacity: 0.55; }

@@ -1,0 +1,77 @@
+// Renders workshop/src/<name>.html to workshop/img/<name>.png, 640 px wide, at 1x.
+//
+//   NODE_PATH=<folder that contains playwright-core> node workshop/render.cjs [name ...]
+//
+// With no name it renders every page in workshop/src. Pages are served from the repo root over a local
+// http server (so the real textures under Textures/ load without file:// restrictions). The fonts are
+// open fonts fetched once into workshop/.fonts (gitignored); nothing from them is redistributed.
+const http = require("http");
+const https = require("https");
+const fs = require("fs");
+const path = require("path");
+const { chromium } = require("playwright-core");
+
+const root = path.resolve(__dirname, "..");
+const fontDir = path.join(__dirname, ".fonts");
+const FONTS = {
+  "RussoOne-Regular.ttf": "ofl/russoone/RussoOne-Regular.ttf",
+  "Rajdhani-Bold.ttf": "ofl/rajdhani/Rajdhani-Bold.ttf",
+  "Rajdhani-SemiBold.ttf": "ofl/rajdhani/Rajdhani-SemiBold.ttf",
+  "Arimo-Italic.ttf": "ofl/arimo/Arimo-Italic%5Bwght%5D.ttf",
+  "Arimo-Regular.ttf": "ofl/arimo/Arimo%5Bwght%5D.ttf",
+};
+const TYPES = { ".html": "text/html", ".css": "text/css", ".png": "image/png", ".ttf": "font/ttf" };
+
+function download(url, file) {
+  return new Promise((ok, ko) => https.get(url, res => {
+    if (res.statusCode !== 200) { res.resume(); return ko(new Error(url + " -> " + res.statusCode)); }
+    res.pipe(fs.createWriteStream(file)).on("finish", ok).on("error", ko);
+  }).on("error", ko));
+}
+
+async function ensureFonts() {
+  fs.mkdirSync(fontDir, { recursive: true });
+  for (const [name, remote] of Object.entries(FONTS)) {
+    const file = path.join(fontDir, name);
+    if (!fs.existsSync(file)) await download("https://raw.githubusercontent.com/google/fonts/main/" + remote, file);
+  }
+}
+
+(async () => {
+  await ensureFonts();
+  const src = path.join(__dirname, "src");
+  const out = path.join(__dirname, "img");
+  fs.mkdirSync(out, { recursive: true });
+  const wanted = process.argv.slice(2);
+  const pages = fs.readdirSync(src).filter(f => f.endsWith(".html")).map(f => f.slice(0, -5)).filter(n => !wanted.length || wanted.includes(n));
+  if (!pages.length) throw new Error("no page to render");
+
+  const server = http.createServer((req, res) => {
+    const file = path.join(root, decodeURIComponent(req.url.split("?")[0]));
+    if (!file.startsWith(root) || !fs.existsSync(file) || fs.statSync(file).isDirectory()) { res.writeHead(404); return res.end(); }
+    res.writeHead(200, { "Content-Type": TYPES[path.extname(file)] || "application/octet-stream" });
+    fs.createReadStream(file).pipe(res);
+  }).listen(0, "127.0.0.1");
+  await new Promise(r => server.once("listening", r));
+  const port = server.address().port;
+
+  const browser = await chromium.launch(process.env.CHROMIUM_PATH ? { executablePath: process.env.CHROMIUM_PATH } : {});
+  try {
+    for (const name of pages) {
+      const page = await browser.newPage({ viewport: { width: 640, height: 400 }, deviceScaleFactor: 1 });
+      await page.goto(`http://127.0.0.1:${port}/workshop/src/${name}.html`);
+      await page.waitForFunction(() => window.__ready || window.__error, null, { timeout: 30000 });
+      const error = await page.evaluate(() => window.__error);
+      if (error) throw new Error(name + ": " + error);
+      const target = page.locator("#sheet, #bar").first();
+      const file = path.join(out, name + ".png");
+      await target.screenshot({ path: file, omitBackground: name.startsWith("bar-") });
+      const box = await target.boundingBox();
+      console.log(`${name}.png  ${Math.round(box.width)}x${Math.round(box.height)}  ${fs.statSync(file).size} bytes`);
+      await page.close();
+    }
+  } finally {
+    await browser.close();
+    server.close();
+  }
+})().catch(e => { console.error(e); process.exit(1); });
