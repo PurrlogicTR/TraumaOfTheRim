@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Trauma of the Rim: Medicine </title>
+<link rel="stylesheet" href="style.css">
+<script src="data.js"></script>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <!-- Wood-type ink: a slight wobble on the edges -->
+    <filter id="ink" x="-4%" y="-6%" width="108%" height="112%">
+      <feTurbulence type="fractalNoise" baseFrequency=".045" numOctaves="2" seed="4" result="t"/>
+      <feDisplacementMap in="SourceGraphic" in2="t" scale="2.4"/>
+    </filter>
+    <!-- Rubber stamp: uneven ink, small gaps -->
+    <filter id="stampink" x="-4%" y="-4%" width="108%" height="108%">
+      <feTurbulence type="fractalNoise" baseFrequency=".8" numOctaves="2" seed="9" result="n"/>
+      <feColorMatrix in="n" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -14 11.6" result="m"/>
+      <feComposite in="SourceGraphic" in2="m" operator="in"/>
+    </filter>
+  </defs>
+</svg>
+
+<div id="sheet">
+  <header class="head">
+    <div class="kicker">Trauma of the Rim &middot; Colony pharmacy</div>
+    <h1>Medicine</h1>
+    <p class="sub">Six drugs from the drug lab: what each one does, and which conditions it treats.</p>
+    <div class="stamp">Made at<br>the drug lab</div>
+  </header>
+  <main id="entries"></main>
+  <footer class="foot" id="foot"><i class="tape t1"></i><i class="tape t2"></i></footer>
+</div>
+
+<script>
+  (async () => {
+    const T = window.TTR;
+    await T.ready();
+    const entries = document.getElementById("entries");
+    let n = 0;
+    for (const d of T.DRUGS) {
+      n += 1;
+      const entry = T.el("section", "entry" + (n % 2 === 0 ? " flip" : ""));
+
+      const wrap = T.el("div", "tagwrap");
+      const tag = T.el("div", "tag");
+      tag.append(T.el("i", "eyelet"), T.el("span", "no", "No. " + n), await T.sprite(d, 98));
+      const made = T.el("div", "made"); made.append(T.el("small", null, "Made from"), T.el("b", null, d.made));
+      tag.append(made);
+      const string = document.createElementNS("http://www.w3.org/2000/svg", "svg");
+      string.setAttribute("class", "string"); string.setAttribute("viewBox", "0 0 34 44");
+      string.innerHTML = '<path d="M17 40C2 34 4 6 17 4c13 2 15 30 0 36" fill="none" stroke="#6e5a3a" stroke-width="2.4" stroke-linecap="round"/>';
+      wrap.append(tag, string);
+
+      const body = T.el("div", "body");
+      body.append(T.el("h2", null, d.name));
+      const big = T.el("div", "big");
+      const note = T.el("span"); const em = T.el("em");
+      em.append(T.pictogram(d.speed === "slow" ? "slow" : d.speed === "haze" ? "haze" : "fast"), document.createTextNode(T.SPEED[d.speed]));
+      note.append(em, document.createTextNode(d.cap));
+      big.append(T.el("b", null, d.big), note);
+      body.append(big, T.el("p", "desc", d.desc));
+      if (d.haze) { const p = T.el("p", "haze"); const cut = d.haze.indexOf(":") + 1; p.append(T.el("b", null, d.haze.slice(0, cut)), document.createTextNode(d.haze.slice(cut))); body.append(p); }
+      if (d.treats.length) {
+        const treats = T.el("div", "treats"); treats.append(T.el("h3", null, "Treats"));
+        const ul = T.el("ul");
+        for (const key of d.treats) { const li = T.el("li"); li.append(T.glyph(key), T.el("span", null, T.COND[key][1])); ul.append(li); }
+        treats.append(ul); body.append(treats);
+      }
+      entry.append(wrap, body); entries.append(entry);
+    }
+    const foot = document.getElementById("foot");
+    foot.append(T.el("b", null, T.FOOT_HEAD), T.el("p", null, T.FOOT_BODY));
+
+    // Punched holes along the binding edge: they show the Steam page color through the sheet
+    const sheet = document.getElementById("sheet");
+    const h = sheet.getBoundingClientRect().height;
+    for (let k = 0; k < 6; k++) { const p = T.el("i", "punch"); p.style.top = Math.round(70 + k * (h - 150) / 5) + "px"; sheet.append(p); }
+    await T.done();
+  })().catch(e => { window.__error = String(e); });
+</script>
+</body>
+</html>

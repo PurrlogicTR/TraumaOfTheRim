@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Trauma of the Rim: Coercion 2 of 2</title>
+<link rel="stylesheet" href="style.css">
+<script src="data.js"></script>
+<script src="defs.js"></script>
+<script src="plate.js"></script>
+</head>
+<body>
+<script>
+  // Figures: Defs/RecipeDefs_Experimentation.xml and HediffDefs_Experimentation.xml (skills, factors, products, effects),
+  // Source/Recipes/Recipe_*.cs (damage, goodwill), Defs/ThoughtDefs_Operations.xml and ThoughtDefs_MadScience.xml (moods),
+  // Source/Personality/MadScience.cs (5, 12, 25, 0.6% to 12%, empathy), Defs/TraitDefs_MadScience.xml.
+  (async () => {
+    const P = TTRPlate;
+    await P.build({
+      kicker: "Trauma of the Rim · Coercion 2 of 2 · mature content",
+      title: "Coercion",
+      sub: "Three more operations, and what the surgeon becomes.",
+      stamp: ["Mature", "content"],
+      blocks: [
+        { type: "entry", wide: true, n: "No. 5", icon: { op: "Trauma_Op_Vivisect" }, name: "Vivisection", label: "Operation · Medicine 5",
+          rows: [
+            ["Effect", "Yields 5 neutroamine and 8 chemfuel. Success ×0.6: a failure maims or kills. A survivor keeps consciousness −30%, moving −35%, manipulation −30%, pain +50%."],
+            ["Moods", "Surgeon −4 for 3 days."],
+          ] },
+        { type: "entry", wide: true, n: "No. 6", icon: { num: "06" }, name: "Experimentation", label: "Operation · Medicine 3",
+          rows: [
+            ["Effect", "Repeatable. 8 cut damage to the subject, who survives. Success ×2. The surgeon learns Medicine faster (×25)."],
+            ["Moods", "Surgeon −2 for 2 days."],
+          ] },
+        { type: "entry", wide: true, n: "No. 7", icon: { op: "Trauma_Op_AcidFace" }, name: "Mutilation", label: "Operation · Medicine 1",
+          rows: [
+            ["Acid", "Acid scars: sight −30%, pain +15%."],
+            ["Cripple", "Moving −60%, manipulation −20%, pain +10%."],
+            ["Moods", "Subject −12 for 6 days; a colonist also gets acute trauma. Surgeon −4 for 3 days."],
+          ] },
+        { type: "section", title: "The surgeon",
+          lead: "Every operation is counted (lobotomy and vivisection count double). The surgeon changes:",
+          items: [
+            { k: "Compassion", v: "Falls with each operation, −0.02 to −0.08. The guilt moods above stop once compassion is −0.5 or lower." },
+            { k: "Skill", v: "Surgery success +0.6% per operation, up to +12%." },
+          ],
+          table: { cols: "1.2fr 0.5fr 1.6fr 1.1fr", rows: [
+            ["Trait", "At", "Effects", "Mood"],
+            ["<b>Clinical</b>", "5", "Work +3%, social ×0.92", "+1"],
+            ["<b>Cold-blooded</b>", "12", "Work +5%, threshold −3%, social ×0.82", "+4"],
+            ["<b>Unhinged</b>", "25", "Work +7%, threshold −3%, social ×0.72", "+7, and a rare mild break"],
+          ] },
+          note: "Doing these to another faction’s people costs goodwill: vivisection −25, lobotomy −20, mutilation −15, conditioning −12, experimentation −8." },
+      ],
+    });
+  })().catch(e => { window.__error = String(e); });
+</script>
+</body>
+</html>

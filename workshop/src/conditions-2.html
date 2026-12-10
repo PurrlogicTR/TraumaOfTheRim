@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Trauma of the Rim: Conditions 2, wear and loss</title>
+<link rel="stylesheet" href="style.css">
+<script src="data.js"></script>
+<script src="defs.js"></script>
+<script src="plate.js"></script>
+</head>
+<body>
+<script>
+  // Stages, moods and break chances are read from Defs/HediffDefs_Conditions.xml and Defs/ThoughtDefs_Conditions.xml.
+  // Gauges: Defs accumulationThreshold and Source/GameComponent_TraumaWatcher.cs (30% mood, 28% rest or food, -50 opinion, +20 allies,
+  // 1.5 days per vanilla mental break). Survivor's guilt: Source/HarmonyPatches/TraumaLifeEventPatches.cs (10%, bond importance 20, opinion 20).
+  (async () => {
+    const C = await TTRDefs.conditions();
+    const P = TTRPlate;
+    await P.build({
+      kicker: "Trauma of the Rim · Conditions 2 of 2",
+      title: "Wear & loss",
+      titleSize: 70,
+      sub: "Six more: they build up over days, follow a death, are inborn, or follow a shock.",
+      blocks: [
+        P.cond(C, "Trauma_SurvivorGuilt", "Trauma_SurvivorGuilt", "No. 7", "Loss",
+          "When a strongly bonded colonist dies (opinion +20 or more), each bonded colonist has a 10% chance of this, scaled by compassion (\u00d70.15 to \u00d71.6)."),
+        P.cond(C, "Trauma_Paranoia", "Trauma_Paranoia", "No. 8", "Wear · social gauge, 12 days",
+          "Builds up while 2 or more relations are at \u221250 or worse and enemies outnumber friends (+20 or better)."),
+        P.cond(C, "Trauma_Depression", "Trauma_Depression", "No. 9", "Wear · misery gauge, 8 days",
+          "Builds up while mood stays under 30%."),
+        P.cond(C, "Trauma_Anxiety", "Trauma_Anxiety", "No. 10", "Wear · stress gauge, 6 days",
+          "Builds up while rest or food stays under 28%. Each vanilla mental break adds 1.5 days."),
+        P.cond(C, "Trauma_Bipolar", "Trauma_Bipolar", "No. 11", "Inborn",
+          "2% of colonists have it from generation or recruitment (a setting). It never fades.",
+          { leave: false, rows: [["Baseline", "The stabilizer brings it back to 15% severity, never lower. Support and therapy do not clear it."]] }),
+        P.cond(C, "Trauma_Dissociation", "Trauma_Dissociation", "No. 12", "Derived",
+          "Never rolled directly: a severe shock condition that turns permanent has a 35% chance to become this.",
+          { leave: false }),
+      ],
+    });
+  })().catch(e => { window.__error = String(e); });
+</script>
+</body>
+</html>

@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Trauma of the Rim: Care</title>
+<link rel="stylesheet" href="style.css">
+<script src="data.js"></script>
+<script src="defs.js"></script>
+<script src="plate.js"></script>
+</head>
+<body>
+<script>
+  // Figures: Source/Core/TraumaRecoveryPolicy.cs (0.04, 0.12, 4 days, 0.45), Source/Jobs/JobDriver_TherapySession.cs (effectiveness, 2500 ticks),
+  // Defs/Buildings_Trauma.xml and Defs/StatDefs_Trauma.xml (desk), Defs/WorkTypeDefs_Trauma.xml, Defs/ThoughtDefs_Therapy.xml and ThoughtDefs_Operations.xml,
+  // Source/Jobs/JobDriver_CalmDown.cs (600 ticks, 15% + 50%), Defs/MentalStateDefs_Trauma.xml, Source/MentalStates/MentalState_SelfHarmCrisis.cs,
+  // Defs/IncidentDefs_Trauma.xml (15 days), Source/Alerts/Alert_SelfHarmRisk.cs.
+  (async () => {
+    const P = TTRPlate;
+    await P.build({
+      kicker: "Trauma of the Rim · Care",
+      title: "Care",
+      sub: "Time, friends, a therapy desk, a calming word, and what to expect when it goes wrong.",
+      blocks: [
+        { type: "entry", n: "No. 1", icon: { num: "01" }, name: "Time and friends",
+          lead: "Most conditions fade by themselves, 0.04 severity a day. A friendly talk with someone at opinion +20 or more doubles that for a day, once a day." },
+        { type: "entry", n: "No. 2", icon: { sprite: "Things/Building/Furniture/Trauma_PsychDesk_south.png", size: 96 }, name: "Therapy", label: "Work type: therapy",
+          rows: [
+            ["Needs", "A <b>therapy desk</b> on the map (80 wood, 20 steel) and a colonist with the therapy work type, able to talk and hear."],
+            ["Patient", "A condition at 45% severity or more, not inborn, with no session in the last 4 days."],
+            ["Result", "Takes off <b>12%</b> severity (9% to 18%, by strength), then 4 days of support: recovery doubled."],
+            ["Strength", "(0.5 + Social ÷ 20 + Medicine ÷ 20) × desk × 1.3. An empath adds ×1.3. Desk ×1.15, quality ×0.85 (awful) to ×1.5 (legendary). A session takes 2500 ticks ÷ strength."],
+            ["Mood", "Patient +6 for 3 days. Therapist +4 for 2 days."],
+          ] },
+        { type: "entry", n: "No. 3", icon: { glyph: "Trauma_CombatShock" }, name: "Calming a crisis", label: "Right-click · 10 seconds",
+          lead: "Any colonist can try to calm someone in a mental break. Chance: 15% + 50% × Social ÷ 20, and +15% for an empath." },
+        { type: "entry", n: "No. 4", icon: { sprite: "Things/Item/Drug/Trauma_Anxiolytic/Trauma_Anxiolytic_a.png", size: 88 }, name: "Medicine",
+          lead: "Pills from the drug lab ease the conditions they match. The Medicine plate lists each one.",
+          drugs: ["Antidepressant", "Anxiolytic", "Antipsychotic", "Stabilizer", "Sedative"], drugsLabel: "Pills" },
+        { type: "entry", n: "No. 5", icon: { num: "05" }, name: "When it goes wrong",
+          rows: [
+            ["Flashback", "At the higher stages of combat trauma and combat shock: the colonist relives a scene and lashes out at one person for 2500 to 9000 ticks."],
+            ["Crisis", "Only at the severe stage of depression or survivor’s guilt, on average every 45 or 60 days. Up to 3 small injuries (4 to 9 damage), then it ends. Being downed or falling asleep ends it too. An option turns it off."],
+            ["Incident", "The storyteller can send a psychological crisis to a colonist who carries a condition, at most once every 15 days."],
+            ["Alerts", "One for a break about to happen, one for self-harm risk (mood under 18% with a condition at 80% or more)."],
+          ] },
+      ],
+    });
+  })().catch(e => { window.__error = String(e); });
+</script>
+</body>
+</html>

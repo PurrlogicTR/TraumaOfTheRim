@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Trauma of the Rim: Coercion 1 of 2</title>
+<link rel="stylesheet" href="style.css">
+<script src="data.js"></script>
+<script src="defs.js"></script>
+<script src="plate.js"></script>
+</head>
+<body>
+<script>
+  // Figures: Source/Jobs/JobDriver_BeatPrisoner.cs (420 ticks, 45 tick exchanges, 12% floor, 45%, 1.0, 0.2, 2500 ticks cooldown, -0.03),
+  // Defs/ThoughtDefs_Beating.xml, Defs/RecipeDefs_*.xml and HediffDefs_Conditioning.xml (surgery factors, skills, effects),
+  // Source/Recipes/Recipe_*.cs (resistance, will, 0.34 per session), Defs/ThoughtDefs_Operations.xml (moods),
+  // Source/GameComponent_TraumaWatcher.cs (who feels it), Defs/TraitDefs_Terrorized.xml.
+  (async () => {
+    const P = TTRPlate;
+    await P.build({
+      kicker: "Trauma of the Rim · Coercion 1 of 2 · mature content",
+      title: "Coercion",
+      sub: "The violent options of the mod: what each one does, and what each one costs. None of it happens unless the player orders it.",
+      stamp: ["Mature", "content"],
+      blocks: [
+        { type: "entry", wide: true, n: "No. 1", icon: { num: "01" }, name: "Beating", label: "Prisoners · warden job",
+          rows: [
+            ["How", "A warden able to fight beats a prisoner set to this mode: about 7 seconds, a blow every 0.75 s. The prisoner hits back in 45% of exchanges. It stops if health falls under 12%."],
+            ["Effect", "Resistance −1.0, will −0.2. The same prisoner is left alone for an hour. Prisoners do not get psychological conditions, which are for colonists."],
+            ["Moods", "Prisoner −8 for 4 days and opinion of the warden −40 for 15 days. Warden −3 for 2 days, except psychopaths and bloodlusters (a bloodlust warden gets +5 for a day). The warden’s compassion falls by 0.03."],
+          ] },
+        { type: "entry", wide: true, n: "No. 2", icon: { op: "Trauma_Op_NeuralImplant" }, name: "Neural implant", label: "Operation · Medicine 5",
+          rows: [
+            ["Effect", "Gives a colonist acute trauma, a raw wound that heals like any condition (mood −6, −14, −25 by stage). Costs 1 medicine and 1 component."],
+            ["Moods", "Patient −6 for 8 days. Surgeon −2 for 2 days."],
+          ] },
+        { type: "entry", wide: true, n: "No. 3", icon: { op: "Trauma_Op_Condition" }, name: "Conditioning", label: "Operation · Medicine 2",
+          rows: [
+            ["Effect", "Each session adds 0.34 progress, resistance −2, will −0.5. After 3 sessions: the permanent trait <b>terrorized</b>."],
+            ["Terrorized", "Break threshold −20%, work speed −15%, social −8%, mood −5."],
+            ["Moods", "Patient −12 for 6 days. Surgeon −4 for 3 days."],
+          ] },
+        { type: "entry", wide: true, n: "No. 4", icon: { op: "Trauma_Op_Lobotomy" }, name: "Lobotomy", label: "Operation · Medicine 4",
+          rows: [
+            ["Effect", "Consciousness −45%, for good. Resistance and will go to 0. Success ×0.5: a failure can kill."],
+            ["Moods", "Surgeon −4 for 3 days."],
+          ] },
+      ],
+      foot: ["Who feels it.", "Surgeon moods only apply while the surgeon’s compassion is above −0.5. Prisoners take the injury and the mood, but not the psychological conditions of the other plates."],
+    });
+  })().catch(e => { window.__error = String(e); });
+</script>
+</body>
+</html>

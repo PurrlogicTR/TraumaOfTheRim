@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Trauma of the Rim: Psyche</title>
+<link rel="stylesheet" href="style.css">
+<script src="data.js"></script>
+<script src="defs.js"></script>
+<script src="plate.js"></script>
+</head>
+<body>
+<script>
+  // Counts, facets and poles are read from Defs/Psyche/*.xml. Effects and tags: PsycheEffectDefs.xml, PsycheThoughtTagDefs.xml.
+  // Drifts: Source/GameComponent_TraumaWatcher.cs, JobDriver_BeatPrisoner.cs, JobDriver_TherapySession.cs, TraumaLifeEventPatches.cs, MadScience.cs.
+  // Extreme threshold 0.85 and correlated drift 10%: Source/Psyche/PsycheApi.cs. Bonds, romance, aura: ThoughtDefs_Social_Personality.xml,
+  // PersonalityRomancePatch.cs, ThoughtDefs_Aura.xml.
+  (async () => {
+    const P = TTRPlate, T = TTR;
+    const ps = await TTRDefs.psyche();
+    const cap = s => s.charAt(0).toUpperCase() + s.slice(1);
+    const rows = [["Dimension", "", "", ""]];
+    const dimName = { Openness: "Openness", Conscientiousness: "Conscientiousness", Extraversion: "Extraversion", Agreeableness: "Agreeableness", Neuroticism: "Neuroticism", Wound: "Wound" };
+    const rowsData = ps.dims.map(d => [`<b>${cap(d.label)}</b>`].concat(d.facets.map(f => { const x = ps.facetDefs[f]; return `${x.low} ↔ ${x.high}`; })));
+    const n = ps.counts;
+    await P.build({
+      kicker: "Trauma of the Rim · Psyche",
+      title: "Psyche",
+      sub: "The hidden personality under the conditions: what it is made of, what it changes, what moves it.",
+      blocks: [
+        { type: "section", title: "What it is",
+          lead: `Every adult colonist has <b>${n.facets} facets</b> between −1 and +1, in <b>${n.dims} dimensions</b>: the five classic ones and a sixth, <b>wound</b>, the one the trauma system reads and forges. It is set once per colonist from their vanilla traits, then it drifts with what happens to them. The Psyche tab of the colonist shows it.`,
+          table: { cols: "1.25fr 1fr 1fr 1fr", rows: [["Dimension", "Facet 1", "Facet 2", "Facet 3"]].concat(rowsData) } },
+        { type: "section", title: "From facets to effects",
+          items: [
+            { k: "Nodes", v: `<b>${n.nodes} nodes</b> mix facets with weights: stability = −0.4 anxiety −0.35 volatility +0.25 grounding. Everything reads nodes, never facets.` },
+            { k: "Gates", v: `<b>${n.gates} gates</b> let vanilla traits shape a new colonist: a psychopath is seeded near −0.85 compassion. Kind, tough, wimp, nerves, mood, bloodlust and abrasive work the same way.` },
+            { k: "Effects", v: `<b>${n.effects} effects</b> turn nodes into small stat changes: industriousness ×0.85 to ×1.15 work speed, organization the same on cleaning, presence on social impact, inventiveness on learning; honesty ±4% trade price; compassion ±5% taming; optimism ×0.92 to ×1.08 immunity speed.` },
+            { k: "Mood", v: `<b>${n.tags} thought tags</b> change how hard a thought hits. Compassion scales deaths of allies and colonists from ×0.6 (callous) to ×1.4 (compassionate). Low self-worth makes insults, rebuffs and break-ups hit ×1.4, high self-worth ×0.6.` },
+          ] },
+        { type: "section", title: "What moves it",
+          items: [
+            { k: "Acts", v: "Killing a person: compassion −0.05. Each operation: −0.02 to −0.08. Beating a prisoner: −0.03. Giving therapy: +0.01." },
+            { k: "Conditions", v: "A condition that turns into a bad trait: self-esteem −0.10, trust −0.06, anxiety +0.05. Into steeled: self-esteem +0.10, grounding +0.06, anxiety −0.06. A therapy session: self-esteem and grounding +0.03. A vanilla mental break: volatility +0.04." },
+            { k: "Spread", v: "A move also pushes the two other facets of its dimension by 10%. At ±0.85 a facet is extreme and you get one message." },
+          ] },
+        { type: "section", title: "What it does between colonists",
+          items: [
+            { k: "Bonds", v: "Compatible personalities like each other more (opinion +14 or +7), opposites clash (−7 or −14). Romance attempts are weighted from ×0.2 to ×1.8." },
+            { k: "Aura", v: "A colonist whose optimism is marked gives +3 mood to colonists within 8 cells. A marked pessimist gives −3." },
+            { k: "Switch", v: "An option turns the personality layer off." },
+            { k: "Other mods", v: "Psyche API version 1: other mods can read and move facets, and add facets, nodes, gates and effects as Defs." },
+          ] },
+      ],
+    });
+  })().catch(e => { window.__error = String(e); });
+</script>
+</body>
+</html>

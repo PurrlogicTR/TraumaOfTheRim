@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Section banner</title>
+<link rel="stylesheet" href="style.css">
+<script src="data.js"></script>
+<style>html, body { background: transparent; }</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <filter id="ink" x="-4%" y="-6%" width="108%" height="112%">
+      <feTurbulence type="fractalNoise" baseFrequency=".045" numOctaves="2" seed="4" result="t"/>
+      <feDisplacementMap in="SourceGraphic" in2="t" scale="2"/>
+    </filter>
+    <filter id="stampink" x="-4%" y="-4%" width="108%" height="108%">
+      <feTurbulence type="fractalNoise" baseFrequency=".8" numOctaves="2" seed="9" result="n"/>
+      <feColorMatrix in="n" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -14 11.6" result="m"/>
+      <feComposite in="SourceGraphic" in2="m" operator="in"/>
+    </filter>
+  </defs>
+</svg>
+<!-- One template for every section banner: bar.html?word=FAQ&stamp=Short+answers (see renders.json) -->
+<div id="bar">
+  <span class="word" id="word"></span>
+  <span class="rule"></span>
+  <span class="stamp" id="stamp"></span>
+</div>
+<script>
+  (async () => {
+    const q = new URLSearchParams(location.search);
+    document.getElementById("word").textContent = q.get("word") || "";
+    const stamp = document.getElementById("stamp");
+    if (q.get("stamp")) stamp.textContent = q.get("stamp"); else stamp.remove();
+    await TTR.ready();
+    window.__ready = true;
+  })();
+</script>
+</body>
+</html>
