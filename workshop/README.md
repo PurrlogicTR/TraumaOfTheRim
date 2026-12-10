@@ -1,38 +1,30 @@
 # Workshop images
 
 Images for the Steam Workshop page of Trauma of the Rim, 640 px wide like the Vanilla Expanded infographics.
-Two art directions are on the table for the medicine infographic; one will be kept.
+Art direction: the colony medic's ledger (chosen by Théo among two proposals): pale kraft paper, rubber stamps, manila tags that carry the sprites, the key number in stamp red.
 
 Rules for everything in this folder:
 
-- Only real textures: the mod's own sprites and icons from `Textures/`, read in place by the pages. No generated or AI images, no copy of the game's art. Paper, steel and ink are drawn by code (CSS and SVG turbulence filters), not images.
+- Only real textures: the mod's own sprites and icons from `Textures/`, read in place by the pages. No generated or AI images, no copy of the game's art. Paper and ink are drawn by code (CSS and SVG turbulence filters), not images.
 - Every figure comes from the mod's code and Defs, not from `About/About.xml`. `src/data.js` lists its source files.
 - Text stays in English and short. The essential text of the Workshop page itself lives in the description, not in these images.
-
-## The two directions
-
-| | A, the medic's ledger | B, the supply cabinet |
-|---|---|---|
-| Idea | A colony medic's ledger: kraft paper, typed entries, rubber stamps, manila tags that carry the sprites | A riveted steel medicine cabinet from the colony stores: stenciled paint, amber label plates, perforated bins |
-| Palette | Paper, one brown ink, one stamp red | Gunmetal, off-white paint, one amber |
-| Type | Bevan (wood-type slab), Courier Prime (typewriter) | Big Shoulders Stencil, Barlow Semi Condensed |
-| Composition | One entry per drug, tag alternating left and right, the key number in red | Six bays in two columns, the key number in amber |
-| Files | `medicine-a.png`, `bar-contents-a.png` | `medicine-b.png`, `bar-contents-b.png` |
+- Legibility first: sentences and the list of conditions are set in Atkinson Hyperlegible at 15 to 16 px in dark ink on pale paper. The typewriter face (Courier Prime) is only for small labels, Bevan only for titles and numbers.
 
 ## Files
 
 | Path | What |
 |---|---|
-| `src/data.js` | The content (drugs, conditions, figures) and the helpers shared by both directions |
-| `src/style-a.css`, `src/medicine-a.html`, `src/bar-contents-a.html` | Direction A |
-| `src/style-b.css`, `src/medicine-b.html`, `src/bar-contents-b.html` | Direction B |
+| `src/data.js` | The content (drugs, conditions, figures) and the helpers |
+| `src/style-a.css` | The look: colors, fonts, tags, stamps, banner |
+| `src/medicine-a.html` | Infographic of the 6 drugs: what each treats and does |
+| `src/bar-contents-a.html` | `CONTENTS` section banner, 640x40, torn ends transparent |
 | `img/*.png` | Rendered images, the ones the Workshop page points to |
 | `render.cjs` | Renders `src/*.html` to `img/*.png` |
 
 ## Render
 
 ```
-NODE_PATH=<folder with playwright-core>[;<folder with sharp>] node workshop/render.cjs [medicine-a] [bar-contents-b] ...
+NODE_PATH=<folder with playwright-core>[;<folder with sharp>] node workshop/render.cjs [medicine-a] [bar-contents-a]
 ```
 
 Set `CHROMIUM_PATH` to a Chromium or headless shell executable if Playwright's default browser is not installed.
@@ -48,4 +40,4 @@ The images are served from this public repository, so keep the paths stable (nev
 [img]https://raw.githubusercontent.com/PurrlogicTR/TraumaOfTheRim/main/workshop/img/medicine-a.png[/img]
 ```
 
-They only resolve once this folder is on `main`. The direction that is not chosen gets removed before the merge.
+They only resolve once this folder is on `main`.

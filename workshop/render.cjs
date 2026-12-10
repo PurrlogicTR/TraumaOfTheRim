@@ -17,14 +17,9 @@ const root = path.resolve(__dirname, "..");
 const fontDir = path.join(__dirname, ".fonts");
 const FONTS = {
   "Bevan-Regular.ttf": "ofl/bevan/Bevan-Regular.ttf",
-  "CourierPrime-Regular.ttf": "ofl/courierprime/CourierPrime-Regular.ttf",
   "CourierPrime-Bold.ttf": "ofl/courierprime/CourierPrime-Bold.ttf",
-  "CourierPrime-Italic.ttf": "ofl/courierprime/CourierPrime-Italic.ttf",
-  "BigShouldersStencilDisplay.ttf": "ofl/bigshouldersstencildisplay/BigShouldersStencilDisplay%5Bwght%5D.ttf",
-  "BarlowSemiCondensed-Regular.ttf": "ofl/barlowsemicondensed/BarlowSemiCondensed-Regular.ttf",
-  "BarlowSemiCondensed-Medium.ttf": "ofl/barlowsemicondensed/BarlowSemiCondensed-Medium.ttf",
-  "BarlowSemiCondensed-SemiBold.ttf": "ofl/barlowsemicondensed/BarlowSemiCondensed-SemiBold.ttf",
-  "BarlowSemiCondensed-Bold.ttf": "ofl/barlowsemicondensed/BarlowSemiCondensed-Bold.ttf",
+  "AtkinsonHyperlegible-Regular.ttf": "ofl/atkinsonhyperlegible/AtkinsonHyperlegible-Regular.ttf",
+  "AtkinsonHyperlegible-Bold.ttf": "ofl/atkinsonhyperlegible/AtkinsonHyperlegible-Bold.ttf",
 };
 const TYPES = { ".html": "text/html", ".css": "text/css", ".js": "text/javascript", ".png": "image/png", ".ttf": "font/ttf" };
 

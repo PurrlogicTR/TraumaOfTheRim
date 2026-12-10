@@ -62,7 +62,7 @@
       note.append(em, document.createTextNode(d.cap));
       big.append(T.el("b", null, d.big), note);
       body.append(big, T.el("p", "desc", d.desc));
-      if (d.haze) body.append(T.el("p", "haze", d.haze));
+      if (d.haze) { const p = T.el("p", "haze"); const cut = d.haze.indexOf(":") + 1; p.append(T.el("b", null, d.haze.slice(0, cut)), document.createTextNode(d.haze.slice(cut))); body.append(p); }
       if (d.treats.length) {
         const treats = T.el("div", "treats"); treats.append(T.el("h3", null, "Treats"));
         const ul = T.el("ul");
