@@ -29,10 +29,8 @@ namespace TraumaOfTheRim
 
         public Alert_SelfHarmRisk()
         {
-            defaultLabel = "Colonist at risk of crisis";
-            defaultExplanation =
-                "A colonist is in acute psychological distress and may harm themselves. " +
-                "Improve their mood, get them to a safe place, or prepare to intervene.";
+            defaultLabel = "Trauma_AlertSelfHarmRisk".Translate();
+            defaultExplanation = "Trauma_AlertSelfHarmRiskDesc".Translate();
         }
 
         private List<Pawn> AtRiskColonists()

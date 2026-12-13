@@ -51,11 +51,11 @@ namespace TraumaOfTheRim
             if (Rand.Chance(chance))
             {
                 Target.MentalState.RecoverFromState();
-                MoteMaker.ThrowText(Target.DrawPos, Target.Map, "Calmed down", Color.green);
+                MoteMaker.ThrowText(Target.DrawPos, Target.Map, "Trauma_CalmSuccess".Translate(), Color.green);
             }
             else
             {
-                MoteMaker.ThrowText(Target.DrawPos, Target.Map, "No effect", Color.red);
+                MoteMaker.ThrowText(Target.DrawPos, Target.Map, "Trauma_CalmFailed".Translate(), Color.red);
             }
         }
     }
