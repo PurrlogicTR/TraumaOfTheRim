@@ -51,7 +51,7 @@ Aucune condition mentale active.</Trauma_UI_StableNoConditions>
   <Trauma_Cause_Stress>craque sous une tension qui dure</Trauma_Cause_Stress>
   <Trauma_Cause_Social>s'enferme dans la défiance</Trauma_Cause_Social>
   <Trauma_Cause_NeuralImplant>a subi un implant neural</Trauma_Cause_NeuralImplant>
-  <Trauma_Cause_Mutilation>a été volontairement mutilé</Trauma_Cause_Mutilation>
+  <Trauma_Cause_Mutilation>a subi une mutilation délibérée</Trauma_Cause_Mutilation>
 
   <Trauma_Letter_EntrenchedLabel>Condition mentale : {0}</Trauma_Letter_EntrenchedLabel>
   <Trauma_Letter_EntrenchedText>La condition « {1} » de {0} est devenue visible. La vie normale peut encore la résorber, tandis que le soutien ou la thérapie accéléreront la récupération.</Trauma_Letter_EntrenchedText>
@@ -109,8 +109,8 @@ Aucune condition mentale active.</Trauma_UI_StableNoConditions>
   <Trauma_MadScience_Tier3>Détraqué</Trauma_MadScience_Tier3>
 
   <!-- Module D (Slice 2) : conditionnement -->
-  <Trauma_Terrorized_LetterLabel>{0} est terrorisé</Trauma_Terrorized_LetterLabel>
-  <Trauma_Terrorized_LetterText>{0} a été brisé par une terreur prolongée. Docile désormais, et lent, jamais vraiment présent.</Trauma_Terrorized_LetterText>
+  <Trauma_Terrorized_LetterLabel>{0} vit dans la terreur</Trauma_Terrorized_LetterLabel>
+  <Trauma_Terrorized_LetterText>Une terreur prolongée a brisé {0}. Docilité désormais, gestes lents, et l'esprit jamais tout à fait là.</Trauma_Terrorized_LetterText>
 
   <!-- Carte de personnalité riche (Phase 4) : chrome de l'onglet Psyché. Les libellés de
        pôles des facettes/nodes viennent des Defs (FR via DefInjected en Phase 5). -->
