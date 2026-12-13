@@ -133,8 +133,10 @@ namespace Psyche
                 float w = Text.CalcSize(label).x + ChipPadX * 2f;
                 if (x + w > rect.xMax && x > rect.x) { x = rect.x; y += ChipH + ChipGap; }
 
-                DrawChip(new Rect(x, y, w, ChipH), label, col,
-                    node.LabelCap + " : " + v.ToString("0.00"));
+                // Infobulle construite seulement au survol de la pastille.
+                Rect chip = new Rect(x, y, w, ChipH);
+                DrawChip(chip, label, col,
+                    Mouse.IsOver(chip) ? node.LabelCap + " : " + v.ToString("0.00") : null);
                 x += w + ChipGap;
             }
             y += ChipH;
@@ -205,15 +207,25 @@ namespace Psyche
             return "Psyche_UI_Int_Extreme".Translate();
         }
 
+        // Reutilises a chaque frame (UI mono-thread) : ni liste, ni closure, ni delegate
+        // alloues par dessin. sortComp n'est renseigne que le temps du tri.
+        private static readonly List<PsycheNodeDef> tmpNotable = new List<PsycheNodeDef>();
+        private static CompPsyche sortComp;
+        private static readonly System.Comparison<PsycheNodeDef> ByStrengthDesc =
+            (x, z) => Mathf.Abs(sortComp.NodeValue(z)).CompareTo(Mathf.Abs(sortComp.NodeValue(x)));
+
         private static List<PsycheNodeDef> GatherNotable(CompPsyche comp)
         {
-            List<PsycheNodeDef> list = new List<PsycheNodeDef>();
+            List<PsycheNodeDef> list = tmpNotable;
+            list.Clear();
             List<PsycheNodeDef> nodes = PsycheDatabase.Nodes;
             for (int i = 0; i < nodes.Count; i++)
             {
                 if (Mathf.Abs(comp.NodeValue(nodes[i])) >= NotableThreshold) list.Add(nodes[i]);
             }
-            list.Sort((x, z) => Mathf.Abs(comp.NodeValue(z)).CompareTo(Mathf.Abs(comp.NodeValue(x))));
+            sortComp = comp;
+            list.Sort(ByStrengthDesc);
+            sortComp = null;
             if (list.Count > MaxNotable) list.RemoveRange(MaxNotable, list.Count - MaxNotable);
             return list;
         }

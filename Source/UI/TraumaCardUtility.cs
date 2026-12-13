@@ -159,10 +159,19 @@ namespace TraumaOfTheRim
         private static Color StageColor(Hediff hediff) =>
             hediff.CurStageIndex >= 2 ? BarHigh : (hediff.CurStageIndex == 1 ? BarMid : BarLow);
 
+        // Noms des produits par liste de condition : les Defs ne changent pas en partie, la
+        // jointure est faite une fois au lieu d'un LINQ + Join par carte a chaque frame.
+        private static readonly Dictionary<List<ChemicalDef>, string> chemNamesByList =
+            new Dictionary<List<ChemicalDef>, string>();
+
         private static float DrawChemLine(float x, float y, float width, string prefix, List<ChemicalDef> chems, Color color)
         {
             if (chems == null || chems.Count == 0) return y;
-            string names = string.Join(", ", chems.Where(c => c != null).Select(c => c.label).ToArray());
+            if (!chemNamesByList.TryGetValue(chems, out string names))
+            {
+                names = string.Join(", ", chems.Where(c => c != null).Select(c => c.label).ToArray());
+                chemNamesByList[chems] = names;
+            }
             if (names.NullOrEmpty()) return y;
 
             Color old = GUI.color;
