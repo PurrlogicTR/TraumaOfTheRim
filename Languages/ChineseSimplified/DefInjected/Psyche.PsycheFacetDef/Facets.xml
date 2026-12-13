@@ -7,78 +7,96 @@
   <Psyche_Facet_Imagination.label>想象力</Psyche_Facet_Imagination.label>
   <Psyche_Facet_Imagination.lowLabel>脚踏实地</Psyche_Facet_Imagination.lowLabel>
   <Psyche_Facet_Imagination.highLabel>耽于幻想</Psyche_Facet_Imagination.highLabel>
+  <Psyche_Facet_Imagination.description>此人有多容易沉入幻想、白日梦与内心世界，或是始终立足于具体的此时此地。</Psyche_Facet_Imagination.description>
 
   <Psyche_Facet_Curiosity.label>好奇心</Psyche_Facet_Curiosity.label>
   <Psyche_Facet_Curiosity.lowLabel>因循守旧</Psyche_Facet_Curiosity.lowLabel>
   <Psyche_Facet_Curiosity.highLabel>充满好奇</Psyche_Facet_Curiosity.highLabel>
+  <Psyche_Facet_Curiosity.description>对新鲜与陌生事物的渴求，或是安于常规与熟路。</Psyche_Facet_Curiosity.description>
 
   <Psyche_Facet_Intellect.label>思辨性</Psyche_Facet_Intellect.label>
   <Psyche_Facet_Intellect.lowLabel>具象务实</Psyche_Facet_Intellect.lowLabel>
   <Psyche_Facet_Intellect.highLabel>善思辨</Psyche_Facet_Intellect.highLabel>
+  <Psyche_Facet_Intellect.description>偏向抽象概念与理论，或是偏好具体与实用。</Psyche_Facet_Intellect.description>
 
   <!-- 尽责性 -->
   <Psyche_Facet_Diligence.label>勤勉</Psyche_Facet_Diligence.label>
   <Psyche_Facet_Diligence.lowLabel>懒散</Psyche_Facet_Diligence.lowLabel>
   <Psyche_Facet_Diligence.highLabel>勤劳</Psyche_Facet_Diligence.highLabel>
+  <Psyche_Facet_Diligence.description>投入努力、坚持到底的干劲，或是得过且过、无所事事的倾向。</Psyche_Facet_Diligence.description>
 
   <Psyche_Facet_Order.label>条理</Psyche_Facet_Order.label>
   <Psyche_Facet_Order.lowLabel>杂乱</Psyche_Facet_Order.lowLabel>
   <Psyche_Facet_Order.highLabel>井井有条</Psyche_Facet_Order.highLabel>
+  <Psyche_Facet_Order.description>对结构、整洁与方法的需求，或是在杂乱与即兴中安然自在。</Psyche_Facet_Order.description>
 
   <Psyche_Facet_Integrity.label>操守</Psyche_Facet_Integrity.label>
   <Psyche_Facet_Integrity.lowLabel>意志不坚</Psyche_Facet_Integrity.lowLabel>
   <Psyche_Facet_Integrity.highLabel>自律</Psyche_Facet_Integrity.highLabel>
+  <Psyche_Facet_Integrity.description>意志与原则的坚定，或是反复无常、易受左右的性格。</Psyche_Facet_Integrity.description>
 
   <!-- 外向性 -->
   <Psyche_Facet_Sociability.label>社交性</Psyche_Facet_Sociability.label>
   <Psyche_Facet_Sociability.lowLabel>孤僻</Psyche_Facet_Sociability.lowLabel>
   <Psyche_Facet_Sociability.highLabel>合群</Psyche_Facet_Sociability.highLabel>
+  <Psyche_Facet_Sociability.description>对陪伴与接触的渴望，或是独处时的满足。</Psyche_Facet_Sociability.description>
 
   <Psyche_Facet_Assertiveness.label>进取心</Psyche_Facet_Assertiveness.label>
   <Psyche_Facet_Assertiveness.lowLabel>拘谨</Psyche_Facet_Assertiveness.lowLabel>
   <Psyche_Facet_Assertiveness.highLabel>果决</Psyche_Facet_Assertiveness.highLabel>
+  <Psyche_Facet_Assertiveness.description>勇于向前、带头并占据一席之地的意愿，或是退让与顺从他人。</Psyche_Facet_Assertiveness.description>
 
   <Psyche_Facet_Enthusiasm.label>热情</Psyche_Facet_Enthusiasm.label>
   <Psyche_Facet_Enthusiasm.lowLabel>沉静</Psyche_Facet_Enthusiasm.lowLabel>
   <Psyche_Facet_Enthusiasm.highLabel>奔放</Psyche_Facet_Enthusiasm.highLabel>
+  <Psyche_Facet_Enthusiasm.description>外放的活力与热忱，或是安静、内敛的举止。</Psyche_Facet_Enthusiasm.description>
 
   <!-- 宜人性 -->
   <Psyche_Facet_Compassion.label>同情心</Psyche_Facet_Compassion.label>
   <Psyche_Facet_Compassion.lowLabel>冷漠</Psyche_Facet_Compassion.lowLabel>
   <Psyche_Facet_Compassion.highLabel>富有同情</Psyche_Facet_Compassion.highLabel>
+  <Psyche_Facet_Compassion.description>对他人苦难的温情与关切，或是冷酷无情的漠然。</Psyche_Facet_Compassion.description>
 
   <Psyche_Facet_Cooperation.label>协作</Psyche_Facet_Cooperation.label>
   <Psyche_Facet_Cooperation.lowLabel>好胜</Psyche_Facet_Cooperation.lowLabel>
   <Psyche_Facet_Cooperation.highLabel>随和</Psyche_Facet_Cooperation.highLabel>
+  <Psyche_Facet_Cooperation.description>倾向于退让与寻求和睦，或是争强好胜、一心求胜。</Psyche_Facet_Cooperation.description>
 
   <Psyche_Facet_Humility.label>谦逊</Psyche_Facet_Humility.label>
   <Psyche_Facet_Humility.lowLabel>高傲</Psyche_Facet_Humility.lowLabel>
   <Psyche_Facet_Humility.highLabel>谦和</Psyche_Facet_Humility.highLabel>
+  <Psyche_Facet_Humility.description>对自身地位的谦逊，或是骄傲以及凌驾于他人之上的需求。</Psyche_Facet_Humility.description>
 
   <!-- 神经质 -->
   <Psyche_Facet_Anxiety.label>焦虑</Psyche_Facet_Anxiety.label>
   <Psyche_Facet_Anxiety.lowLabel>安宁</Psyche_Facet_Anxiety.lowLabel>
   <Psyche_Facet_Anxiety.highLabel>焦躁不安</Psyche_Facet_Anxiety.highLabel>
+  <Psyche_Facet_Anxiety.description>容易陷入担忧、恐惧与神经紧张，或是安定的平静。</Psyche_Facet_Anxiety.description>
 
   <Psyche_Facet_Volatility.label>情绪波动</Psyche_Facet_Volatility.label>
   <Psyche_Facet_Volatility.lowLabel>平和</Psyche_Facet_Volatility.lowLabel>
   <Psyche_Facet_Volatility.highLabel>易怒</Psyche_Facet_Volatility.highLabel>
+  <Psyche_Facet_Volatility.description>脾气急躁、情绪易爆发，或是平稳安详的心境。</Psyche_Facet_Volatility.description>
 
   <Psyche_Facet_Pessimism.label>悲观</Psyche_Facet_Pessimism.label>
   <Psyche_Facet_Pessimism.lowLabel>乐观</Psyche_Facet_Pessimism.lowLabel>
   <Psyche_Facet_Pessimism.highLabel>消沉</Psyche_Facet_Pessimism.highLabel>
+  <Psyche_Facet_Pessimism.description>倾向于预期最坏的结果，或是阳光而充满希望的心态。</Psyche_Facet_Pessimism.description>
 
   <!-- 创痕 -->
   <Psyche_Facet_Trust.label>信任</Psyche_Facet_Trust.label>
   <Psyche_Facet_Trust.lowLabel>戒备</Psyche_Facet_Trust.lowLabel>
   <Psyche_Facet_Trust.highLabel>信赖</Psyche_Facet_Trust.highLabel>
+  <Psyche_Facet_Trust.description>愿意信任他人、放下戒备，或是处处提防的警惕。低端即为偏执。</Psyche_Facet_Trust.description>
 
   <Psyche_Facet_SelfEsteem.label>自尊</Psyche_Facet_SelfEsteem.label>
   <Psyche_Facet_SelfEsteem.lowLabel>自我贬低</Psyche_Facet_SelfEsteem.lowLabel>
   <Psyche_Facet_SelfEsteem.highLabel>自信笃定</Psyche_Facet_SelfEsteem.highLabel>
+  <Psyche_Facet_SelfEsteem.description>对自身价值与立足之地的感受，或是侵蚀人心的无价值感。低端即为自我厌恶。</Psyche_Facet_SelfEsteem.description>
 
   <Psyche_Facet_Grounding.label>扎根感</Psyche_Facet_Grounding.label>
   <Psyche_Facet_Grounding.lowLabel>抽离</Psyche_Facet_Grounding.lowLabel>
   <Psyche_Facet_Grounding.highLabel>临在</Psyche_Facet_Grounding.highLabel>
+  <Psyche_Facet_Grounding.description>存在于自己的身体与当下，或是抽离、解离般的飘忽。低端即为解离。</Psyche_Facet_Grounding.description>
 
 </LanguageData>
