@@ -18,6 +18,15 @@
   <!-- Strings UI de l'onglet Psyche (TraumaCardUtility) -->
   <Trauma_UI_NoConditions>No hay trastornos mentales activos.</Trauma_UI_NoConditions>
   <Trauma_UI_MoreInfo>Más información</Trauma_UI_MoreInfo>
+  <Trauma_UI_StableNoConditions>Estable
+No hay trastornos mentales activos.</Trauma_UI_StableNoConditions>
+  <Trauma_UI_Recovering>Se recupera de forma natural</Trauma_UI_Recovering>
+  <Trauma_UI_InnateCondition>Predisposición innata</Trauma_UI_InnateCondition>
+  <Trauma_UI_Stabilized>Estabilizado</Trauma_UI_Stabilized>
+  <Trauma_UI_SupportedBy>Con el apoyo de {0}</Trauma_UI_SupportedBy>
+  <Trauma_UI_Cause>Causa: {0}</Trauma_UI_Cause>
+  <Trauma_UI_ScarRisk>posible cambio permanente en {0} días graves</Trauma_UI_ScarRisk>
+  <Trauma_UI_DetailScarRisk>Es una recaída. Puede dejar un rasgo permanente tras {0} días acumulados más en la fase grave.</Trauma_UI_DetailScarRisk>
   <Trauma_UI_Severity>Gravedad </Trauma_UI_Severity>
   <Trauma_UI_HardensIn>  -  se endurece en ~</Trauma_UI_HardensIn>
   <Trauma_UI_Days>d</Trauma_UI_Days>
@@ -35,6 +44,12 @@
   <Trauma_Cause_Misery>se hunde tras días de desesperación</Trauma_Cause_Misery>
   <Trauma_Cause_Stress>se quiebra bajo una tensión que no cesa</Trauma_Cause_Stress>
   <Trauma_Cause_Social>se encierra en la desconfianza</Trauma_Cause_Social>
+  <Trauma_Cause_NeuralImplant>sufrió la instalación de un implante neural</Trauma_Cause_NeuralImplant>
+  <Trauma_Cause_Mutilation>sufrió una mutilación deliberada</Trauma_Cause_Mutilation>
+  <Trauma_Letter_EntrenchedLabel>Trastorno mental: {0}</Trauma_Letter_EntrenchedLabel>
+  <Trauma_Letter_EntrenchedText>El trastorno «{1}» de {0} se ha hecho evidente. La vida cotidiana aún puede resolverlo, pero el apoyo o la terapia acelerarán la recuperación.</Trauma_Letter_EntrenchedText>
+  <Trauma_Letter_SevereLabel>Recaída grave: {0}</Trauma_Letter_SevereLabel>
+  <Trauma_Letter_SevereText>El trastorno recurrente «{1}» de {0} se ha agravado. Si se mantiene tan intenso, podría dejar un rasgo permanente. El apoyo social, la terapia o una estabilización aún pueden evitarlo.</Trauma_Letter_SevereText>
 
   <!-- Need de stabilite psychique (onglet Besoins) -->
   <Trauma_Need_Stability_Breakdown>Presión en aumento - desesperación {0}, tensión {1}, desconfianza {2}</Trauma_Need_Stability_Breakdown>
@@ -103,5 +118,16 @@
   <Psyche_UI_Int_Moderate>bastante</Psyche_UI_Int_Moderate>
   <Psyche_UI_Int_Marked>muy</Psyche_UI_Int_Marked>
   <Psyche_UI_Int_Extreme>extremadamente</Psyche_UI_Int_Extreme>
+  <Trauma_Settings_VirtueChance>Transformaciones positivas duraderas: {0}</Trauma_Settings_VirtueChance>
+  <Trauma_Settings_NearDeathChance>Trauma tras rozar la muerte: {0}</Trauma_Settings_NearDeathChance>
+  <Trauma_Settings_InnateBipolarChance>Predisposición bipolar innata al nacer: {0}</Trauma_Settings_InnateBipolarChance>
+  <Trauma_Settings_EnablePersonality>Activar la capa de personalidad (la psique evoluciona con las vivencias)</Trauma_Settings_EnablePersonality>
+  <Trauma_Settings_EnablePersonalityDesc>Cada colono tiene una personalidad (facetas al estilo de los Cinco Grandes más una dimensión de herida psicológica) que cambia con lo que vive, modula sus estadísticas y su estado de ánimo, y se muestra en la pestaña Psique. Si se desactiva, la capa queda inerte.</Trauma_Settings_EnablePersonalityDesc>
+  <Trauma_Settings_EnableSelfHarm>Activar las crisis de autolesión (contenido sensible, poco frecuente)</Trauma_Settings_EnableSelfHarm>
+  <Trauma_Settings_EnableSelfHarmDesc>Si se desactiva, el nivel de crisis de autolesión queda neutralizado: ningún colono se hará daño. El resto del sistema de psiquiatría sigue activo.</Trauma_Settings_EnableSelfHarmDesc>
+  <Trauma_AlertSelfHarmRisk>Colono en riesgo de crisis</Trauma_AlertSelfHarmRisk>
+  <Trauma_AlertSelfHarmRiskDesc>Un colono sufre una angustia psicológica aguda y podría hacerse daño. Mejora su estado de ánimo, llévalo a un lugar seguro o prepárate para intervenir.</Trauma_AlertSelfHarmRiskDesc>
+  <Trauma_CalmSuccess>Calmado</Trauma_CalmSuccess>
+  <Trauma_CalmFailed>Sin efecto</Trauma_CalmFailed>
 
 </LanguageData>
