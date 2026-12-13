@@ -545,9 +545,24 @@ namespace TraumaOfTheRim
             foreach (Pawn p in staleHistories) experiencedFamilyMasks.Remove(p);
         }
 
+        // Un pion detruit (corps brule, pion du monde jete) s'ecrit "null" comme reference :
+        // garde en cle, il ferait loguer "Null key while loading dictionary" au chargement.
+        // Le nettoyage horaire peut avoir jusqu'a une heure de retard sur la sauvegarde.
+        private static void RemoveDestroyedKeys<T>(Dictionary<Pawn, T> dict)
+        {
+            List<Pawn> destroyed = dict.Keys.Where(p => p.Destroyed).ToList();
+            foreach (Pawn p in destroyed) dict.Remove(p);
+        }
+
         public override void ExposeData()
         {
             base.ExposeData();
+            if (Scribe.mode == LoadSaveMode.Saving)
+            {
+                RemoveDestroyedKeys(gauges);
+                RemoveDestroyedKeys(surgeonOps);
+                RemoveDestroyedKeys(experiencedFamilyMasks);
+            }
             Scribe_Collections.Look(ref gauges, "traumaGauges",
                 LookMode.Reference, LookMode.Deep, ref gaugeKeysWork, ref gaugeValuesWork);
             Scribe_Collections.Look(ref cooldowns, "traumaCooldowns", LookMode.Deep);
