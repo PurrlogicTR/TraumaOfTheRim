@@ -45,6 +45,9 @@ Everything is available from the start, with no research to unlock.
 [b]Which versions?[/b]
 RimWorld 1.6 and 1.7. Requires Harmony.
 
+[b]Which languages?[/b]
+English and French. German, Spanish, Italian, Polish, Brazilian Portuguese, Russian, Turkish, Japanese, Korean and Simplified Chinese are machine-translated: corrections are welcome on GitHub.
+
 [b]Can I add it to an existing save?[/b]
 Yes. Each colonist gets a personality the first time the game needs it. Removing the mod from an ongoing save is not supported.
 
@@ -98,6 +101,9 @@ Les planches sont en anglais.
 [img]https://raw.githubusercontent.com/PurrlogicTR/TraumaOfTheRim/main/workshop/img/bar-faq.png[/img]
 [b]Quelles versions ?[/b]
 RimWorld 1.6 et 1.7. Harmony est requis.
+
+[b]Quelles langues ?[/b]
+Anglais et français. L'allemand, l'espagnol, l'italien, le polonais, le portugais du Brésil, le russe, le turc, le japonais, le coréen et le chinois simplifié sont traduits automatiquement : les corrections sont bienvenues sur GitHub.
 
 [b]Peut-on l'ajouter à une partie en cours ?[/b]
 Oui. Chaque colon reçoit sa personnalité dès que le jeu en a besoin. Retirer le mod d'une partie en cours n'est pas pris en charge.
