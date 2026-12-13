@@ -28,8 +28,11 @@ namespace TraumaOfTheRim
             Toil attempt = Toils_General.Wait(AttemptDuration, TargetInd);
             attempt.WithProgressBarToilDelay(TargetInd);
             attempt.activeSkill = () => SkillDefOf.Social;
-            attempt.AddFinishAction(TryCalm);
             yield return attempt;
+
+            // Toil a part et non finish action : une tentative interrompue ne doit ni
+            // calmer la cible ni donner l'experience sociale.
+            yield return Toils_General.Do(TryCalm);
         }
 
         private void TryCalm()

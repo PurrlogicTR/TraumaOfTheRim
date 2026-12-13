@@ -33,8 +33,12 @@ namespace TraumaOfTheRim
             Toil session = Toils_General.Wait(duration, PatientInd);
             session.WithProgressBarToilDelay(PatientInd);
             session.activeSkill = () => SkillDefOf.Social;
-            session.AddFinishAction(ApplyOutcome);
             yield return session;
+
+            // Toil a part et non finish action : une finish action tourne aussi quand le job
+            // est interrompu (patient a terre ou en crise, psy mobilise), et une seance
+            // coupee soignait alors comme une seance complete.
+            yield return Toils_General.Do(ApplyOutcome);
         }
 
         // Le psy = medical x social. 0..20 chacun -> facteur ~0.5 a 2.5, x bonus bureau.
