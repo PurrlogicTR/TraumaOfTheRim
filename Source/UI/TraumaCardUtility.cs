@@ -23,11 +23,16 @@ namespace TraumaOfTheRim
         private static readonly Color BarHigh = new Color(0.72f, 0.32f, 0.27f);
         private static readonly Color Helps = new Color(0.55f, 0.82f, 0.45f);
 
+        // Reutilisee a chaque frame (UI mono-thread) : pas de liste allouee par dessin.
+        private static readonly List<Hediff> tmpConditions = new List<Hediff>();
+
         public static void Draw(Rect rect, Pawn pawn, ref Vector2 scrollPos)
         {
-            List<Hediff> conditions = pawn.health.hediffSet.hediffs
-                .Where(h => h.def.HasModExtension<ConditionExtension>())
-                .ToList();
+            List<Hediff> conditions = tmpConditions;
+            conditions.Clear();
+            List<Hediff> hediffs = pawn.health.hediffSet.hediffs;
+            for (int i = 0; i < hediffs.Count; i++)
+                if (hediffs[i].def.HasModExtension<ConditionExtension>()) conditions.Add(hediffs[i]);
 
             if (conditions.Count == 0)
             {

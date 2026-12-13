@@ -90,7 +90,8 @@ namespace Psyche
                 Text.Anchor = TextAnchor.UpperLeft;
                 GUI.color = Color.white;
 
-                TooltipHandler.TipRegion(row, BuildDimTooltip(comp, dim, indices));
+                // Infobulle construite seulement au survol, pas a chaque frame pour 6 lignes.
+                if (Mouse.IsOver(row)) TooltipHandler.TipRegion(row, BuildDimTooltip(comp, dim, indices));
                 y += DimRowH;
             }
             return y;

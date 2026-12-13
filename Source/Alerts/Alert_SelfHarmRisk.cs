@@ -1,5 +1,4 @@
 using System.Collections.Generic;
-using System.Linq;
 using RimWorld;
 using Verse;
 
@@ -25,7 +24,7 @@ namespace TraumaOfTheRim
 
         // Liste vide partagee renvoyee dans le cas frequent ou aucun colon n'est a
         // risque : evite d'allouer une List<Pawn> a chaque GetReport (cadence alerte).
-        // Les appelants ne font que .Any() / iteration, jamais d'ecriture.
+        // Les appelants ne font que lire Count / iterer, jamais d'ecriture.
         private static readonly List<Pawn> EmptyColonists = new List<Pawn>();
 
         public Alert_SelfHarmRisk()
@@ -108,7 +107,7 @@ namespace TraumaOfTheRim
         public override AlertReport GetReport()
         {
             List<Pawn> culprits = AtRiskColonists();
-            return culprits.Any()
+            return culprits.Count > 0
                 ? AlertReport.CulpritsAre(culprits)
                 : AlertReport.Inactive;
         }

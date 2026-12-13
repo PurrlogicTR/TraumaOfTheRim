@@ -1,4 +1,4 @@
-using System.Linq;
+using System.Collections.Generic;
 using RimWorld;
 using UnityEngine;
 using Verse;
@@ -40,7 +40,11 @@ namespace TraumaOfTheRim
                 if (p?.health?.hediffSet == null) return false;
                 if (p.RaceProps == null || !p.RaceProps.Humanlike) return false;
                 if (p.IsColonist) return true;
-                return p.health.hediffSet.hediffs.Any(h => h.def.HasModExtension<ConditionExtension>());
+                // Lu a chaque frame pour le pion selectionne : boucle sans allocation.
+                List<Hediff> hediffs = p.health.hediffSet.hediffs;
+                for (int i = 0; i < hediffs.Count; i++)
+                    if (hediffs[i].def.HasModExtension<ConditionExtension>()) return true;
+                return false;
             }
         }
 
