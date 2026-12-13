@@ -4,5 +4,7 @@
   <!-- Trauma_Drug_Tranquil -->
   <Trauma_Drug_Tranquil.label>鎮静薬</Trauma_Drug_Tranquil.label>
   <Trauma_Drug_Tranquil.description>心を安定させる鎮静化合物。新しいトラウマの締め付けを和らげ、それが定着する確率を下げる。</Trauma_Drug_Tranquil.description>
+  <Trauma_Drug_Tranquil.ingestible.ingestCommandString>{0}を服用する</Trauma_Drug_Tranquil.ingestible.ingestCommandString>
+  <Trauma_Drug_Tranquil.ingestible.ingestReportString>{0}を服用している。</Trauma_Drug_Tranquil.ingestible.ingestReportString>
 
 </LanguageData>

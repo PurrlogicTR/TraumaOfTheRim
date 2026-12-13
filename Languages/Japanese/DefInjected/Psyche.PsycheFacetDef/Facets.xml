@@ -7,78 +7,96 @@
   <Psyche_Facet_Imagination.label>想像力</Psyche_Facet_Imagination.label>
   <Psyche_Facet_Imagination.lowLabel>現実的</Psyche_Facet_Imagination.lowLabel>
   <Psyche_Facet_Imagination.highLabel>夢想家</Psyche_Facet_Imagination.highLabel>
+  <Psyche_Facet_Imagination.description>空想や白昼夢、内なる世界へとどれだけ容易に漂っていくか。対極は具体的な今ここにとどまること。</Psyche_Facet_Imagination.description>
 
   <Psyche_Facet_Curiosity.label>好奇心</Psyche_Facet_Curiosity.label>
   <Psyche_Facet_Curiosity.lowLabel>無関心</Psyche_Facet_Curiosity.lowLabel>
   <Psyche_Facet_Curiosity.highLabel>好奇心旺盛</Psyche_Facet_Curiosity.highLabel>
+  <Psyche_Facet_Curiosity.description>新しいもの、見知らぬものへの関心。対極は慣れた日常と踏み固められた道への安心。</Psyche_Facet_Curiosity.description>
 
   <Psyche_Facet_Intellect.label>知性</Psyche_Facet_Intellect.label>
   <Psyche_Facet_Intellect.lowLabel>実際的</Psyche_Facet_Intellect.lowLabel>
   <Psyche_Facet_Intellect.highLabel>思索的</Psyche_Facet_Intellect.highLabel>
+  <Psyche_Facet_Intellect.description>抽象的な概念や理論に惹かれる心。対極は具体的で実際的なものを好むこと。</Psyche_Facet_Intellect.description>
 
   <!-- 誠実性 -->
   <Psyche_Facet_Diligence.label>勤勉さ</Psyche_Facet_Diligence.label>
   <Psyche_Facet_Diligence.lowLabel>怠惰</Psyche_Facet_Diligence.lowLabel>
   <Psyche_Facet_Diligence.highLabel>働き者</Psyche_Facet_Diligence.highLabel>
+  <Psyche_Facet_Diligence.description>力を尽くし、努力をやり遂げようとする意欲。対極は手を抜いて怠ける傾向。</Psyche_Facet_Diligence.description>
 
   <Psyche_Facet_Order.label>秩序</Psyche_Facet_Order.label>
   <Psyche_Facet_Order.lowLabel>雑然</Psyche_Facet_Order.lowLabel>
   <Psyche_Facet_Order.highLabel>几帳面</Psyche_Facet_Order.highLabel>
+  <Psyche_Facet_Order.description>構造、整頓、手順を求める欲求。対極は散らかりや即興を苦にしないこと。</Psyche_Facet_Order.description>
 
   <Psyche_Facet_Integrity.label>信念</Psyche_Facet_Integrity.label>
   <Psyche_Facet_Integrity.lowLabel>優柔不断</Psyche_Facet_Integrity.lowLabel>
   <Psyche_Facet_Integrity.highLabel>意志堅固</Psyche_Facet_Integrity.highLabel>
+  <Psyche_Facet_Integrity.description>意志と信条の揺るがなさ。対極は流されやすく気まぐれな性格。</Psyche_Facet_Integrity.description>
 
   <!-- 外向性 -->
   <Psyche_Facet_Sociability.label>社交性</Psyche_Facet_Sociability.label>
   <Psyche_Facet_Sociability.lowLabel>孤独好き</Psyche_Facet_Sociability.lowLabel>
   <Psyche_Facet_Sociability.highLabel>社交的</Psyche_Facet_Sociability.highLabel>
+  <Psyche_Facet_Sociability.description>仲間やふれあいへの渇望。対極は一人で満ち足りること。</Psyche_Facet_Sociability.description>
 
   <Psyche_Facet_Assertiveness.label>自己主張</Psyche_Facet_Assertiveness.label>
   <Psyche_Facet_Assertiveness.lowLabel>控えめ</Psyche_Facet_Assertiveness.lowLabel>
   <Psyche_Facet_Assertiveness.highLabel>積極的</Psyche_Facet_Assertiveness.highLabel>
+  <Psyche_Facet_Assertiveness.description>前に出て人を率い、自分の場所を占めようとする意欲。対極は一歩引いて他人に譲ること。</Psyche_Facet_Assertiveness.description>
 
   <Psyche_Facet_Enthusiasm.label>活力</Psyche_Facet_Enthusiasm.label>
   <Psyche_Facet_Enthusiasm.lowLabel>物静か</Psyche_Facet_Enthusiasm.lowLabel>
   <Psyche_Facet_Enthusiasm.highLabel>快活</Psyche_Facet_Enthusiasm.highLabel>
+  <Psyche_Facet_Enthusiasm.description>外に向かうエネルギーと熱意。対極は物静かで控えめな物腰。</Psyche_Facet_Enthusiasm.description>
 
   <!-- 協調性 -->
   <Psyche_Facet_Compassion.label>思いやり</Psyche_Facet_Compassion.label>
   <Psyche_Facet_Compassion.lowLabel>冷淡</Psyche_Facet_Compassion.lowLabel>
   <Psyche_Facet_Compassion.highLabel>情け深い</Psyche_Facet_Compassion.highLabel>
+  <Psyche_Facet_Compassion.description>他者の苦しみへの温かさと気遣い。対極は冷たく無情な無関心。</Psyche_Facet_Compassion.description>
 
   <Psyche_Facet_Cooperation.label>協力性</Psyche_Facet_Cooperation.label>
   <Psyche_Facet_Cooperation.lowLabel>競争的</Psyche_Facet_Cooperation.lowLabel>
   <Psyche_Facet_Cooperation.highLabel>協調的</Psyche_Facet_Cooperation.highLabel>
+  <Psyche_Facet_Cooperation.description>譲り合い、調和を求める傾向。対極は勝ちたがる競争心。</Psyche_Facet_Cooperation.description>
 
   <Psyche_Facet_Humility.label>謙虚さ</Psyche_Facet_Humility.label>
   <Psyche_Facet_Humility.lowLabel>高慢</Psyche_Facet_Humility.lowLabel>
   <Psyche_Facet_Humility.highLabel>謙虚</Psyche_Facet_Humility.highLabel>
+  <Psyche_Facet_Humility.description>自分の立場についての慎み深さ。対極は高慢さと、他人より上に見られたい欲求。</Psyche_Facet_Humility.description>
 
   <!-- 神経症的傾向 -->
   <Psyche_Facet_Anxiety.label>不安</Psyche_Facet_Anxiety.label>
   <Psyche_Facet_Anxiety.lowLabel>穏やか</Psyche_Facet_Anxiety.lowLabel>
   <Psyche_Facet_Anxiety.highLabel>心配性</Psyche_Facet_Anxiety.highLabel>
+  <Psyche_Facet_Anxiety.description>心配や恐れ、神経の張り詰めへの陥りやすさ。対極は落ち着いた平静。</Psyche_Facet_Anxiety.description>
 
   <Psyche_Facet_Volatility.label>感情の起伏</Psyche_Facet_Volatility.label>
   <Psyche_Facet_Volatility.lowLabel>温厚</Psyche_Facet_Volatility.lowLabel>
   <Psyche_Facet_Volatility.highLabel>激しやすい</Psyche_Facet_Volatility.highLabel>
+  <Psyche_Facet_Volatility.description>怒りっぽさと感情の燃え上がりやすさ。対極は穏やかで動じない落ち着き。</Psyche_Facet_Volatility.description>
 
   <Psyche_Facet_Pessimism.label>悲観</Psyche_Facet_Pessimism.label>
   <Psyche_Facet_Pessimism.lowLabel>楽観的</Psyche_Facet_Pessimism.lowLabel>
   <Psyche_Facet_Pessimism.highLabel>悲観的</Psyche_Facet_Pessimism.highLabel>
+  <Psyche_Facet_Pessimism.description>最悪を予期しがちな傾向。対極は明るく希望に満ちた見通し。</Psyche_Facet_Pessimism.description>
 
   <!-- 心の傷 -->
   <Psyche_Facet_Trust.label>信頼</Psyche_Facet_Trust.label>
   <Psyche_Facet_Trust.lowLabel>猜疑的</Psyche_Facet_Trust.lowLabel>
   <Psyche_Facet_Trust.highLabel>信じやすい</Psyche_Facet_Trust.highLabel>
+  <Psyche_Facet_Trust.description>他者を信じ、警戒を解く心構え。対極は身構えた用心深さ。低い極は偏執である。</Psyche_Facet_Trust.description>
 
   <Psyche_Facet_SelfEsteem.label>自尊心</Psyche_Facet_SelfEsteem.label>
   <Psyche_Facet_SelfEsteem.lowLabel>自己否定</Psyche_Facet_SelfEsteem.lowLabel>
   <Psyche_Facet_SelfEsteem.highLabel>自信家</Psyche_Facet_SelfEsteem.highLabel>
+  <Psyche_Facet_SelfEsteem.description>自分の価値と足場の感覚。対極は心を蝕む無価値感。低い極は自己嫌悪である。</Psyche_Facet_SelfEsteem.description>
 
   <Psyche_Facet_Grounding.label>自我の安定</Psyche_Facet_Grounding.label>
   <Psyche_Facet_Grounding.lowLabel>解離的</Psyche_Facet_Grounding.lowLabel>
   <Psyche_Facet_Grounding.highLabel>地に足がついている</Psyche_Facet_Grounding.highLabel>
+  <Psyche_Facet_Grounding.description>自分の体と今この瞬間に存在している感覚。対極は切り離されて漂う解離状態。低い極は解離である。</Psyche_Facet_Grounding.description>
 
 </LanguageData>

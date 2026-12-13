@@ -26,6 +26,15 @@
   <Trauma_UI_DetailSeverity>重症度： </Trauma_UI_DetailSeverity>
   <Trauma_UI_DetailHardensIn>治療しなければ永続的な特性へと固着するまで約</Trauma_UI_DetailHardensIn>
   <Trauma_UI_DetailHardensSuffix>日。</Trauma_UI_DetailHardensSuffix>
+  <Trauma_UI_StableNoConditions>安定
+活動中の精神状態はない。</Trauma_UI_StableNoConditions>
+  <Trauma_UI_Recovering>自然に回復中</Trauma_UI_Recovering>
+  <Trauma_UI_InnateCondition>生まれつきの素因</Trauma_UI_InnateCondition>
+  <Trauma_UI_Stabilized>安定化済み</Trauma_UI_Stabilized>
+  <Trauma_UI_SupportedBy>{0}に支えられている</Trauma_UI_SupportedBy>
+  <Trauma_UI_Cause>原因：{0}</Trauma_UI_Cause>
+  <Trauma_UI_ScarRisk>重度があと{0}日続くと永続的な変化の可能性</Trauma_UI_ScarRisk>
+  <Trauma_UI_DetailScarRisk>これは再発である。重度の段階で累計あと{0}日を過ごすと、永続的な特性が残ることがある。</Trauma_UI_DetailScarRisk>
 
   <!-- Lettres d'emergence d'une condition (modele causal) -->
   <Trauma_Letter_Label>精神的トラウマ：{0}</Trauma_Letter_Label>
@@ -35,6 +44,12 @@
   <Trauma_Cause_Misery>幾日もの絶望の末に沈み込んでいる</Trauma_Cause_Misery>
   <Trauma_Cause_Stress>続く緊張の下で崩れかけている</Trauma_Cause_Stress>
   <Trauma_Cause_Social>不信に閉じこもりつつある</Trauma_Cause_Social>
+  <Trauma_Cause_NeuralImplant>神経インプラントを装着された</Trauma_Cause_NeuralImplant>
+  <Trauma_Cause_Mutilation>意図的に身体を損壊された</Trauma_Cause_Mutilation>
+  <Trauma_Letter_EntrenchedLabel>精神状態：{0}</Trauma_Letter_EntrenchedLabel>
+  <Trauma_Letter_EntrenchedText>{0}の{1}が表に現れてきた。普段の生活の中でまだ自然に治まりうるが、支えやセラピーがあれば回復は早まる。</Trauma_Letter_EntrenchedText>
+  <Trauma_Letter_SevereLabel>重度の再発：{0}</Trauma_Letter_SevereLabel>
+  <Trauma_Letter_SevereText>{0}の再発した{1}が重度になった。この激しさが続けば、永続的な特性が残るおそれがある。周囲の支え、セラピー、あるいは安定化によって、まだそれを防ぐことができる。</Trauma_Letter_SevereText>
 
   <!-- Need de stabilite psychique (onglet Besoins) -->
   <Trauma_Need_Stability_Breakdown>圧力が高まっている - 絶望{0}、緊張{1}、不信{2}</Trauma_Need_Stability_Breakdown>
@@ -101,5 +116,20 @@
   <Psyche_UI_Int_Moderate>かなり</Psyche_UI_Int_Moderate>
   <Psyche_UI_Int_Marked>非常に</Psyche_UI_Int_Marked>
   <Psyche_UI_Int_Extreme>極めて</Psyche_UI_Int_Extreme>
+
+  <!-- Fenêtre des options du mod (TraumaMod) -->
+  <Trauma_Settings_VirtueChance>永続的な良い変化：{0}</Trauma_Settings_VirtueChance>
+  <Trauma_Settings_NearDeathChance>死の淵をかすめた後のトラウマ：{0}</Trauma_Settings_NearDeathChance>
+  <Trauma_Settings_InnateBipolarChance>生まれつきの双極性の素因：{0}</Trauma_Settings_InnateBipolarChance>
+  <Trauma_Settings_EnablePersonality>性格レイヤーを有効にする（精神は経験とともに変化する）</Trauma_Settings_EnablePersonality>
+  <Trauma_Settings_EnablePersonalityDesc>各入植者は性格（ビッグファイブ風の側面と、心の傷の次元）を持つ。性格は経験したことに応じて移ろい、能力値と気分に影響し、精神タブに表示される。無効にすると、このレイヤーは何もしない。</Trauma_Settings_EnablePersonalityDesc>
+  <Trauma_Settings_EnableSelfHarm>自傷の危機を有効にする（成人向けの内容、まれ）</Trauma_Settings_EnableSelfHarm>
+  <Trauma_Settings_EnableSelfHarmDesc>無効にすると、自傷の危機段階は無力化され、自らを傷つける入植者はいなくなる。精神医療システムのそれ以外の部分は有効なままとなる。</Trauma_Settings_EnableSelfHarmDesc>
+
+  <!-- Alerte de risque d'automutilation et tentative d'apaisement -->
+  <Trauma_AlertSelfHarmRisk>危機の瀬戸際にいる入植者</Trauma_AlertSelfHarmRisk>
+  <Trauma_AlertSelfHarmRiskDesc>入植者が深刻な精神的苦痛の中にあり、自らを傷つけるおそれがある。気分を改善するか、安全な場所へ連れて行くか、介入の準備をすること。</Trauma_AlertSelfHarmRiskDesc>
+  <Trauma_CalmSuccess>落ち着いた</Trauma_CalmSuccess>
+  <Trauma_CalmFailed>効果なし</Trauma_CalmFailed>
 
 </LanguageData>
