@@ -7,78 +7,96 @@
   <Psyche_Facet_Imagination.label>imagination</Psyche_Facet_Imagination.label>
   <Psyche_Facet_Imagination.lowLabel>Terre-à-terre</Psyche_Facet_Imagination.lowLabel>
   <Psyche_Facet_Imagination.highLabel>Rêveur</Psyche_Facet_Imagination.highLabel>
+  <Psyche_Facet_Imagination.description>Facilité à s'évader dans l'imaginaire, la rêverie et les mondes intérieurs, ou au contraire à garder les pieds dans le concret, ici et maintenant.</Psyche_Facet_Imagination.description>
 
   <Psyche_Facet_Curiosity.label>curiosité</Psyche_Facet_Curiosity.label>
   <Psyche_Facet_Curiosity.lowLabel>Routinier</Psyche_Facet_Curiosity.lowLabel>
   <Psyche_Facet_Curiosity.highLabel>Curieux</Psyche_Facet_Curiosity.highLabel>
+  <Psyche_Facet_Curiosity.description>Goût de la nouveauté et de l'inconnu, ou au contraire le confort de la routine et des sentiers battus.</Psyche_Facet_Curiosity.description>
 
   <Psyche_Facet_Intellect.label>intellect</Psyche_Facet_Intellect.label>
   <Psyche_Facet_Intellect.lowLabel>Concret</Psyche_Facet_Intellect.lowLabel>
   <Psyche_Facet_Intellect.highLabel>Cérébral</Psyche_Facet_Intellect.highLabel>
+  <Psyche_Facet_Intellect.description>Attrait pour les idées abstraites et la théorie, ou au contraire une préférence pour le concret et le pratique.</Psyche_Facet_Intellect.description>
 
   <!-- Conscienciosité -->
   <Psyche_Facet_Diligence.label>application</Psyche_Facet_Diligence.label>
   <Psyche_Facet_Diligence.lowLabel>Indolent</Psyche_Facet_Diligence.lowLabel>
   <Psyche_Facet_Diligence.highLabel>Travailleur</Psyche_Facet_Diligence.highLabel>
+  <Psyche_Facet_Diligence.description>Volonté de travailler dur et d'aller au bout de l'effort, ou au contraire une tendance à se laisser porter et à ne rien faire.</Psyche_Facet_Diligence.description>
 
   <Psyche_Facet_Order.label>ordre</Psyche_Facet_Order.label>
   <Psyche_Facet_Order.lowLabel>Brouillon</Psyche_Facet_Order.lowLabel>
   <Psyche_Facet_Order.highLabel>Méthodique</Psyche_Facet_Order.highLabel>
+  <Psyche_Facet_Order.description>Besoin de structure, de rangement et de méthode, ou au contraire une aisance dans le désordre et l'improvisation.</Psyche_Facet_Order.description>
 
   <Psyche_Facet_Integrity.label>intégrité</Psyche_Facet_Integrity.label>
   <Psyche_Facet_Integrity.lowLabel>Velléitaire</Psyche_Facet_Integrity.lowLabel>
   <Psyche_Facet_Integrity.highLabel>Discipliné</Psyche_Facet_Integrity.highLabel>
+  <Psyche_Facet_Integrity.description>Fermeté de la volonté et des principes, ou au contraire un caractère inconstant, facile à influencer.</Psyche_Facet_Integrity.description>
 
   <!-- Extraversion -->
   <Psyche_Facet_Sociability.label>sociabilité</Psyche_Facet_Sociability.label>
   <Psyche_Facet_Sociability.lowLabel>Solitaire</Psyche_Facet_Sociability.lowLabel>
   <Psyche_Facet_Sociability.highLabel>Sociable</Psyche_Facet_Sociability.highLabel>
+  <Psyche_Facet_Sociability.description>Besoin de compagnie et de contact, ou au contraire le contentement dans la solitude.</Psyche_Facet_Sociability.description>
 
   <Psyche_Facet_Assertiveness.label>assurance</Psyche_Facet_Assertiveness.label>
   <Psyche_Facet_Assertiveness.lowLabel>Réservé</Psyche_Facet_Assertiveness.lowLabel>
   <Psyche_Facet_Assertiveness.highLabel>Affirmé</Psyche_Facet_Assertiveness.highLabel>
+  <Psyche_Facet_Assertiveness.description>Envie d'avancer, de mener et de prendre sa place, ou au contraire de rester en retrait et de s'en remettre aux autres.</Psyche_Facet_Assertiveness.description>
 
   <Psyche_Facet_Enthusiasm.label>entrain</Psyche_Facet_Enthusiasm.label>
   <Psyche_Facet_Enthusiasm.lowLabel>Posé</Psyche_Facet_Enthusiasm.lowLabel>
   <Psyche_Facet_Enthusiasm.highLabel>Exubérant</Psyche_Facet_Enthusiasm.highLabel>
+  <Psyche_Facet_Enthusiasm.description>Énergie débordante et entrain, ou au contraire une allure calme et effacée.</Psyche_Facet_Enthusiasm.description>
 
   <!-- Agréabilité -->
   <Psyche_Facet_Compassion.label>compassion</Psyche_Facet_Compassion.label>
   <Psyche_Facet_Compassion.lowLabel>Froid</Psyche_Facet_Compassion.lowLabel>
   <Psyche_Facet_Compassion.highLabel>Compatissant</Psyche_Facet_Compassion.highLabel>
+  <Psyche_Facet_Compassion.description>Chaleur et souci de la souffrance d'autrui, ou au contraire un détachement froid et insensible.</Psyche_Facet_Compassion.description>
 
   <Psyche_Facet_Cooperation.label>coopération</Psyche_Facet_Cooperation.label>
   <Psyche_Facet_Cooperation.lowLabel>Compétitif</Psyche_Facet_Cooperation.lowLabel>
   <Psyche_Facet_Cooperation.highLabel>Conciliant</Psyche_Facet_Cooperation.highLabel>
+  <Psyche_Facet_Cooperation.description>Tendance à céder et à chercher l'entente, ou au contraire un esprit de compétition qui veut gagner.</Psyche_Facet_Cooperation.description>
 
   <Psyche_Facet_Humility.label>humilité</Psyche_Facet_Humility.label>
   <Psyche_Facet_Humility.lowLabel>Orgueilleux</Psyche_Facet_Humility.lowLabel>
   <Psyche_Facet_Humility.highLabel>Humble</Psyche_Facet_Humility.highLabel>
+  <Psyche_Facet_Humility.description>Modestie quant à sa propre place, ou au contraire l'orgueil et le besoin de paraître au-dessus des autres.</Psyche_Facet_Humility.description>
 
   <!-- Névrosisme -->
   <Psyche_Facet_Anxiety.label>anxiété</Psyche_Facet_Anxiety.label>
   <Psyche_Facet_Anxiety.lowLabel>Serein</Psyche_Facet_Anxiety.lowLabel>
   <Psyche_Facet_Anxiety.highLabel>Anxieux</Psyche_Facet_Anxiety.highLabel>
+  <Psyche_Facet_Anxiety.description>Propension à l'inquiétude, à l'appréhension et à la tension nerveuse, ou au contraire un calme bien installé.</Psyche_Facet_Anxiety.description>
 
   <Psyche_Facet_Volatility.label>volatilité</Psyche_Facet_Volatility.label>
   <Psyche_Facet_Volatility.lowLabel>Placide</Psyche_Facet_Volatility.lowLabel>
   <Psyche_Facet_Volatility.highLabel>Colérique</Psyche_Facet_Volatility.highLabel>
+  <Psyche_Facet_Volatility.description>Emportement rapide et émotions à fleur de peau, ou au contraire une humeur égale et placide.</Psyche_Facet_Volatility.description>
 
   <Psyche_Facet_Pessimism.label>pessimisme</Psyche_Facet_Pessimism.label>
   <Psyche_Facet_Pessimism.lowLabel>Optimiste</Psyche_Facet_Pessimism.lowLabel>
   <Psyche_Facet_Pessimism.highLabel>Pessimiste</Psyche_Facet_Pessimism.highLabel>
+  <Psyche_Facet_Pessimism.description>Penchant à s'attendre au pire, ou au contraire un regard lumineux et plein d'espoir.</Psyche_Facet_Pessimism.description>
 
   <!-- Blessure -->
   <Psyche_Facet_Trust.label>confiance</Psyche_Facet_Trust.label>
   <Psyche_Facet_Trust.lowLabel>Méfiant</Psyche_Facet_Trust.lowLabel>
   <Psyche_Facet_Trust.highLabel>Confiant</Psyche_Facet_Trust.highLabel>
+  <Psyche_Facet_Trust.description>Facilité à faire confiance et à baisser sa garde, ou au contraire une méfiance toujours sur le qui-vive. Le pôle bas correspond à la paranoïa.</Psyche_Facet_Trust.description>
 
   <Psyche_Facet_SelfEsteem.label>estime de soi</Psyche_Facet_SelfEsteem.label>
   <Psyche_Facet_SelfEsteem.lowLabel>Dévalorisé</Psyche_Facet_SelfEsteem.lowLabel>
   <Psyche_Facet_SelfEsteem.highLabel>Assuré</Psyche_Facet_SelfEsteem.highLabel>
+  <Psyche_Facet_SelfEsteem.description>Sentiment de sa propre valeur et de sa place, ou au contraire une impression d'inutilité qui ronge. Le pôle bas correspond à la haine de soi.</Psyche_Facet_SelfEsteem.description>
 
   <Psyche_Facet_Grounding.label>ancrage</Psyche_Facet_Grounding.label>
   <Psyche_Facet_Grounding.lowLabel>Détaché</Psyche_Facet_Grounding.lowLabel>
   <Psyche_Facet_Grounding.highLabel>Présent</Psyche_Facet_Grounding.highLabel>
+  <Psyche_Facet_Grounding.description>Présence à son propre corps et à l'instant, ou au contraire une dérive détachée, hors de soi. Le pôle bas correspond à la dissociation.</Psyche_Facet_Grounding.description>
 
 </LanguageData>
