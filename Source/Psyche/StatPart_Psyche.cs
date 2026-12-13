@@ -53,7 +53,7 @@ namespace Psyche
                 string val = e.mode == PsycheEffectMode.Factor
                     ? "x" + r.ToString("0.00")
                     : (r >= 0 ? "+" : "") + r.ToString("0.###");
-                if (sb == null) sb = new StringBuilder("Psyche:");
+                if (sb == null) sb = new StringBuilder("Trauma_Psy_Tags".Translate().Resolve());
                 sb.Append("\n  ").Append(e.node.LabelCap).Append(": ").Append(val);
             }
             return sb?.ToString();

@@ -52,7 +52,7 @@ namespace TraumaOfTheRim
 
         private static float EmpathBonus(Pawn p)
         {
-            TraitDef empath = DefDatabase<TraitDef>.GetNamedSilentFail("Trauma_Empath");
+            TraitDef empath = TraumaDefOf.Trauma_Empath;
             return empath != null && p.story?.traits?.HasTrait(empath) == true ? 1.3f : 1f;
         }
 

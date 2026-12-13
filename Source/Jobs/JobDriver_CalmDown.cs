@@ -42,7 +42,7 @@ namespace TraumaOfTheRim
             float social = pawn.skills.GetSkill(SkillDefOf.Social).Level / 20f;
             float chance = Mathf.Clamp01(0.15f + 0.5f * social);
 
-            TraitDef empath = DefDatabase<TraitDef>.GetNamedSilentFail("Trauma_Empath");
+            TraitDef empath = TraumaDefOf.Trauma_Empath;
             if (empath != null && pawn.story?.traits?.HasTrait(empath) == true)
                 chance = Mathf.Clamp01(chance + 0.15f);
 
