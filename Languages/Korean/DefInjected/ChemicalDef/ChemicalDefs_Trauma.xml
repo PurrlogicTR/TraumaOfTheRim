@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+
+  <Trauma_Chem_Antidepressant.label>항우울제</Trauma_Chem_Antidepressant.label>
+  <Trauma_Chem_Antipsychotic.label>항정신병제</Trauma_Chem_Antipsychotic.label>
+  <Trauma_Chem_Anxiolytic.label>항불안제</Trauma_Chem_Anxiolytic.label>
+  <Trauma_Chem_Sedative.label>진정제</Trauma_Chem_Sedative.label>
+  <Trauma_Chem_Stabilizer.label>기분 안정제</Trauma_Chem_Stabilizer.label>
+
+</LanguageData>
