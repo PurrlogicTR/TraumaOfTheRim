@@ -130,7 +130,16 @@ namespace TraumaOfTheRim
 
         private void UpdatePawn(Pawn p)
         {
-            if (p?.needs?.mood == null || p.health == null) return;
+            if (p == null) return;
+            // Enfants et humanlike non charnels restent hors du trauma acquis. Sans cette
+            // garde, leur jauge plafonnait au seuil (ApplyCondition refuse) et la condition
+            // tombait au premier passage horaire apres l'age adulte.
+            if (!TraumaTriggers.IsEligible(p))
+            {
+                gauges.Remove(p);
+                return;
+            }
+            if (p.needs?.mood == null) return;
 
             if (!gauges.TryGetValue(p, out GaugeSet g))
             {
@@ -214,7 +223,7 @@ namespace TraumaOfTheRim
         // Crise mentale vanilla : nourrit la jauge de stress (anxiete construite par les craquages).
         public void BumpStress(Pawn p)
         {
-            if (p == null) return;
+            if (!TraumaTriggers.IsEligible(p)) return;
             if (!gauges.TryGetValue(p, out GaugeSet g))
             {
                 g = new GaugeSet();
