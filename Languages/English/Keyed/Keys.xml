@@ -14,7 +14,7 @@
   <Trauma_AlertBreakImminent>Mental break imminent</Trauma_AlertBreakImminent>
   <Trauma_AlertBreakImminentDesc>{0} is on the verge of a trauma-driven breakdown.</Trauma_AlertBreakImminentDesc>
   <Trauma_CrisisReason>{0}'s trauma resurfaces violently.</Trauma_CrisisReason>
-  <Trauma_CalmAttempt>Try to calm down</Trauma_CalmAttempt>
+  <Trauma_CalmAttempt>Try to calm {0} down</Trauma_CalmAttempt>
   <Trauma_HadTherapyLabel>had a therapy session</Trauma_HadTherapyLabel>
 
   <!-- Coexistence Rimpsyche : alerte + note dans les options (cles consommees par le C#). -->

@@ -14,7 +14,7 @@
   <Trauma_AlertBreakImminent>Rupture imminente</Trauma_AlertBreakImminent>
   <Trauma_AlertBreakImminentDesc>{0} est au bord d'une crise déclenchée par son trauma.</Trauma_AlertBreakImminentDesc>
   <Trauma_CrisisReason>Le trauma de {0} refait surface violemment.</Trauma_CrisisReason>
-  <Trauma_CalmAttempt>Essayer de calmer</Trauma_CalmAttempt>
+  <Trauma_CalmAttempt>Essayer de calmer {0}</Trauma_CalmAttempt>
   <Trauma_HadTherapyLabel>a eu une séance de thérapie</Trauma_HadTherapyLabel>
 
   <!-- Coexistence Rimpsyche : alerte + note dans les options -->
