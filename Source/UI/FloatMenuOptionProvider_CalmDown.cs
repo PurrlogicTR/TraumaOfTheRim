@@ -19,6 +19,9 @@ namespace TraumaOfTheRim
             Pawn psy = context.FirstSelectedPawn;
             if (psy == null || clickedPawn == psy) return null;
             if (!clickedPawn.InMentalState || clickedPawn.MentalState == null) return null;
+            // Un animal enrage (manhunter) est aussi "en etat mental" : on ne raisonne
+            // qu'un humanlike, sinon un colon sociable apaisait une meute a la parole.
+            if (clickedPawn.RaceProps == null || !clickedPawn.RaceProps.Humanlike) return null;
 
             string label = "Trauma_CalmAttempt".Translate(clickedPawn.LabelShort);
 
