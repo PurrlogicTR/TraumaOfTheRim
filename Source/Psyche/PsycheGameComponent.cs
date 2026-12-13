@@ -11,8 +11,13 @@ namespace Psyche
     // mod. Pour le Core extractible, on le declarera en XML Defs/.
     public class PsycheGameComponent : GameComponent
     {
+        // Construit avec la partie, avant le chargement des pions. LoadedGame arrive trop
+        // tard : un acces pendant le chargement (stat, humeur) retrouvait le comp d'un pion
+        // de la partie precedente au meme thingIDNumber, cas courant en rechargeant une
+        // sauvegarde de la meme colonie.
         public PsycheGameComponent(Game game)
         {
+            PsycheCache.Clear();
         }
 
         public override void LoadedGame()
