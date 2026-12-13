@@ -29,11 +29,7 @@ namespace TraumaOfTheRim
         }
 
         private static bool HasTherapyDesk(Map map)
-        {
-            if (map == null) return false;
-            ThingDef desk = DefDatabase<ThingDef>.GetNamedSilentFail("Trauma_PsychDesk");
-            return desk != null && map.listerThings.ThingsOfDef(desk).Count > 0;
-        }
+            => map != null && map.listerThings.ThingsOfDef(TraumaDefOf.Trauma_PsychDesk).Count > 0;
 
         public override bool HasJobOnThing(Pawn pawn, Thing t, bool forced = false)
         {
@@ -50,14 +46,17 @@ namespace TraumaOfTheRim
 
         // Cible uniquement les cas installes et hors cooldown. Les episodes legers
         // recuperent naturellement sans consommer de travail de colon.
+        // Boucle indexee : appele pour chaque colon a chaque scan de travail, sans allocation.
         private static bool NeedsTherapy(Pawn p)
         {
-            HediffSet hs = p.health?.hediffSet;
-            return hs != null && hs.hediffs.Any(h =>
+            List<Hediff> hediffs = p.health?.hediffSet?.hediffs;
+            if (hediffs == null) return false;
+            for (int i = 0; i < hediffs.Count; i++)
             {
-                HediffComp_Trauma comp = h.TryGetComp<HediffComp_Trauma>();
-                return comp != null && comp.CanReceiveTherapy;
-            });
+                HediffComp_Trauma comp = hediffs[i].TryGetComp<HediffComp_Trauma>();
+                if (comp != null && comp.CanReceiveTherapy) return true;
+            }
+            return false;
         }
     }
 }

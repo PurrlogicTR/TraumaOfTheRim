@@ -64,11 +64,9 @@ namespace TraumaOfTheRim
         {
             Map map = pawn.Map;
             if (map == null) return 1f;
-            ThingDef deskDef = DefDatabase<ThingDef>.GetNamedSilentFail("Trauma_PsychDesk");
-            if (deskDef == null) return 1f;
 
             float best = 1f;
-            foreach (Thing t in map.listerThings.ThingsOfDef(deskDef))
+            foreach (Thing t in map.listerThings.ThingsOfDef(TraumaDefOf.Trauma_PsychDesk))
             {
                 float f = t.GetStatValue(TraumaDefOf.Trauma_TherapyEffectivenessFactor);
                 if (f > best) best = f;
