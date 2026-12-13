@@ -41,9 +41,16 @@ namespace TraumaOfTheRim
     [HarmonyPatch(typeof(Pawn), nameof(Pawn.SetFaction))]
     public static class Patch_Pawn_SetFaction_Bipolar
     {
-        public static void Postfix(Pawn __instance, Faction newFaction)
+        // SetFaction vers la faction actuelle sort tot (warning vanilla) : le postfix tourne
+        // quand meme, il ne doit pas relancer le tirage pour un colon deja dans la faction.
+        public static void Prefix(Pawn __instance, Faction newFaction, out bool __state)
         {
-            if (newFaction == null || !newFaction.IsPlayer) return;
+            __state = __instance != null && __instance.Faction != newFaction;
+        }
+
+        public static void Postfix(Pawn __instance, Faction newFaction, bool __state)
+        {
+            if (!__state || newFaction == null || !newFaction.IsPlayer) return;
             Pawn p = __instance;
             if (p?.health == null || p.story == null) return;
             if (p.RaceProps == null || !p.RaceProps.Humanlike || !p.RaceProps.IsFlesh) return;
