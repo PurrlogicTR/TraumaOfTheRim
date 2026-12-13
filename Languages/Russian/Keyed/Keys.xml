@@ -12,7 +12,7 @@
   <Trauma_AlertBreakImminent>Скорый психический срыв</Trauma_AlertBreakImminent>
   <Trauma_AlertBreakImminentDesc>{0} на грани срыва, вызванного травмой.</Trauma_AlertBreakImminentDesc>
   <Trauma_CrisisReason>Травма {0} с яростью всплывает наружу.</Trauma_CrisisReason>
-  <Trauma_CalmAttempt>Попытаться успокоить</Trauma_CalmAttempt>
+  <Trauma_CalmAttempt>Попытаться успокоить: {0}</Trauma_CalmAttempt>
   <Trauma_HadTherapyLabel>прошёл сеанс терапии</Trauma_HadTherapyLabel>
 
   <!-- Strings UI de l'onglet Psyche (TraumaCardUtility) -->

@@ -12,7 +12,7 @@
   <Trauma_AlertBreakImminent>精神崩溃迫近</Trauma_AlertBreakImminent>
   <Trauma_AlertBreakImminentDesc>{0} 正处于创伤引发崩溃的边缘。</Trauma_AlertBreakImminentDesc>
   <Trauma_CrisisReason>{0} 的创伤猛烈地重新浮现。</Trauma_CrisisReason>
-  <Trauma_CalmAttempt>尝试安抚</Trauma_CalmAttempt>
+  <Trauma_CalmAttempt>尝试安抚{0}</Trauma_CalmAttempt>
   <Trauma_HadTherapyLabel>接受了一次心理治疗</Trauma_HadTherapyLabel>
 
   <!-- Strings UI de l'onglet Psyche (TraumaCardUtility) -->

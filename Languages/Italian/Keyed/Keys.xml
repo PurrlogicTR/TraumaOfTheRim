@@ -12,7 +12,7 @@
   <Trauma_AlertBreakImminent>Crisi mentale imminente</Trauma_AlertBreakImminent>
   <Trauma_AlertBreakImminentDesc>{0} è sull'orlo di un crollo causato dal trauma.</Trauma_AlertBreakImminentDesc>
   <Trauma_CrisisReason>Il trauma di {0} riemerge violentemente.</Trauma_CrisisReason>
-  <Trauma_CalmAttempt>Prova a calmare</Trauma_CalmAttempt>
+  <Trauma_CalmAttempt>Prova a calmare {0}</Trauma_CalmAttempt>
   <Trauma_HadTherapyLabel>ha avuto una seduta di terapia</Trauma_HadTherapyLabel>
 
   <!-- Stringhe UI della scheda Psiche (TraumaCardUtility) -->

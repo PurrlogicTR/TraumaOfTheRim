@@ -12,7 +12,7 @@
   <Trauma_AlertBreakImminent>Ruhsal çöküş yaklaşıyor</Trauma_AlertBreakImminent>
   <Trauma_AlertBreakImminentDesc>{0} travma kaynaklı bir çöküşün eşiğinde.</Trauma_AlertBreakImminentDesc>
   <Trauma_CrisisReason>{0} adlı kişinin travması şiddetle yeniden su yüzüne çıkıyor.</Trauma_CrisisReason>
-  <Trauma_CalmAttempt>Sakinleştirmeyi dene</Trauma_CalmAttempt>
+  <Trauma_CalmAttempt>Sakinleştirmeyi dene: {0}</Trauma_CalmAttempt>
   <Trauma_HadTherapyLabel>bir terapi seansı gördü</Trauma_HadTherapyLabel>
 
   <!-- Strings UI de l'onglet Psyche (TraumaCardUtility) -->

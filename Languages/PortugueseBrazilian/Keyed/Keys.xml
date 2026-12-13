@@ -12,7 +12,7 @@
   <Trauma_AlertBreakImminent>Surto mental iminente</Trauma_AlertBreakImminent>
   <Trauma_AlertBreakImminentDesc>{0} está à beira de um colapso provocado pelo trauma.</Trauma_AlertBreakImminentDesc>
   <Trauma_CrisisReason>O trauma de {0} ressurge com violência.</Trauma_CrisisReason>
-  <Trauma_CalmAttempt>Tentar acalmar</Trauma_CalmAttempt>
+  <Trauma_CalmAttempt>Tentar acalmar {0}</Trauma_CalmAttempt>
   <Trauma_HadTherapyLabel>teve uma sessão de terapia</Trauma_HadTherapyLabel>
 
   <!-- Strings de UI da aba Psique (TraumaCardUtility) -->

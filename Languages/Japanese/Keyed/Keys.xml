@@ -12,7 +12,7 @@
   <Trauma_AlertBreakImminent>精神崩壊が間近</Trauma_AlertBreakImminent>
   <Trauma_AlertBreakImminentDesc>{0}はトラウマに起因する崩壊の瀬戸際にいる。</Trauma_AlertBreakImminentDesc>
   <Trauma_CrisisReason>{0}のトラウマが激しく再燃する。</Trauma_CrisisReason>
-  <Trauma_CalmAttempt>落ち着かせる</Trauma_CalmAttempt>
+  <Trauma_CalmAttempt>{0}を落ち着かせる</Trauma_CalmAttempt>
   <Trauma_HadTherapyLabel>セラピーを受けた</Trauma_HadTherapyLabel>
 
   <!-- Strings UI de l'onglet Psyche (TraumaCardUtility) -->

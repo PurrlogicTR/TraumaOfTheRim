@@ -12,7 +12,7 @@
   <Trauma_AlertBreakImminent>정신 붕괴 임박</Trauma_AlertBreakImminent>
   <Trauma_AlertBreakImminentDesc>{0}이(가) 트라우마로 인한 붕괴 직전에 있습니다.</Trauma_AlertBreakImminentDesc>
   <Trauma_CrisisReason>{0}의 트라우마가 격렬하게 되살아납니다.</Trauma_CrisisReason>
-  <Trauma_CalmAttempt>진정시키기 시도</Trauma_CalmAttempt>
+  <Trauma_CalmAttempt>{0} 진정시키기 시도</Trauma_CalmAttempt>
   <Trauma_HadTherapyLabel>상담 치료를 받음</Trauma_HadTherapyLabel>
 
   <!-- Strings UI de l'onglet Psyche (TraumaCardUtility) -->

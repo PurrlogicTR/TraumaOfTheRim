@@ -12,7 +12,7 @@
   <Trauma_AlertBreakImminent>Nervenzusammenbruch droht</Trauma_AlertBreakImminent>
   <Trauma_AlertBreakImminentDesc>{0} steht am Rande eines traumabedingten Zusammenbruchs.</Trauma_AlertBreakImminentDesc>
   <Trauma_CrisisReason>Das Trauma von {0} bricht heftig wieder auf.</Trauma_CrisisReason>
-  <Trauma_CalmAttempt>Beruhigen versuchen</Trauma_CalmAttempt>
+  <Trauma_CalmAttempt>Versuchen, {0} zu beruhigen</Trauma_CalmAttempt>
   <Trauma_HadTherapyLabel>hatte eine Therapiesitzung</Trauma_HadTherapyLabel>
 
   <!-- Strings UI de l'onglet Psyche (TraumaCardUtility) -->

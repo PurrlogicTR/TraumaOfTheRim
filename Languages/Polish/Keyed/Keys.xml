@@ -12,7 +12,7 @@
   <Trauma_AlertBreakImminent>Załamanie psychiczne nieuchronne</Trauma_AlertBreakImminent>
   <Trauma_AlertBreakImminentDesc>{0} jest na granicy załamania wywołanego traumą.</Trauma_AlertBreakImminentDesc>
   <Trauma_CrisisReason>Trauma {0} powraca z całą mocą.</Trauma_CrisisReason>
-  <Trauma_CalmAttempt>Spróbuj uspokoić</Trauma_CalmAttempt>
+  <Trauma_CalmAttempt>Spróbuj uspokoić: {0}</Trauma_CalmAttempt>
   <Trauma_HadTherapyLabel>odbył(a) sesję terapeutyczną</Trauma_HadTherapyLabel>
 
   <!-- Strings UI de l'onglet Psyche (TraumaCardUtility) -->
