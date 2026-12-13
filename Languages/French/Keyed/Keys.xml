@@ -127,11 +127,11 @@ Aucune condition mentale active.</Trauma_UI_StableNoConditions>
   <Trauma_Settings_InnateBipolarChance>Prédisposition bipolaire à la naissance : {0}</Trauma_Settings_InnateBipolarChance>
   <Trauma_Settings_EnablePersonality>Activer la couche personnalité (la psyché évolue avec le vécu)</Trauma_Settings_EnablePersonality>
   <Trauma_Settings_EnablePersonalityDesc>Chaque colon a une personnalité (des facettes façon Big Five et une dimension de blessure psychologique) qui évolue avec son vécu, module ses caractéristiques et son humeur, et s'affiche dans l'onglet Psyché. Désactivée, la couche reste inerte.</Trauma_Settings_EnablePersonalityDesc>
-  <Trauma_Settings_EnableSelfHarm>Activer les crises d'automutilation (contenu mature, rare)</Trauma_Settings_EnableSelfHarm>
+  <Trauma_Settings_EnableSelfHarm>Activer les crises d'automutilation (contenu sensible, rare)</Trauma_Settings_EnableSelfHarm>
   <Trauma_Settings_EnableSelfHarmDesc>Désactivé, le palier de crise d'automutilation est neutralisé : aucun colon ne se blessera. Le reste du système de psychiatrie reste actif.</Trauma_Settings_EnableSelfHarmDesc>
 
   <!-- Alerte de risque d'automutilation et tentative d'apaisement -->
-  <Trauma_AlertSelfHarmRisk>Colon en risque de crise</Trauma_AlertSelfHarmRisk>
+  <Trauma_AlertSelfHarmRisk>Colon au bord de la crise</Trauma_AlertSelfHarmRisk>
   <Trauma_AlertSelfHarmRiskDesc>Un colon est en détresse psychologique aiguë et risque de se blesser. Améliorez son humeur, sécurisez les lieux ou préparez-vous à intervenir.</Trauma_AlertSelfHarmRiskDesc>
   <Trauma_CalmSuccess>Apaisement réussi</Trauma_CalmSuccess>
   <Trauma_CalmFailed>Aucun effet</Trauma_CalmFailed>
