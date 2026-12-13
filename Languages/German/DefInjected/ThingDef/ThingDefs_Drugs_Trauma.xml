@@ -4,5 +4,7 @@
   <!-- Trauma_Drug_Tranquil -->
   <Trauma_Drug_Tranquil.label>Tranquil</Trauma_Drug_Tranquil.label>
   <Trauma_Drug_Tranquil.description>Eine sedierende Verbindung, die den Geist stabilisiert. Mildert den Griff eines frischen Traumas und verringert die Wahrscheinlichkeit, dass es sich festsetzt.</Trauma_Drug_Tranquil.description>
+  <Trauma_Drug_Tranquil.ingestible.ingestCommandString>{0} einnehmen</Trauma_Drug_Tranquil.ingestible.ingestCommandString>
+  <Trauma_Drug_Tranquil.ingestible.ingestReportString>Nimmt {0} ein.</Trauma_Drug_Tranquil.ingestible.ingestReportString>
 
 </LanguageData>
