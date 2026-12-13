@@ -33,7 +33,7 @@ namespace TraumaOfTheRim
 
             if (p.story?.traits != null)
                 for (int i = 0; i < p.story.traits.allTraits.Count; i++)
-                    if (p.story.traits.allTraits[i].def.defName.StartsWith("Trauma_"))
+                    if (TraumaTriggers.IsTraumaTrait(p.story.traits.allTraits[i].def))
                         return true;
 
             return false;
