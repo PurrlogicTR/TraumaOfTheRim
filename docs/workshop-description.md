@@ -1,5 +1,7 @@
 # Steam Workshop description
 
+Superseded by `Workshop/description.bbcode` (hybrid format, no plates). Kept for the French text and the plates version.
+
 Ready-to-paste descriptions for the Steam Workshop page (Steam BBCode), in English and in French.
 Each one stays under the 8,000-character limit of a Workshop description.
 
@@ -46,7 +48,7 @@ Everything is available from the start, with no research to unlock.
 RimWorld 1.6 and 1.7. Requires Harmony.
 
 [b]Which languages?[/b]
-English and French. German, Spanish, Italian, Polish, Brazilian Portuguese, Russian, Turkish, Japanese, Korean and Simplified Chinese are machine-translated: corrections are welcome on GitHub.
+English, French, German, Spanish, Japanese, Korean and Simplified Chinese are fully translated (machine translation). Italian, Polish, Brazilian Portuguese, Russian and Turkish are partly translated: the rest shows in English. Corrections are welcome on GitHub.
 
 [b]Can I add it to an existing save?[/b]
 Yes. Each colonist gets a personality the first time the game needs it. Removing the mod from an ongoing save is not supported.
@@ -103,7 +105,7 @@ Les planches sont en anglais.
 RimWorld 1.6 et 1.7. Harmony est requis.
 
 [b]Quelles langues ?[/b]
-Anglais et français. L'allemand, l'espagnol, l'italien, le polonais, le portugais du Brésil, le russe, le turc, le japonais, le coréen et le chinois simplifié sont traduits automatiquement : les corrections sont bienvenues sur GitHub.
+Anglais, français, allemand, espagnol, japonais, coréen et chinois simplifié sont traduits en entier (traduction automatique). L'italien, le polonais, le portugais du Brésil, le russe et le turc sont traduits en partie : le reste s'affiche en anglais. Les corrections sont bienvenues sur GitHub.
 
 [b]Peut-on l'ajouter à une partie en cours ?[/b]
 Oui. Chaque colon reçoit sa personnalité dès que le jeu en a besoin. Retirer le mod d'une partie en cours n'est pas pris en charge.
