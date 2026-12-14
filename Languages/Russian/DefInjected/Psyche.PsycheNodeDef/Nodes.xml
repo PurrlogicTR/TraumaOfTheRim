@@ -143,4 +143,41 @@
   <Psyche_Node_Rumination.lowLabel>Смотрящий вперёд</Psyche_Node_Rumination.lowLabel>
   <Psyche_Node_Rumination.highLabel>Пережёвывающий мысли</Psyche_Node_Rumination.highLabel>
 
+  <!-- completion -->
+  <Psyche_Node_Aggression.description>Готовность лезть в драку и давить на других либо хранить мир.</Psyche_Node_Aggression.description>
+  <Psyche_Node_Ambition.description>Жажда подняться и добиться своего либо довольство тем, что есть.</Psyche_Node_Ambition.description>
+  <Psyche_Node_Boldness.description>Тяга к риску и непроверенному либо осторожный нрав, который перестраховывается.</Psyche_Node_Boldness.description>
+  <Psyche_Node_Bravery.description>Встречает ли человек опасность лицом к лицу или бежит от неё.</Psyche_Node_Bravery.description>
+  <Psyche_Node_Compassion.description>Искренняя забота о чужих страданиях.</Psyche_Node_Compassion.description>
+  <Psyche_Node_Composure.description>Сохраняет ли человек самообладание под давлением или ломается.</Psyche_Node_Composure.description>
+  <Psyche_Node_Deliberation.description>Взвешены ли решения и продуманы или приняты на импульсе.</Psyche_Node_Deliberation.description>
+  <Psyche_Node_Detachment.description>Насколько далеко человек уходит из настоящего момента в диссоциацию.</Psyche_Node_Detachment.description>
+  <Psyche_Node_Distrust.description>Насколько легко человек подозревает в других угрозу и предательство.</Psyche_Node_Distrust.description>
+  <Psyche_Node_Dominance.description>Стремление вести и навязывать свою волю либо готовность подчиняться.</Psyche_Node_Dominance.description>
+  <Psyche_Node_FightOrFlight.description>Перед лицом угрозы человек сражается или бежит.</Psyche_Node_FightOrFlight.description>
+  <Psyche_Node_Focus.description>Способность сосредоточиться на задаче либо рассеиваться на отвлечения.</Psyche_Node_Focus.description>
+  <Psyche_Node_GuiltProneness.description>Насколько легко вина пускает корни и гложет, включая вину выжившего.</Psyche_Node_GuiltProneness.description>
+  <Psyche_Node_Honesty.description>Говорит ли человек правду в лицо или искажает её ради манипуляции.</Psyche_Node_Honesty.description>
+  <Psyche_Node_Industriousness.description>Насколько усердно человек бросается в работу либо плывёт по течению.</Psyche_Node_Industriousness.description>
+  <Psyche_Node_Inventiveness.description>Ищет ли ум новые идеи или остаётся на проверенных рельсах.</Psyche_Node_Inventiveness.description>
+  <Psyche_Node_Irritability.description>Насколько короток запал.</Psyche_Node_Irritability.description>
+  <Psyche_Node_Loyalty.description>Верность узам и союзам либо непостоянная, переменчивая преданность.</Psyche_Node_Loyalty.description>
+  <Psyche_Node_Morality.description>Держится ли человек моральной черты или у него её нет вовсе.</Psyche_Node_Morality.description>
+  <Psyche_Node_Optimism.description>Кажется ли будущее светлым или мрачным.</Psyche_Node_Optimism.description>
+  <Psyche_Node_Organization.description>Живёт ли человек в безупречном порядке или в весёлом хаосе.</Psyche_Node_Organization.description>
+  <Psyche_Node_Perseverance.description>Стискивает ли человек зубы в трудностях или сдаётся, когда становится больно.</Psyche_Node_Perseverance.description>
+  <Psyche_Node_Presence.description>Насколько человек властвует над комнатой либо растворяется на фоне.</Psyche_Node_Presence.description>
+  <Psyche_Node_Repression.description>Выпускаются ли чувства наружу или подавляются и запираются на замок.</Psyche_Node_Repression.description>
+  <Psyche_Node_Rumination.description>Пережёвывает ли ум прошлое или смотрит вперёд.</Psyche_Node_Rumination.description>
+  <Psyche_Node_SelfWorth.description>Насколько целым или сломленным человек чувствует себя в глубине души.</Psyche_Node_SelfWorth.description>
+  <Psyche_Node_Selfishness.description>Стоят ли другие на первом месте или только он сам.</Psyche_Node_Selfishness.description>
+  <Psyche_Node_ShockResistance.description>Насколько хорошо человек переносит травму. Учитывается порогами накопления и склонностью к добродетели.</Psyche_Node_ShockResistance.description>
+  <Psyche_Node_ShockVulnerability.description>Насколько человек уязвим перед закреплением травмы. Учитывается механизмом возникновения.</Psyche_Node_ShockVulnerability.description>
+  <Psyche_Node_Spontaneity.description>Действует ли человек по прихоти или держит всё в узде.</Psyche_Node_Spontaneity.description>
+  <Psyche_Node_Stability.description>Общая эмоциональная устойчивость, учитывается порогом психического срыва.</Psyche_Node_Stability.description>
+  <Psyche_Node_Tact.description>Ложатся ли слова мягко и точно или бьют как пощёчина.</Psyche_Node_Tact.description>
+  <Psyche_Node_Talkativeness.description>Насколько человек заполняет воздух словами либо держится особняком.</Psyche_Node_Talkativeness.description>
+  <Psyche_Node_Tension.description>Насколько человек напряжён, как натянутая струна, либо расслаблен.</Psyche_Node_Tension.description>
+  <Psyche_Node_Warmth.description>Притягивает ли человек других теплом или держит их на расстоянии.</Psyche_Node_Warmth.description>
+
 </LanguageData>

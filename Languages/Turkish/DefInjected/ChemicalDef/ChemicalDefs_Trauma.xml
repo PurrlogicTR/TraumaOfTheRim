@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- completion -->
+  <Trauma_Chem_Antidepressant.label>antidepresan</Trauma_Chem_Antidepressant.label>
+  <Trauma_Chem_Antipsychotic.label>antipsikotik</Trauma_Chem_Antipsychotic.label>
+  <Trauma_Chem_Anxiolytic.label>anksiyolitik</Trauma_Chem_Anxiolytic.label>
+  <Trauma_Chem_Sedative.label>yatıştırıcı</Trauma_Chem_Sedative.label>
+  <Trauma_Chem_Stabilizer.label>duygudurum dengeleyici</Trauma_Chem_Stabilizer.label>
+
+</LanguageData>

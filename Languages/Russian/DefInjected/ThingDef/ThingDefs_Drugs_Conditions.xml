@@ -19,4 +19,14 @@
   <Trauma_Drug_Stabilizer.label>стабилизатор настроения</Trauma_Drug_Stabilizer.label>
   <Trauma_Drug_Stabilizer.description>Средство медленного высвобождения, что сглаживает пики и провалы биполярного расстройства. Самый действенный рычаг против перепадов настроения. Его действие накапливается за несколько дней.</Trauma_Drug_Stabilizer.description>
 
+  <!-- completion -->
+  <Trauma_Drug_Antidepressant.ingestible.ingestCommandString>Принять {0}</Trauma_Drug_Antidepressant.ingestible.ingestCommandString>
+  <Trauma_Drug_Antidepressant.ingestible.ingestReportString>Принимает {0}.</Trauma_Drug_Antidepressant.ingestible.ingestReportString>
+  <Trauma_Drug_Antipsychotic.ingestible.ingestCommandString>Принять {0}</Trauma_Drug_Antipsychotic.ingestible.ingestCommandString>
+  <Trauma_Drug_Antipsychotic.ingestible.ingestReportString>Принимает {0}.</Trauma_Drug_Antipsychotic.ingestible.ingestReportString>
+  <Trauma_Drug_Anxiolytic.ingestible.ingestCommandString>Принять {0}</Trauma_Drug_Anxiolytic.ingestible.ingestCommandString>
+  <Trauma_Drug_Anxiolytic.ingestible.ingestReportString>Принимает {0}.</Trauma_Drug_Anxiolytic.ingestible.ingestReportString>
+  <Trauma_Drug_Stabilizer.ingestible.ingestCommandString>Принять {0}</Trauma_Drug_Stabilizer.ingestible.ingestCommandString>
+  <Trauma_Drug_Stabilizer.ingestible.ingestReportString>Принимает {0}.</Trauma_Drug_Stabilizer.ingestible.ingestReportString>
+
 </LanguageData>

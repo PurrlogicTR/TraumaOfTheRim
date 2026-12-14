@@ -102,4 +102,32 @@
   <Psyche_UI_Int_Marked>очень</Psyche_UI_Int_Marked>
   <Psyche_UI_Int_Extreme>крайне</Psyche_UI_Int_Extreme>
 
+  <!-- completion -->
+  <Trauma_AlertSelfHarmRisk>Колонист на грани срыва</Trauma_AlertSelfHarmRisk>
+  <Trauma_AlertSelfHarmRiskDesc>Колонист в остром психологическом расстройстве и может причинить себе вред. Улучшите его настроение, отведите в безопасное место или готовьтесь вмешаться.</Trauma_AlertSelfHarmRiskDesc>
+  <Trauma_CalmFailed>Нет эффекта</Trauma_CalmFailed>
+  <Trauma_CalmSuccess>Успокоен</Trauma_CalmSuccess>
+  <Trauma_Cause_Mutilation>был намеренно искалечен</Trauma_Cause_Mutilation>
+  <Trauma_Cause_NeuralImplant>был подвергнут нейроимплантации</Trauma_Cause_NeuralImplant>
+  <Trauma_Letter_EntrenchedLabel>Психическое состояние: {0}</Trauma_Letter_EntrenchedLabel>
+  <Trauma_Letter_EntrenchedText>У колониста {0} состояние «{1}» стало заметным. Обычная жизнь ещё может с ним справиться, а поддержка или терапия ускорят выздоровление.</Trauma_Letter_EntrenchedText>
+  <Trauma_Letter_SevereLabel>Тяжёлый рецидив: {0}</Trauma_Letter_SevereLabel>
+  <Trauma_Letter_SevereText>Повторяющееся состояние «{1}» у колониста {0} стало тяжёлым. Если оно останется таким же сильным, может оставить стойкую черту. Социальная поддержка, терапия или стабилизация всё ещё могут этому помешать.</Trauma_Letter_SevereText>
+  <Trauma_Settings_EnablePersonality>Включить слой личности (психика меняется с опытом)</Trauma_Settings_EnablePersonality>
+  <Trauma_Settings_EnablePersonalityDesc>У каждого колониста есть личность (грани в духе «Большой пятёрки» плюс измерение психологической раны), которая меняется под влиянием пережитого, влияет на его показатели и настроение и отображается на вкладке «Психика». Если выключить, слой остаётся неактивным.</Trauma_Settings_EnablePersonalityDesc>
+  <Trauma_Settings_EnableSelfHarm>Включить кризисы самоповреждения (взрослый контент, редко)</Trauma_Settings_EnableSelfHarm>
+  <Trauma_Settings_EnableSelfHarmDesc>Если выключить, уровень кризиса самоповреждения нейтрализуется: ни один колонист не причинит себе вред. Остальная система психиатрии продолжает работать.</Trauma_Settings_EnableSelfHarmDesc>
+  <Trauma_Settings_InnateBipolarChance>Врождённая склонность к биполярному расстройству при рождении: {0}</Trauma_Settings_InnateBipolarChance>
+  <Trauma_Settings_NearDeathChance>Травма после близости к смерти: {0}</Trauma_Settings_NearDeathChance>
+  <Trauma_Settings_VirtueChance>Стойкие положительные перемены: {0}</Trauma_Settings_VirtueChance>
+  <Trauma_UI_Cause>Причина: {0}</Trauma_UI_Cause>
+  <Trauma_UI_DetailScarRisk>Это рецидив. Он может оставить стойкую черту ещё через {0} суммарных дн. на тяжёлой стадии.</Trauma_UI_DetailScarRisk>
+  <Trauma_UI_InnateCondition>Врождённая предрасположенность</Trauma_UI_InnateCondition>
+  <Trauma_UI_Recovering>Естественное выздоровление</Trauma_UI_Recovering>
+  <Trauma_UI_ScarRisk>стойкие изменения возможны через {0} тяжёлых дн.</Trauma_UI_ScarRisk>
+  <Trauma_UI_Stabilized>Стабилизировано</Trauma_UI_Stabilized>
+  <Trauma_UI_StableNoConditions>Стабильно
+Нет активных психических состояний.</Trauma_UI_StableNoConditions>
+  <Trauma_UI_SupportedBy>Поддерживается: {0}</Trauma_UI_SupportedBy>
+
 </LanguageData>

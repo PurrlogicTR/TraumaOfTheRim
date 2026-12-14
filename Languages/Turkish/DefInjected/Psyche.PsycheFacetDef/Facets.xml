@@ -81,4 +81,24 @@
   <Psyche_Facet_Grounding.lowLabel>Kopuk</Psyche_Facet_Grounding.lowLabel>
   <Psyche_Facet_Grounding.highLabel>Anda olan</Psyche_Facet_Grounding.highLabel>
 
+  <!-- completion -->
+  <Psyche_Facet_Anxiety.description>Endişelenmeye, dehşete ve sinirsel gerginliğe yatkınlık ya da yerleşik bir dinginlik.</Psyche_Facet_Anxiety.description>
+  <Psyche_Facet_Assertiveness.description>İleri atılma, önderlik etme ve yer kaplama isteği ya da geride durup başkalarına bırakma.</Psyche_Facet_Assertiveness.description>
+  <Psyche_Facet_Compassion.description>Başkalarının acısına karşı sıcaklık ve ilgi ya da soğuk, duyarsız bir kayıtsızlık.</Psyche_Facet_Compassion.description>
+  <Psyche_Facet_Cooperation.description>Taviz verme ve uyum arama eğilimi ya da kazanma hırsıyla yarışmacı bir tavır.</Psyche_Facet_Cooperation.description>
+  <Psyche_Facet_Curiosity.description>Yeniye ve bilinmeyene duyulan iştah ya da rutinin ve çiğnenmiş yolların rahatlığı.</Psyche_Facet_Curiosity.description>
+  <Psyche_Facet_Diligence.description>Çalışmaya ve emeği sonuna kadar götürmeye istek ya da oluruna bırakıp boş durma eğilimi.</Psyche_Facet_Diligence.description>
+  <Psyche_Facet_Enthusiasm.description>Dışa taşan enerji ve neşe ya da sakin, silik bir duruş.</Psyche_Facet_Enthusiasm.description>
+  <Psyche_Facet_Grounding.description>Kendi bedeninde ve anda var olma ya da kopuk, çözülmüş bir sürüklenme. Düşük uç, çözülmedir (disosiyasyon).</Psyche_Facet_Grounding.description>
+  <Psyche_Facet_Humility.description>Kendi konumu konusunda mütevazılık ya da gurur ve başkalarının üstünde görünme ihtiyacı.</Psyche_Facet_Humility.description>
+  <Psyche_Facet_Imagination.description>Bu kişinin hayallere, düşlere ve iç dünyalara ne kadar kolay daldığı ya da burada ve şimdi somut olana ne kadar bağlı kaldığı.</Psyche_Facet_Imagination.description>
+  <Psyche_Facet_Integrity.description>İrade ve ilkelerde sağlamlık ya da değişken, kolayca etkilenen bir karakter.</Psyche_Facet_Integrity.description>
+  <Psyche_Facet_Intellect.description>Soyut fikirlere ve kuramlara ilgi ya da somut ve pratik olana düşkünlük.</Psyche_Facet_Intellect.description>
+  <Psyche_Facet_Order.description>Düzene, derli topluluğa ve yönteme ihtiyaç ya da dağınıklıkla ve doğaçlamayla rahat olma.</Psyche_Facet_Order.description>
+  <Psyche_Facet_Pessimism.description>En kötüsünü bekleme eğilimi ya da parlak, umutlu bir bakış.</Psyche_Facet_Pessimism.description>
+  <Psyche_Facet_SelfEsteem.description>Kendi değerine ve duruşuna dair his ya da içten içe kemiren değersizlik. Düşük uç, kendinden nefret etmedir.</Psyche_Facet_SelfEsteem.description>
+  <Psyche_Facet_Sociability.description>Arkadaşlığa ve temasa duyulan açlık ya da yalnızlıktan memnuniyet.</Psyche_Facet_Sociability.description>
+  <Psyche_Facet_Trust.description>Başkalarına güvenmeye ve savunmayı indirmeye hazır olma ya da temkinli bir kuşku. Düşük uç, paranoyadır.</Psyche_Facet_Trust.description>
+  <Psyche_Facet_Volatility.description>Çabuk parlayan huy ve duygusal alevlenme ya da dengeli, sakin bir yapı.</Psyche_Facet_Volatility.description>
+
 </LanguageData>

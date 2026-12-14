@@ -81,4 +81,24 @@
   <Psyche_Facet_Grounding.lowLabel>Desligado</Psyche_Facet_Grounding.lowLabel>
   <Psyche_Facet_Grounding.highLabel>Presente</Psyche_Facet_Grounding.highLabel>
 
+  <!-- completion -->
+  <Psyche_Facet_Anxiety.description>Tendência à preocupação, ao receio e à tensão nervosa, ou uma calma bem assentada.</Psyche_Facet_Anxiety.description>
+  <Psyche_Facet_Assertiveness.description>Vontade de avançar, liderar e ocupar espaço, ou de ficar para trás e ceder aos outros.</Psyche_Facet_Assertiveness.description>
+  <Psyche_Facet_Compassion.description>Calor humano e preocupação com o sofrimento alheio, ou um desapego frio e insensível.</Psyche_Facet_Compassion.description>
+  <Psyche_Facet_Cooperation.description>Tendência a ceder e buscar harmonia, ou um impulso competitivo de vencer.</Psyche_Facet_Cooperation.description>
+  <Psyche_Facet_Curiosity.description>Apetite pelo novo e pelo desconhecido, ou o conforto da rotina e do caminho já trilhado.</Psyche_Facet_Curiosity.description>
+  <Psyche_Facet_Diligence.description>Disposição para trabalhar duro e levar o esforço até o fim, ou tendência a ir levando e ficar parado.</Psyche_Facet_Diligence.description>
+  <Psyche_Facet_Enthusiasm.description>Energia transbordante e entusiasmo, ou uma postura calma e discreta.</Psyche_Facet_Enthusiasm.description>
+  <Psyche_Facet_Grounding.description>Presença no próprio corpo e no momento, ou uma deriva distante e dissociada. O polo baixo é a dissociação.</Psyche_Facet_Grounding.description>
+  <Psyche_Facet_Humility.description>Modéstia quanto ao próprio lugar, ou orgulho e necessidade de ser visto acima dos outros.</Psyche_Facet_Humility.description>
+  <Psyche_Facet_Imagination.description>Com que facilidade esta pessoa se perde em fantasias, devaneios e mundos interiores, ou permanece ancorada no concreto, aqui e agora.</Psyche_Facet_Imagination.description>
+  <Psyche_Facet_Integrity.description>Firmeza de vontade e de princípios, ou um caráter inconstante e fácil de influenciar.</Psyche_Facet_Integrity.description>
+  <Psyche_Facet_Intellect.description>Atração por ideias abstratas e teoria, ou preferência pelo concreto e pelo prático.</Psyche_Facet_Intellect.description>
+  <Psyche_Facet_Order.description>Necessidade de estrutura, arrumação e método, ou conforto com a bagunça e o improviso.</Psyche_Facet_Order.description>
+  <Psyche_Facet_Pessimism.description>Tendência a esperar o pior, ou um olhar luminoso e esperançoso.</Psyche_Facet_Pessimism.description>
+  <Psyche_Facet_SelfEsteem.description>Senso do próprio valor e de seu lugar, ou uma inutilidade que corrói. O polo baixo é o autodesprezo.</Psyche_Facet_SelfEsteem.description>
+  <Psyche_Facet_Sociability.description>Fome de companhia e de contato, ou contentamento na solidão.</Psyche_Facet_Sociability.description>
+  <Psyche_Facet_Trust.description>Disposição para confiar nos outros e baixar a guarda, ou uma desconfiança sempre em alerta. O polo baixo é a paranoia.</Psyche_Facet_Trust.description>
+  <Psyche_Facet_Volatility.description>Rapidez de temperamento e emoções à flor da pele, ou um humor equilibrado e plácido.</Psyche_Facet_Volatility.description>
+
 </LanguageData>

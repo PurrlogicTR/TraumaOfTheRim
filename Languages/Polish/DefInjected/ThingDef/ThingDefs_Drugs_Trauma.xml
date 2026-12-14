@@ -5,4 +5,8 @@
   <Trauma_Drug_Tranquil.label>tranquil</Trauma_Drug_Tranquil.label>
   <Trauma_Drug_Tranquil.description>Związek o działaniu uspokajającym, który stabilizuje umysł. Łagodzi uchwyt świeżej traumy i zmniejsza szansę, że się osadzi.</Trauma_Drug_Tranquil.description>
 
+  <!-- completion -->
+  <Trauma_Drug_Tranquil.ingestible.ingestCommandString>Zażyj: {0}</Trauma_Drug_Tranquil.ingestible.ingestCommandString>
+  <Trauma_Drug_Tranquil.ingestible.ingestReportString>Zażywa: {0}.</Trauma_Drug_Tranquil.ingestible.ingestReportString>
+
 </LanguageData>

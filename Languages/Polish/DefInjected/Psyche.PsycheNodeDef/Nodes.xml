@@ -143,4 +143,41 @@
   <Psyche_Node_Rumination.lowLabel>Zwrócony ku przyszłości</Psyche_Node_Rumination.lowLabel>
   <Psyche_Node_Rumination.highLabel>Roztrząsający</Psyche_Node_Rumination.highLabel>
 
+  <!-- completion -->
+  <Psyche_Node_Aggression.description>Gotowość do wyprowadzania ciosów i forsowania sprawy albo do zachowania pokoju.</Psyche_Node_Aggression.description>
+  <Psyche_Node_Ambition.description>Głód awansu i osiągnięć albo zadowolenie z obecnej pozycji.</Psyche_Node_Ambition.description>
+  <Psyche_Node_Boldness.description>Apetyt na ryzyko i nieznane albo ostrożny temperament, który się zabezpiecza.</Psyche_Node_Boldness.description>
+  <Psyche_Node_Bravery.description>Czy niebezpieczeństwu stawia się czoła, czy przed nim ucieka.</Psyche_Node_Bravery.description>
+  <Psyche_Node_Compassion.description>Prawdziwa troska o cierpienie innych.</Psyche_Node_Compassion.description>
+  <Psyche_Node_Composure.description>Czy ta osoba zachowuje spokój pod presją, czy się załamuje.</Psyche_Node_Composure.description>
+  <Psyche_Node_Deliberation.description>Czy wybory są wyważone i przemyślane, czy podejmowane impulsywnie.</Psyche_Node_Deliberation.description>
+  <Psyche_Node_Detachment.description>Jak daleko ta osoba odpływa z chwili obecnej w dysocjację.</Psyche_Node_Detachment.description>
+  <Psyche_Node_Distrust.description>Jak łatwo ta osoba podejrzewa innych o zagrożenie i zdradę.</Psyche_Node_Distrust.description>
+  <Psyche_Node_Dominance.description>Chęć przewodzenia i narzucania swojej woli albo gotowość do uległości.</Psyche_Node_Dominance.description>
+  <Psyche_Node_FightOrFlight.description>Czy w obliczu zagrożenia ta osoba walczy, czy ucieka.</Psyche_Node_FightOrFlight.description>
+  <Psyche_Node_Focus.description>Zdolność skupienia się na zadaniu albo rozpraszania się po drobiazgach.</Psyche_Node_Focus.description>
+  <Psyche_Node_GuiltProneness.description>Jak łatwo poczucie winy się zakorzenia i gryzie, w tym wina ocalałego.</Psyche_Node_GuiltProneness.description>
+  <Psyche_Node_Honesty.description>Czy ta osoba mówi prawdę prosto z mostu, czy nagina ją, by manipulować.</Psyche_Node_Honesty.description>
+  <Psyche_Node_Industriousness.description>Jak mocno ta osoba rzuca się w pracę albo odpuszcza.</Psyche_Node_Industriousness.description>
+  <Psyche_Node_Inventiveness.description>Czy umysł sięga po nowe pomysły, czy trzyma się praktycznych torów.</Psyche_Node_Inventiveness.description>
+  <Psyche_Node_Irritability.description>Jak krótki jest lont.</Psyche_Node_Irritability.description>
+  <Psyche_Node_Loyalty.description>Wierność więziom i sojuszom albo kapryśna, zmienna lojalność.</Psyche_Node_Loyalty.description>
+  <Psyche_Node_Morality.description>Czy ta osoba trzyma się linii moralnej, czy żadnej nie ma.</Psyche_Node_Morality.description>
+  <Psyche_Node_Optimism.description>Czy przyszłość jawi się jasno, czy ponuro.</Psyche_Node_Optimism.description>
+  <Psyche_Node_Organization.description>Czy życie jest utrzymywane w nienagannym porządku, czy zostawione w radosnym chaosie.</Psyche_Node_Organization.description>
+  <Psyche_Node_Perseverance.description>Czy ta osoba zaciska zęby w trudnościach, czy poddaje się, gdy zaboli.</Psyche_Node_Perseverance.description>
+  <Psyche_Node_Presence.description>Jak bardzo ta osoba góruje nad pomieszczeniem albo wtapia się w tło.</Psyche_Node_Presence.description>
+  <Psyche_Node_Repression.description>Czy uczucia są wypuszczane na zewnątrz, czy tłumione i zamykane na klucz.</Psyche_Node_Repression.description>
+  <Psyche_Node_Rumination.description>Czy umysł przeżuwa przeszłość, czy patrzy w przód.</Psyche_Node_Rumination.description>
+  <Psyche_Node_SelfWorth.description>Jak cała lub jak złamana czuje się ta osoba w głębi duszy.</Psyche_Node_SelfWorth.description>
+  <Psyche_Node_Selfishness.description>Czy inni są na pierwszym miejscu, czy tylko ona sama.</Psyche_Node_Selfishness.description>
+  <Psyche_Node_ShockResistance.description>Jak dobrze ta osoba znosi traumę. Odczytywane przez progi kumulacji i skłonność ku cnocie.</Psyche_Node_ShockResistance.description>
+  <Psyche_Node_ShockVulnerability.description>Jak bardzo ta osoba jest narażona na zakorzenienie się traumy. Odczytywane przez mechanizm powstawania.</Psyche_Node_ShockVulnerability.description>
+  <Psyche_Node_Spontaneity.description>Czy ta osoba działa pod wpływem chwili, czy trzyma wszystko w ryzach.</Psyche_Node_Spontaneity.description>
+  <Psyche_Node_Stability.description>Ogólna równowaga emocjonalna, odczytywana przez próg załamania psychicznego.</Psyche_Node_Stability.description>
+  <Psyche_Node_Tact.description>Czy słowa trafiają łagodnie i z wyczuciem, czy uderzają jak policzek.</Psyche_Node_Tact.description>
+  <Psyche_Node_Talkativeness.description>Jak bardzo ta osoba wypełnia powietrze słowami albo trzyma się na uboczu.</Psyche_Node_Talkativeness.description>
+  <Psyche_Node_Tension.description>Jak mocno ta osoba jest naprężona albo rozluźniona.</Psyche_Node_Tension.description>
+  <Psyche_Node_Warmth.description>Czy ta osoba przyciąga innych ciepłem, czy trzyma ich na dystans.</Psyche_Node_Warmth.description>
+
 </LanguageData>

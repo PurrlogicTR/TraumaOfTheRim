@@ -81,4 +81,24 @@
   <Psyche_Facet_Grounding.lowLabel>Oderwany</Psyche_Facet_Grounding.lowLabel>
   <Psyche_Facet_Grounding.highLabel>Obecny</Psyche_Facet_Grounding.highLabel>
 
+  <!-- completion -->
+  <Psyche_Facet_Anxiety.description>Skłonność do zamartwiania się, lęku i napięcia nerwowego albo ugruntowany spokój.</Psyche_Facet_Anxiety.description>
+  <Psyche_Facet_Assertiveness.description>Chęć parcia naprzód, przewodzenia i zajmowania miejsca albo trzymania się z tyłu i ustępowania innym.</Psyche_Facet_Assertiveness.description>
+  <Psyche_Facet_Compassion.description>Ciepło i troska o cierpienie innych albo zimny, obojętny chłód.</Psyche_Facet_Compassion.description>
+  <Psyche_Facet_Cooperation.description>Skłonność do ustępowania i szukania zgody albo rywalizacyjny pęd do zwycięstwa.</Psyche_Facet_Cooperation.description>
+  <Psyche_Facet_Curiosity.description>Apetyt na to, co nowe i nieznane, albo wygoda rutyny i utartych ścieżek.</Psyche_Facet_Curiosity.description>
+  <Psyche_Facet_Diligence.description>Chęć do pracy i doprowadzania wysiłku do końca albo skłonność do obijania się i bezczynności.</Psyche_Facet_Diligence.description>
+  <Psyche_Facet_Enthusiasm.description>Tryskająca energia i werwa albo cichy, stonowany sposób bycia.</Psyche_Facet_Enthusiasm.description>
+  <Psyche_Facet_Grounding.description>Obecność we własnym ciele i chwili obecnej albo oderwany, zdysocjowany dryf. Niski biegun to dysocjacja.</Psyche_Facet_Grounding.description>
+  <Psyche_Facet_Humility.description>Skromność co do własnego miejsca albo duma i potrzeba stawiania się ponad innymi.</Psyche_Facet_Humility.description>
+  <Psyche_Facet_Imagination.description>Jak łatwo ta osoba odpływa w fantazje, marzenia i wewnętrzne światy albo pozostaje zakotwiczona w konkrecie tu i teraz.</Psyche_Facet_Imagination.description>
+  <Psyche_Facet_Integrity.description>Stałość woli i zasad albo chwiejny, łatwo ulegający wpływom charakter.</Psyche_Facet_Integrity.description>
+  <Psyche_Facet_Intellect.description>Pociąg do abstrakcyjnych idei i teorii albo zamiłowanie do tego, co konkretne i praktyczne.</Psyche_Facet_Intellect.description>
+  <Psyche_Facet_Order.description>Potrzeba struktury, porządku i metody albo swoboda w bałaganie i improwizacji.</Psyche_Facet_Order.description>
+  <Psyche_Facet_Pessimism.description>Skłonność do oczekiwania najgorszego albo pogodne, pełne nadziei spojrzenie.</Psyche_Facet_Pessimism.description>
+  <Psyche_Facet_SelfEsteem.description>Poczucie własnej wartości i oparcia albo żrące poczucie bezwartościowości. Niski biegun to nienawiść do siebie.</Psyche_Facet_SelfEsteem.description>
+  <Psyche_Facet_Sociability.description>Głód towarzystwa i kontaktu albo zadowolenie z samotności.</Psyche_Facet_Sociability.description>
+  <Psyche_Facet_Trust.description>Gotowość do zaufania innym i opuszczenia gardy albo czujna nieufność. Niski biegun to paranoja.</Psyche_Facet_Trust.description>
+  <Psyche_Facet_Volatility.description>Szybkość wybuchania i emocjonalne wahnięcia albo równy, flegmatyczny temperament.</Psyche_Facet_Volatility.description>
+
 </LanguageData>

@@ -143,4 +143,41 @@
   <Psyche_Node_Rumination.lowLabel>İleriye bakan</Psyche_Node_Rumination.lowLabel>
   <Psyche_Node_Rumination.highLabel>Kafasına takan</Psyche_Node_Rumination.highLabel>
 
+  <!-- completion -->
+  <Psyche_Node_Aggression.description>Saldırmaya ve işi zorla çözmeye hazır olma ya da barışı koruma.</Psyche_Node_Aggression.description>
+  <Psyche_Node_Ambition.description>Yükselme ve başarma açlığı ya da bulunduğu yerden memnuniyet.</Psyche_Node_Ambition.description>
+  <Psyche_Node_Boldness.description>Riske ve denenmemişe iştah ya da kendini sigortalayan temkinli bir mizaç.</Psyche_Node_Boldness.description>
+  <Psyche_Node_Bravery.description>Tehlikeye göğüs mü gerildiği yoksa ondan mı kaçıldığı.</Psyche_Node_Bravery.description>
+  <Psyche_Node_Compassion.description>Başkalarının acısına karşı ham bir ilgi.</Psyche_Node_Compassion.description>
+  <Psyche_Node_Composure.description>Bu kişinin baskı altında sakin mi kaldığı yoksa dağılıp mı gittiği.</Psyche_Node_Composure.description>
+  <Psyche_Node_Deliberation.description>Seçimlerin tartılıp düşünülerek mi yoksa anlık dürtüyle mi yapıldığı.</Psyche_Node_Deliberation.description>
+  <Psyche_Node_Detachment.description>Bu kişinin andan ne kadar uzaklaşıp çözülmeye (disosiyasyon) sürüklendiği.</Psyche_Node_Detachment.description>
+  <Psyche_Node_Distrust.description>Bu kişinin başkalarında tehdit ve ihanet şüphesini ne kadar kolay duyduğu.</Psyche_Node_Distrust.description>
+  <Psyche_Node_Dominance.description>Önderlik etme ve iradesini dayatma isteği ya da boyun eğmeye hazır olma.</Psyche_Node_Dominance.description>
+  <Psyche_Node_FightOrFlight.description>Tehdit karşısında bu kişinin savaşmayı mı yoksa kaçmayı mı seçtiği.</Psyche_Node_FightOrFlight.description>
+  <Psyche_Node_Focus.description>Bir göreve kilitlenebilme ya da dikkat dağıtıcılar arasında dağılma becerisi.</Psyche_Node_Focus.description>
+  <Psyche_Node_GuiltProneness.description>Suçluluğun ne kadar kolay kök salıp kemirdiği, hayatta kalan suçluluğu dahil.</Psyche_Node_GuiltProneness.description>
+  <Psyche_Node_Honesty.description>Bu kişinin düz gerçeği mi söylediği yoksa manipüle etmek için eğip büktüğü.</Psyche_Node_Honesty.description>
+  <Psyche_Node_Industriousness.description>Bu kişinin işe ne kadar canla başla girdiği ya da oluruna bıraktığı.</Psyche_Node_Industriousness.description>
+  <Psyche_Node_Inventiveness.description>Zihnin yeni fikirler mi aradığı yoksa pratik raylarda mı kaldığı.</Psyche_Node_Inventiveness.description>
+  <Psyche_Node_Irritability.description>Fitilin ne kadar kısa olduğu.</Psyche_Node_Irritability.description>
+  <Psyche_Node_Loyalty.description>Bağlara ve ittifaklara karşı kararlılık ya da değişken, oynak bir sadakat.</Psyche_Node_Loyalty.description>
+  <Psyche_Node_Morality.description>Bu kişinin ahlaki bir çizgiyi koruyup korumadığı ya da hiç çizgisinin olmadığı.</Psyche_Node_Morality.description>
+  <Psyche_Node_Optimism.description>Geleceğin parlak mı yoksa kasvetli mi göründüğü.</Psyche_Node_Optimism.description>
+  <Psyche_Node_Organization.description>Hayatın kusursuz bir düzende mi tutulduğu yoksa neşeli bir kaosa mı bırakıldığı.</Psyche_Node_Organization.description>
+  <Psyche_Node_Perseverance.description>Bu kişinin zorluklara dişini sıkıp mı dayandığı yoksa canı yanınca mı pes ettiği.</Psyche_Node_Perseverance.description>
+  <Psyche_Node_Presence.description>Bu kişinin bir odaya ne kadar hükmettiği ya da fonda ne kadar sırıtmadığı.</Psyche_Node_Presence.description>
+  <Psyche_Node_Repression.description>Duyguların dışarı bırakılıp mı yoksa bastırılıp kilit altında mı tutulduğu.</Psyche_Node_Repression.description>
+  <Psyche_Node_Rumination.description>Zihnin geçmişi mi çiğnediği yoksa ileriye mi baktığı.</Psyche_Node_Rumination.description>
+  <Psyche_Node_SelfWorth.description>Bu kişinin özünde kendini ne kadar bütün ya da ne kadar kırık hissettiği.</Psyche_Node_SelfWorth.description>
+  <Psyche_Node_Selfishness.description>Önce başkalarının mı yoksa yalnızca kendisinin mi geldiği.</Psyche_Node_Selfishness.description>
+  <Psyche_Node_ShockResistance.description>Bu kişinin travmayı ne kadar iyi atlattığı. Birikim eşikleri ve erdem eğilimi tarafından okunur.</Psyche_Node_ShockResistance.description>
+  <Psyche_Node_ShockVulnerability.description>Bu kişinin travmanın yerleşmesine ne kadar açık olduğu. Ortaya çıkış mekanizması tarafından okunur.</Psyche_Node_ShockVulnerability.description>
+  <Psyche_Node_Spontaneity.description>Bu kişinin anlık bir hevesle mi hareket ettiği yoksa her şeyi dizginde mi tuttuğu.</Psyche_Node_Spontaneity.description>
+  <Psyche_Node_Stability.description>Genel duygusal denge; zihinsel çöküş eşiği tarafından okunur.</Psyche_Node_Stability.description>
+  <Psyche_Node_Tact.description>Sözlerin yumuşak ve ölçülü mü indiği yoksa tokat gibi mi indiği.</Psyche_Node_Tact.description>
+  <Psyche_Node_Talkativeness.description>Bu kişinin havayı ne kadar sözle doldurduğu ya da kendi halinde kaldığı.</Psyche_Node_Talkativeness.description>
+  <Psyche_Node_Tension.description>Bu kişinin ne kadar gergin bir yay gibi olduğu ya da ne kadar gevşek olduğu.</Psyche_Node_Tension.description>
+  <Psyche_Node_Warmth.description>Bu kişinin başkalarını sıcaklığıyla mı çektiği yoksa uzak mı tuttuğu.</Psyche_Node_Warmth.description>
+
 </LanguageData>

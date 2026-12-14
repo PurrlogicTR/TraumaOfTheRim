@@ -5,4 +5,8 @@
   <Trauma_Drug_Tranquil.label>tranquil</Trauma_Drug_Tranquil.label>
   <Trauma_Drug_Tranquil.description>Un composto sedativo che stabilizza la mente. Attenua la presa di un trauma recente e riduce le probabilità che si insedi.</Trauma_Drug_Tranquil.description>
 
+  <!-- completion -->
+  <Trauma_Drug_Tranquil.ingestible.ingestCommandString>Prendere {0}</Trauma_Drug_Tranquil.ingestible.ingestCommandString>
+  <Trauma_Drug_Tranquil.ingestible.ingestReportString>Prende {0}.</Trauma_Drug_Tranquil.ingestible.ingestReportString>
+
 </LanguageData>

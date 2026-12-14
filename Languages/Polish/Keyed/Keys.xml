@@ -102,4 +102,32 @@
   <Psyche_UI_Int_Marked>bardzo</Psyche_UI_Int_Marked>
   <Psyche_UI_Int_Extreme>skrajnie</Psyche_UI_Int_Extreme>
 
+  <!-- completion -->
+  <Trauma_AlertSelfHarmRisk>Kolonista zagrożony kryzysem</Trauma_AlertSelfHarmRisk>
+  <Trauma_AlertSelfHarmRiskDesc>Kolonista jest w ostrym cierpieniu psychicznym i może zrobić sobie krzywdę. Popraw jego nastrój, zaprowadź go w bezpieczne miejsce lub przygotuj się do interwencji.</Trauma_AlertSelfHarmRiskDesc>
+  <Trauma_CalmFailed>Bez efektu</Trauma_CalmFailed>
+  <Trauma_CalmSuccess>Uspokojony</Trauma_CalmSuccess>
+  <Trauma_Cause_Mutilation>został celowo okaleczony</Trauma_Cause_Mutilation>
+  <Trauma_Cause_NeuralImplant>został poddany implantowi neuronowemu</Trauma_Cause_NeuralImplant>
+  <Trauma_Letter_EntrenchedLabel>Stan psychiczny: {0}</Trauma_Letter_EntrenchedLabel>
+  <Trauma_Letter_EntrenchedText>U {0} wyraźnie zaczyna się dawać we znaki: {1}. Zwykłe życie wciąż może to rozwiązać, a wsparcie lub terapia przyspieszą powrót do zdrowia.</Trauma_Letter_EntrenchedText>
+  <Trauma_Letter_SevereLabel>Poważny nawrót: {0}</Trauma_Letter_SevereLabel>
+  <Trauma_Letter_SevereText>Nawracające zaburzenie ({1}) u {0} stało się poważne. Jeśli utrzyma się z tą siłą, może zostawić trwałą cechę. Wsparcie społeczne, terapia lub stabilizacja wciąż mogą temu zapobiec.</Trauma_Letter_SevereText>
+  <Trauma_Settings_EnablePersonality>Włącz warstwę osobowości (psychika zmienia się wraz z doświadczeniami)</Trauma_Settings_EnablePersonality>
+  <Trauma_Settings_EnablePersonalityDesc>Każdy kolonista ma osobowość (aspekty w stylu Wielkiej Piątki oraz wymiar urazu psychicznego), która zmienia się pod wpływem przeżyć, kształtuje jego statystyki i nastrój i jest widoczna w zakładce Psychika. Po wyłączeniu warstwa pozostaje nieaktywna.</Trauma_Settings_EnablePersonalityDesc>
+  <Trauma_Settings_EnableSelfHarm>Włącz kryzysy samookaleczenia (treści dla dorosłych, rzadkie)</Trauma_Settings_EnableSelfHarm>
+  <Trauma_Settings_EnableSelfHarmDesc>Po wyłączeniu poziom kryzysu samookaleczenia jest zneutralizowany: żaden kolonista nie zrobi sobie krzywdy. Reszta systemu psychiatrii pozostaje aktywna.</Trauma_Settings_EnableSelfHarmDesc>
+  <Trauma_Settings_InnateBipolarChance>Wrodzona skłonność do choroby dwubiegunowej przy narodzinach: {0}</Trauma_Settings_InnateBipolarChance>
+  <Trauma_Settings_NearDeathChance>Trauma po otarciu się o śmierć: {0}</Trauma_Settings_NearDeathChance>
+  <Trauma_Settings_VirtueChance>Trwałe pozytywne przemiany: {0}</Trauma_Settings_VirtueChance>
+  <Trauma_UI_Cause>Przyczyna: {0}</Trauma_UI_Cause>
+  <Trauma_UI_DetailScarRisk>To nawrót. Może zostawić trwałą cechę po kolejnych {0} łącznych dniach w stadium ciężkim.</Trauma_UI_DetailScarRisk>
+  <Trauma_UI_InnateCondition>Wrodzona predyspozycja</Trauma_UI_InnateCondition>
+  <Trauma_UI_Recovering>Naturalny powrót do zdrowia</Trauma_UI_Recovering>
+  <Trauma_UI_ScarRisk>trwała zmiana możliwa za {0} ciężkich dni</Trauma_UI_ScarRisk>
+  <Trauma_UI_Stabilized>Ustabilizowany</Trauma_UI_Stabilized>
+  <Trauma_UI_StableNoConditions>Stabilnie
+Brak aktywnych zaburzeń psychicznych.</Trauma_UI_StableNoConditions>
+  <Trauma_UI_SupportedBy>Wspierany przez: {0}</Trauma_UI_SupportedBy>
+
 </LanguageData>

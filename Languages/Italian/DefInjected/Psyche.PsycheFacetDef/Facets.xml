@@ -81,4 +81,24 @@
   <Psyche_Facet_Grounding.lowLabel>Distaccato</Psyche_Facet_Grounding.lowLabel>
   <Psyche_Facet_Grounding.highLabel>Presente</Psyche_Facet_Grounding.highLabel>
 
+  <!-- completion -->
+  <Psyche_Facet_Anxiety.description>Propensione a preoccuparsi, al timore e alla tensione nervosa, oppure una calma salda.</Psyche_Facet_Anxiety.description>
+  <Psyche_Facet_Assertiveness.description>Voglia di farsi avanti, guidare e prendersi spazio, oppure di restare indietro e rimettersi agli altri.</Psyche_Facet_Assertiveness.description>
+  <Psyche_Facet_Compassion.description>Calore e premura per la sofferenza altrui, oppure un distacco freddo e insensibile.</Psyche_Facet_Compassion.description>
+  <Psyche_Facet_Cooperation.description>Tendenza a cedere e a cercare l'armonia, oppure una spinta competitiva a vincere.</Psyche_Facet_Cooperation.description>
+  <Psyche_Facet_Curiosity.description>Fame di novità e di ignoto, oppure il conforto della routine e delle strade già battute.</Psyche_Facet_Curiosity.description>
+  <Psyche_Facet_Diligence.description>Spinta a impegnarsi e a portare a termine gli sforzi, oppure la tendenza ad adagiarsi e a restare inattivi.</Psyche_Facet_Diligence.description>
+  <Psyche_Facet_Enthusiasm.description>Energia esuberante e brio, oppure un atteggiamento quieto e dimesso.</Psyche_Facet_Enthusiasm.description>
+  <Psyche_Facet_Grounding.description>Presenza nel proprio corpo e nel momento, oppure una deriva distaccata e dissociata. Il polo basso è la dissociazione.</Psyche_Facet_Grounding.description>
+  <Psyche_Facet_Humility.description>Modestia sul proprio posto nel mondo, oppure orgoglio e bisogno di apparire al di sopra degli altri.</Psyche_Facet_Humility.description>
+  <Psyche_Facet_Imagination.description>Quanto facilmente questa persona si perde nella fantasia, nei sogni a occhi aperti e nei mondi interiori, oppure resta ancorata al concreto, qui e ora.</Psyche_Facet_Imagination.description>
+  <Psyche_Facet_Integrity.description>Saldezza di volontà e di principi, oppure un carattere incostante e facile da influenzare.</Psyche_Facet_Integrity.description>
+  <Psyche_Facet_Intellect.description>Attrazione per le idee astratte e la teoria, oppure preferenza per il concreto e il pratico.</Psyche_Facet_Intellect.description>
+  <Psyche_Facet_Order.description>Bisogno di struttura, ordine e metodo, oppure agio nel disordine e nell'improvvisazione.</Psyche_Facet_Order.description>
+  <Psyche_Facet_Pessimism.description>Tendenza ad aspettarsi il peggio, oppure uno sguardo luminoso e fiducioso.</Psyche_Facet_Pessimism.description>
+  <Psyche_Facet_SelfEsteem.description>Senso del proprio valore e del proprio posto, oppure un'inutilità che corrode. Il polo basso è l'autodisprezzo.</Psyche_Facet_SelfEsteem.description>
+  <Psyche_Facet_Sociability.description>Fame di compagnia e di contatto, oppure appagamento nella solitudine.</Psyche_Facet_Sociability.description>
+  <Psyche_Facet_Trust.description>Disponibilità a fidarsi degli altri e ad abbassare la guardia, oppure una diffidenza sempre all'erta. Il polo basso è la paranoia.</Psyche_Facet_Trust.description>
+  <Psyche_Facet_Volatility.description>Rapidità di temperamento e scatti emotivi, oppure un'indole equilibrata e placida.</Psyche_Facet_Volatility.description>
+
 </LanguageData>

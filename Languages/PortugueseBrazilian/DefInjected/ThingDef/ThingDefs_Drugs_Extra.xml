@@ -5,4 +5,8 @@
   <Trauma_Drug_HerbalCalm.label>calmante herbal</Trauma_Drug_HerbalCalm.label>
   <Trauma_Drug_HerbalCalm.description>Um sedativo herbal rudimentar. Acalma os nervos à flor da pele e atenua os pensamentos intrusivos. Barato e fácil de preparar a partir de plantas medicinais, ainda que seja um pouco brutal.</Trauma_Drug_HerbalCalm.description>
 
+  <!-- completion -->
+  <Trauma_Drug_HerbalCalm.ingestible.ingestCommandString>Tomar {0}</Trauma_Drug_HerbalCalm.ingestible.ingestCommandString>
+  <Trauma_Drug_HerbalCalm.ingestible.ingestReportString>Tomando {0}.</Trauma_Drug_HerbalCalm.ingestible.ingestReportString>
+
 </LanguageData>

@@ -102,4 +102,32 @@
   <Psyche_UI_Int_Marked>molto</Psyche_UI_Int_Marked>
   <Psyche_UI_Int_Extreme>estremamente</Psyche_UI_Int_Extreme>
 
+  <!-- completion -->
+  <Trauma_AlertSelfHarmRisk>Colono a rischio di crisi</Trauma_AlertSelfHarmRisk>
+  <Trauma_AlertSelfHarmRiskDesc>Un colono è in forte angoscia psicologica e potrebbe farsi del male. Migliora il suo umore, portalo in un luogo sicuro o preparati a intervenire.</Trauma_AlertSelfHarmRiskDesc>
+  <Trauma_CalmFailed>Nessun effetto</Trauma_CalmFailed>
+  <Trauma_CalmSuccess>Calmato</Trauma_CalmSuccess>
+  <Trauma_Cause_Mutilation>è stato mutilato deliberatamente</Trauma_Cause_Mutilation>
+  <Trauma_Cause_NeuralImplant>è stato sottoposto a un impianto neurale</Trauma_Cause_NeuralImplant>
+  <Trauma_Letter_EntrenchedLabel>Condizione mentale: {0}</Trauma_Letter_EntrenchedLabel>
+  <Trauma_Letter_EntrenchedText>{1} di {0} ha iniziato a farsi notare. La vita normale può ancora risolverla, mentre il sostegno o la terapia ne accelereranno la guarigione.</Trauma_Letter_EntrenchedText>
+  <Trauma_Letter_SevereLabel>Ricaduta grave: {0}</Trauma_Letter_SevereLabel>
+  <Trauma_Letter_SevereText>La ricaduta di {1} di {0} si è aggravata. Se resta così intensa, potrebbe lasciare un tratto permanente. Il sostegno sociale, la terapia o la stabilizzazione possono ancora evitarlo.</Trauma_Letter_SevereText>
+  <Trauma_Settings_EnablePersonality>Attiva il livello di personalità (la psiche evolve con l'esperienza)</Trauma_Settings_EnablePersonality>
+  <Trauma_Settings_EnablePersonalityDesc>Ogni colono ha una personalità (sfaccettature in stile Big Five più una dimensione di ferita psicologica) che cambia con ciò che vive, influenza le sue statistiche e il suo umore e compare nella scheda Psiche. Se disattivato, il livello resta inerte.</Trauma_Settings_EnablePersonalityDesc>
+  <Trauma_Settings_EnableSelfHarm>Attiva le crisi di autolesionismo (contenuto maturo, raro)</Trauma_Settings_EnableSelfHarm>
+  <Trauma_Settings_EnableSelfHarmDesc>Se disattivato, il livello di crisi da autolesionismo è neutralizzato: nessun colono si farà del male. Il resto del sistema di psichiatria resta attivo.</Trauma_Settings_EnableSelfHarmDesc>
+  <Trauma_Settings_InnateBipolarChance>Predisposizione bipolare innata alla nascita: {0}</Trauma_Settings_InnateBipolarChance>
+  <Trauma_Settings_NearDeathChance>Trauma dopo un'esperienza di quasi morte: {0}</Trauma_Settings_NearDeathChance>
+  <Trauma_Settings_VirtueChance>Trasformazioni positive durature: {0}</Trauma_Settings_VirtueChance>
+  <Trauma_UI_Cause>Causa: {0}</Trauma_UI_Cause>
+  <Trauma_UI_DetailScarRisk>È una ricaduta. Può lasciare un tratto permanente dopo altri {0} giorni cumulativi allo stadio grave.</Trauma_UI_DetailScarRisk>
+  <Trauma_UI_InnateCondition>Predisposizione innata</Trauma_UI_InnateCondition>
+  <Trauma_UI_Recovering>Guarigione naturale</Trauma_UI_Recovering>
+  <Trauma_UI_ScarRisk>cambiamento duraturo possibile tra {0} giorni gravi</Trauma_UI_ScarRisk>
+  <Trauma_UI_Stabilized>Stabilizzato</Trauma_UI_Stabilized>
+  <Trauma_UI_StableNoConditions>Stabile
+Nessuna condizione mentale attiva.</Trauma_UI_StableNoConditions>
+  <Trauma_UI_SupportedBy>Sostenuto da {0}</Trauma_UI_SupportedBy>
+
 </LanguageData>

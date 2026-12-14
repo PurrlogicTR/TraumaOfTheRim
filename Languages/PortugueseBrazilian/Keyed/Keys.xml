@@ -102,4 +102,32 @@
   <Psyche_UI_Int_Marked>muito</Psyche_UI_Int_Marked>
   <Psyche_UI_Int_Extreme>extremamente</Psyche_UI_Int_Extreme>
 
+  <!-- completion -->
+  <Trauma_AlertSelfHarmRisk>Colono em risco de crise</Trauma_AlertSelfHarmRisk>
+  <Trauma_AlertSelfHarmRiskDesc>Um colono está em intenso sofrimento psicológico e pode se machucar. Melhore o humor dele, leve-o a um lugar seguro ou prepare-se para intervir.</Trauma_AlertSelfHarmRiskDesc>
+  <Trauma_CalmFailed>Sem efeito</Trauma_CalmFailed>
+  <Trauma_CalmSuccess>Acalmado</Trauma_CalmSuccess>
+  <Trauma_Cause_Mutilation>foi mutilado de propósito</Trauma_Cause_Mutilation>
+  <Trauma_Cause_NeuralImplant>foi submetido a um implante neural</Trauma_Cause_NeuralImplant>
+  <Trauma_Letter_EntrenchedLabel>Condição mental: {0}</Trauma_Letter_EntrenchedLabel>
+  <Trauma_Letter_EntrenchedText>{1} de {0} começou a ficar evidente. A vida normal ainda pode resolvê-la, enquanto apoio ou terapia aceleram a recuperação.</Trauma_Letter_EntrenchedText>
+  <Trauma_Letter_SevereLabel>Recaída grave: {0}</Trauma_Letter_SevereLabel>
+  <Trauma_Letter_SevereText>A recaída de {1} de {0} ficou grave. Se continuar tão intensa, pode deixar um traço permanente. Apoio social, terapia ou estabilização ainda podem evitar isso.</Trauma_Letter_SevereText>
+  <Trauma_Settings_EnablePersonality>Ativar a camada de personalidade (a psique evolui com a experiência)</Trauma_Settings_EnablePersonality>
+  <Trauma_Settings_EnablePersonalityDesc>Cada colono tem uma personalidade (facetas no estilo Big Five mais uma dimensão de ferida psicológica) que muda com o que ele vive, molda seus atributos e seu humor e aparece na aba Psique. Desativada, a camada fica inerte.</Trauma_Settings_EnablePersonalityDesc>
+  <Trauma_Settings_EnableSelfHarm>Ativar crises de automutilação (conteúdo maduro, raro)</Trauma_Settings_EnableSelfHarm>
+  <Trauma_Settings_EnableSelfHarmDesc>Desativado, o nível de crise de automutilação é neutralizado: nenhum colono vai se machucar. O restante do sistema de psiquiatria continua ativo.</Trauma_Settings_EnableSelfHarmDesc>
+  <Trauma_Settings_InnateBipolarChance>Predisposição bipolar inata ao nascer: {0}</Trauma_Settings_InnateBipolarChance>
+  <Trauma_Settings_NearDeathChance>Trauma após um encontro com a morte: {0}</Trauma_Settings_NearDeathChance>
+  <Trauma_Settings_VirtueChance>Transformações positivas duradouras: {0}</Trauma_Settings_VirtueChance>
+  <Trauma_UI_Cause>Causa: {0}</Trauma_UI_Cause>
+  <Trauma_UI_DetailScarRisk>É uma recaída. Pode deixar um traço permanente após mais {0} dias acumulados no estágio grave.</Trauma_UI_DetailScarRisk>
+  <Trauma_UI_InnateCondition>Predisposição inata</Trauma_UI_InnateCondition>
+  <Trauma_UI_Recovering>Recuperando-se naturalmente</Trauma_UI_Recovering>
+  <Trauma_UI_ScarRisk>mudança duradoura possível em {0} dias graves</Trauma_UI_ScarRisk>
+  <Trauma_UI_Stabilized>Estabilizado</Trauma_UI_Stabilized>
+  <Trauma_UI_StableNoConditions>Estável
+Nenhuma condição mental ativa.</Trauma_UI_StableNoConditions>
+  <Trauma_UI_SupportedBy>Apoiado por {0}</Trauma_UI_SupportedBy>
+
 </LanguageData>

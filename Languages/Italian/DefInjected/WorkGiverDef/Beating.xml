@@ -3,4 +3,8 @@
 
   <Trauma_BeatPrisoner.label>pestare i prigionieri</Trauma_BeatPrisoner.label>
 
+  <!-- completion -->
+  <Trauma_BeatPrisoner.gerund>pestare</Trauma_BeatPrisoner.gerund>
+  <Trauma_BeatPrisoner.verb>pestare</Trauma_BeatPrisoner.verb>
+
 </LanguageData>

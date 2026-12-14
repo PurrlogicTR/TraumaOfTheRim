@@ -81,4 +81,24 @@
   <Psyche_Facet_Grounding.lowLabel>Отстранённый</Psyche_Facet_Grounding.lowLabel>
   <Psyche_Facet_Grounding.highLabel>Присутствующий</Psyche_Facet_Grounding.highLabel>
 
+  <!-- completion -->
+  <Psyche_Facet_Anxiety.description>Склонность к беспокойству, страху и нервному напряжению либо устойчивое спокойствие.</Psyche_Facet_Anxiety.description>
+  <Psyche_Facet_Assertiveness.description>Стремление идти вперёд, вести за собой и занимать своё место либо держаться в тени и уступать другим.</Psyche_Facet_Assertiveness.description>
+  <Psyche_Facet_Compassion.description>Теплота и сочувствие к чужим страданиям либо холодная, черствая отстранённость.</Psyche_Facet_Compassion.description>
+  <Psyche_Facet_Cooperation.description>Склонность уступать и искать согласия либо соревновательный азарт победить.</Psyche_Facet_Cooperation.description>
+  <Psyche_Facet_Curiosity.description>Тяга к новому и неизведанному либо уют рутины и проторённых путей.</Psyche_Facet_Curiosity.description>
+  <Psyche_Facet_Diligence.description>Готовность усердно трудиться и доводить дело до конца либо склонность плыть по течению и бездельничать.</Psyche_Facet_Diligence.description>
+  <Psyche_Facet_Enthusiasm.description>Бьющая через край энергия и задор либо тихая, сдержанная манера держаться.</Psyche_Facet_Enthusiasm.description>
+  <Psyche_Facet_Grounding.description>Присутствие в собственном теле и в моменте либо отстранённый, диссоциативный дрейф. Нижний полюс — диссоциация.</Psyche_Facet_Grounding.description>
+  <Psyche_Facet_Humility.description>Скромность в оценке своего места либо гордыня и потребность возвышаться над другими.</Psyche_Facet_Humility.description>
+  <Psyche_Facet_Imagination.description>Насколько легко этот человек уходит в фантазии, мечты и внутренние миры либо остаётся привязанным к конкретному «здесь и сейчас».</Psyche_Facet_Imagination.description>
+  <Psyche_Facet_Integrity.description>Твёрдость воли и принципов либо переменчивый, легко поддающийся влиянию характер.</Psyche_Facet_Integrity.description>
+  <Psyche_Facet_Intellect.description>Тяга к абстрактным идеям и теории либо предпочтение конкретного и практического.</Psyche_Facet_Intellect.description>
+  <Psyche_Facet_Order.description>Потребность в структуре, порядке и методе либо вольготность среди беспорядка и импровизации.</Psyche_Facet_Order.description>
+  <Psyche_Facet_Pessimism.description>Склонность ждать худшего либо светлый, полный надежды взгляд.</Psyche_Facet_Pessimism.description>
+  <Psyche_Facet_SelfEsteem.description>Ощущение собственной ценности и опоры либо разъедающее чувство никчёмности. Нижний полюс — ненависть к себе.</Psyche_Facet_SelfEsteem.description>
+  <Psyche_Facet_Sociability.description>Жажда общества и общения либо довольство одиночеством.</Psyche_Facet_Sociability.description>
+  <Psyche_Facet_Trust.description>Готовность доверять другим и опускать защиту либо настороженная подозрительность. Нижний полюс — паранойя.</Psyche_Facet_Trust.description>
+  <Psyche_Facet_Volatility.description>Вспыльчивость и эмоциональные всплески либо ровный, невозмутимый нрав.</Psyche_Facet_Volatility.description>
+
 </LanguageData>
