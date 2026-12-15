@@ -276,33 +276,6 @@ namespace TraumaOfTheRim
             : -1f;
         public TraumaPolarity Polarity => polarity;
 
-        // Hooks de debug (utilises par les DebugActions du dev mode).
-        public string DebugSummary()
-        {
-            bool treated = IsStabilized;
-            return $"polarity={polarity}, severity={parent.Severity:F2}, stage={parent.CurStageIndex} " +
-                   $"({parent.CurStage?.label}), recurrence={recurrenceEligible}, " +
-                   $"severeDays={severeTicks / 60000f:F1}, stabilized={treated}, supported={IsSupported}";
-        }
-
-        public void DebugForceCrystallize()
-        {
-            Crystallize();
-            Pawn.health.RemoveHediff(parent);
-        }
-
-        // Force la voie de degenerescence (bypass stage/flag/Rand) : pose la
-        // dissociation et retire le trauma courant. Sert a tester la chaine.
-        public void DebugForceDegenerate()
-        {
-            HediffDef dissoc = TraumaDefOf.Trauma_Dissociation;
-            if (dissoc == null || Pawn.health.hediffSet.HasHediff(dissoc)) return;
-
-            Hediff added = Pawn.health.AddHediff(dissoc);
-            added?.TryGetComp<HediffComp_Trauma>()?.ConfigureEpisode(true, causeKey);
-            Pawn.health.RemoveHediff(parent);
-        }
-
         // Periode blanche : a la disparition de la condition (guerison ou cristallisation),
         // on enregistre un cooldown pour empecher de la re-choper tout de suite.
         public override void CompPostPostRemoved()

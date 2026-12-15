@@ -588,27 +588,5 @@ namespace TraumaOfTheRim
                 if (experiencedFamilyMasks == null) experiencedFamilyMasks = new Dictionary<Pawn, int>();
             }
         }
-
-        // --- Hooks de debug (dev mode) -------------------------------------
-        public GaugeSet DebugGetGauges(Pawn p)
-        {
-            gauges.TryGetValue(p, out GaugeSet g);
-            return g;
-        }
-
-        public void DebugForceEmerge(Pawn p, AccumulationGauge gauge)
-        {
-            if (!gauges.TryGetValue(p, out GaugeSet g))
-            {
-                g = new GaugeSet();
-                gauges[p] = g;
-            }
-            switch (gauge)
-            {
-                case AccumulationGauge.Misery: g.misery = 9999f; TryEmerge(p, gauge, ref g.misery, "Trauma_Cause_Misery"); break;
-                case AccumulationGauge.Stress: g.stress = 9999f; TryEmerge(p, gauge, ref g.stress, "Trauma_Cause_Stress"); break;
-                case AccumulationGauge.Social: g.social = 9999f; TryEmerge(p, gauge, ref g.social, "Trauma_Cause_Social"); break;
-            }
-        }
     }
 }
