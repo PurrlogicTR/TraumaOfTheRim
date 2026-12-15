@@ -5,24 +5,17 @@ using TraumaOfTheRim.Core;
 
 namespace TraumaOfTheRim
 {
-    // Coeur runtime du systeme de trauma passif : recuperation naturelle, soutien
-    // social ponctuel et sequelle reservee aux recidives durablement graves.
     public class HediffComp_Trauma : HediffComp
     {
         private const int TicksPerDay = 60000;
         private const float HealRemovalThreshold = 0.001f;
 
-        // DefName vanilla confirme (Data/Core/Defs/InspirationDefs/Inspirations.xml).
         private const string VirtueInspirationDefName = "Inspired_Creativity";
 
-        // Chance qu'un trauma aigu severe non soigne degenere en dissociation au lieu
-        // de cristalliser directement en trait. Cree une chaine de consequences
-        // (un PTSD ignore peut virer dissociation, qui finit elle-meme par cristalliser).
         private const float DissociationDegenChance = 0.35f;
 
         private TraumaPolarity polarity;
-        // Conserve pour charger les anciennes sauvegardes. La nouvelle boucle ne
-        // cristallise plus selon l'age total de la condition.
+        // Conserve pour charger les anciennes sauvegardes.
         private int ticksRemaining;
         private bool initialized;
         private bool recurrenceEligible;
@@ -187,9 +180,7 @@ namespace TraumaOfTheRim
                 return;
             }
 
-            // Outcome data-driven : la ConditionExtension du HediffDef dit quel trait
-            // (et quel degre) selon la polarite. Fallback = comportement historique
-            // de Trauma_Acute (Trauma_Disposition +1 / -1) si aucune extension.
+            // Sans ConditionExtension : Trauma_Disposition +1/-1, comportement historique.
             ConditionExtension ext = parent.def.GetModExtension<ConditionExtension>();
             TraitDef traitDef;
             int degree;
@@ -209,8 +200,6 @@ namespace TraumaOfTheRim
                 Pawn.story.traits.GainTrait(new Trait(traitDef, degree, forced: true));
             }
 
-            // Derive de personnalite (Module B) : la cristallisation forge durablement
-            // la psyche (un arc visible : on en sort brise, ou trempe).
             GameComponent_TraumaWatcher.Get()?.OnCrystallized(Pawn, polarity == TraumaPolarity.Virtue);
 
             if (polarity == TraumaPolarity.Virtue)
@@ -219,8 +208,6 @@ namespace TraumaOfTheRim
             }
         }
 
-        // Un trauma de Famille 1 (choc subi), parvenu au stade severe sans soin, peut
-        // basculer en dissociation (Famille Derived) au lieu de cristalliser en trait.
         // Pilote en XML par ConditionExtension.canDegenerateToDissociation.
         private bool TryDegenerateToDissociation()
         {
@@ -238,9 +225,7 @@ namespace TraumaOfTheRim
             return true;
         }
 
-        // Pic d'inspiration defensif : SilentFail evite tout crash si le defName
-        // venait a changer; TryStartInspiration retourne false sans rien casser si
-        // une inspiration est deja en cours ou si elle ne peut pas s'appliquer.
+        // SilentFail : pas de crash si le defName vanilla change.
         private void TryTriggerVirtueInspiration()
         {
             InspirationDef inspirationDef =
@@ -262,8 +247,7 @@ namespace TraumaOfTheRim
         public bool IsSupported => Find.TickManager.TicksGame < supportedUntilTick;
         public bool IsStabilized => Pawn.health.hediffSet.HasHediff(TraumaDefOf.Trauma_Hediff_Tranquil);
 
-        // Lu a chaque tick d'intervalle du hediff : le Def ne change pas, on ne scanne
-        // ses extensions qu'une fois. Non sauvegarde, recalcule apres chargement.
+        // Cache non sauvegarde : le Def ne change pas, recalcule apres chargement.
         private ConditionExtension conditionExt;
         private ConditionExtension ConditionExt => conditionExt ?? (conditionExt = parent.def.GetModExtension<ConditionExtension>());
 
@@ -276,8 +260,7 @@ namespace TraumaOfTheRim
             : -1f;
         public TraumaPolarity Polarity => polarity;
 
-        // Periode blanche : a la disparition de la condition (guerison ou cristallisation),
-        // on enregistre un cooldown pour empecher de la re-choper tout de suite.
+        // Periode blanche : empeche de re-choper la condition aussitot apres sa disparition.
         public override void CompPostPostRemoved()
         {
             base.CompPostPostRemoved();

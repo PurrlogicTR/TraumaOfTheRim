@@ -5,10 +5,6 @@ using Verse;
 
 namespace TraumaOfTheRim
 {
-    // Vue "Personnalite" de l'onglet Psyche : la carte compacte du Core (dimensions en
-    // barres + traits marquants en pastilles) plus les extras Trauma (compteur chirurgien,
-    // affinite/clash). Dessinee sur toute la hauteur du corps de l'onglet, sans scroll
-    // (le contenu compact tient). La gate IsSubject masque la vue pour les non-sujets.
     public static class PersonalityCardUtility
     {
         private const float RowH = 22f;
@@ -17,7 +13,7 @@ namespace TraumaOfTheRim
         private static readonly Color Affinity = new Color(0.55f, 0.82f, 0.45f);
         private static readonly Color Clash = new Color(0.86f, 0.42f, 0.36f);
 
-        // Renvoie la hauteur occupee (0 si non-sujet).
+        // Hauteur occupee, 0 si non-sujet.
         public static float Draw(Rect rect, Pawn pawn)
         {
             if (!PersonalityModulation.IsSubject(pawn)) return 0f;

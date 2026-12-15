@@ -5,9 +5,7 @@ using Verse;
 
 namespace TraumaOfTheRim
 {
-    // La compatibilite de personnalite (Module C) module la chance de tentative amoureuse :
-    // profils proches -> plus probable, opposes -> moins. Postfix additif sur le poids de
-    // selection de l'interaction de romance. Borne pour ne jamais annuler totalement.
+    // Borne pour ne jamais annuler totalement la tentative amoureuse.
     [HarmonyPatch(typeof(InteractionWorker_RomanceAttempt), nameof(InteractionWorker_RomanceAttempt.RandomSelectionWeight))]
     public static class Patch_Romance_PersonalityCompat
     {

@@ -4,46 +4,29 @@ using Verse;
 
 namespace Psyche
 {
-    // Le stockage. Un ThingComp porte par chaque pion eligible (humanlike + charnel).
-    //
-    // Il porte les N floats de facettes (-1..+1), un petit etat d'annonces d'extremes
-    // (hysteresis : on ne notifie un franchissement de pole qu'une fois), et les caches
-    // de derivation. AUCUN tick : ni CompTick ni CompTickInterval. Tout se calcule a la
-    // demande et se memoise ; l'invalidation est explicite via DirtyCache().
-    //
-    // Scribe UNIQUEMENT : les valeurs brutes de facettes + le set des extremes annonces.
-    // Nodes, gates et formules sont recalcules au load (seed paresseux + caches vides).
+    // Aucun tick : tout se calcule a la demande et se memoise, invalidation via DirtyCache().
+    // Scribe : seulement les facettes brutes et les extremes annonces.
     public class CompPsyche : ThingComp, IPsycheFacetSource
     {
         public Pawn Pawn => parent as Pawn;
 
-        // Les valeurs brutes des facettes, indexees par PsycheFacetDef.storageIndex.
-        // Allouees a la taille de la database. null tant que non seede (seed paresseux).
+        // Indexees par storageIndex ; null tant que non seede.
         private float[] facets;
 
-        // Vrai une fois le seeding effectue. Persiste : un comp charge avec des facets
-        // non nulles est deja seede.
         private bool seeded;
 
-        // Cache des nodes resolus, clef = PsycheNodeDef.storageIndex. Vide au load.
         private readonly Dictionary<int, float> nodeCache = new Dictionary<int, float>();
 
-        // Cache des formules custom, clef = formulaId (PsycheFormulas). Vide au load.
         private readonly Dictionary<int, float> formulaCache = new Dictionary<int, float>();
 
-        // Set des poles extremes deja annonces, pour l'hysteresis des evenements.
-        // Clef = "facetIndex:+1" ou "facetIndex:-1". Sauvegarde.
+        // Clef "facetIndex:+1" ou "facetIndex:-1".
         private HashSet<string> announcedExtremes = new HashSet<string>();
 
-        // Donnees brutes du Scribe entre LoadingVars et PostLoadInit. Le remap par
-        // defName ne peut pas se faire a LoadingVars : le seeding d'une facette
-        // manquante lit story/genes, qui ne sont charges qu'apres les comps.
+        // Remap par defName differe a PostLoadInit : seeder une facette manquante lit
+        // story/genes, charges apres les comps.
         private List<float> loadedFacetValues;
         private List<string> loadedFacetDefs;
 
-        // --- Acces facettes -------------------------------------------------
-
-        // Implemente IPsycheFacetSource. Declenche le seed paresseux au premier acces.
         public float GetFacet(PsycheFacetDef facet)
         {
             if (facet == null) return 0f;
@@ -53,9 +36,7 @@ namespace Psyche
             return facets[i];
         }
 
-        // Affecte directement la valeur brute (clampee) d'une facette par son index.
-        // N'invalide pas le cache (l'appelant le fait apres une serie de changements).
-        // Retourne vrai si la valeur stockee a change.
+        // N'invalide pas le cache : l'appelant appelle DirtyCache apres sa serie.
         public bool SetFacetRaw(int index, float value)
         {
             EnsureSeeded();
@@ -73,9 +54,6 @@ namespace Psyche
             return facets[index];
         }
 
-        // --- Caches ---------------------------------------------------------
-
-        // Valeur memoisee d'un node (-1..1). Resolution generique via la database.
         public float NodeValue(PsycheNodeDef node)
         {
             if (node == null) return 0f;
@@ -87,7 +65,6 @@ namespace Psyche
             return v;
         }
 
-        // Resultat memoise d'une formule custom enregistree (PsycheFormulas).
         public float EvaluateFormula(int formulaId)
         {
             EnsureSeeded();
@@ -97,19 +74,15 @@ namespace Psyche
             return v;
         }
 
-        // Invalide tous les caches derives. Appele quand une facette bouge (seeding,
-        // mutation, changement de trait). JAMAIS sur timer.
+        // Appele quand une facette bouge, jamais sur timer.
         public void DirtyCache()
         {
             nodeCache.Clear();
             formulaCache.Clear();
         }
 
-        // --- Seeding paresseux ---------------------------------------------
-
         public bool Seeded => seeded;
 
-        // Genere la personnalite au premier acces si necessaire. Idempotent.
         public void EnsureSeeded()
         {
             if (seeded && facets != null) return;
@@ -119,7 +92,6 @@ namespace Psyche
             DirtyCache();
         }
 
-        // Reseed force (ex. clean re-seed a l'install d'une nouvelle version).
         public void ForceReseed()
         {
             facets = new float[PsycheDatabase.FacetCount];
@@ -129,11 +101,7 @@ namespace Psyche
             DirtyCache();
         }
 
-        // --- Hysteresis des extremes ---------------------------------------
-
-        // Renvoie le pole franchi (+1 / -1) si la facette vient d'entrer en zone
-        // extreme et que ce franchissement n'a pas encore ete annonce ; 0 sinon.
-        // Marque l'annonce. Sort de zone -> reset de l'annonce (re-armable).
+        // Une seule annonce par entree en zone ; la sortie re-arme.
         public int ConsumeExtremeCrossing(int facetIndex, float value, float threshold)
         {
             int pole = 0;
@@ -158,12 +126,8 @@ namespace Psyche
             return pole;
         }
 
-        // --- Eviction du lookup statique -------------------------------------
-
-        // Sans ces hooks, PsycheCache.Forget n'etait jamais appele et chaque pion
-        // croise (raider, visiteur, prisonnier) restait route dans le dictionnaire
-        // statique pour toute la session (finding review, audit). Idempotent : un
-        // Get() ulterieur sur un pion encore vivant re-memoise via GetComp.
+        // Sans ces hooks, chaque pion croise restait dans le dictionnaire statique de
+        // PsycheCache toute la session.
         public override void PostDeSpawn(Map map, DestroyMode mode = DestroyMode.Vanish)
         {
             base.PostDeSpawn(map, mode);
@@ -176,19 +140,12 @@ namespace Psyche
             PsycheCache.Forget(Pawn);
         }
 
-        // --- Save -----------------------------------------------------------
-
         public override void PostExposeData()
         {
             base.PostExposeData();
 
-            // On serialise le tableau de facettes en liste pour la robustesse du Scribe,
-            // AVEC les defNames en parallele : le storageIndex est positionnel (ordre
-            // d'enregistrement des Defs), donc instable entre deux sessions (addon qui
-            // ajoute une facette, changement de load order, facette inseree au milieu
-            // du XML par une mise a jour). Sans identite persistee, un decalage d'ordre
-            // reattribuerait silencieusement chaque valeur a la mauvaise facette
-            // (finding review, audit).
+            // DefNames sauves en parallele : le storageIndex depend de l'ordre des Defs et
+            // change avec le load order ou un addon.
             List<float> facetList = null;
             List<string> facetDefList = null;
             if (Scribe.mode == LoadSaveMode.Saving && facets != null)
@@ -207,8 +164,6 @@ namespace Psyche
 
             if (Scribe.mode == LoadSaveMode.LoadingVars)
             {
-                // Le remap attend PostLoadInit : seeder une facette manquante lit
-                // story/genes, pas encore charges ici.
                 loadedFacetValues = facetList;
                 loadedFacetDefs = facetDefList;
                 if (facetList == null || facetList.Count == 0)
@@ -221,16 +176,12 @@ namespace Psyche
             {
                 if (announcedExtremes == null) announcedExtremes = new HashSet<string>();
                 RestoreFacetsFromLoad();
-                // Caches non sauvegardes : ils repartent vides, recalcul a la demande.
                 DirtyCache();
             }
         }
 
-        // Reconstruit le tableau de facettes depuis les donnees chargees, par defName.
-        // Ordre identique -> copie directe. Ordre different -> remap par defName, et
-        // toute facette ABSENTE de la save (ajoutee depuis) recoit son seed frais au
-        // lieu de rester epinglee a 0 (finding review, audit). Les saves d'avant ce
-        // format (pas de facetDefs) retombent sur la copie positionnelle historique.
+        // Ordre change : remap par defName, et une facette absente de la save recoit un seed
+        // frais. Saves sans facetDefs : copie positionnelle.
         private void RestoreFacetsFromLoad()
         {
             List<float> values = loadedFacetValues;
@@ -252,16 +203,13 @@ namespace Psyche
 
             if (sameOrder || defs == null || defs.Count != values.Count)
             {
-                // Fast path (ordre inchange) ou save legacy sans defNames : positionnel.
                 facets = new float[count];
                 int n = Mathf.Min(values.Count, count);
                 for (int i = 0; i < n; i++) facets[i] = Mathf.Clamp(values[i], -1f, 1f);
                 return;
             }
 
-            // L'ordre a change : seed frais complet (deterministe par pion, story et
-            // genes sont charges a PostLoadInit), puis on ecrase avec les valeurs
-            // sauvees la ou le defName existe encore.
+            // Seed frais complet, puis valeurs sauvees la ou le defName existe encore.
             facets = new float[count];
             PsycheSeeder.Seed(this, facets);
             seeded = true;
@@ -279,12 +227,11 @@ namespace Psyche
                 }
                 else
                 {
-                    newIndexOfOldIndex[i] = -1; // facette disparue : valeur abandonnee
+                    newIndexOfOldIndex[i] = -1;
                 }
             }
 
-            // Les clefs d'hysteresis ("index:pole") suivent le meme remap, sinon elles
-            // pointeraient sur les mauvaises facettes.
+            // Les clefs d'hysteresis suivent le meme remap.
             if (announcedExtremes.Count > 0)
             {
                 var remapped = new HashSet<string>();

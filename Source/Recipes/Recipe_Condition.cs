@@ -5,10 +5,6 @@ using Verse;
 
 namespace TraumaOfTheRim
 {
-    // Module D (Slice 2). Conditionnement par la terreur : monte le marqueur
-    // Trauma_Conditioning de 0.34 par application ; a 3 applications (>= ~1.0), cristallise
-    // le trait Trauma_Terrorized et retire le marqueur. Crase resistance/volonte si
-    // prisonnier. Marque le chirurgien. Cible colons ET prisonniers.
     public class Recipe_Condition : Recipe_Surgery
     {
         private const float StepPerSession = 0.34f;

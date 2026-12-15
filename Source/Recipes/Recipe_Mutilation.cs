@@ -4,9 +4,6 @@ using Verse;
 
 namespace TraumaOfTheRim
 {
-    // Module D (Slice 3). Mutilation generique : pose le hediff defini dans la
-    // MutilationExtension de la recipe, plus un trauma aigu, et marque le chirurgien.
-    // Reutilise par plusieurs ops (acide au visage, estropier, ...).
     public class Recipe_Mutilation : Recipe_Surgery
     {
         private const int GoodwillImpact = -15;
@@ -26,9 +23,7 @@ namespace TraumaOfTheRim
                 pawn.health.AddHediff(toAdd);
             }
 
-            // Etre mutile, c'est traumatisant : on alimente le systeme de trauma aigu.
-            // SEULEMENT sur un colon : le trauma/cristallisation est un arc colon (cf. IsEligible).
-            // Un prisonnier encaisse la blessure + le mood, mais pas l'arc de trauma.
+            // Colon seulement : la cristallisation est un arc colon (cf. IsEligible).
             if (pawn.IsColonist)
             {
                 TraumaTriggers.ApplyCondition(

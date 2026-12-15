@@ -5,10 +5,6 @@ using Verse;
 
 namespace TraumaOfTheRim
 {
-    // Onglet "Psyche" de la fiche d'un colon. Deux vues SEPAREES, choisies par un
-    // selecteur en tete : "Personnalite" (carte compacte : dimensions + traits marquants)
-    // et "Conditions" (les troubles mentaux, leur stade, cristallisation, traitements).
-    // Chaque vue occupe toute la hauteur du corps. Injecte par TraumaTabInjector.
     public class ITab_Pawn_Trauma : ITab
     {
         private enum Mode { Personality, Conditions }
@@ -30,8 +26,6 @@ namespace TraumaOfTheRim
             tutorTag = "TraumaPsyche";
         }
 
-        // Visible sur tout colon humanlike (la personnalite concerne chaque colon), ou
-        // sur tout humanlike portant une condition mentale.
         public override bool IsVisible
         {
             get
@@ -55,8 +49,6 @@ namespace TraumaOfTheRim
 
             Rect inner = new Rect(0f, 20f, size.x, size.y - 20f).ContractedBy(10f);
 
-            // Le selecteur n'apparait que si le pion a une personnalite a montrer ;
-            // sinon (non-colon avec une condition) on affiche directement les conditions.
             bool subject = PersonalityModulation.IsSubject(pawn);
             float top = inner.y;
             if (subject)

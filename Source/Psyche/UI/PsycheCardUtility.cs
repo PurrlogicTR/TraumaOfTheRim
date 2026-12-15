@@ -6,13 +6,6 @@ using Verse;
 
 namespace Psyche
 {
-    // Carte de personnalite COMPACTE du Core (UI de base, generique sur la database) :
-    //   - les 6 dimensions en barres bipolaires lisibles : libelle + barre (moyenne des
-    //     3 facettes) + la facette dominante en mot de pole. Survol d'une ligne = le
-    //     detail des 3 facettes en infobulle.
-    //   - les traits marquants en pastilles colorees (les nodes dont la valeur depasse le
-    //     seuil), qui s'enroulent sur plusieurs lignes.
-    // Generique : aucun defName en dur. Libelles de pole depuis les Defs ; chrome Keyed.
     public static class PsycheCardUtility
     {
         private const float DimRowH = 30f;
@@ -37,7 +30,7 @@ namespace Psyche
         private static readonly Color DimHeader = new Color(0.88f, 0.88f, 0.92f);
         private static readonly Color ChipBg = new Color(1f, 1f, 1f, 0.05f);
 
-        // Dessine dimensions + traits marquants a partir de y. Renvoie le y final.
+        // Renvoie le y final.
         public static float Draw(Rect rect, Pawn pawn, float y)
         {
             CompPsyche comp = PsycheCache.Get(pawn);
@@ -49,7 +42,6 @@ namespace Psyche
             return y;
         }
 
-        // --- 6 dimensions en barres ---
         private static float DrawDimensions(Rect rect, CompPsyche comp, float y)
         {
             Text.Font = GameFont.Small;
@@ -111,7 +103,6 @@ namespace Psyche
             return sb.ToString();
         }
 
-        // --- Traits marquants en pastilles ---
         private static float DrawNotable(Rect rect, CompPsyche comp, float y)
         {
             List<PsycheNodeDef> notable = GatherNotable(comp);
@@ -157,7 +148,6 @@ namespace Psyche
             if (!tip.NullOrEmpty()) TooltipHandler.TipRegion(r, tip);
         }
 
-        // --- Helpers ---
         private static void DrawBipolarBar(Rect r, float v)
         {
             Widgets.DrawBoxSolid(r, TrackBg);
@@ -172,7 +162,6 @@ namespace Psyche
             Widgets.DrawBoxSolid(new Rect(cx - 0.5f, r.y, 1f, r.height), CenterTick);
         }
 
-        // Mot de pole avec intensite (ex. "tres Compatissant"), pour les lignes.
         private static string PoleWord(string lowLabel, string highLabel, float v, out Color col)
         {
             string pole = PoleLabel(lowLabel, highLabel, v, out col);
@@ -182,7 +171,6 @@ namespace Psyche
             return intensity.NullOrEmpty() ? pole : intensity + " " + pole;
         }
 
-        // Libelle de pole nu (sans intensite), pour les pastilles compactes. Couleur out.
         private static string PoleLabel(string lowLabel, string highLabel, float v, out Color col)
         {
             float a = Mathf.Abs(v);
@@ -194,7 +182,6 @@ namespace Psyche
             string pole = v >= 0f ? highLabel : lowLabel;
             if (pole.NullOrEmpty()) pole = "?";
             Color poleCol = v >= 0f ? HighFill : LowFill;
-            // Eclaircit vers le blanc avec l'intensite, pour la lisibilite sur fond sombre.
             col = Color.Lerp(NeutralText, Color.Lerp(poleCol, Color.white, 0.25f), Mathf.InverseLerp(NeutralBand, 1f, a));
             return pole;
         }
@@ -207,8 +194,7 @@ namespace Psyche
             return "Psyche_UI_Int_Extreme".Translate();
         }
 
-        // Reutilises a chaque frame (UI mono-thread) : ni liste, ni closure, ni delegate
-        // alloues par dessin. sortComp n'est renseigne que le temps du tri.
+        // Reutilises a chaque frame (UI mono-thread) : aucune allocation par dessin.
         private static readonly List<PsycheNodeDef> tmpNotable = new List<PsycheNodeDef>();
         private static CompPsyche sortComp;
         private static readonly System.Comparison<PsycheNodeDef> ByStrengthDesc =

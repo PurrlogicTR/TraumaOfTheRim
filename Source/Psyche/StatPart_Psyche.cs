@@ -6,13 +6,8 @@ using Verse;
 
 namespace Psyche
 {
-    // StatPart generique injecte sur chaque StatDef cible d'au moins un PsycheEffectDef
-    // (cf. PsycheStatBridge). Une instance par StatDef ; elle porte la liste des effets
-    // qui la concernent. Lecture seule des nodes (cache du comp), no-tick. Inerte si
-    // PsycheRuntime.Enabled est false ou si le pion n'a pas de psyche.
     public class StatPart_Psyche : StatPart
     {
-        // Injectee par PsycheStatBridge a la construction. Les effets ciblant parentStat.
         public List<PsycheEffectDef> effects;
 
         public override void TransformValue(StatRequest req, ref float val)

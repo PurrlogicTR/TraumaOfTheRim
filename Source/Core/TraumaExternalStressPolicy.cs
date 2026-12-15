@@ -1,7 +1,6 @@
 namespace TraumaOfTheRim.Core
 {
-    // Stress pousse par un autre mod dans la jauge de stress (en jours), la meme
-    // que celle nourrie par les crises mentales vanilla.
+    // En jours, dans la jauge de stress que nourrissent les crises mentales vanilla.
     public static class TraumaExternalStressPolicy
     {
         // Plafond par appel : deux crises mentales (2 x 1.5 jour). Un mod tiers ne

@@ -6,11 +6,8 @@ namespace Psyche
 {
     public enum PsycheEffectMode { Factor, Offset }
 
-    // Un effet data-driven : un node module un StatDef. mode Factor -> multiplie la stat,
-    // Offset -> ajoute. La courbe mappe la valeur du node (-1..+1) vers le facteur (1 =
-    // neutre) ou l'offset (0 = neutre). Declarer un PsycheEffectDef en XML suffit : le
-    // StatPart generique est injecte automatiquement sur le StatDef cible
-    // (PsycheStatBridge). Zero C# par stat - c'est le levier "economique" du plan.
+    // Factor multiplie la stat, Offset ajoute. Declarer le Def suffit : PsycheStatBridge
+    // injecte le StatPart.
     public class PsycheEffectDef : Def
     {
         public StatDef statDef;
@@ -18,7 +15,6 @@ namespace Psyche
         public PsycheEffectMode mode = PsycheEffectMode.Factor;
         public SimpleCurve curve;
 
-        // Facteur ou offset pour une valeur de node donnee. Neutre si pas de courbe.
         public float Evaluate(float nodeValue)
         {
             if (curve != null) return curve.Evaluate(nodeValue);

@@ -3,31 +3,19 @@ using Verse;
 
 namespace Psyche
 {
-    // Un gate : un trait OU un gene (a un degre donne) qui COMPRIME la plage d'une ou
-    // plusieurs facettes lors du seeding, au lieu de fixer une valeur. Ex. Psychopath
-    // pousse Compassion vers [-1..-0.8]. Deux psychopathes restent froids mais pas
-    // identiques (la variance gaussienne survit dans la fenetre comprimee).
-    //
-    // Resolution : center +/- range autour duquel la valeur seedee est ramenee.
-    // En cas de conflit sur une meme facette, le rang le plus haut gagne (rank).
-    // A rang egal, les centres s'additionnent et la plus petite range l'emporte.
-    // Les gates de GENE s'appliquent avant ceux de TRAIT (cf. PsycheSeeder).
+    // Comprime la plage des facettes au seeding au lieu de fixer une valeur. Conflit : le rang
+    // le plus haut gagne ; les gates de gene passent avant ceux de trait.
     public class PsycheGateDef : Def
     {
-        // defName du TraitDef cible (laisser vide si c'est un gene).
         public string trait;
 
-        // Degre du trait cible (vanilla : -2..2). Ignore si gene.
+        // Vanilla -2..2 ; ignore si gene.
         public int degree = 0;
 
-        // defName du GeneDef cible (laisser vide si c'est un trait). Prioritaire
-        // conceptuellement : applique avant les traits.
         public string gene;
 
-        // Les compressions de facette portees par ce gate.
         public List<GateEntry> facets = new List<GateEntry>();
 
-        // Vrai si ce gate cible un gene (et non un trait).
         public bool IsGene => !gene.NullOrEmpty();
 
         public override IEnumerable<string> ConfigErrors()
@@ -40,9 +28,7 @@ namespace Psyche
         }
     }
 
-    // Une compression de facette : centre l'intervalle autorise sur 'center' avec une
-    // demi-largeur 'range', a la priorite 'rank'. Tout en -1..1.
-    //   center=-0.9 range=0.1 -> la facette est ramenee dans [-1..-0.8].
+    // Ex. center=-0.9 range=0.1 : facette ramenee dans [-1..-0.8].
     public class GateEntry
     {
         public PsycheFacetDef facet;

@@ -6,8 +6,6 @@ using Verse.AI;
 
 namespace TraumaOfTheRim
 {
-    // Un psy tente de raisonner un colon en crise. Faible chance de base, modulee
-    // par la competence sociale. Succes = sortie du mental break.
     public class JobDriver_CalmDown : JobDriver
     {
         private const TargetIndex TargetInd = TargetIndex.A;

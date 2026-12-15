@@ -5,10 +5,6 @@ using Verse;
 
 namespace TraumaOfTheRim
 {
-    // Module D : "sac a XP". Op repetable qui blesse le sujet SANS le tuer et donne une
-    // grosse XP de Medecine au chirurgien (workSkillLearnFactor cote XML). Marque le
-    // chirurgien (Mad Scientist + empathie). Transforme un prisonnier/colon inutile en
-    // terrain d'entrainement medical.
     public class Recipe_Experiment : Recipe_Surgery
     {
         private const float DamageAmount = 8f;
@@ -23,7 +19,6 @@ namespace TraumaOfTheRim
         {
             base.ApplyOnPawn(pawn, part, billDoer, ingredients, bill);
 
-            // Blessure NON letale : une entaille moderee sur une partie externe (jamais un organe).
             BodyPartRecord target = pawn.health.hediffSet.GetNotMissingParts()
                 .Where(p => p.depth == BodyPartDepth.Outside)
                 .RandomElementWithFallback(null);

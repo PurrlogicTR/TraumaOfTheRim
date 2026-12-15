@@ -4,13 +4,9 @@ using Verse;
 
 namespace TraumaOfTheRim
 {
-    // Aura de personnalite : la pensee est active sur un colon tant qu'un AUTRE colon,
-    // a personnalite d'optimisme marquee (pole +1 / -1) et sujet a la personnalite,
-    // se trouve a portee sur la meme map. Situationnelle : le moteur de pensees du jeu
-    // la recalcule periodiquement, donc elle suit les deplacements et s'efface seule.
+    // Situationnelle : recalculee par le moteur, elle suit les deplacements et s'efface seule.
     public abstract class ThoughtWorker_PersonalityAura : ThoughtWorker
     {
-        // Pole d'optimisme de la SOURCE qui declenche l'aura : +1 = optimiste, -1 = pessimiste.
         protected abstract int SourcePole { get; }
 
         private const float Radius = 8f;

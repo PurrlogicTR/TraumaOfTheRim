@@ -3,10 +3,7 @@ using Psyche;
 
 namespace TraumaOfTheRim.Tests
 {
-    // Faux fournisseur de valeurs de facette pour tester PsycheNodeDef.ResolveRaw sans
-    // CompPsyche ni Pawn. C'est exactement l'usage prevu par l'interface
-    // IPsycheFacetSource (cf. son commentaire dans le Core : "facilite les tests : un
-    // faux source suffit"). Une facette inconnue renvoie 0.
+    // Teste PsycheNodeDef.ResolveRaw sans CompPsyche ni Pawn. Facette inconnue : 0.
     public sealed class FakeFacetSource : IPsycheFacetSource
     {
         private readonly Dictionary<PsycheFacetDef, float> values =

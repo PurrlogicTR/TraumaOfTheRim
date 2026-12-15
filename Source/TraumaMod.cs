@@ -7,9 +7,6 @@ using Verse;
 
 namespace TraumaOfTheRim
 {
-    // Point d'entree "objet" du mod. RimWorld instancie cette classe tot au
-    // chargement et lui passe le ModContentPack. C'est ici qu'on charge les
-    // settings et qu'on dessine la fenetre d'options.
     public class TraumaMod : Mod
     {
         public static TraumaSettings Settings { get; private set; }
@@ -17,9 +14,8 @@ namespace TraumaOfTheRim
         public TraumaMod(ModContentPack content) : base(content)
         {
             Settings = GetSettings<TraumaSettings>();
-            // Sync immediat du master-switch Core, avant tout StaticConstructorOnStartup :
-            // le ctor du Mod tourne tot, donc le flag est correct avant que les patches ou
-            // les StatPart ne puissent lire quoi que ce soit. HarmonyInit le redonde.
+            // Le ctor du Mod tourne avant tout StaticConstructorOnStartup : le flag est
+            // correct avant que patches et StatPart le lisent.
             PsycheRuntime.Enabled = Settings.enablePersonality;
         }
 
@@ -44,8 +40,6 @@ namespace TraumaOfTheRim
 
             listing.GapLine();
 
-            // Coexistence Rimpsyche : si l'autre systeme de perso tourne, on l'indique
-            // ici, juste au-dessus du toggle, pour orienter le joueur vers le remede.
             if (PsycheCompat.RimpsycheLoaded)
             {
                 GUI.color = new Color(1f, 0.85f, 0.4f);
@@ -57,7 +51,6 @@ namespace TraumaOfTheRim
                 "Trauma_Settings_EnablePersonality".Translate(),
                 ref Settings.enablePersonality,
                 "Trauma_Settings_EnablePersonalityDesc".Translate());
-            // Bind le master-switch du Core sur ce toggle (prise d'effet immediate).
             PsycheRuntime.Enabled = Settings.enablePersonality;
 
             listing.CheckboxLabeled(
@@ -70,19 +63,15 @@ namespace TraumaOfTheRim
         }
     }
 
-    // Constructeur statique execute une fois au demarrage, APRES le chargement
-    // de tous les Def. Endroit canonique pour appliquer les patches Harmony.
     [StaticConstructorOnStartup]
     public static class HarmonyInit
     {
         static HarmonyInit()
         {
-            // Id unique et stable, convention auteur.nommod.
             var harmony = new Harmony("fandeline.traumaoftherim");
 
-            // Une classe de patch a la fois : si une cible a change dans une version du
-            // jeu, ce patch-la echoue avec une erreur nommee et les autres s'appliquent.
-            // (PatchAll() sans argument est obsolete en Harmony 3.)
+            // Une classe a la fois : un patch casse par une version du jeu echoue seul,
+            // avec une erreur nommee, sans bloquer les autres.
             foreach (Type type in AccessTools.GetTypesFromAssembly(typeof(HarmonyInit).Assembly))
             {
                 if (!type.IsDefined(typeof(HarmonyPatch), false)) continue;
@@ -96,8 +85,6 @@ namespace TraumaOfTheRim
                 }
             }
 
-            // Bind le master-switch du Core Psyche sur le toggle de personnalite : les
-            // effets de stat et le multiplicateur d'humeur respectent enablePersonality.
             PsycheRuntime.Enabled = TraumaMod.Settings?.enablePersonality ?? true;
         }
     }

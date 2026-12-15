@@ -5,13 +5,8 @@ using Verse;
 
 namespace Psyche
 {
-    // Au demarrage : regroupe les PsycheEffectDef par StatDef cible et injecte une
-    // instance de StatPart_Psyche (portant la liste des effets) dans chaque StatDef
-    // concerne. Aucun XML de patch par stat : declarer un PsycheEffectDef suffit a
-    // cabler l'effet. Idempotent (n'injecte pas deux fois sur le meme stat).
-    //
-    // Les StatWorker sont crees paresseusement EN JEU, bien apres ce constructeur
-    // statique : ajouter des parts ici est vu par tous les calculs de stat suivants.
+    // Les StatWorker sont crees paresseusement en jeu, apres ce constructeur : les parts
+    // ajoutees ici sont vues par tous les calculs de stat.
     [StaticConstructorOnStartup]
     public static class PsycheStatBridge
     {
@@ -42,10 +37,8 @@ namespace Psyche
 
                 StatPart_Psyche part = new StatPart_Psyche { parentStat = stat, effects = kvp.Value };
                 stat.parts.Add(part);
-                // StatDef.PostLoad a deja trie parts par priorite decroissante avant ce
-                // constructeur statique, et rien ne re-trie ensuite : sans ce re-tri
-                // (le meme que vanilla, tri stable), la priorite d'un StatPart tiers
-                // present sur le meme stat ne serait plus honoree (finding review, audit).
+                // PostLoad a deja trie parts et rien ne re-trie ensuite : sans ce tri stable vanilla,
+                // la priorite d'un StatPart tiers ne serait plus honoree.
                 List<StatPart> partsCopy = stat.parts.ToList();
                 stat.parts.SortBy(x => 0f - x.priority, x => partsCopy.IndexOf(x));
             }

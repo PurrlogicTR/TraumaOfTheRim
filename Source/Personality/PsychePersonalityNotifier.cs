@@ -4,10 +4,7 @@ using Verse;
 
 namespace TraumaOfTheRim
 {
-    // Pont d'evenement Core -> joueur : quand une facette de la dimension Blessure (Wound)
-    // entre en zone extreme par derive du trauma, on signale au joueur (une seule fois,
-    // via l'hysteresis du Core). Rend visible "la perso se forge par le vecu" sans coupler
-    // le Core a la couche trauma. S'abonne une fois au demarrage (lifetime process).
+    // Signale au joueur, une seule fois, une facette de la Blessure poussee a l'extreme.
     [StaticConstructorOnStartup]
     public static class PsychePersonalityNotifier
     {
@@ -20,9 +17,7 @@ namespace TraumaOfTheRim
         {
             if (!TraumaMod.Settings.enablePersonality) return;
             if (pawn == null || facet == null || !pawn.IsColonist) return;
-            // On ne notifie que les facettes de la Blessure (les marques du trauma).
-            // Reference via DefOf : un defName errone echoue bruyamment au demarrage au
-            // lieu de rater silencieusement la notification.
+            // DefOf : un defName errone echoue au demarrage au lieu de rater la notification en silence.
             if (facet != TraumaPsycheDefOf.Psyche_Facet_Trust
                 && facet != TraumaPsycheDefOf.Psyche_Facet_SelfEsteem
                 && facet != TraumaPsycheDefOf.Psyche_Facet_Grounding) return;

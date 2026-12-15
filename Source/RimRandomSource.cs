@@ -2,9 +2,7 @@ using Verse;
 
 namespace TraumaOfTheRim
 {
-    // Implementation production de IRandomSource : delegue a Verse.Rand,
-    // le RNG du jeu. La logique pure (namespace Core) ne depend ainsi jamais
-    // de RimWorld; seul ce pont le fait.
+    // Seul pont vers Verse.Rand : le Core pur reste testable hors RimWorld.
     public class RimRandomSource : TraumaOfTheRim.Core.IRandomSource
     {
         public double NextDouble() => Rand.Value;

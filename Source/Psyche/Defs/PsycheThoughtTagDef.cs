@@ -4,17 +4,13 @@ using Verse;
 
 namespace Psyche
 {
-    // Tag un ThoughtDef avec un node + une courbe : le multiplicateur d'humeur de cette
-    // pensee, PAR PION, selon la valeur du node. Ex. un compatissant encaisse une mort
-    // plus fort (mult > 1 sur une humeur negative), un brise vit le rejet plus durement.
-    // Lu par le Postfix sur ThoughtHandler.MoodOffsetOfGroup.
+    // Multiplicateur d'humeur par pion selon le node, lu par le postfix de MoodOffsetOfGroup.
     public class PsycheThoughtTagDef : Def
     {
         public ThoughtDef thought;
         public PsycheNodeDef node;
         public SimpleCurve curve;
 
-        // Multiplicateur d'humeur pour une valeur de node. 1 = neutre.
         public float Multiplier(float nodeValue) => curve != null ? curve.Evaluate(nodeValue) : 1f;
 
         public override IEnumerable<string> ConfigErrors()

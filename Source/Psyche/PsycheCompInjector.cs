@@ -3,14 +3,7 @@ using Verse;
 
 namespace Psyche
 {
-    // Au demarrage, injecte CompPsyche sur chaque ThingDef eligible : humanlike ET
-    // charnel (RaceProps.IsFlesh). Pas de declaration par race en XML : une seule
-    // passe ajoute les CompProperties et enregistre le shortHash de la race comme
-    // trackee (pour le court-circuit O(1) de PsycheCache).
-    //
-    // Tourne apres PsycheDatabase (autre StaticConstructorOnStartup) ; l'ordre entre
-    // deux constructeurs statiques n'etant pas garanti, on ne depend de rien de la
-    // database ici : on ne fait que du cablage de Defs.
+    // Ordre des StaticConstructorOnStartup non garanti : ne depend pas de PsycheDatabase.
     [StaticConstructorOnStartup]
     public static class PsycheCompInjector
     {
@@ -29,7 +22,6 @@ namespace Psyche
 
                 if (def.comps == null) def.comps = new System.Collections.Generic.List<CompProperties>();
 
-                // Evite un double ajout si une autre passe l'a deja mis.
                 if (HasPsycheComp(def)) continue;
 
                 def.comps.Add(new CompProperties_Psyche());

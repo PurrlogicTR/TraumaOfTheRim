@@ -8,16 +8,10 @@ using Verse.AI;
 
 namespace TraumaOfTheRim
 {
-    // Declencheurs de conditions mentales, modele CAUSAL (Module A).
-    // Une cause ne tire QUE dans sa famille. Les conditions chroniques (jauge != None)
-    // et innees ne se tirent jamais par evenement. Toute pose de condition passe par
-    // ApplyCondition : eligibilite, recidive et periode blanche.
-    // Harmony POSTFIX uniquement -> additif, compatible.
+    // Une cause ne tire que dans sa famille ; toute pose passe par ApplyCondition.
     public static class TraumaTriggers
     {
-        // Point de passage UNIQUE : pose un premier episode ou aggrave la condition
-        // acquise deja active. Les episodes legers restent silencieux.
-        // causeKey = cle Keyed decrivant la cause (ex. "Trauma_Cause_NearDeath").
+        // causeKey : cle Keyed de la cause (ex. "Trauma_Cause_NearDeath").
         public static bool ApplyCondition(Pawn p, HediffDef def, string causeKey)
         {
             if (def == null || !IsEligible(p)) return false;
@@ -46,7 +40,6 @@ namespace TraumaOfTheRim
             return true;
         }
 
-        // Tire une condition de la famille donnee (pondere par familyWeight).
         public static void TryTriggerFamily(Pawn p, TraumaCauseFamily family, float chance, string causeKey)
         {
             if (!IsEligible(p)) return;
@@ -56,15 +49,11 @@ namespace TraumaOfTheRim
             ApplyCondition(p, pick, causeKey);
         }
 
-        // Pose une condition precise (hooks evenementiels cibles, moteur d'accumulation).
         public static void TryAddSpecific(Pawn p, HediffDef def, string causeKey)
         {
             ApplyCondition(p, def, causeKey);
         }
 
-        // Garde-fou commun : colon humanlike adulte vivant. La limite d'une condition
-        // acquise est appliquee dans ApplyCondition, qui transforme les nouveaux chocs
-        // en aggravation plutot qu'en carte supplementaire.
         public static bool IsEligible(Pawn p)
         {
             if (p == null || p.Dead || p.health == null || p.story == null) return false;
@@ -72,7 +61,6 @@ namespace TraumaOfTheRim
             // Charnel only : exclut androides/mecanoides humanlike (Android Tiers, VRE Android...).
             if (!p.RaceProps.IsFlesh) return false;
             if (!p.IsColonist) return false;
-            // Adulte only : exclut enfants/bebes (Biotech). Sans Biotech, tous adultes.
             if (!p.DevelopmentalStage.Adult()) return false;
 
             return true;
@@ -119,10 +107,8 @@ namespace TraumaOfTheRim
             return count;
         }
 
-        // Traits laisses par le trauma (sorties de cristallisation, terreur conditionnee).
-        // Le prefixe Trauma_ seul ne suffit pas : Trauma_Empath est un trait de naissance et
-        // Trauma_MadScience l'arc du chirurgien. Avec eux, un empathe sans aucun trauma etait
-        // cible par la crise psychologique et declenchait l'alerte de rupture.
+        // Le prefixe Trauma_ ne suffit pas : Trauma_Empath et Trauma_MadScience ne sont pas
+        // des sequelles, et un empathe sans trauma declenchait la crise et l'alerte.
         private static HashSet<TraitDef> traumaTraitDefs;
 
         public static bool IsTraumaTrait(TraitDef def)
@@ -140,8 +126,6 @@ namespace TraumaOfTheRim
             return def != null && traumaTraitDefs.Contains(def);
         }
 
-        // Cache famille -> conditions evenementielles (gauge None) + leur poids de tirage,
-        // construit une fois (les Defs et leurs extensions sont immuables au runtime).
         private static Dictionary<TraumaCauseFamily, List<HediffDef>> conditionsByFamily;
         private static Dictionary<HediffDef, float> familyWeightByDef;
 
@@ -163,8 +147,6 @@ namespace TraumaOfTheRim
             }
         }
 
-        // Candidats = famille demandee, canal evenementiel (gauge None), pas deja portee,
-        // pas en periode blanche. Tirage pondere par familyWeight.
         private static HediffDef PickFromFamily(TraumaCauseFamily family, Pawn p)
         {
             if (conditionsByFamily == null) BuildFamilyMap();
@@ -186,14 +168,12 @@ namespace TraumaOfTheRim
 
     }
 
-    // Froler la mort : choc subi (Famille 1).
     [HarmonyPatch(typeof(Pawn_HealthTracker), "MakeDowned")]
     public static class Patch_MakeDowned
     {
         public static void Postfix(Pawn ___pawn)
         {
-            // Mise au sol NON traumatique : anesthesie d'operation. Le pawn est volontairement
-            // endormi (chirurgie), ce n'est pas un "frole la mort" -> on ne declenche rien.
+            // Anesthesie chirurgicale : mise au sol volontaire, pas un frole-la-mort.
             if (___pawn?.health?.hediffSet?.HasHediff(HediffDefOf.Anesthetic) == true) return;
 
             TraumaTriggers.TryTriggerFamily(___pawn, TraumaCauseFamily.AcuteShock,
@@ -201,8 +181,7 @@ namespace TraumaOfTheRim
         }
     }
 
-    // Sortir d'une crise mentale vanilla ne donne plus un trauma instantane : ca nourrit
-    // la jauge de stress (les craquages repetes construisent l'anxiete sur la duree).
+    // Une crise vanilla nourrit la jauge de stress au lieu de poser un trauma instantane.
     [HarmonyPatch(typeof(MentalState), nameof(MentalState.PostEnd))]
     public static class Patch_MentalStatePostEnd
     {

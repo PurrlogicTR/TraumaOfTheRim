@@ -7,16 +7,13 @@ using Verse.AI;
 
 namespace TraumaOfTheRim
 {
-    // Module D : un gardien tabasse un prisonnier pour le faire plier. Coups reels (degats
-    // contondants), casse resistance/volonte, chance de trauma, et endurcit le tabasseur
-    // (Empathie -). Repete tant que le prisonnier est en mode Trauma_BeatInteraction.
     public class JobDriver_BeatPrisoner : JobDriver
     {
         private const TargetIndex PrisonerInd = TargetIndex.A;
-        private const int BeatTicks = 420;            // ~7 s de passage a tabac
-        private const int ExchangeInterval = 45;      // un echange de coups toutes les ~0.75 s
+        private const int BeatTicks = 420;
+        private const int ExchangeInterval = 45;
         private const float MinHealthFloor = 0.12f;   // on arrete de frapper sous ce seuil (anti-mort)
-        private const float RetaliationChance = 0.45f; // le prisonnier se debat et riposte
+        private const float RetaliationChance = 0.45f;
         private const float ResistanceDrop = 1.0f;
         private const float WillDrop = 0.2f;
         private const float TraumaChance = 0.2f;
@@ -45,9 +42,7 @@ namespace TraumaOfTheRim
 
             yield return Toils_Goto.GotoThing(PrisonerInd, PathEndMode.Touch);
 
-            // Passage a tabac : echanges de coups repetes pendant toute la seance. Animation et
-            // son de melee vanilla, le prisonnier se debat et riposte. FailOn Downed coupe la
-            // seance s'il tombe (on ne tue pas par acharnement).
+            // FailOn Downed coupe la seance s'il tombe : pas d'acharnement.
             Toil beat = Toils_General.Wait(BeatTicks, PrisonerInd);
             beat.WithProgressBarToilDelay(PrisonerInd);
             beat.activeSkill = () => SkillDefOf.Melee;
@@ -58,7 +53,6 @@ namespace TraumaOfTheRim
                 if (p == null || p.Dead || p.Downed) return;
                 pawn.rotationTracker.FaceTarget(p);
                 if (p.health.summaryHealth.SummaryHealthPercent < MinHealthFloor) return;
-                // Premier coup au 1er tick, puis un echange toutes les ExchangeInterval ticks.
                 if (beatTicksElapsed % ExchangeInterval == 0) ExchangeBlow(p);
                 beatTicksElapsed++;
             };
@@ -66,8 +60,6 @@ namespace TraumaOfTheRim
             yield return beat;
         }
 
-        // Un echange : le gardien frappe (coup contondant garanti + tentative de melee vanilla
-        // pour l'anim/son/arme), puis le prisonnier riposte parfois sur le gardien.
         private void ExchangeBlow(Pawn p)
         {
             BodyPartRecord part = p.health.hediffSet.GetNotMissingParts()
@@ -78,19 +70,16 @@ namespace TraumaOfTheRim
                 p.TakeDamage(new DamageInfo(DamageDefOf.Blunt, Rand.Range(6f, 11f), 0f, -1f, pawn, part));
             }
 
-            // Coup de melee vanilla : animation + son + degats d'arme si equipee. Le verbe gere
-            // son propre cooldown, donc certains appels ne declenchent pas (rythme naturel).
+            // Le verbe gere son propre cooldown : certains appels ne frappent pas.
             pawn.meleeVerbs?.TryMeleeAttack(p);
 
-            // Le prisonnier se debat : vraie bagarre, il rend un coup au gardien.
             if (!p.Downed && Rand.Value < RetaliationChance)
             {
                 p.meleeVerbs?.TryMeleeAttack(pawn);
             }
         }
 
-        // Effets de fin de seance : casse resistance/volonte, chance de trauma, endurcit le
-        // tabasseur, pose le cooldown anti-spam. S'applique meme si la seance a ete coupee.
+        // S'applique meme si la seance a ete coupee.
         private void ApplyOutcome()
         {
             Pawn p = Prisoner;
@@ -115,9 +104,7 @@ namespace TraumaOfTheRim
             }
         }
 
-        // Retombees sociales : la victime encaisse un mood et hait son tabasseur (opinion) ;
-        // le tabasseur prend un petit malus, sauf nature endurcie (psychopathe/sadique geres
-        // par nullifyingTraits), le sadique prenant a la place un petit bonus.
+        // Psychopathe et sadique sont geres par nullifyingTraits en XML.
         private void ApplySocialFallout(Pawn victim)
         {
             var vMem = victim.needs?.mood?.thoughts?.memories;

@@ -5,10 +5,7 @@ using Verse;
 
 namespace TraumaOfTheRim
 {
-    // Alerte critique : un colon traumatise est au bord du break extreme.
-    // Decouverte automatiquement (sous-classe d'Alert). Thematique : ne se declenche
-    // que pour les colons portant une condition mentale, sinon doublon avec l'alerte
-    // vanilla de moral bas.
+    // Limitee aux colons portant une condition, sinon doublon de l'alerte vanilla de moral bas.
     public class Alert_TraumaBreakImminent : Alert_Critical
     {
         public Alert_TraumaBreakImminent()
@@ -16,8 +13,7 @@ namespace TraumaOfTheRim
             defaultLabel = "Trauma_AlertBreakImminent".Translate();
         }
 
-        // Liste vide partagee : cas frequent (aucun colon proche de la rupture), evite une
-        // allocation a chaque GetReport (cadence alerte). Jamais ecrite par les appelants.
+        // Partagee et jamais ecrite : evite une allocation par GetReport.
         private static readonly List<Pawn> EmptyCulprits = new List<Pawn>();
 
         private List<Pawn> Culprits()

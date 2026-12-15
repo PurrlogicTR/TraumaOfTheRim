@@ -3,9 +3,7 @@ using Verse;
 
 namespace TraumaOfTheRim
 {
-    // Module D : la maitrise du chirurgien monte avec les operations sombres realisees.
-    // Bonus lisse et plafonne sur MedicalSurgerySuccessChance. Greffe sur le StatDef vanilla
-    // via Patches/Patch_SurgeonMastery.xml. Lecture SEULE du profil (jamais de seed ici).
+    // Greffe via Patches/Patch_SurgeonMastery.xml. Lecture seule : pas de seed hors tick.
     public class StatPart_SurgeonMastery : StatPart
     {
         public override void TransformValue(StatRequest req, ref float val)

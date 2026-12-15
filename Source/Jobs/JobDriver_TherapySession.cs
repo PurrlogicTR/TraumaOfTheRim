@@ -7,10 +7,6 @@ using Verse.AI;
 
 namespace TraumaOfTheRim
 {
-    // Une seance de therapie : le psy va voir le patient et l'aide.
-    // Efficacite = competences MEDICAL x SOCIAL du psy, modulee par le bureau de psy
-    // (Trauma_PsychDesk) s'il est adjacent. Effet : reduit la severite de la condition
-    // la plus severe + memoire positive (remontee de moral).
     public class JobDriver_TherapySession : JobDriver
     {
         private const TargetIndex PatientInd = TargetIndex.A;
@@ -35,18 +31,16 @@ namespace TraumaOfTheRim
             session.activeSkill = () => SkillDefOf.Social;
             yield return session;
 
-            // Toil a part et non finish action : une finish action tourne aussi quand le job
-            // est interrompu (patient a terre ou en crise, psy mobilise), et une seance
-            // coupee soignait alors comme une seance complete.
+            // Toil a part : une finish action tourne aussi a l'interruption, et une seance
+            // coupee soignait comme une seance complete.
             yield return Toils_General.Do(ApplyOutcome);
         }
 
-        // Le psy = medical x social. 0..20 chacun -> facteur ~0.5 a 2.5, x bonus bureau.
         private float Effectiveness()
         {
             float social = pawn.skills.GetSkill(SkillDefOf.Social).Level / 20f;
             float medicine = pawn.skills.GetSkill(SkillDefOf.Medicine).Level / 20f;
-            // Core mod : la therapie est a pleine efficacite de base (ancien bonus clinique integre).
+            // 1.3 : ancien bonus clinique integre au core.
             return (0.5f + social + medicine) * DeskFactor() * EmpathBonus(pawn) * 1.3f;
         }
 
@@ -56,10 +50,7 @@ namespace TraumaOfTheRim
             return empath != null && p.story?.traits?.HasTrait(empath) == true ? 1.3f : 1f;
         }
 
-        // Le bureau de therapie est OBLIGATOIRE (cf. WorkGiver_DoTherapy). On prend la qualite
-        // du MEILLEUR bureau de la map : la qualite du cabinet module l'efficacite de facon
-        // fiable. (L'ancienne version exigeait l'adjacence du psy au meuble, quasi jamais
-        // satisfaite puisque la seance se fait au chevet du patient -> bonus mort.)
+        // Meilleur bureau de la map, pas l'adjacent : la seance a lieu au chevet du patient.
         private float DeskFactor()
         {
             Map map = pawn.Map;
@@ -76,8 +67,6 @@ namespace TraumaOfTheRim
 
         private void ApplyOutcome()
         {
-            // Soulager la condition eligible la plus severe et poser plusieurs jours
-            // de soutien. Le cooldown empeche les seances en boucle.
             Hediff worst = Patient.health?.hediffSet?.hediffs?
                 .Where(h => h.TryGetComp<HediffComp_Trauma>()?.CanReceiveTherapy == true)
                 .OrderByDescending(h => h.Severity)
@@ -86,19 +75,15 @@ namespace TraumaOfTheRim
 
             worst.TryGetComp<HediffComp_Trauma>()?.ApplyTherapy(pawn, Effectiveness());
 
-            // Moral : memoire positive (la therapie remonte le moral).
             Patient.needs?.mood?.thoughts?.memories?.TryGainMemory(TraumaDefOf.Trauma_HadTherapy);
 
             pawn.skills.Learn(SkillDefOf.Social, 150f);
             pawn.skills.Learn(SkillDefOf.Medicine, 60f);
 
-            // Une seance reussie reconsolide un peu le patient (Module B).
             GameComponent_TraumaWatcher.Get()?.OnTherapy(Patient);
 
-            // Soigner rachete un peu la compassion du therapeute (lien Mad Scientist).
             GameComponent_TraumaWatcher.Get()?.DriftFacet(pawn, TraumaPsycheDefOf.Psyche_Facet_Compassion, 0.01f);
 
-            // Le therapeute tire une vraie satisfaction d'avoir aide quelqu'un.
             pawn.needs?.mood?.thoughts?.memories?.TryGainMemory(TraumaDefOf.Trauma_Thought_DidTherapy);
         }
     }

@@ -2,14 +2,10 @@ using Verse;
 
 namespace Psyche
 {
-    // Detection de coexistence. Le Core reste neutre : il EXPOSE seulement le fait
-    // qu'un autre mod de personnalite (Rimpsyche) tourne. La decision (alerte in-game,
-    // toggle pour desactiver notre couche) appartient au consumer (Trauma), qui lit
-    // RimpsycheLoaded sans que le Core ne depende de quoi que ce soit de Trauma.
+    // Le Core expose seulement le fait ; la decision appartient au consumer Trauma.
     [StaticConstructorOnStartup]
     public static class PsycheCompat
     {
-        // Vrai si Rimpsyche (Maux / jagerguy36) est charge. Resolu une fois au demarrage.
         public static readonly bool RimpsycheLoaded = DetectRimpsyche();
 
         private static bool DetectRimpsyche()

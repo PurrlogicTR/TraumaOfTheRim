@@ -3,10 +3,7 @@ using Verse;
 
 namespace TraumaOfTheRim
 {
-    // Module la stat MentalBreakThreshold selon la personnalite : un Endurci craque
-    // moins (seuil abaisse), un Fragile/Volcanique craque plus (seuil releve).
-    // Greffe sur le StatDef vanilla via Patches/Personality_MentalBreak.xml.
-    // Lecture SEULE du profil (jamais de seed ici : pas de Rand hors tick).
+    // Greffe via Patches/Personality_MentalBreak.xml. Lecture seule : pas de seed (Rand) hors tick.
     public class StatPart_Personality : StatPart
     {
         public override void TransformValue(StatRequest req, ref float val)

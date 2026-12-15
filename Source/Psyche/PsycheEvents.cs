@@ -3,21 +3,13 @@ using Verse;
 
 namespace Psyche
 {
-    // Evenements statiques du Core. Les consumers (Trauma, mods tiers) s'abonnent pour
-    // reagir aux changements de personnalite sans coupler le Core a leur logique.
-    //
-    //   PsycheEvents.OnFacetExtreme += (pawn, facet, pole) => { ... };  // pole = +1/-1
-    //   PsycheEvents.OnMutate += (pawn, facet, delta) => { ... };
-    //
-    // Le Core leve ces evenements depuis Mutate() (cf. PsycheApi). Les handlers ne
-    // doivent pas jeter : on les protege pour ne pas casser une mutation.
+    // Handlers proteges : un abonne qui jette ne casse pas la mutation.
     public static class PsycheEvents
     {
-        // (pawn, facette franchie, pole atteint +1/-1). Leve une fois par entree en
-        // zone extreme (hysteresis cote comp).
+        // (pawn, facette, pole +1/-1), une fois par entree en zone extreme.
         public static event Action<Pawn, PsycheFacetDef, int> OnFacetExtreme;
 
-        // (pawn, facette mutee, delta applique). Leve a chaque Mutate effectif.
+        // (pawn, facette, delta applique), a chaque Mutate effectif.
         public static event Action<Pawn, PsycheFacetDef, float> OnMutate;
 
         public static void RaiseFacetExtreme(Pawn pawn, PsycheFacetDef facet, int pole)

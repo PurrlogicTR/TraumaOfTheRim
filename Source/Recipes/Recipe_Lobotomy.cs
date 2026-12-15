@@ -4,10 +4,6 @@ using Verse;
 
 namespace TraumaOfTheRim
 {
-    // Module D (Slice 2). Lobotomie : pose Trauma_Lobotomized (permanent, conscience
-    // effondree, travailleur lent et docile). Crase resistance/volonte si la cible est
-    // prisonniere. Marque fortement le chirurgien (Mad Scientist) et declenche la penalite
-    // de faction si la cible appartient a une autre faction. Cible colons ET prisonniers.
     public class Recipe_Lobotomy : Recipe_Surgery
     {
         private const int GoodwillImpact = -20;

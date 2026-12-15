@@ -7,9 +7,6 @@ using Verse;
 
 namespace TraumaOfTheRim
 {
-    // Rendu de l'onglet Psyche : une carte par condition mentale (hediff a ConditionExtension).
-    // Carte = encart icone a gauche, titre + description, barre de stade, lignes traitement +/-,
-    // et un bouton info qui ouvre le detail complet.
     public static class TraumaCardUtility
     {
         private const float CardHeight = 150f;
@@ -60,11 +57,9 @@ namespace TraumaOfTheRim
             Widgets.DrawBoxSolid(card, CardBg);
             Rect inner = card.ContractedBy(Pad);
 
-            // Encart icone
             Rect iconRect = new Rect(inner.x, inner.y, IconSize, IconSize);
             DrawIcon(iconRect, hediff, ext);
 
-            // Bouton info
             Rect infoRect = new Rect(inner.xMax - 24f, inner.y, 24f, 24f);
             if (Widgets.ButtonText(infoRect, "?"))
             {
@@ -75,19 +70,16 @@ namespace TraumaOfTheRim
             float tx = iconRect.xMax + 10f;
             float tw = infoRect.x - tx - 6f;
 
-            // Titre
             Text.Font = GameFont.Small;
             Widgets.Label(new Rect(tx, inner.y, tw, 26f),
                 hediff.LabelCap.Colorize(ColoredText.TipSectionTitleColor));
 
-            // Description courte
             Text.Font = GameFont.Tiny;
             GUI.color = new Color(0.78f, 0.78f, 0.78f);
             Widgets.Label(new Rect(tx, inner.y + 24f, tw, 34f), hediff.def.description);
             GUI.color = Color.white;
             Text.Font = GameFont.Small;
 
-            // Barre de stade + libelle
             Rect barRect = new Rect(inner.x, inner.y + 64f, inner.width, 18f);
             DrawSeverityBar(barRect, hediff);
 
@@ -110,7 +102,6 @@ namespace TraumaOfTheRim
             Widgets.Label(barRect, sevLine);
             Text.Anchor = TextAnchor.UpperLeft;
 
-            // Traitements
             float ty = inner.y + 88f;
             if (comp != null && !comp.CauseLabel.NullOrEmpty())
             {
@@ -140,7 +131,7 @@ namespace TraumaOfTheRim
             }
             else
             {
-                // Placeholder en attendant le vrai logo: pastille coloree par severite.
+                // Placeholder tant que la condition n'a pas d'icone.
                 Widgets.DrawBoxSolid(rect.ContractedBy(12f), frame);
             }
             GUI.color = frame;
@@ -159,8 +150,7 @@ namespace TraumaOfTheRim
         private static Color StageColor(Hediff hediff) =>
             hediff.CurStageIndex >= 2 ? BarHigh : (hediff.CurStageIndex == 1 ? BarMid : BarLow);
 
-        // Noms des produits par liste de condition : les Defs ne changent pas en partie, la
-        // jointure est faite une fois au lieu d'un LINQ + Join par carte a chaque frame.
+        // Jointure faite une fois par liste : les Defs ne changent pas en partie.
         private static readonly Dictionary<List<ChemicalDef>, string> chemNamesByList =
             new Dictionary<List<ChemicalDef>, string>();
 

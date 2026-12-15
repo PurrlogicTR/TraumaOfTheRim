@@ -1,16 +1,8 @@
 namespace TraumaOfTheRim.Core
 {
-    /// <summary>
-    /// Tirage jackpot-rare de la polarite d'un trauma. Pure : le hasard est injecte
-    /// via <see cref="IRandomSource"/>, aucune dependance RimWorld.
-    /// </summary>
     public static class TraumaRoll
     {
-        /// <summary>
-        /// Resout la polarite. Renvoie <see cref="TraumaPolarity.Virtue"/> si la valeur
-        /// tiree est strictement inferieure a <paramref name="virtueChance"/> (clampe dans [0, 1]),
-        /// sinon <see cref="TraumaPolarity.Affliction"/>.
-        /// </summary>
+        /// <summary>Virtue si le tirage est strictement inferieur a virtueChance, clampe dans [0, 1].</summary>
         public static TraumaPolarity Resolve(double virtueChance, IRandomSource rng)
         {
             double chance = Clamp01(virtueChance);

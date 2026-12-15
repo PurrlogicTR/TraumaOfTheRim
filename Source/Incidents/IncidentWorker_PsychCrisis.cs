@@ -6,8 +6,6 @@ using Verse.AI;
 
 namespace TraumaOfTheRim
 {
-    // Event "crise psychologique" : un colon traumatise craque brutalement.
-    // Decouvert via DefDatabase (IncidentDef Trauma_PsychCrisis), aucun Harmony.
     public class IncidentWorker_PsychCrisis : IncidentWorker
     {
         protected override bool CanFireNowSub(IncidentParms parms)
@@ -44,7 +42,6 @@ namespace TraumaOfTheRim
             if (!(parms.target is Map map)) return false;
             if (!CandidatePawns(map).TryRandomElement(out Pawn pawn)) return false;
 
-            // Break thematique custom si present, sinon fallback robuste.
             MentalStateDef stateDef = DefDatabase<MentalStateDef>.GetNamedSilentFail("Trauma_Flashback")
                                       ?? MentalStateDefOf.Berserk;
             string reason = "Trauma_CrisisReason".Translate(pawn.LabelShort);

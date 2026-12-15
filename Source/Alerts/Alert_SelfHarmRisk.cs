@@ -4,27 +4,15 @@ using Verse;
 
 namespace TraumaOfTheRim
 {
-    // Alerte critique : un colon est au bord d'une crise d'automutilation.
-    // Conditions cumulees pour figurer dans l'alerte :
-    //   - colon humanlike, vivant, non deja en break ;
-    //   - moral proche ou sous le plancher de crise (lecture du mood need) ;
-    //   - porteur d'au moins une condition Trauma a un stade avance (severite haute),
-    //     identifiee de facon race-agnostique via la ConditionExtension du hediff.
-    // Respecte le toggle joueur : desactivee si enableSelfHarm est false.
-    // Purement additive : aucune redefinition, aucun patch.
+    // Conditions reperees par leur ConditionExtension (race-agnostique) ; respecte enableSelfHarm.
     public class Alert_SelfHarmRisk : Alert_Critical
     {
-        // Aligne sur MentalStateWorker_SelfHarmCrisis.MoodCeiling, avec une marge
-        // d'anticipation : on previent AVANT que le moral touche le plancher exact.
+        // Marge au-dessus de MentalStateWorker_SelfHarmCrisis.MoodCeiling : previent avant la crise.
         private const float MoodWarningCeiling = 0.18f;
 
-        // Severite a partir de laquelle une condition est consideree "avancee".
-        // Correspond au stage severe des conditions a risque.
         private const float AdvancedSeverityFloor = 0.80f;
 
-        // Liste vide partagee renvoyee dans le cas frequent ou aucun colon n'est a
-        // risque : evite d'allouer une List<Pawn> a chaque GetReport (cadence alerte).
-        // Les appelants ne font que lire Count / iterer, jamais d'ecriture.
+        // Partagee et jamais ecrite : evite une allocation par GetReport.
         private static readonly List<Pawn> EmptyColonists = new List<Pawn>();
 
         public Alert_SelfHarmRisk()
@@ -74,9 +62,6 @@ namespace TraumaOfTheRim
             return HasAdvancedTraumaCondition(pawn);
         }
 
-        // Race-agnostique : on ne code aucun HediffDef en dur. Une condition compte
-        // si son hediff porte une ConditionExtension (donc fait partie du systeme)
-        // et a depasse le seuil de severite avance.
         private static bool HasAdvancedTraumaCondition(Pawn pawn)
         {
             List<Hediff> hediffs = pawn.health?.hediffSet?.hediffs;

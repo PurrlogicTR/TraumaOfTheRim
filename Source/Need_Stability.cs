@@ -3,10 +3,7 @@ using Verse;
 
 namespace TraumaOfTheRim
 {
-    // Besoin d'AFFICHAGE : barre "stabilite psychique" dans l'onglet Besoins.
-    // 100% = serein ; descend a mesure qu'une pression d'accumulation monte
-    // (misere / stress / defiance). Purement informatif : toute la logique vit dans
-    // GameComponent_TraumaWatcher. Donne au joueur le signal "ce colon est a risque".
+    // Purement informatif : la logique vit dans GameComponent_TraumaWatcher.
     public class Need_Stability : Need
     {
         public Need_Stability(Pawn pawn) : base(pawn) { }

@@ -4,9 +4,7 @@ using Verse;
 
 namespace Psyche
 {
-    // Index ThoughtDef -> PsycheThoughtTagDef, construit une fois au demarrage. Lu en
-    // O(1) par le Postfix sur ThoughtHandler.MoodOffsetOfGroup. Si deux tags ciblent le
-    // meme thought, le dernier gagne (avertissement non fatal).
+    // Si deux tags ciblent le meme thought, le dernier gagne (avertissement).
     [StaticConstructorOnStartup]
     public static class PsycheThoughtTags
     {

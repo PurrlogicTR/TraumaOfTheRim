@@ -4,8 +4,6 @@ using Verse;
 
 namespace TraumaOfTheRim
 {
-    // Module D (Slice 3). Vivisection : pose Trauma_Vivisected (sequelle severe). Le biomatter
-    // recupere est gere par <products> cote XML. Marque fortement le chirurgien, claque faction.
     public class Recipe_Vivisect : Recipe_Surgery
     {
         private const int GoodwillImpact = -25;

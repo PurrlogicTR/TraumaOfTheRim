@@ -5,17 +5,8 @@ using Verse;
 
 namespace Psyche
 {
-    // Index statique du Core, construit une fois au demarrage. Il transforme les Defs
-    // (lus depuis le XML) en structures denses et rapides :
-    //   - chaque facette recoit un storageIndex 0..N-1 (position dans le tableau de
-    //     floats du comp) ;
-    //   - chaque node recoit un storageIndex 0..M-1 (clef de nodeCache) ;
-    //   - les facettes sont rattachees a leur dimension dans les deux sens ;
-    //   - les gates trait/gene sont indexes par une clef compacte pour un lookup O(1)
-    //     au seeding.
-    //
-    // Tout est generique : aucun defName n'est code en dur. Un mod qui ajoute une
-    // facette/node/gate en XML est pris en compte sans toucher au C#.
+    // Index dense construit au demarrage. Generique : une facette, un node ou une gate
+    // ajoute en XML est pris en compte sans C#.
     [StaticConstructorOnStartup]
     public static class PsycheDatabase
     {
@@ -23,19 +14,13 @@ namespace Psyche
         public static List<PsycheDimensionDef> Dimensions = new List<PsycheDimensionDef>();
         public static List<PsycheNodeDef> Nodes = new List<PsycheNodeDef>();
 
-        // Nombre de facettes stockees (taille du tableau de floats par comp).
         public static int FacetCount;
-        // Nombre de nodes (taille potentielle du nodeCache).
         public static int NodeCount;
 
-        // Pour chaque dimension : les index de stockage de ses facettes membres.
-        // Sert a la derive correlee sans relookup de defName.
         public static List<int[]> DimensionFacetIndices = new List<int[]>();
-        // Index de stockage facette -> index de sa dimension dans DimensionFacetIndices.
         public static int[] FacetDimensionOfIndex;
 
-        // Gates indexes. Clef trait : (shortHash << 16) | (degree + 256). Clef gene :
-        // le shortHash brut. Valeur : la liste des compressions a appliquer.
+        // Clef trait : (shortHash << 16) | (degree + 256). Clef gene : shortHash brut.
         public static Dictionary<int, List<GateEntry>> TraitGates = new Dictionary<int, List<GateEntry>>();
         public static Dictionary<int, List<GateEntry>> GeneGates = new Dictionary<int, List<GateEntry>>();
 
@@ -50,14 +35,12 @@ namespace Psyche
             Dimensions = new List<PsycheDimensionDef>(DefDatabase<PsycheDimensionDef>.AllDefsListForReading);
             Nodes = new List<PsycheNodeDef>(DefDatabase<PsycheNodeDef>.AllDefsListForReading);
 
-            // Index dense des facettes.
             for (int i = 0; i < Facets.Count; i++)
             {
                 Facets[i].storageIndex = i;
             }
             FacetCount = Facets.Count;
 
-            // Index dense des nodes.
             for (int i = 0; i < Nodes.Count; i++)
             {
                 Nodes[i].storageIndex = i;
@@ -79,8 +62,7 @@ namespace Psyche
             {
                 PsycheDimensionDef dim = Dimensions[d];
 
-                // On croise les deux sens de declaration : la liste <facets> de la
-                // dimension ET le champ <dimension> de chaque facette.
+                // Les deux sens de declaration : <facets> de la dimension et <dimension> de la facette.
                 List<int> indices = new List<int>();
                 HashSet<int> seen = new HashSet<int>();
 
@@ -146,13 +128,12 @@ namespace Psyche
             list.AddRange(entries);
         }
 
-        // Clef trait identique au schema eprouve de Rimpsyche : degre vanilla -256..256.
+        // Degre vanilla -256..256, meme schema que Rimpsyche.
         public static int TraitKey(ushort shortHash, int degree)
         {
             return (shortHash << 16) | (degree + 256);
         }
 
-        // Avertit (sans bloquer) si la somme des |poids| d'un node s'eloigne de 1.
         // Tuning, pas correctness : le clamp final protege de toute facon.
         private static void ValidateNodeWeights()
         {
