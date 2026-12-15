@@ -7,7 +7,7 @@
   <Trauma_PTSD_Mood.stages.1.label>atormentado por ello</Trauma_PTSD_Mood.stages.1.label>
   <Trauma_PTSD_Mood.stages.1.description>Los recuerdos me asaltan por sorpresa. Un ruido, un olor, y vuelvo a lo peor.</Trauma_PTSD_Mood.stages.1.description>
   <Trauma_PTSD_Mood.stages.2.label>nunca salí del combate</Trauma_PTSD_Mood.stages.2.label>
-  <Trauma_PTSD_Mood.stages.2.description>Mi cuerpo nunca depuso las armas. Estoy exhausto, acosado por mi propia mente, sin salida.</Trauma_PTSD_Mood.stages.2.description>
+  <Trauma_PTSD_Mood.stages.2.description>Mi cuerpo nunca bajó la guardia. Estoy exhausto, acosado por mi propia mente, sin salida.</Trauma_PTSD_Mood.stages.2.description>
 
   <!-- 2. Dépression majeure -->
   <Trauma_Depression_Mood.stages.0.label>cargado</Trauma_Depression_Mood.stages.0.label>
@@ -66,7 +66,7 @@
   <Trauma_Nightmares_Mood.stages.2.description>El verdadero descanso ha desaparecido. Me arrastro por los días, vacío y desgastado.</Trauma_Nightmares_Mood.stages.2.description>
 
   <!-- 9. Choc de combat -->
-  <Trauma_CombatShock_Mood.stages.0.label>bajando la guardia</Trauma_CombatShock_Mood.stages.0.label>
+  <Trauma_CombatShock_Mood.stages.0.label>recuperando el aliento</Trauma_CombatShock_Mood.stages.0.label>
   <Trauma_CombatShock_Mood.stages.0.description>El combate terminó pero mi cuerpo no ha seguido. Solo necesito respirar.</Trauma_CombatShock_Mood.stages.0.description>
   <Trauma_CombatShock_Mood.stages.1.label>aún conmocionado</Trauma_CombatShock_Mood.stages.1.label>
   <Trauma_CombatShock_Mood.stages.1.description>Las manos no dejan de temblarme. Cada ruido me sobresalta.</Trauma_CombatShock_Mood.stages.1.description>

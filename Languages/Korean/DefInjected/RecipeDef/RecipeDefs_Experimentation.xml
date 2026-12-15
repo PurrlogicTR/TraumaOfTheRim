@@ -2,7 +2,7 @@
 <LanguageData>
 
   <Trauma_Op_Vivisect.label>생체 해부하기</Trauma_Op_Vivisect.label>
-  <Trauma_Op_Vivisect.description>살아 있는 대상을 절개하여 쓸 만한 물질을 채취합니다. 불구로 만들거나 죽이며, 뉴트로아민과 케미퓨얼을 얻습니다. 이 작업으로 엄청난 것을 배웁니다.</Trauma_Op_Vivisect.description>
+  <Trauma_Op_Vivisect.description>살아 있는 대상을 절개하여 쓸 만한 물질을 채취합니다. 불구로 만들거나 죽이며, 뉴트로아민과 화학연료를 얻습니다. 이 작업으로 엄청난 것을 배웁니다.</Trauma_Op_Vivisect.description>
   <Trauma_Op_Vivisect.jobString>생체 해부 진행 중.</Trauma_Op_Vivisect.jobString>
 
   <Trauma_Op_Experiment.label>의학 실험</Trauma_Op_Experiment.label>

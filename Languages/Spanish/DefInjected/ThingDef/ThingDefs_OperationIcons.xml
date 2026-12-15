@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <Trauma_Icon_AcidFace.label>icono de ácido</Trauma_Icon_AcidFace.label>
+  <Trauma_Icon_AcidFace.description>Icono de operación.</Trauma_Icon_AcidFace.description>
+  <Trauma_Icon_Condition.label>icono de condicionamiento</Trauma_Icon_Condition.label>
+  <Trauma_Icon_Condition.description>Icono de operación.</Trauma_Icon_Condition.description>
+  <Trauma_Icon_Cripple.label>icono de lisiar</Trauma_Icon_Cripple.label>
+  <Trauma_Icon_Cripple.description>Icono de operación.</Trauma_Icon_Cripple.description>
+  <Trauma_Icon_Lobotomy.label>icono de lobotomía</Trauma_Icon_Lobotomy.label>
+  <Trauma_Icon_Lobotomy.description>Icono de operación.</Trauma_Icon_Lobotomy.description>
+  <Trauma_Icon_NeuralImplant.label>icono de implante neural</Trauma_Icon_NeuralImplant.label>
+  <Trauma_Icon_NeuralImplant.description>Icono de operación.</Trauma_Icon_NeuralImplant.description>
+  <Trauma_Icon_Vivisect.label>icono de vivisección</Trauma_Icon_Vivisect.label>
+  <Trauma_Icon_Vivisect.description>Icono de operación.</Trauma_Icon_Vivisect.description>
+
+</LanguageData>

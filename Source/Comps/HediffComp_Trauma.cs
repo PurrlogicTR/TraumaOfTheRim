@@ -232,7 +232,9 @@ namespace TraumaOfTheRim
             if (dissoc == null || Pawn.health.hediffSet.HasHediff(dissoc)) return false;
             if (!Rand.Chance(DissociationDegenChance)) return false;
 
-            Pawn.health.AddHediff(dissoc);
+            Hediff added = Pawn.health.AddHediff(dissoc);
+            // Sans cet appel la dissociation n'est pas eligible a la cristallisation et perd sa cause.
+            added?.TryGetComp<HediffComp_Trauma>()?.ConfigureEpisode(true, causeKey);
             return true;
         }
 
@@ -296,7 +298,8 @@ namespace TraumaOfTheRim
             HediffDef dissoc = TraumaDefOf.Trauma_Dissociation;
             if (dissoc == null || Pawn.health.hediffSet.HasHediff(dissoc)) return;
 
-            Pawn.health.AddHediff(dissoc);
+            Hediff added = Pawn.health.AddHediff(dissoc);
+            added?.TryGetComp<HediffComp_Trauma>()?.ConfigureEpisode(true, causeKey);
             Pawn.health.RemoveHediff(parent);
         }
 

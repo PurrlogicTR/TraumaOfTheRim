@@ -33,8 +33,12 @@ namespace TraumaOfTheRim
             Toil session = Toils_General.Wait(duration, PatientInd);
             session.WithProgressBarToilDelay(PatientInd);
             session.activeSkill = () => SkillDefOf.Social;
-            session.AddFinishAction(ApplyOutcome);
             yield return session;
+
+            // Toil a part et non finish action : une finish action tourne aussi quand le job
+            // est interrompu (patient a terre ou en crise, psy mobilise), et une seance
+            // coupee soignait alors comme une seance complete.
+            yield return Toils_General.Do(ApplyOutcome);
         }
 
         // Le psy = medical x social. 0..20 chacun -> facteur ~0.5 a 2.5, x bonus bureau.
@@ -48,7 +52,7 @@ namespace TraumaOfTheRim
 
         private static float EmpathBonus(Pawn p)
         {
-            TraitDef empath = DefDatabase<TraitDef>.GetNamedSilentFail("Trauma_Empath");
+            TraitDef empath = TraumaDefOf.Trauma_Empath;
             return empath != null && p.story?.traits?.HasTrait(empath) == true ? 1.3f : 1f;
         }
 
@@ -60,11 +64,9 @@ namespace TraumaOfTheRim
         {
             Map map = pawn.Map;
             if (map == null) return 1f;
-            ThingDef deskDef = DefDatabase<ThingDef>.GetNamedSilentFail("Trauma_PsychDesk");
-            if (deskDef == null) return 1f;
 
             float best = 1f;
-            foreach (Thing t in map.listerThings.ThingsOfDef(deskDef))
+            foreach (Thing t in map.listerThings.ThingsOfDef(TraumaDefOf.Trauma_PsychDesk))
             {
                 float f = t.GetStatValue(TraumaDefOf.Trauma_TherapyEffectivenessFactor);
                 if (f > best) best = f;

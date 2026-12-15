@@ -6,13 +6,13 @@
 
   <!-- Pharmacologie : libelles de l'infobulle de stats des medocs psychiatriques. -->
   <Trauma_PsychiatricAction>Psikiyatrik etki</Trauma_PsychiatricAction>
-  <Trauma_PsychiatricActionDesc>Bu ilaç psikiyatrik rahatsızlıklara etki eder. Etkisi hastanın neyden mustarip olduğuna bağlıdır: bazı durumları hafifletir, bazılarını ise kötüleştirebilir. Hangi ilacın hangi rahatsızlığa yararı ya da zararı olduğunu görmek için her duruma bakın.</Trauma_PsychiatricActionDesc>
+  <Trauma_PsychiatricActionDesc>Bu ilaç uyumlu psikiyatrik rahatsızlıkları hafifletebilir. Uygun olmayan bir tedavinin psikiyatrik bir etkisi yoktur.</Trauma_PsychiatricActionDesc>
 
   <!-- Alerte break imminent + incident crise. Cles consommees par le C# (Alert, IncidentWorker). -->
-  <Trauma_AlertBreakImminent>Ruhsal çöküş yaklaşıyor</Trauma_AlertBreakImminent>
+  <Trauma_AlertBreakImminent>Zihinsel çöküş yaklaşıyor</Trauma_AlertBreakImminent>
   <Trauma_AlertBreakImminentDesc>{0} travma kaynaklı bir çöküşün eşiğinde.</Trauma_AlertBreakImminentDesc>
   <Trauma_CrisisReason>{0} adlı kişinin travması şiddetle yeniden su yüzüne çıkıyor.</Trauma_CrisisReason>
-  <Trauma_CalmAttempt>Sakinleştirmeyi dene</Trauma_CalmAttempt>
+  <Trauma_CalmAttempt>Sakinleştirmeyi dene: {0}</Trauma_CalmAttempt>
   <Trauma_HadTherapyLabel>bir terapi seansı gördü</Trauma_HadTherapyLabel>
 
   <!-- Strings UI de l'onglet Psyche (TraumaCardUtility) -->
@@ -94,12 +94,40 @@
   <Trauma_Tab_Personality>Kişilik</Trauma_Tab_Personality>
   <Trauma_Tab_Conditions>Rahatsızlıklar</Trauma_Tab_Conditions>
   <Trauma_AlertRimpsyche>İki kişilik sistemi</Trauma_AlertRimpsyche>
-  <Trauma_AlertRimpsycheDesc>Rimpsyche, Trauma of the Rim'in kişilik katmanıyla aynı anda çalışıyor. İki sistem de kolonicilerinizi eşzamanlı olarak şekillendiriyor; bu da tekrara yol açabilir. Bu çakışmayı önlemek için Trauma of the Rim'in kişilik katmanını mod ayarlarından kapatın.</Trauma_AlertRimpsycheDesc>
+  <Trauma_AlertRimpsycheDesc>Rimpsyche, Trauma of the Rim'in kişilik katmanıyla aynı anda çalışıyor. İki sistem de kolonistlerinizi eşzamanlı olarak şekillendiriyor; bu da tekrara yol açabilir. Bu çakışmayı önlemek için Trauma of the Rim'in kişilik katmanını mod ayarlarından kapatın.</Trauma_AlertRimpsycheDesc>
   <Psyche_UI_NotableTraits>Belirgin özellikler</Psyche_UI_NotableTraits>
   <Psyche_UI_Balanced>dengeli</Psyche_UI_Balanced>
   <Psyche_UI_Int_Slight>hafifçe</Psyche_UI_Int_Slight>
   <Psyche_UI_Int_Moderate>oldukça</Psyche_UI_Int_Moderate>
   <Psyche_UI_Int_Marked>çok</Psyche_UI_Int_Marked>
   <Psyche_UI_Int_Extreme>aşırı</Psyche_UI_Int_Extreme>
+
+  <!-- completion -->
+  <Trauma_AlertSelfHarmRisk>Koloni sakini kriz riskinde</Trauma_AlertSelfHarmRisk>
+  <Trauma_AlertSelfHarmRiskDesc>Bir koloni sakini ağır psikolojik sıkıntı içinde ve kendine zarar verebilir. Ruh halini iyileştirin, güvenli bir yere götürün ya da müdahaleye hazır olun.</Trauma_AlertSelfHarmRiskDesc>
+  <Trauma_CalmFailed>Etkisiz</Trauma_CalmFailed>
+  <Trauma_CalmSuccess>Sakinleşti</Trauma_CalmSuccess>
+  <Trauma_Cause_Mutilation>kasıtlı olarak sakatlandı</Trauma_Cause_Mutilation>
+  <Trauma_Cause_NeuralImplant>sinirsel implant uygulandı</Trauma_Cause_NeuralImplant>
+  <Trauma_Letter_EntrenchedLabel>Zihinsel durum: {0}</Trauma_Letter_EntrenchedLabel>
+  <Trauma_Letter_EntrenchedText>{0} için {1} belirgin hale geldi. Normal yaşam hâlâ bunu çözebilir; destek ya da terapi ise iyileşmeyi hızlandırır.</Trauma_Letter_EntrenchedText>
+  <Trauma_Letter_SevereLabel>Ağır nüks: {0}</Trauma_Letter_SevereLabel>
+  <Trauma_Letter_SevereText>{0} için tekrarlayan {1} ağırlaştı. Bu şiddette kalırsa kalıcı bir özellik bırakabilir. Sosyal destek, terapi ya da stabilizasyon bunu hâlâ önleyebilir.</Trauma_Letter_SevereText>
+  <Trauma_Settings_EnablePersonality>Kişilik katmanını etkinleştir (ruh, yaşantıyla birlikte gelişir)</Trauma_Settings_EnablePersonality>
+  <Trauma_Settings_EnablePersonalityDesc>Her koloni sakininin, yaşadıklarıyla değişen, istatistiklerini ve ruh halini şekillendiren ve Psişe sekmesinde görünen bir kişiliği (Büyük Beşli tarzı yönler ve psikolojik yara boyutu) vardır. Devre dışı bırakıldığında bu katman etkisiz kalır.</Trauma_Settings_EnablePersonalityDesc>
+  <Trauma_Settings_EnableSelfHarm>Kendine zarar verme krizlerini etkinleştir (yetişkin içeriği, nadir)</Trauma_Settings_EnableSelfHarm>
+  <Trauma_Settings_EnableSelfHarmDesc>Devre dışı bırakıldığında kendine zarar verme kriz kademesi etkisizleştirilir: hiçbir koloni sakini kendine zarar vermez. Psikiyatri sisteminin geri kalanı etkin kalır.</Trauma_Settings_EnableSelfHarmDesc>
+  <Trauma_Settings_InnateBipolarChance>Doğuştan iki uçlu yatkınlık: {0}</Trauma_Settings_InnateBipolarChance>
+  <Trauma_Settings_NearDeathChance>Ölümün eşiğinden dönme sonrası travma: {0}</Trauma_Settings_NearDeathChance>
+  <Trauma_Settings_VirtueChance>Kalıcı olumlu dönüşümler: {0}</Trauma_Settings_VirtueChance>
+  <Trauma_UI_Cause>Neden: {0}</Trauma_UI_Cause>
+  <Trauma_UI_DetailScarRisk>Bu bir nüks. Ağır evrede {0} kümülatif gün daha geçirirse kalıcı bir özellik bırakabilir.</Trauma_UI_DetailScarRisk>
+  <Trauma_UI_InnateCondition>Doğuştan yatkınlık</Trauma_UI_InnateCondition>
+  <Trauma_UI_Recovering>Doğal olarak iyileşiyor</Trauma_UI_Recovering>
+  <Trauma_UI_ScarRisk>{0} ağır gün sonra kalıcı değişim mümkün</Trauma_UI_ScarRisk>
+  <Trauma_UI_Stabilized>Dengelendi</Trauma_UI_Stabilized>
+  <Trauma_UI_StableNoConditions>Kararlı
+Etkin zihinsel durum yok.</Trauma_UI_StableNoConditions>
+  <Trauma_UI_SupportedBy>{0} tarafından destekleniyor</Trauma_UI_SupportedBy>
 
 </LanguageData>

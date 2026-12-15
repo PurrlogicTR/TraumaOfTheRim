@@ -3,7 +3,7 @@
 
   <!-- Trauma_Shellshocked : séquelle de PTSD / choc de combat -->
   <Trauma_Shellshocked.degreeDatas.0.label>전투에 충격받음</Trauma_Shellshocked.degreeDatas.0.label>
-  <Trauma_Shellshocked.degreeDatas.0.description>[PAWN_nameDef]은(는) 전쟁을 자신과 함께 데려옵니다. 큰 소리와 갑작스러운 움직임은 여전히 그를 경계 태세로 몰아넣고, 정신 붕괴가 대부분의 사람들보다 더 빨리 찾아옵니다.</Trauma_Shellshocked.degreeDatas.0.description>
+  <Trauma_Shellshocked.degreeDatas.0.description>[PAWN_nameDef]은(는) 전쟁을 자신과 함께 데려옵니다. 큰 소리와 갑작스러운 움직임은 여전히 [PAWN_objective]을(를) 경계 태세로 몰아넣고, 정신 이상이 대부분의 사람들보다 더 빨리 찾아옵니다.</Trauma_Shellshocked.degreeDatas.0.description>
 
   <!-- Trauma_Hollowed : séquelle de dépression / deuil / dissociation -->
   <Trauma_Hollowed.degreeDatas.0.label>텅 빔</Trauma_Hollowed.degreeDatas.0.label>

@@ -119,6 +119,27 @@ namespace TraumaOfTheRim
             return count;
         }
 
+        // Traits laisses par le trauma (sorties de cristallisation, terreur conditionnee).
+        // Le prefixe Trauma_ seul ne suffit pas : Trauma_Empath est un trait de naissance et
+        // Trauma_MadScience l'arc du chirurgien. Avec eux, un empathe sans aucun trauma etait
+        // cible par la crise psychologique et declenchait l'alerte de rupture.
+        private static HashSet<TraitDef> traumaTraitDefs;
+
+        public static bool IsTraumaTrait(TraitDef def)
+        {
+            if (traumaTraitDefs == null)
+            {
+                traumaTraitDefs = new HashSet<TraitDef>();
+                foreach (TraitDef t in DefDatabase<TraitDef>.AllDefsListForReading)
+                {
+                    if (t.defName.StartsWith("Trauma_")
+                        && t != TraumaDefOf.Trauma_Empath && t != TraumaDefOf.Trauma_MadScience)
+                        traumaTraitDefs.Add(t);
+                }
+            }
+            return def != null && traumaTraitDefs.Contains(def);
+        }
+
         // Cache famille -> conditions evenementielles (gauge None) + leur poids de tirage,
         // construit une fois (les Defs et leurs extensions sont immuables au runtime).
         private static Dictionary<TraumaCauseFamily, List<HediffDef>> conditionsByFamily;

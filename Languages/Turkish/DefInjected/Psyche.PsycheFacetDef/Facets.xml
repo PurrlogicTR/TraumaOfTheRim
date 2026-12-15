@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+
+  <!-- Psyche Core - 18 yön (Phase 5: TR). label + alt/üst kutuplar. -->
+
+  <!-- Açıklık -->
+  <Psyche_Facet_Imagination.label>hayal gücü</Psyche_Facet_Imagination.label>
+  <Psyche_Facet_Imagination.lowLabel>Gerçekçi</Psyche_Facet_Imagination.lowLabel>
+  <Psyche_Facet_Imagination.highLabel>Hayalperest</Psyche_Facet_Imagination.highLabel>
+
+  <Psyche_Facet_Curiosity.label>merak</Psyche_Facet_Curiosity.label>
+  <Psyche_Facet_Curiosity.lowLabel>Alışkanlıklarına bağlı</Psyche_Facet_Curiosity.lowLabel>
+  <Psyche_Facet_Curiosity.highLabel>Meraklı</Psyche_Facet_Curiosity.highLabel>
+
+  <Psyche_Facet_Intellect.label>akıl</Psyche_Facet_Intellect.label>
+  <Psyche_Facet_Intellect.lowLabel>Somut</Psyche_Facet_Intellect.lowLabel>
+  <Psyche_Facet_Intellect.highLabel>Kuramsal</Psyche_Facet_Intellect.highLabel>
+
+  <!-- Özdisiplin -->
+  <Psyche_Facet_Diligence.label>çalışkanlık</Psyche_Facet_Diligence.label>
+  <Psyche_Facet_Diligence.lowLabel>Üşengeç</Psyche_Facet_Diligence.lowLabel>
+  <Psyche_Facet_Diligence.highLabel>Gayretli</Psyche_Facet_Diligence.highLabel>
+
+  <Psyche_Facet_Order.label>düzen</Psyche_Facet_Order.label>
+  <Psyche_Facet_Order.lowLabel>Dağınık</Psyche_Facet_Order.lowLabel>
+  <Psyche_Facet_Order.highLabel>Titiz</Psyche_Facet_Order.highLabel>
+
+  <Psyche_Facet_Integrity.label>dürüstlük</Psyche_Facet_Integrity.label>
+  <Psyche_Facet_Integrity.lowLabel>Kararsız</Psyche_Facet_Integrity.lowLabel>
+  <Psyche_Facet_Integrity.highLabel>Disiplinli</Psyche_Facet_Integrity.highLabel>
+
+  <!-- Dışadönüklük -->
+  <Psyche_Facet_Sociability.label>sosyallik</Psyche_Facet_Sociability.label>
+  <Psyche_Facet_Sociability.lowLabel>Yalnız</Psyche_Facet_Sociability.lowLabel>
+  <Psyche_Facet_Sociability.highLabel>Girişken</Psyche_Facet_Sociability.highLabel>
+
+  <Psyche_Facet_Assertiveness.label>atılganlık</Psyche_Facet_Assertiveness.label>
+  <Psyche_Facet_Assertiveness.lowLabel>Çekingen</Psyche_Facet_Assertiveness.lowLabel>
+  <Psyche_Facet_Assertiveness.highLabel>Atılgan</Psyche_Facet_Assertiveness.highLabel>
+
+  <Psyche_Facet_Enthusiasm.label>coşku</Psyche_Facet_Enthusiasm.label>
+  <Psyche_Facet_Enthusiasm.lowLabel>Ağırbaşlı</Psyche_Facet_Enthusiasm.lowLabel>
+  <Psyche_Facet_Enthusiasm.highLabel>Taşkın</Psyche_Facet_Enthusiasm.highLabel>
+
+  <!-- Uyumluluk -->
+  <Psyche_Facet_Compassion.label>şefkat</Psyche_Facet_Compassion.label>
+  <Psyche_Facet_Compassion.lowLabel>Soğuk</Psyche_Facet_Compassion.lowLabel>
+  <Psyche_Facet_Compassion.highLabel>Şefkatli</Psyche_Facet_Compassion.highLabel>
+
+  <Psyche_Facet_Cooperation.label>iş birliği</Psyche_Facet_Cooperation.label>
+  <Psyche_Facet_Cooperation.lowLabel>Rekabetçi</Psyche_Facet_Cooperation.lowLabel>
+  <Psyche_Facet_Cooperation.highLabel>Uzlaşmacı</Psyche_Facet_Cooperation.highLabel>
+
+  <Psyche_Facet_Humility.label>alçakgönüllülük</Psyche_Facet_Humility.label>
+  <Psyche_Facet_Humility.lowLabel>Kibirli</Psyche_Facet_Humility.lowLabel>
+  <Psyche_Facet_Humility.highLabel>Alçakgönüllü</Psyche_Facet_Humility.highLabel>
+
+  <!-- Nevrotiklik -->
+  <Psyche_Facet_Anxiety.label>kaygı</Psyche_Facet_Anxiety.label>
+  <Psyche_Facet_Anxiety.lowLabel>Dingin</Psyche_Facet_Anxiety.lowLabel>
+  <Psyche_Facet_Anxiety.highLabel>Kaygılı</Psyche_Facet_Anxiety.highLabel>
+
+  <Psyche_Facet_Volatility.label>oynaklık</Psyche_Facet_Volatility.label>
+  <Psyche_Facet_Volatility.lowLabel>Sakin</Psyche_Facet_Volatility.lowLabel>
+  <Psyche_Facet_Volatility.highLabel>Öfkeli</Psyche_Facet_Volatility.highLabel>
+
+  <Psyche_Facet_Pessimism.label>karamsarlık</Psyche_Facet_Pessimism.label>
+  <Psyche_Facet_Pessimism.lowLabel>İyimser</Psyche_Facet_Pessimism.lowLabel>
+  <Psyche_Facet_Pessimism.highLabel>Karamsar</Psyche_Facet_Pessimism.highLabel>
+
+  <!-- Yara -->
+  <Psyche_Facet_Trust.label>güven</Psyche_Facet_Trust.label>
+  <Psyche_Facet_Trust.lowLabel>Şüpheci</Psyche_Facet_Trust.lowLabel>
+  <Psyche_Facet_Trust.highLabel>Güvenen</Psyche_Facet_Trust.highLabel>
+
+  <Psyche_Facet_SelfEsteem.label>öz saygı</Psyche_Facet_SelfEsteem.label>
+  <Psyche_Facet_SelfEsteem.lowLabel>Değersiz hisseden</Psyche_Facet_SelfEsteem.lowLabel>
+  <Psyche_Facet_SelfEsteem.highLabel>Kendinden emin</Psyche_Facet_SelfEsteem.highLabel>
+
+  <Psyche_Facet_Grounding.label>anda kalma</Psyche_Facet_Grounding.label>
+  <Psyche_Facet_Grounding.lowLabel>Kopuk</Psyche_Facet_Grounding.lowLabel>
+  <Psyche_Facet_Grounding.highLabel>Anda olan</Psyche_Facet_Grounding.highLabel>
+
+  <!-- completion -->
+  <Psyche_Facet_Anxiety.description>Endişelenmeye, dehşete ve sinirsel gerginliğe yatkınlık ya da yerleşik bir dinginlik.</Psyche_Facet_Anxiety.description>
+  <Psyche_Facet_Assertiveness.description>İleri atılma, önderlik etme ve yer kaplama isteği ya da geride durup başkalarına bırakma.</Psyche_Facet_Assertiveness.description>
+  <Psyche_Facet_Compassion.description>Başkalarının acısına karşı sıcaklık ve ilgi ya da soğuk, duyarsız bir kayıtsızlık.</Psyche_Facet_Compassion.description>
+  <Psyche_Facet_Cooperation.description>Taviz verme ve uyum arama eğilimi ya da kazanma hırsıyla yarışmacı bir tavır.</Psyche_Facet_Cooperation.description>
+  <Psyche_Facet_Curiosity.description>Yeniye ve bilinmeyene duyulan iştah ya da rutinin ve çiğnenmiş yolların rahatlığı.</Psyche_Facet_Curiosity.description>
+  <Psyche_Facet_Diligence.description>Çalışmaya ve emeği sonuna kadar götürmeye istek ya da oluruna bırakıp boş durma eğilimi.</Psyche_Facet_Diligence.description>
+  <Psyche_Facet_Enthusiasm.description>Dışa taşan enerji ve neşe ya da sakin, silik bir duruş.</Psyche_Facet_Enthusiasm.description>
+  <Psyche_Facet_Grounding.description>Kendi bedeninde ve anda var olma ya da kopuk, çözülmüş bir sürüklenme. Düşük uç, çözülmedir (disosiyasyon).</Psyche_Facet_Grounding.description>
+  <Psyche_Facet_Humility.description>Kendi konumu konusunda mütevazılık ya da gurur ve başkalarının üstünde görünme ihtiyacı.</Psyche_Facet_Humility.description>
+  <Psyche_Facet_Imagination.description>Bu kişinin hayallere, düşlere ve iç dünyalara ne kadar kolay daldığı ya da burada ve şimdi somut olana ne kadar bağlı kaldığı.</Psyche_Facet_Imagination.description>
+  <Psyche_Facet_Integrity.description>İrade ve ilkelerde sağlamlık ya da değişken, kolayca etkilenen bir karakter.</Psyche_Facet_Integrity.description>
+  <Psyche_Facet_Intellect.description>Soyut fikirlere ve kuramlara ilgi ya da somut ve pratik olana düşkünlük.</Psyche_Facet_Intellect.description>
+  <Psyche_Facet_Order.description>Düzene, derli topluluğa ve yönteme ihtiyaç ya da dağınıklıkla ve doğaçlamayla rahat olma.</Psyche_Facet_Order.description>
+  <Psyche_Facet_Pessimism.description>En kötüsünü bekleme eğilimi ya da parlak, umutlu bir bakış.</Psyche_Facet_Pessimism.description>
+  <Psyche_Facet_SelfEsteem.description>Kendi değerine ve duruşuna dair his ya da içten içe kemiren değersizlik. Düşük uç, kendinden nefret etmedir.</Psyche_Facet_SelfEsteem.description>
+  <Psyche_Facet_Sociability.description>Arkadaşlığa ve temasa duyulan açlık ya da yalnızlıktan memnuniyet.</Psyche_Facet_Sociability.description>
+  <Psyche_Facet_Trust.description>Başkalarına güvenmeye ve savunmayı indirmeye hazır olma ya da temkinli bir kuşku. Düşük uç, paranoyadır.</Psyche_Facet_Trust.description>
+  <Psyche_Facet_Volatility.description>Çabuk parlayan huy ve duygusal alevlenme ya da dengeli, sakin bir yapı.</Psyche_Facet_Volatility.description>
+
+</LanguageData>

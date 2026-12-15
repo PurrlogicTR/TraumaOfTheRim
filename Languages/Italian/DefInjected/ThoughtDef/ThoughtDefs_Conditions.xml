@@ -7,7 +7,7 @@
   <Trauma_PTSD_Mood.stages.1.label>perseguitato da questo</Trauma_PTSD_Mood.stages.1.label>
   <Trauma_PTSD_Mood.stages.1.description>I ricordi mi colgono di sorpresa. Un rumore, un odore, e sono di nuovo dentro al peggio.</Trauma_PTSD_Mood.stages.1.description>
   <Trauma_PTSD_Mood.stages.2.label>mai uscito dal combattimento</Trauma_PTSD_Mood.stages.2.label>
-  <Trauma_PTSD_Mood.stages.2.description>Il mio corpo non ha mai deposto le armi. Sono sfinito, braccato dalla mia stessa mente, senza via d'uscita.</Trauma_PTSD_Mood.stages.2.description>
+  <Trauma_PTSD_Mood.stages.2.description>Il mio corpo non ha mai abbassato la guardia. Sono sfinito, braccato dalla mia stessa mente, senza via d'uscita.</Trauma_PTSD_Mood.stages.2.description>
 
   <!-- 2. Depressione maggiore -->
   <Trauma_Depression_Mood.stages.0.label>appesantito</Trauma_Depression_Mood.stages.0.label>
@@ -71,14 +71,14 @@
   <Trauma_CombatShock_Mood.stages.1.label>ancora scosso</Trauma_CombatShock_Mood.stages.1.label>
   <Trauma_CombatShock_Mood.stages.1.description>Le mie mani non smettono di tremare. Ogni rumore mi fa sobbalzare.</Trauma_CombatShock_Mood.stages.1.description>
   <Trauma_CombatShock_Mood.stages.2.label>ancora dentro</Trauma_CombatShock_Mood.stages.2.label>
-  <Trauma_CombatShock_Mood.stages.2.description>La battaglia continua a rigiocarsi dietro i miei occhi. Non riesco a convincermi di essere al sicuro.</Trauma_CombatShock_Mood.stages.2.description>
+  <Trauma_CombatShock_Mood.stages.2.description>La battaglia continua a ripetersi dietro i miei occhi. Non riesco a convincermi di essere al sicuro.</Trauma_CombatShock_Mood.stages.2.description>
 
   <!-- 10. Terrore del vuoto -->
   <Trauma_VoidTerror_Mood.stages.0.label>scosso da questo</Trauma_VoidTerror_Mood.stages.0.label>
   <Trauma_VoidTerror_Mood.stages.0.description>Ho visto qualcosa laggiù. Non riesco a cancellarlo, e non riesco a spiegarlo.</Trauma_VoidTerror_Mood.stages.0.description>
   <Trauma_VoidTerror_Mood.stages.1.label>segnato dal vuoto</Trauma_VoidTerror_Mood.stages.1.label>
   <Trauma_VoidTerror_Mood.stages.1.description>La sua forma rimane. Gli altri vedono che qualcosa in me è tornato spezzato.</Trauma_VoidTerror_Mood.stages.1.description>
-  <Trauma_VoidTerror_Mood.stages.2.label>e mi ha guardato a sua volta</Trauma_VoidTerror_Mood.stages.2.label>
+  <Trauma_VoidTerror_Mood.stages.2.label>ha ricambiato lo sguardo</Trauma_VoidTerror_Mood.stages.2.label>
   <Trauma_VoidTerror_Mood.stages.2.description>Ora mi conosce. La ragione non mi dà nulla a cui aggrapparmi, e nessuno può seguirmi dove sono stato.</Trauma_VoidTerror_Mood.stages.2.description>
 
   <!-- 11. Senso di colpa del sopravvissuto -->

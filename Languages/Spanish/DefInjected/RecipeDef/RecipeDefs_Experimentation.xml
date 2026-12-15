@@ -2,7 +2,7 @@
 <LanguageData>
 
   <Trauma_Op_Vivisect.label>practicar una vivisección</Trauma_Op_Vivisect.label>
-  <Trauma_Op_Vivisect.description>Abrir a un sujeto vivo para cosechar materia aprovechable. Mutila o mata, y proporciona neutroamina y quimfuel. El trabajo enseña muchísimo.</Trauma_Op_Vivisect.description>
+  <Trauma_Op_Vivisect.description>Abrir a un sujeto vivo para cosechar materia aprovechable. Mutila o mata, y proporciona neutroamina y quimicombustible. El trabajo enseña muchísimo.</Trauma_Op_Vivisect.description>
   <Trauma_Op_Vivisect.jobString>Realizando una vivisección.</Trauma_Op_Vivisect.jobString>
 
   <Trauma_Op_Experiment.label>experimentación médica</Trauma_Op_Experiment.label>

@@ -36,23 +36,6 @@ namespace TraumaOfTheRim
             return list ?? EmptyCulprits;
         }
 
-        private static HashSet<TraitDef> traumaTraitDefs;
-
-        private static HashSet<TraitDef> TraumaTraitDefs
-        {
-            get
-            {
-                if (traumaTraitDefs == null)
-                {
-                    traumaTraitDefs = new HashSet<TraitDef>();
-                    foreach (TraitDef def in DefDatabase<TraitDef>.AllDefs)
-                        if (def.defName.StartsWith("Trauma_"))
-                            traumaTraitDefs.Add(def);
-                }
-                return traumaTraitDefs;
-            }
-        }
-
         private static bool HasTrauma(Pawn p)
         {
             List<Hediff> hediffs = p.health?.hediffSet?.hediffs;
@@ -63,9 +46,8 @@ namespace TraumaOfTheRim
 
             if (p.story?.traits != null)
             {
-                HashSet<TraitDef> traumaDefs = TraumaTraitDefs;
                 for (int i = 0; i < p.story.traits.allTraits.Count; i++)
-                    if (traumaDefs.Contains(p.story.traits.allTraits[i].def))
+                    if (TraumaTriggers.IsTraumaTrait(p.story.traits.allTraits[i].def))
                         return true;
             }
 

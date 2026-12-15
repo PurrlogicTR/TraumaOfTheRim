@@ -26,6 +26,13 @@ namespace TraumaOfTheRim
 
         private Pawn Prisoner => (Pawn)job.GetTarget(PrisonerInd).Thing;
 
+        public override void ExposeData()
+        {
+            base.ExposeData();
+            // Sans lui, une sauvegarde en pleine seance relancait le rythme des echanges a zero.
+            Scribe_Values.Look(ref beatTicksElapsed, "beatTicksElapsed", 0);
+        }
+
         public override bool TryMakePreToilReservations(bool errorOnFailed)
             => pawn.Reserve(Prisoner, job, 1, -1, null, errorOnFailed);
 

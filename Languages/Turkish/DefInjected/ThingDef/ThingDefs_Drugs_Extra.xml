@@ -5,4 +5,8 @@
   <Trauma_Drug_HerbalCalm.label>bitkisel sakinleştirici</Trauma_Drug_HerbalCalm.label>
   <Trauma_Drug_HerbalCalm.description>İlkel bir bitkisel yatıştırıcı. Gergin sinirleri yatıştırır ve rahatsız edici düşünceleri hafifletir. Şifalı bitkilerden ucuza ve kolayca hazırlanır, biraz kaba olsa da.</Trauma_Drug_HerbalCalm.description>
 
+  <!-- completion -->
+  <Trauma_Drug_HerbalCalm.ingestible.ingestCommandString>{0} al</Trauma_Drug_HerbalCalm.ingestible.ingestCommandString>
+  <Trauma_Drug_HerbalCalm.ingestible.ingestReportString>{0} alıyor.</Trauma_Drug_HerbalCalm.ingestible.ingestReportString>
+
 </LanguageData>

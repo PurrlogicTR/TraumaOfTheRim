@@ -19,4 +19,14 @@
   <Trauma_Drug_Stabilizer.label>stabilizzatore dell'umore</Trauma_Drug_Stabilizer.label>
   <Trauma_Drug_Stabilizer.description>Un agente a rilascio lento che appiana i picchi e gli avvallamenti del disturbo bipolare. La leva più efficace contro i cicli dell'umore. La sua azione si accumula nell'arco di più giorni.</Trauma_Drug_Stabilizer.description>
 
+  <!-- completion -->
+  <Trauma_Drug_Antidepressant.ingestible.ingestCommandString>Prendere {0}</Trauma_Drug_Antidepressant.ingestible.ingestCommandString>
+  <Trauma_Drug_Antidepressant.ingestible.ingestReportString>Prende {0}.</Trauma_Drug_Antidepressant.ingestible.ingestReportString>
+  <Trauma_Drug_Antipsychotic.ingestible.ingestCommandString>Prendere {0}</Trauma_Drug_Antipsychotic.ingestible.ingestCommandString>
+  <Trauma_Drug_Antipsychotic.ingestible.ingestReportString>Prende {0}.</Trauma_Drug_Antipsychotic.ingestible.ingestReportString>
+  <Trauma_Drug_Anxiolytic.ingestible.ingestCommandString>Prendere {0}</Trauma_Drug_Anxiolytic.ingestible.ingestCommandString>
+  <Trauma_Drug_Anxiolytic.ingestible.ingestReportString>Prende {0}.</Trauma_Drug_Anxiolytic.ingestible.ingestReportString>
+  <Trauma_Drug_Stabilizer.ingestible.ingestCommandString>Prendere {0}</Trauma_Drug_Stabilizer.ingestible.ingestCommandString>
+  <Trauma_Drug_Stabilizer.ingestible.ingestReportString>Prende {0}.</Trauma_Drug_Stabilizer.ingestible.ingestReportString>
+
 </LanguageData>

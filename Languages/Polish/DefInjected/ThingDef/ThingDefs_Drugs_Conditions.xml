@@ -19,4 +19,14 @@
   <Trauma_Drug_Stabilizer.label>stabilizator nastroju</Trauma_Drug_Stabilizer.label>
   <Trauma_Drug_Stabilizer.description>Środek o powolnym uwalnianiu, który wygładza szczyty i doliny zaburzenia dwubiegunowego. Najskuteczniejsza dźwignia przeciw wahaniom nastroju. Jego działanie kumuluje się przez kilka dni.</Trauma_Drug_Stabilizer.description>
 
+  <!-- completion -->
+  <Trauma_Drug_Antidepressant.ingestible.ingestCommandString>Zażyj: {0}</Trauma_Drug_Antidepressant.ingestible.ingestCommandString>
+  <Trauma_Drug_Antidepressant.ingestible.ingestReportString>Zażywa: {0}.</Trauma_Drug_Antidepressant.ingestible.ingestReportString>
+  <Trauma_Drug_Antipsychotic.ingestible.ingestCommandString>Zażyj: {0}</Trauma_Drug_Antipsychotic.ingestible.ingestCommandString>
+  <Trauma_Drug_Antipsychotic.ingestible.ingestReportString>Zażywa: {0}.</Trauma_Drug_Antipsychotic.ingestible.ingestReportString>
+  <Trauma_Drug_Anxiolytic.ingestible.ingestCommandString>Zażyj: {0}</Trauma_Drug_Anxiolytic.ingestible.ingestCommandString>
+  <Trauma_Drug_Anxiolytic.ingestible.ingestReportString>Zażywa: {0}.</Trauma_Drug_Anxiolytic.ingestible.ingestReportString>
+  <Trauma_Drug_Stabilizer.ingestible.ingestCommandString>Zażyj: {0}</Trauma_Drug_Stabilizer.ingestible.ingestCommandString>
+  <Trauma_Drug_Stabilizer.ingestible.ingestReportString>Zażywa: {0}.</Trauma_Drug_Stabilizer.ingestible.ingestReportString>
+
 </LanguageData>

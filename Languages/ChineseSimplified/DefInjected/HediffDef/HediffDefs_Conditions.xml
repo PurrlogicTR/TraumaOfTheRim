@@ -3,7 +3,7 @@
 
   <!-- 1. PTSD / Trauma de combat -->
   <Trauma_PTSD.label>战斗创伤</Trauma_PTSD.label>
-  <Trauma_PTSD.description>从无法幸存之境中活下来所留下的深而持久的伤口。心智仍对早已过去的威胁保持戒备。突如其来的记忆、过度警觉，以及一具拒绝投降的身体。</Trauma_PTSD.description>
+  <Trauma_PTSD.description>从无法幸存之境中活下来所留下的深而持久的伤口。心智仍对早已过去的威胁保持戒备。突如其来的记忆、过度警觉，以及一具始终无法放松戒备的身体。</Trauma_PTSD.description>
   <Trauma_PTSD.stages.0.label>初发</Trauma_PTSD.stages.0.label>
   <Trauma_PTSD.stages.1.label>扎根</Trauma_PTSD.stages.1.label>
   <Trauma_PTSD.stages.2.label>严重</Trauma_PTSD.stages.2.label>
@@ -52,7 +52,7 @@
 
   <!-- 8. Cauchemars chroniques -->
   <Trauma_Nightmares.label>慢性噩梦</Trauma_Nightmares.label>
-  <Trauma_Nightmares.description>睡眠带不来任何休息，只有同样的恐怖夜夜重演。醒来时筋疲力尽，畏惧黑暗，身体永远无法真正恢复。糟糕的睡眠喂养糟糕的白昼，糟糕的白昼又喂养更糟糕的睡眠。</Trauma_Nightmares.description>
+  <Trauma_Nightmares.description>睡眠带不来任何休息，只有同样的恐怖夜夜重演。醒来时筋疲力尽，畏惧黑暗，身体永远无法真正恢复。糟糕的睡眠催生糟糕的白昼，糟糕的白昼又招致更糟糕的睡眠。</Trauma_Nightmares.description>
   <Trauma_Nightmares.stages.0.label>初发</Trauma_Nightmares.stages.0.label>
   <Trauma_Nightmares.stages.1.label>扎根</Trauma_Nightmares.stages.1.label>
   <Trauma_Nightmares.stages.2.label>严重</Trauma_Nightmares.stages.2.label>

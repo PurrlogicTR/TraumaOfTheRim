@@ -6,18 +6,27 @@
 
   <!-- Pharmacologie : libelles de l'infobulle de stats des medocs psychiatriques. -->
   <Trauma_PsychiatricAction>Psychiatrische Wirkung</Trauma_PsychiatricAction>
-  <Trauma_PsychiatricActionDesc>Dieses Medikament wirkt auf psychiatrische Leiden. Seine Wirkung hängt davon ab, woran der Patient leidet: Es lindert manche Zustände und kann andere verschlimmern. Sieh bei jedem Zustand nach, welche Mittel ihm helfen oder schaden.</Trauma_PsychiatricActionDesc>
+  <Trauma_PsychiatricActionDesc>Dieses Medikament kann passende psychische Zustände lindern. Eine ungeeignete Behandlung hat keine psychiatrische Wirkung.</Trauma_PsychiatricActionDesc>
 
   <!-- Alerte break imminent + incident crise. Cles consommees par le C# (Alert, IncidentWorker). -->
   <Trauma_AlertBreakImminent>Nervenzusammenbruch droht</Trauma_AlertBreakImminent>
   <Trauma_AlertBreakImminentDesc>{0} steht am Rande eines traumabedingten Zusammenbruchs.</Trauma_AlertBreakImminentDesc>
   <Trauma_CrisisReason>Das Trauma von {0} bricht heftig wieder auf.</Trauma_CrisisReason>
-  <Trauma_CalmAttempt>Beruhigen versuchen</Trauma_CalmAttempt>
+  <Trauma_CalmAttempt>Versuchen, {0} zu beruhigen</Trauma_CalmAttempt>
   <Trauma_HadTherapyLabel>hatte eine Therapiesitzung</Trauma_HadTherapyLabel>
 
   <!-- Strings UI de l'onglet Psyche (TraumaCardUtility) -->
   <Trauma_UI_NoConditions>Keine aktiven psychischen Zustände.</Trauma_UI_NoConditions>
   <Trauma_UI_MoreInfo>Mehr Infos</Trauma_UI_MoreInfo>
+  <Trauma_UI_StableNoConditions>Stabil
+Keine aktiven psychischen Zustände.</Trauma_UI_StableNoConditions>
+  <Trauma_UI_Recovering>Erholt sich von selbst</Trauma_UI_Recovering>
+  <Trauma_UI_InnateCondition>Angeborene Veranlagung</Trauma_UI_InnateCondition>
+  <Trauma_UI_Stabilized>Stabilisiert</Trauma_UI_Stabilized>
+  <Trauma_UI_SupportedBy>Unterstützt von {0}</Trauma_UI_SupportedBy>
+  <Trauma_UI_Cause>Ursache: {0}</Trauma_UI_Cause>
+  <Trauma_UI_ScarRisk>dauerhafte Veränderung in {0} schweren Tagen möglich</Trauma_UI_ScarRisk>
+  <Trauma_UI_DetailScarRisk>Dies ist ein Rückfall. Nach insgesamt {0} weiteren Tagen im schweren Stadium kann er eine dauerhafte Eigenschaft hinterlassen.</Trauma_UI_DetailScarRisk>
   <Trauma_UI_Severity>Schwere </Trauma_UI_Severity>
   <Trauma_UI_HardensIn>  -  verfestigt sich in ~</Trauma_UI_HardensIn>
   <Trauma_UI_Days>T</Trauma_UI_Days>
@@ -35,6 +44,12 @@
   <Trauma_Cause_Misery>versinkt nach Tagen der Verzweiflung</Trauma_Cause_Misery>
   <Trauma_Cause_Stress>zerbricht unter anhaltender Belastung</Trauma_Cause_Stress>
   <Trauma_Cause_Social>verschließt sich in Misstrauen</Trauma_Cause_Social>
+  <Trauma_Cause_NeuralImplant>bekam ein Neuralimplantat aufgezwungen</Trauma_Cause_NeuralImplant>
+  <Trauma_Cause_Mutilation>wurde absichtlich verstümmelt</Trauma_Cause_Mutilation>
+  <Trauma_Letter_EntrenchedLabel>Psychischer Zustand: {0}</Trauma_Letter_EntrenchedLabel>
+  <Trauma_Letter_EntrenchedText>Bei {0} ist der Zustand {1} spürbar geworden. Der normale Alltag kann ihn noch auflösen, Unterstützung oder Therapie beschleunigen jedoch die Genesung.</Trauma_Letter_EntrenchedText>
+  <Trauma_Letter_SevereLabel>Schwerer Rückfall: {0}</Trauma_Letter_SevereLabel>
+  <Trauma_Letter_SevereText>Bei {0} ist der wiederkehrende Zustand {1} schwer geworden. Bleibt er so stark, kann er eine dauerhafte Eigenschaft hinterlassen. Soziale Unterstützung, Therapie oder Stabilisierung können das noch verhindern.</Trauma_Letter_SevereText>
 
   <!-- Need de stabilite psychique (onglet Besoins) -->
   <Trauma_Need_Stability_Breakdown>Steigender Druck - Verzweiflung {0}, Belastung {1}, Misstrauen {2}</Trauma_Need_Stability_Breakdown>
@@ -42,7 +57,7 @@
   <!-- Personnalite (Module B) : axes, poles, bloc de l'onglet Psyche, notification de bascule -->
   <Trauma_Pers_Header>Persönlichkeit</Trauma_Pers_Header>
   <Trauma_Pers_Balanced>ausgeglichen</Trauma_Pers_Balanced>
-  <Trauma_Pers_Pending>Persönlichkeit wird gelesen...</Trauma_Pers_Pending>
+  <Trauma_Pers_Pending>Persönlichkeit wird ermittelt...</Trauma_Pers_Pending>
 
   <Trauma_Pers_Resilience>Widerstandskraft</Trauma_Pers_Resilience>
   <Trauma_Pers_Resilience_Neg>Zerbrechlich</Trauma_Pers_Resilience_Neg>
@@ -84,7 +99,7 @@
   <Trauma_MadScience_OpsLine>Operationen: {0}</Trauma_MadScience_OpsLine>
   <Trauma_MadScience_Tier1>Klinisch</Trauma_MadScience_Tier1>
   <Trauma_MadScience_Tier2>Kaltblütig</Trauma_MadScience_Tier2>
-  <Trauma_MadScience_Tier3>Zerrüttet</Trauma_MadScience_Tier3>
+  <Trauma_MadScience_Tier3>Durchgedreht</Trauma_MadScience_Tier3>
 
   <!-- Module D (Slice 2) : conditionnement -->
   <Trauma_Terrorized_LetterLabel>{0} ist von Angst zerfressen</Trauma_Terrorized_LetterLabel>
@@ -101,5 +116,16 @@
   <Psyche_UI_Int_Moderate>ziemlich</Psyche_UI_Int_Moderate>
   <Psyche_UI_Int_Marked>sehr</Psyche_UI_Int_Marked>
   <Psyche_UI_Int_Extreme>äußerst</Psyche_UI_Int_Extreme>
+  <Trauma_Settings_VirtueChance>Dauerhafte positive Veränderungen: {0}</Trauma_Settings_VirtueChance>
+  <Trauma_Settings_NearDeathChance>Trauma nach einer Nahtoderfahrung: {0}</Trauma_Settings_NearDeathChance>
+  <Trauma_Settings_InnateBipolarChance>Angeborene bipolare Veranlagung: {0}</Trauma_Settings_InnateBipolarChance>
+  <Trauma_Settings_EnablePersonality>Persönlichkeitsebene aktivieren (die Psyche entwickelt sich mit dem Erlebten)</Trauma_Settings_EnablePersonality>
+  <Trauma_Settings_EnablePersonalityDesc>Jeder Siedler hat eine Persönlichkeit (Facetten nach dem Big-Five-Modell und eine Dimension der seelischen Wunde), die sich mit dem Erlebten verschiebt, seine Werte und seine Stimmung prägt und im Karteireiter Psyche angezeigt wird. Deaktiviert bleibt die Ebene wirkungslos.</Trauma_Settings_EnablePersonalityDesc>
+  <Trauma_Settings_EnableSelfHarm>Selbstverletzungskrisen aktivieren (sensible Inhalte, selten)</Trauma_Settings_EnableSelfHarm>
+  <Trauma_Settings_EnableSelfHarmDesc>Deaktiviert wird die Krisenstufe der Selbstverletzung neutralisiert: Kein Siedler verletzt sich selbst. Der Rest des Psychiatriesystems bleibt aktiv.</Trauma_Settings_EnableSelfHarmDesc>
+  <Trauma_AlertSelfHarmRisk>Siedler in Krisengefahr</Trauma_AlertSelfHarmRisk>
+  <Trauma_AlertSelfHarmRiskDesc>Ein Siedler befindet sich in akuter seelischer Not und könnte sich selbst verletzen. Hebe seine Stimmung, bring ihn an einen sicheren Ort oder halte dich bereit einzugreifen.</Trauma_AlertSelfHarmRiskDesc>
+  <Trauma_CalmSuccess>Beruhigt</Trauma_CalmSuccess>
+  <Trauma_CalmFailed>Keine Wirkung</Trauma_CalmFailed>
 
 </LanguageData>

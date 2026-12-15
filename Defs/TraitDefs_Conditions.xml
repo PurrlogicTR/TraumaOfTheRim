@@ -58,7 +58,7 @@
     <degreeDatas>
       <li>
         <label>hollowed</label>
-        <description>Something went out of [PAWN_nameDef] and never came back. [PAWN_pronoun] moves through the days at a distance, like watching [PAWN_objective] own life from the far end of a long hall.</description>
+        <description>Something went out of [PAWN_nameDef] and never came back. [PAWN_pronoun] moves through the days at a distance, like watching [PAWN_possessive] own life from the far end of a long hall.</description>
         <degree>-1</degree>
         <statOffsets>
           <!-- Apathie : tout est plus lent quand on ne ressent plus rien. -->

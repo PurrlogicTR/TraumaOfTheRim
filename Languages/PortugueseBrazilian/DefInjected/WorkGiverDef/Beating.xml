@@ -3,4 +3,8 @@
 
   <Trauma_BeatPrisoner.label>espancar os prisioneiros</Trauma_BeatPrisoner.label>
 
+  <!-- completion -->
+  <Trauma_BeatPrisoner.gerund>espancando</Trauma_BeatPrisoner.gerund>
+  <Trauma_BeatPrisoner.verb>espancar</Trauma_BeatPrisoner.verb>
+
 </LanguageData>

@@ -2,7 +2,9 @@
 <LanguageData>
 
   <!-- Trauma_Drug_HerbalCalm -->
-  <Trauma_Drug_HerbalCalm.label>calmant herbal</Trauma_Drug_HerbalCalm.label>
-  <Trauma_Drug_HerbalCalm.description>Un sédatif herbal rudimentaire. Calme les nerfs à vif et atténue les pensées intrusives. Bon marché et facile à préparer à partir de plantes médicinales, même s'il est un peu brutal.</Trauma_Drug_HerbalCalm.description>
+  <Trauma_Drug_HerbalCalm.label>calmant aux plantes</Trauma_Drug_HerbalCalm.label>
+  <Trauma_Drug_HerbalCalm.description>Un sédatif rudimentaire à base de plantes. Calme les nerfs à vif et atténue les pensées intrusives. Bon marché et facile à préparer à partir de plantes médicinales, même s'il est un peu brutal.</Trauma_Drug_HerbalCalm.description>
+  <Trauma_Drug_HerbalCalm.ingestible.ingestCommandString>Prendre du {0}</Trauma_Drug_HerbalCalm.ingestible.ingestCommandString>
+  <Trauma_Drug_HerbalCalm.ingestible.ingestReportString>Prend du {0}.</Trauma_Drug_HerbalCalm.ingestible.ingestReportString>
 
 </LanguageData>

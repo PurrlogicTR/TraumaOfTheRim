@@ -28,8 +28,11 @@ namespace TraumaOfTheRim
             Toil attempt = Toils_General.Wait(AttemptDuration, TargetInd);
             attempt.WithProgressBarToilDelay(TargetInd);
             attempt.activeSkill = () => SkillDefOf.Social;
-            attempt.AddFinishAction(TryCalm);
             yield return attempt;
+
+            // Toil a part et non finish action : une tentative interrompue ne doit ni
+            // calmer la cible ni donner l'experience sociale.
+            yield return Toils_General.Do(TryCalm);
         }
 
         private void TryCalm()
@@ -39,7 +42,7 @@ namespace TraumaOfTheRim
             float social = pawn.skills.GetSkill(SkillDefOf.Social).Level / 20f;
             float chance = Mathf.Clamp01(0.15f + 0.5f * social);
 
-            TraitDef empath = DefDatabase<TraitDef>.GetNamedSilentFail("Trauma_Empath");
+            TraitDef empath = TraumaDefOf.Trauma_Empath;
             if (empath != null && pawn.story?.traits?.HasTrait(empath) == true)
                 chance = Mathf.Clamp01(chance + 0.15f);
 
@@ -48,11 +51,11 @@ namespace TraumaOfTheRim
             if (Rand.Chance(chance))
             {
                 Target.MentalState.RecoverFromState();
-                MoteMaker.ThrowText(Target.DrawPos, Target.Map, "Calmed down", Color.green);
+                MoteMaker.ThrowText(Target.DrawPos, Target.Map, "Trauma_CalmSuccess".Translate(), Color.green);
             }
             else
             {
-                MoteMaker.ThrowText(Target.DrawPos, Target.Map, "No effect", Color.red);
+                MoteMaker.ThrowText(Target.DrawPos, Target.Map, "Trauma_CalmFailed".Translate(), Color.red);
             }
         }
     }

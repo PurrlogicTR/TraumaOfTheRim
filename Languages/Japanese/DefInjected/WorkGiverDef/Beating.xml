@@ -2,5 +2,7 @@
 <LanguageData>
 
   <Trauma_BeatPrisoner.label>囚人を殴打する</Trauma_BeatPrisoner.label>
+  <Trauma_BeatPrisoner.verb>殴打する</Trauma_BeatPrisoner.verb>
+  <Trauma_BeatPrisoner.gerund>殴打している</Trauma_BeatPrisoner.gerund>
 
 </LanguageData>

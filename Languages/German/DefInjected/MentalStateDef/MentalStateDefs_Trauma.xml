@@ -4,7 +4,7 @@
   <!-- Trauma_Flashback -->
   <Trauma_Flashback.label>Flashback</Trauma_Flashback.label>
   <Trauma_Flashback.beginLetterLabel>Flashback</Trauma_Flashback.beginLetterLabel>
-  <Trauma_Flashback.beginLetter>Ein Flashback ergreift {0}. {0} durchlebt die Szene erneut und geht gewaltsam auf {1} los.</Trauma_Flashback.beginLetter>
+  <Trauma_Flashback.beginLetter>{0} durchlebt die Szene erneut und geht im Flashback gewaltsam auf {1} los.</Trauma_Flashback.beginLetter>
   <Trauma_Flashback.baseInspectLine>Geisteszustand: durchlebt die Szene erneut</Trauma_Flashback.baseInspectLine>
 
   <!-- Trauma_SelfHarmCrisis -->

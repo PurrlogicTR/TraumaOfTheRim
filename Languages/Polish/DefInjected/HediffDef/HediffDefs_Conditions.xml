@@ -3,7 +3,7 @@
 
   <!-- 1. PTSD / Trauma de combat -->
   <Trauma_PTSD.label>trauma bojowa</Trauma_PTSD.label>
-  <Trauma_PTSD.description>Głęboka i trwała rana pozostawiona przez przetrwanie tego, czego przetrwać się nie da. Umysł pozostaje w pogotowiu wobec zagrożenia, które już minęło. Nagłe wspomnienia, nadmierna czujność, ciało, które nie chce się poddać.</Trauma_PTSD.description>
+  <Trauma_PTSD.description>Głęboka i trwała rana pozostawiona przez przetrwanie tego, czego przetrwać się nie da. Umysł pozostaje w pogotowiu wobec zagrożenia, które już minęło. Nagłe wspomnienia, nadmierna czujność i ciało, które nie potrafi wyjść ze stanu alarmowego.</Trauma_PTSD.description>
   <Trauma_PTSD.stages.0.label>świeża</Trauma_PTSD.stages.0.label>
   <Trauma_PTSD.stages.1.label>zakorzeniona</Trauma_PTSD.stages.1.label>
   <Trauma_PTSD.stages.2.label>ciężka</Trauma_PTSD.stages.2.label>

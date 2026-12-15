@@ -2,5 +2,7 @@
 <LanguageData>
 
   <Trauma_BeatPrisoner.label>殴打囚犯</Trauma_BeatPrisoner.label>
+  <Trauma_BeatPrisoner.verb>殴打</Trauma_BeatPrisoner.verb>
+  <Trauma_BeatPrisoner.gerund>正在殴打</Trauma_BeatPrisoner.gerund>
 
 </LanguageData>

@@ -9,7 +9,7 @@
   <Trauma_Acute.stages.2.label>ciężka</Trauma_Acute.stages.2.label>
 
   <!-- Trauma_Hediff_Tranquil : effet drogue sédatif -->
-  <Trauma_Hediff_Tranquil.label>tranquil</Trauma_Hediff_Tranquil.label>
+  <Trauma_Hediff_Tranquil.label>wyciszenie</Trauma_Hediff_Tranquil.label>
   <Trauma_Hediff_Tranquil.description>Lekka, kojąca mgła. Umysł trudniej zachwiać, dopóki działanie trwa.</Trauma_Hediff_Tranquil.description>
 
   <!-- Trauma_Hediff_AntidepressantActive : effet prolongé antidépresseur -->

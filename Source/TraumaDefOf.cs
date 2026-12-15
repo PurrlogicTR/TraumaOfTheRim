@@ -66,6 +66,12 @@ namespace TraumaOfTheRim
         public static ThoughtDef Trauma_Thought_DidTherapy;
         public static StatDef Trauma_TherapyEffectivenessFactor;
 
+        // Bureau de therapie, lu a chaque scan de travail du therapeute (WorkGiver_DoTherapy).
+        public static ThingDef Trauma_PsychDesk;
+
+        // Trait de naissance : exclu des traits de trauma (TraumaTriggers.IsTraumaTrait).
+        public static TraitDef Trauma_Empath;
+
         static TraumaDefOf()
         {
             DefOfHelper.EnsureInitializedInCtor(typeof(TraumaDefOf));

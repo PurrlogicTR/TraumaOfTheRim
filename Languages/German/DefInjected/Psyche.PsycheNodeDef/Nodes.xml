@@ -1,0 +1,181 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+
+  <!-- Psyche Core - die 35 Nodes (Phase 5: DE). label + Pole niedrig/hoch. -->
+
+  <Psyche_Node_Talkativeness.label>Redseligkeit</Psyche_Node_Talkativeness.label>
+  <Psyche_Node_Talkativeness.lowLabel>Wortkarg</Psyche_Node_Talkativeness.lowLabel>
+  <Psyche_Node_Talkativeness.highLabel>Redselig</Psyche_Node_Talkativeness.highLabel>
+  <Psyche_Node_Talkativeness.description>Wie sehr diese Person die Luft mit Worten füllt, statt für sich zu bleiben.</Psyche_Node_Talkativeness.description>
+
+  <Psyche_Node_Tact.label>Takt</Psyche_Node_Tact.label>
+  <Psyche_Node_Tact.lowLabel>Schroff</Psyche_Node_Tact.lowLabel>
+  <Psyche_Node_Tact.highLabel>Diplomatisch</Psyche_Node_Tact.highLabel>
+  <Psyche_Node_Tact.description>Ob Worte sanft und wohlüberlegt ankommen oder wie eine Ohrfeige.</Psyche_Node_Tact.description>
+
+  <Psyche_Node_Presence.label>Präsenz</Psyche_Node_Presence.label>
+  <Psyche_Node_Presence.lowLabel>Unscheinbar</Psyche_Node_Presence.lowLabel>
+  <Psyche_Node_Presence.highLabel>Charismatisch</Psyche_Node_Presence.highLabel>
+  <Psyche_Node_Presence.description>Wie sehr diese Person einen Raum beherrscht, statt im Hintergrund zu verblassen.</Psyche_Node_Presence.description>
+
+  <Psyche_Node_Dominance.label>Dominanz</Psyche_Node_Dominance.label>
+  <Psyche_Node_Dominance.lowLabel>Unterwürfig</Psyche_Node_Dominance.lowLabel>
+  <Psyche_Node_Dominance.highLabel>Herrisch</Psyche_Node_Dominance.highLabel>
+  <Psyche_Node_Dominance.description>Drang, zu führen und den eigenen Willen durchzusetzen, gegenüber der Bereitschaft, sich unterzuordnen.</Psyche_Node_Dominance.description>
+
+  <Psyche_Node_Warmth.label>Wärme</Psyche_Node_Warmth.label>
+  <Psyche_Node_Warmth.lowLabel>Distanziert</Psyche_Node_Warmth.lowLabel>
+  <Psyche_Node_Warmth.highLabel>Herzlich</Psyche_Node_Warmth.highLabel>
+  <Psyche_Node_Warmth.description>Ob diese Person andere mit Wärme anzieht oder auf Abstand hält.</Psyche_Node_Warmth.description>
+
+  <Psyche_Node_Loyalty.label>Loyalität</Psyche_Node_Loyalty.label>
+  <Psyche_Node_Loyalty.lowLabel>Wankelmütig</Psyche_Node_Loyalty.lowLabel>
+  <Psyche_Node_Loyalty.highLabel>Treu</Psyche_Node_Loyalty.highLabel>
+  <Psyche_Node_Loyalty.description>Standhaftigkeit in Bindungen und Bündnissen gegenüber einer wankelmütigen, wechselnden Treue.</Psyche_Node_Loyalty.description>
+
+  <Psyche_Node_Industriousness.label>Fleiß</Psyche_Node_Industriousness.label>
+  <Psyche_Node_Industriousness.lowLabel>Träge</Psyche_Node_Industriousness.lowLabel>
+  <Psyche_Node_Industriousness.highLabel>Verbissen</Psyche_Node_Industriousness.highLabel>
+  <Psyche_Node_Industriousness.description>Wie sehr sich diese Person in die Arbeit stürzt, statt sich treiben zu lassen.</Psyche_Node_Industriousness.description>
+
+  <Psyche_Node_Organization.label>Organisation</Psyche_Node_Organization.label>
+  <Psyche_Node_Organization.lowLabel>Chaotisch</Psyche_Node_Organization.lowLabel>
+  <Psyche_Node_Organization.highLabel>Methodisch</Psyche_Node_Organization.highLabel>
+  <Psyche_Node_Organization.description>Ob das Leben in sauberer Ordnung gehalten oder fröhlichem Chaos überlassen wird.</Psyche_Node_Organization.description>
+
+  <Psyche_Node_Focus.label>Konzentration</Psyche_Node_Focus.label>
+  <Psyche_Node_Focus.lowLabel>Zerstreut</Psyche_Node_Focus.lowLabel>
+  <Psyche_Node_Focus.highLabel>Fokussiert</Psyche_Node_Focus.highLabel>
+  <Psyche_Node_Focus.description>Fähigkeit, sich auf eine Aufgabe zu konzentrieren, gegenüber dem Verzetteln in Ablenkungen.</Psyche_Node_Focus.description>
+
+  <Psyche_Node_Perseverance.label>Ausdauer</Psyche_Node_Perseverance.label>
+  <Psyche_Node_Perseverance.lowLabel>Abbrecher</Psyche_Node_Perseverance.lowLabel>
+  <Psyche_Node_Perseverance.highLabel>Beharrlich</Psyche_Node_Perseverance.highLabel>
+  <Psyche_Node_Perseverance.description>Ob diese Person sich durch Härten kämpft oder aufgibt, sobald es wehtut.</Psyche_Node_Perseverance.description>
+
+  <Psyche_Node_Ambition.label>Ehrgeiz</Psyche_Node_Ambition.label>
+  <Psyche_Node_Ambition.lowLabel>Genügsam</Psyche_Node_Ambition.lowLabel>
+  <Psyche_Node_Ambition.highLabel>Ehrgeizig</Psyche_Node_Ambition.highLabel>
+  <Psyche_Node_Ambition.description>Hunger nach Aufstieg und Erfolg gegenüber Zufriedenheit mit dem eigenen Platz.</Psyche_Node_Ambition.description>
+
+  <Psyche_Node_Boldness.label>Kühnheit</Psyche_Node_Boldness.label>
+  <Psyche_Node_Boldness.lowLabel>Vorsichtig</Psyche_Node_Boldness.lowLabel>
+  <Psyche_Node_Boldness.highLabel>Kühn</Psyche_Node_Boldness.highLabel>
+  <Psyche_Node_Boldness.description>Lust auf Risiko und Unerprobtes gegenüber einem vorsichtigen, sich absichernden Naturell.</Psyche_Node_Boldness.description>
+
+  <Psyche_Node_Inventiveness.label>Erfindungsreichtum</Psyche_Node_Inventiveness.label>
+  <Psyche_Node_Inventiveness.lowLabel>Pragmatisch</Psyche_Node_Inventiveness.lowLabel>
+  <Psyche_Node_Inventiveness.highLabel>Erfinderisch</Psyche_Node_Inventiveness.highLabel>
+  <Psyche_Node_Inventiveness.description>Ob der Geist nach neuen Ideen greift oder in praktischen Bahnen bleibt.</Psyche_Node_Inventiveness.description>
+
+  <Psyche_Node_Deliberation.label>Bedachtsamkeit</Psyche_Node_Deliberation.label>
+  <Psyche_Node_Deliberation.lowLabel>Impulsiv</Psyche_Node_Deliberation.lowLabel>
+  <Psyche_Node_Deliberation.highLabel>Besonnen</Psyche_Node_Deliberation.highLabel>
+  <Psyche_Node_Deliberation.description>Ob Entscheidungen abgewogen und durchdacht oder aus dem Impuls heraus getroffen werden.</Psyche_Node_Deliberation.description>
+
+  <Psyche_Node_Optimism.label>Optimismus</Psyche_Node_Optimism.label>
+  <Psyche_Node_Optimism.lowLabel>Düster</Psyche_Node_Optimism.lowLabel>
+  <Psyche_Node_Optimism.highLabel>Strahlend</Psyche_Node_Optimism.highLabel>
+  <Psyche_Node_Optimism.description>Ob die Zukunft hell aussieht oder sich düster abzeichnet.</Psyche_Node_Optimism.description>
+
+  <Psyche_Node_Stability.label>Stabilität</Psyche_Node_Stability.label>
+  <Psyche_Node_Stability.lowLabel>Labil</Psyche_Node_Stability.lowLabel>
+  <Psyche_Node_Stability.highLabel>Gefestigt</Psyche_Node_Stability.highLabel>
+  <Psyche_Node_Stability.description>Allgemeine emotionale Ausgeglichenheit, genutzt für die Schwelle des Nervenzusammenbruchs.</Psyche_Node_Stability.description>
+
+  <Psyche_Node_Tension.label>Anspannung</Psyche_Node_Tension.label>
+  <Psyche_Node_Tension.lowLabel>Entspannt</Psyche_Node_Tension.lowLabel>
+  <Psyche_Node_Tension.highLabel>Angespannt</Psyche_Node_Tension.highLabel>
+  <Psyche_Node_Tension.description>Wie angespannt oder wie entspannt diese Person ist.</Psyche_Node_Tension.description>
+
+  <Psyche_Node_Irritability.label>Reizbarkeit</Psyche_Node_Irritability.label>
+  <Psyche_Node_Irritability.lowLabel>Ruhig</Psyche_Node_Irritability.lowLabel>
+  <Psyche_Node_Irritability.highLabel>Leicht erregbar</Psyche_Node_Irritability.highLabel>
+  <Psyche_Node_Irritability.description>Wie kurz die Zündschnur ist.</Psyche_Node_Irritability.description>
+
+  <Psyche_Node_Spontaneity.label>Spontaneität</Psyche_Node_Spontaneity.label>
+  <Psyche_Node_Spontaneity.lowLabel>Gehemmt</Psyche_Node_Spontaneity.lowLabel>
+  <Psyche_Node_Spontaneity.highLabel>Spontan</Psyche_Node_Spontaneity.highLabel>
+  <Psyche_Node_Spontaneity.description>Ob diese Person einer Laune folgt oder alles unter Kontrolle hält.</Psyche_Node_Spontaneity.description>
+
+  <Psyche_Node_Compassion.label>Mitgefühl</Psyche_Node_Compassion.label>
+  <Psyche_Node_Compassion.lowLabel>Brutal</Psyche_Node_Compassion.lowLabel>
+  <Psyche_Node_Compassion.highLabel>Mitfühlend</Psyche_Node_Compassion.highLabel>
+  <Psyche_Node_Compassion.description>Unverfälschte Anteilnahme am Leid anderer.</Psyche_Node_Compassion.description>
+
+  <Psyche_Node_Morality.label>Moral</Psyche_Node_Morality.label>
+  <Psyche_Node_Morality.lowLabel>Skrupellos</Psyche_Node_Morality.lowLabel>
+  <Psyche_Node_Morality.highLabel>Rechtschaffen</Psyche_Node_Morality.highLabel>
+  <Psyche_Node_Morality.description>Ob diese Person eine moralische Grenze einhält oder gar keine hat.</Psyche_Node_Morality.description>
+
+  <Psyche_Node_Honesty.label>Ehrlichkeit</Psyche_Node_Honesty.label>
+  <Psyche_Node_Honesty.lowLabel>Manipulativ</Psyche_Node_Honesty.lowLabel>
+  <Psyche_Node_Honesty.highLabel>Aufrichtig</Psyche_Node_Honesty.highLabel>
+  <Psyche_Node_Honesty.description>Ob diese Person die schlichte Wahrheit sagt oder sie zur Manipulation verbiegt.</Psyche_Node_Honesty.description>
+
+  <Psyche_Node_Selfishness.label>Egoismus</Psyche_Node_Selfishness.label>
+  <Psyche_Node_Selfishness.lowLabel>Selbstlos</Psyche_Node_Selfishness.lowLabel>
+  <Psyche_Node_Selfishness.highLabel>Egoistisch</Psyche_Node_Selfishness.highLabel>
+  <Psyche_Node_Selfishness.description>Ob andere an erster Stelle stehen oder nur das eigene Ich.</Psyche_Node_Selfishness.description>
+
+  <Psyche_Node_Bravery.label>Tapferkeit</Psyche_Node_Bravery.label>
+  <Psyche_Node_Bravery.lowLabel>Furchtsam</Psyche_Node_Bravery.lowLabel>
+  <Psyche_Node_Bravery.highLabel>Tapfer</Psyche_Node_Bravery.highLabel>
+  <Psyche_Node_Bravery.description>Ob man sich der Gefahr stellt oder vor ihr flieht.</Psyche_Node_Bravery.description>
+
+  <Psyche_Node_Aggression.label>Aggressivität</Psyche_Node_Aggression.label>
+  <Psyche_Node_Aggression.lowLabel>Friedfertig</Psyche_Node_Aggression.lowLabel>
+  <Psyche_Node_Aggression.highLabel>Aggressiv</Psyche_Node_Aggression.highLabel>
+  <Psyche_Node_Aggression.description>Bereitschaft, zuzuschlagen und eine Sache zu erzwingen, gegenüber dem Wahren des Friedens.</Psyche_Node_Aggression.description>
+
+  <Psyche_Node_Composure.label>Fassung</Psyche_Node_Composure.label>
+  <Psyche_Node_Composure.lowLabel>Panisch</Psyche_Node_Composure.lowLabel>
+  <Psyche_Node_Composure.highLabel>Unerschütterlich</Psyche_Node_Composure.highLabel>
+  <Psyche_Node_Composure.description>Ob diese Person unter Druck standhält oder zerbricht.</Psyche_Node_Composure.description>
+
+  <Psyche_Node_Distrust.label>Misstrauen</Psyche_Node_Distrust.label>
+  <Psyche_Node_Distrust.lowLabel>Naiv</Psyche_Node_Distrust.lowLabel>
+  <Psyche_Node_Distrust.highLabel>Paranoid</Psyche_Node_Distrust.highLabel>
+  <Psyche_Node_Distrust.description>Wie schnell diese Person bei anderen Bedrohung und Verrat vermutet.</Psyche_Node_Distrust.description>
+
+  <Psyche_Node_SelfWorth.label>Selbstwert</Psyche_Node_SelfWorth.label>
+  <Psyche_Node_SelfWorth.lowLabel>Zerbrochen</Psyche_Node_SelfWorth.lowLabel>
+  <Psyche_Node_SelfWorth.highLabel>Selbstsicher</Psyche_Node_SelfWorth.highLabel>
+  <Psyche_Node_SelfWorth.description>Wie heil oder wie zerbrochen sich diese Person im Innersten fühlt.</Psyche_Node_SelfWorth.description>
+
+  <Psyche_Node_Detachment.label>Loslösung</Psyche_Node_Detachment.label>
+  <Psyche_Node_Detachment.lowLabel>Präsent</Psyche_Node_Detachment.lowLabel>
+  <Psyche_Node_Detachment.highLabel>Dissoziiert</Psyche_Node_Detachment.highLabel>
+  <Psyche_Node_Detachment.description>Wie weit diese Person aus dem Augenblick in die Dissoziation abdriftet.</Psyche_Node_Detachment.description>
+
+  <Psyche_Node_GuiltProneness.label>Schuldgefühl</Psyche_Node_GuiltProneness.label>
+  <Psyche_Node_GuiltProneness.lowLabel>Unberührbar</Psyche_Node_GuiltProneness.lowLabel>
+  <Psyche_Node_GuiltProneness.highLabel>Zerfressen</Psyche_Node_GuiltProneness.highLabel>
+  <Psyche_Node_GuiltProneness.description>Wie leicht Schuld Wurzeln schlägt und nagt, einschließlich Überlebensschuld.</Psyche_Node_GuiltProneness.description>
+
+  <Psyche_Node_ShockVulnerability.label>Schockanfälligkeit</Psyche_Node_ShockVulnerability.label>
+  <Psyche_Node_ShockVulnerability.lowLabel>Abgestumpft</Psyche_Node_ShockVulnerability.lowLabel>
+  <Psyche_Node_ShockVulnerability.highLabel>Wund</Psyche_Node_ShockVulnerability.highLabel>
+  <Psyche_Node_ShockVulnerability.description>Wie anfällig diese Person dafür ist, dass sich ein Trauma festsetzt. Wird von der Entstehungsmechanik genutzt.</Psyche_Node_ShockVulnerability.description>
+
+  <Psyche_Node_ShockResistance.label>Schockresistenz</Psyche_Node_ShockResistance.label>
+  <Psyche_Node_ShockResistance.lowLabel>Zerbrechlich</Psyche_Node_ShockResistance.lowLabel>
+  <Psyche_Node_ShockResistance.highLabel>Abgehärtet</Psyche_Node_ShockResistance.highLabel>
+  <Psyche_Node_ShockResistance.description>Wie gut diese Person Traumata übersteht. Wird von den Ansammlungsschwellen und der Gewichtung positiver Veränderungen genutzt.</Psyche_Node_ShockResistance.description>
+
+  <Psyche_Node_Repression.label>Verdrängung</Psyche_Node_Repression.label>
+  <Psyche_Node_Repression.lowLabel>Offenherzig</Psyche_Node_Repression.lowLabel>
+  <Psyche_Node_Repression.highLabel>Verdrängend</Psyche_Node_Repression.highLabel>
+  <Psyche_Node_Repression.description>Ob Gefühle herausgelassen oder hinuntergedrückt und weggesperrt werden.</Psyche_Node_Repression.description>
+
+  <Psyche_Node_FightOrFlight.label>Kampf oder Flucht</Psyche_Node_FightOrFlight.label>
+  <Psyche_Node_FightOrFlight.lowLabel>Flucht</Psyche_Node_FightOrFlight.lowLabel>
+  <Psyche_Node_FightOrFlight.highLabel>Kampf</Psyche_Node_FightOrFlight.highLabel>
+  <Psyche_Node_FightOrFlight.description>Ob diese Person bei Bedrohung kämpft oder flieht.</Psyche_Node_FightOrFlight.description>
+
+  <Psyche_Node_Rumination.label>Grübeln</Psyche_Node_Rumination.label>
+  <Psyche_Node_Rumination.lowLabel>Nach vorn gewandt</Psyche_Node_Rumination.lowLabel>
+  <Psyche_Node_Rumination.highLabel>Grüblerisch</Psyche_Node_Rumination.highLabel>
+  <Psyche_Node_Rumination.description>Ob der Geist um die Vergangenheit kreist oder nach vorne blickt.</Psyche_Node_Rumination.description>
+
+</LanguageData>

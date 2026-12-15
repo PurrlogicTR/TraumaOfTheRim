@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <Trauma_Chem_Antidepressant.label>Antidepressivum</Trauma_Chem_Antidepressant.label>
+  <Trauma_Chem_Antipsychotic.label>Antipsychotikum</Trauma_Chem_Antipsychotic.label>
+  <Trauma_Chem_Anxiolytic.label>Anxiolytikum</Trauma_Chem_Anxiolytic.label>
+  <Trauma_Chem_Sedative.label>Beruhigungsmittel</Trauma_Chem_Sedative.label>
+  <Trauma_Chem_Stabilizer.label>Stimmungsstabilisator</Trauma_Chem_Stabilizer.label>
+
+</LanguageData>

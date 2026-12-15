@@ -4,7 +4,7 @@
   <Trauma_Thought_Medicated.stages.0.label>медикаментозный покой</Trauma_Thought_Medicated.stages.0.label>
   <Trauma_Thought_Medicated.stages.0.description>Напряжение спало. Лёгкий химический покой.</Trauma_Thought_Medicated.stages.0.description>
 
-  <Trauma_Thought_OverMedicated.stages.0.label>передозированный</Trauma_Thought_OverMedicated.stages.0.label>
+  <Trauma_Thought_OverMedicated.stages.0.label>передозировка лекарств</Trauma_Thought_OverMedicated.stages.0.label>
   <Trauma_Thought_OverMedicated.stages.0.description>Слишком много таблеток, слишком часто. Туманный, потухший, вялый.</Trauma_Thought_OverMedicated.stages.0.description>
 
 </LanguageData>

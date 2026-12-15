@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+
+  <!-- Psyche Core - les 18 facettes (Phase 5 : KO). label + pôles bas/haut. -->
+
+  <!-- Ouverture -->
+  <Psyche_Facet_Imagination.label>상상력</Psyche_Facet_Imagination.label>
+  <Psyche_Facet_Imagination.lowLabel>현실적</Psyche_Facet_Imagination.lowLabel>
+  <Psyche_Facet_Imagination.highLabel>몽상가</Psyche_Facet_Imagination.highLabel>
+  <Psyche_Facet_Imagination.description>이 사람이 공상, 백일몽, 내면의 세계로 얼마나 쉽게 빠져드는지, 아니면 구체적인 지금 여기에 머무는지.</Psyche_Facet_Imagination.description>
+
+  <Psyche_Facet_Curiosity.label>호기심</Psyche_Facet_Curiosity.label>
+  <Psyche_Facet_Curiosity.lowLabel>틀에 박힌</Psyche_Facet_Curiosity.lowLabel>
+  <Psyche_Facet_Curiosity.highLabel>호기심 많은</Psyche_Facet_Curiosity.highLabel>
+  <Psyche_Facet_Curiosity.description>새롭고 낯선 것에 대한 욕구, 또는 익숙한 일상과 다져진 길에서 느끼는 편안함.</Psyche_Facet_Curiosity.description>
+
+  <Psyche_Facet_Intellect.label>지성</Psyche_Facet_Intellect.label>
+  <Psyche_Facet_Intellect.lowLabel>구체적</Psyche_Facet_Intellect.lowLabel>
+  <Psyche_Facet_Intellect.highLabel>사색적</Psyche_Facet_Intellect.highLabel>
+  <Psyche_Facet_Intellect.description>추상적인 생각과 이론에 끌리는 성향, 또는 구체적이고 실용적인 것을 선호하는 성향.</Psyche_Facet_Intellect.description>
+
+  <!-- Conscienciosité -->
+  <Psyche_Facet_Diligence.label>근면</Psyche_Facet_Diligence.label>
+  <Psyche_Facet_Diligence.lowLabel>나태한</Psyche_Facet_Diligence.lowLabel>
+  <Psyche_Facet_Diligence.highLabel>부지런한</Psyche_Facet_Diligence.highLabel>
+  <Psyche_Facet_Diligence.description>공을 들이고 노력을 끝까지 해내려는 의지, 또는 대충 넘기며 빈둥거리는 경향.</Psyche_Facet_Diligence.description>
+
+  <Psyche_Facet_Order.label>질서</Psyche_Facet_Order.label>
+  <Psyche_Facet_Order.lowLabel>덤벙대는</Psyche_Facet_Order.lowLabel>
+  <Psyche_Facet_Order.highLabel>체계적인</Psyche_Facet_Order.highLabel>
+  <Psyche_Facet_Order.description>구조, 정돈, 방법에 대한 욕구, 또는 어수선함과 즉흥을 편하게 여기는 태도.</Psyche_Facet_Order.description>
+
+  <Psyche_Facet_Integrity.label>절제력</Psyche_Facet_Integrity.label>
+  <Psyche_Facet_Integrity.lowLabel>변덕스러운</Psyche_Facet_Integrity.lowLabel>
+  <Psyche_Facet_Integrity.highLabel>규율 있는</Psyche_Facet_Integrity.highLabel>
+  <Psyche_Facet_Integrity.description>의지와 원칙의 굳건함, 또는 쉽게 흔들리는 변덕스러운 성격.</Psyche_Facet_Integrity.description>
+
+  <!-- Extraversion -->
+  <Psyche_Facet_Sociability.label>사교성</Psyche_Facet_Sociability.label>
+  <Psyche_Facet_Sociability.lowLabel>고독한</Psyche_Facet_Sociability.lowLabel>
+  <Psyche_Facet_Sociability.highLabel>사교적인</Psyche_Facet_Sociability.highLabel>
+  <Psyche_Facet_Sociability.description>함께함과 교류에 대한 갈망, 또는 혼자서도 만족하는 마음.</Psyche_Facet_Sociability.description>
+
+  <Psyche_Facet_Assertiveness.label>자기 주장</Psyche_Facet_Assertiveness.label>
+  <Psyche_Facet_Assertiveness.lowLabel>조심스러운</Psyche_Facet_Assertiveness.lowLabel>
+  <Psyche_Facet_Assertiveness.highLabel>당당한</Psyche_Facet_Assertiveness.highLabel>
+  <Psyche_Facet_Assertiveness.description>앞으로 나서서 이끌고 자리를 차지하려는 의지, 또는 물러서서 남에게 양보하는 태도.</Psyche_Facet_Assertiveness.description>
+
+  <Psyche_Facet_Enthusiasm.label>활기</Psyche_Facet_Enthusiasm.label>
+  <Psyche_Facet_Enthusiasm.lowLabel>차분한</Psyche_Facet_Enthusiasm.lowLabel>
+  <Psyche_Facet_Enthusiasm.highLabel>들뜬</Psyche_Facet_Enthusiasm.highLabel>
+  <Psyche_Facet_Enthusiasm.description>밖으로 드러나는 에너지와 열의, 또는 조용하고 차분한 태도.</Psyche_Facet_Enthusiasm.description>
+
+  <!-- Agréabilité -->
+  <Psyche_Facet_Compassion.label>연민</Psyche_Facet_Compassion.label>
+  <Psyche_Facet_Compassion.lowLabel>냉담한</Psyche_Facet_Compassion.lowLabel>
+  <Psyche_Facet_Compassion.highLabel>인정 많은</Psyche_Facet_Compassion.highLabel>
+  <Psyche_Facet_Compassion.description>타인의 고통에 대한 따뜻함과 관심, 또는 차갑고 무정한 무관심.</Psyche_Facet_Compassion.description>
+
+  <Psyche_Facet_Cooperation.label>협력</Psyche_Facet_Cooperation.label>
+  <Psyche_Facet_Cooperation.lowLabel>경쟁적인</Psyche_Facet_Cooperation.lowLabel>
+  <Psyche_Facet_Cooperation.highLabel>순응적인</Psyche_Facet_Cooperation.highLabel>
+  <Psyche_Facet_Cooperation.description>양보하고 화합을 추구하는 경향, 또는 이기려는 경쟁심.</Psyche_Facet_Cooperation.description>
+
+  <Psyche_Facet_Humility.label>겸손</Psyche_Facet_Humility.label>
+  <Psyche_Facet_Humility.lowLabel>거만한</Psyche_Facet_Humility.lowLabel>
+  <Psyche_Facet_Humility.highLabel>겸손한</Psyche_Facet_Humility.highLabel>
+  <Psyche_Facet_Humility.description>자신의 위치에 대한 겸손함, 또는 자만심과 남들보다 위에 보이고 싶은 욕구.</Psyche_Facet_Humility.description>
+
+  <!-- Névrosisme -->
+  <Psyche_Facet_Anxiety.label>불안</Psyche_Facet_Anxiety.label>
+  <Psyche_Facet_Anxiety.lowLabel>평온한</Psyche_Facet_Anxiety.lowLabel>
+  <Psyche_Facet_Anxiety.highLabel>불안한</Psyche_Facet_Anxiety.highLabel>
+  <Psyche_Facet_Anxiety.description>걱정, 두려움, 신경의 긴장에 빠지기 쉬운 성향, 또는 안정된 평온함.</Psyche_Facet_Anxiety.description>
+
+  <Psyche_Facet_Volatility.label>변덕</Psyche_Facet_Volatility.label>
+  <Psyche_Facet_Volatility.lowLabel>차분한</Psyche_Facet_Volatility.lowLabel>
+  <Psyche_Facet_Volatility.highLabel>다혈질의</Psyche_Facet_Volatility.highLabel>
+  <Psyche_Facet_Volatility.description>급한 성미와 감정의 폭발, 또는 고르고 평온한 마음가짐.</Psyche_Facet_Volatility.description>
+
+  <Psyche_Facet_Pessimism.label>비관</Psyche_Facet_Pessimism.label>
+  <Psyche_Facet_Pessimism.lowLabel>낙관적인</Psyche_Facet_Pessimism.lowLabel>
+  <Psyche_Facet_Pessimism.highLabel>비관적인</Psyche_Facet_Pessimism.highLabel>
+  <Psyche_Facet_Pessimism.description>최악을 예상하는 경향, 또는 밝고 희망찬 시각.</Psyche_Facet_Pessimism.description>
+
+  <!-- Blessure -->
+  <Psyche_Facet_Trust.label>신뢰</Psyche_Facet_Trust.label>
+  <Psyche_Facet_Trust.lowLabel>의심 많은</Psyche_Facet_Trust.lowLabel>
+  <Psyche_Facet_Trust.highLabel>잘 믿는</Psyche_Facet_Trust.highLabel>
+  <Psyche_Facet_Trust.description>타인을 믿고 경계를 늦추는 태도, 또는 늘 경계하는 조심성. 낮은 극단은 편집증입니다.</Psyche_Facet_Trust.description>
+
+  <Psyche_Facet_SelfEsteem.label>자존감</Psyche_Facet_SelfEsteem.label>
+  <Psyche_Facet_SelfEsteem.lowLabel>위축된</Psyche_Facet_SelfEsteem.lowLabel>
+  <Psyche_Facet_SelfEsteem.highLabel>자신 있는</Psyche_Facet_SelfEsteem.highLabel>
+  <Psyche_Facet_SelfEsteem.description>자신의 가치와 설 자리에 대한 감각, 또는 마음을 갉아먹는 무가치감. 낮은 극단은 자기혐오입니다.</Psyche_Facet_SelfEsteem.description>
+
+  <Psyche_Facet_Grounding.label>안정감</Psyche_Facet_Grounding.label>
+  <Psyche_Facet_Grounding.lowLabel>해리된</Psyche_Facet_Grounding.lowLabel>
+  <Psyche_Facet_Grounding.highLabel>현재에 충실한</Psyche_Facet_Grounding.highLabel>
+  <Psyche_Facet_Grounding.description>자신의 몸과 지금 이 순간에 존재하는 감각, 또는 분리된 채 떠도는 해리 상태. 낮은 극단은 해리입니다.</Psyche_Facet_Grounding.description>
+
+</LanguageData>

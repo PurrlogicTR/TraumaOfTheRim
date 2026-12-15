@@ -30,16 +30,16 @@ namespace TraumaOfTheRim
             var listing = new Listing_Standard();
             listing.Begin(inRect);
 
-            listing.Label($"Transformations durables positives : {Settings.virtueChance:P0}");
+            listing.Label("Trauma_Settings_VirtueChance".Translate(Settings.virtueChance.ToStringPercent()));
             Settings.virtueChance = listing.Slider(
                 Settings.virtueChance,
                 TraumaOutcomePolicy.MinimumPositiveChance,
                 TraumaOutcomePolicy.MaximumPositiveChance);
 
-            listing.Label($"Trauma apres avoir frole la mort: {Settings.nearDeathTraumaChance:P0}");
+            listing.Label("Trauma_Settings_NearDeathChance".Translate(Settings.nearDeathTraumaChance.ToStringPercent()));
             Settings.nearDeathTraumaChance = listing.Slider(Settings.nearDeathTraumaChance, 0f, 1f);
 
-            listing.Label($"Predisposition bipolaire a la naissance: {Settings.innateBipolarChance:P0}");
+            listing.Label("Trauma_Settings_InnateBipolarChance".Translate(Settings.innateBipolarChance.ToStringPercent()));
             Settings.innateBipolarChance = listing.Slider(Settings.innateBipolarChance, 0f, 0.2f);
 
             listing.GapLine();
@@ -54,16 +54,16 @@ namespace TraumaOfTheRim
             }
 
             listing.CheckboxLabeled(
-                "Activer la couche personnalite (la psyche evolue avec le vecu)",
+                "Trauma_Settings_EnablePersonality".Translate(),
                 ref Settings.enablePersonality,
-                "Chaque colon a une personnalite (facettes facon Big Five + une dimension de blessure psychologique) qui derive selon ce qu'il vit, module ses stats et son humeur, et s'affiche dans l'onglet Psyche. Desactive, la couche est inerte.");
+                "Trauma_Settings_EnablePersonalityDesc".Translate());
             // Bind le master-switch du Core sur ce toggle (prise d'effet immediate).
             PsycheRuntime.Enabled = Settings.enablePersonality;
 
             listing.CheckboxLabeled(
-                "Activer les crises d'automutilation (contenu mature, rare)",
+                "Trauma_Settings_EnableSelfHarm".Translate(),
                 ref Settings.enableSelfHarm,
-                "Si desactive, le palier de crise d'automutilation est neutralise : aucun colon ne se blessera. Le reste du systeme de psychiatrie reste actif.");
+                "Trauma_Settings_EnableSelfHarmDesc".Translate());
 
             listing.End();
             base.DoSettingsWindowContents(inRect);

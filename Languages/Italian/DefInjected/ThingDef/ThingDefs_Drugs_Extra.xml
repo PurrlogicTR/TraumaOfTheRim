@@ -5,4 +5,8 @@
   <Trauma_Drug_HerbalCalm.label>calmante erbale</Trauma_Drug_HerbalCalm.label>
   <Trauma_Drug_HerbalCalm.description>Un sedativo erbale rudimentale. Calma i nervi a fior di pelle e attenua i pensieri intrusivi. Economico e facile da preparare con le piante medicinali, anche se un po' brutale.</Trauma_Drug_HerbalCalm.description>
 
+  <!-- completion -->
+  <Trauma_Drug_HerbalCalm.ingestible.ingestCommandString>Prendere {0}</Trauma_Drug_HerbalCalm.ingestible.ingestCommandString>
+  <Trauma_Drug_HerbalCalm.ingestible.ingestReportString>Prende {0}.</Trauma_Drug_HerbalCalm.ingestible.ingestReportString>
+
 </LanguageData>

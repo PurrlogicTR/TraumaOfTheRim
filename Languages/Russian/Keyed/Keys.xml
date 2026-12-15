@@ -6,14 +6,14 @@
 
   <!-- Pharmacologie : libelles de l'infobulle de stats des medocs psychiatriques. -->
   <Trauma_PsychiatricAction>Психиатрическое действие</Trauma_PsychiatricAction>
-  <Trauma_PsychiatricActionDesc>Этот препарат действует на психиатрические расстройства. Его эффект зависит от того, чем страдает пациент: одни состояния он облегчает, а другие может усугубить. Смотрите каждое состояние, чтобы узнать, какие средства помогают, а какие вредят.</Trauma_PsychiatricActionDesc>
+  <Trauma_PsychiatricActionDesc>Этот препарат может облегчать подходящие психические расстройства. Неподходящее лечение не оказывает психиатрического эффекта.</Trauma_PsychiatricActionDesc>
 
   <!-- Alerte break imminent + incident crise. Cles consommees par le C# (Alert, IncidentWorker). -->
-  <Trauma_AlertBreakImminent>Скорый психический срыв</Trauma_AlertBreakImminent>
+  <Trauma_AlertBreakImminent>Скорый нервный срыв</Trauma_AlertBreakImminent>
   <Trauma_AlertBreakImminentDesc>{0} на грани срыва, вызванного травмой.</Trauma_AlertBreakImminentDesc>
   <Trauma_CrisisReason>Травма {0} с яростью всплывает наружу.</Trauma_CrisisReason>
-  <Trauma_CalmAttempt>Попытаться успокоить</Trauma_CalmAttempt>
-  <Trauma_HadTherapyLabel>прошёл сеанс терапии</Trauma_HadTherapyLabel>
+  <Trauma_CalmAttempt>Попытаться успокоить: {0}</Trauma_CalmAttempt>
+  <Trauma_HadTherapyLabel>после сеанса терапии</Trauma_HadTherapyLabel>
 
   <!-- Strings UI de l'onglet Psyche (TraumaCardUtility) -->
   <Trauma_UI_NoConditions>Нет активных психических состояний.</Trauma_UI_NoConditions>
@@ -30,7 +30,7 @@
   <!-- Lettres d'emergence d'une condition (modele causal) -->
   <Trauma_Letter_Label>Психическая травма: {0}</Trauma_Letter_Label>
   <Trauma_Letter_Text>{0} {1}. {2} пускает корни.</Trauma_Letter_Text>
-  <Trauma_Cause_NearDeath>заглянул в глаза смерти</Trauma_Cause_NearDeath>
+  <Trauma_Cause_NearDeath>оказывается на волосок от смерти</Trauma_Cause_NearDeath>
   <Trauma_Cause_Loss>не может пережить потерю близкого</Trauma_Cause_Loss>
   <Trauma_Cause_Misery>идёт ко дну после дней отчаяния</Trauma_Cause_Misery>
   <Trauma_Cause_Stress>надламывается под непрекращающимся напряжением</Trauma_Cause_Stress>
@@ -60,7 +60,7 @@
   <Trauma_Pers_Optimism_Neg>Пессимист</Trauma_Pers_Optimism_Neg>
   <Trauma_Pers_Optimism_Pos>Оптимист</Trauma_Pers_Optimism_Pos>
 
-  <Trauma_Personality_Shift>{0} изменился: {1}.</Trauma_Personality_Shift>
+  <Trauma_Personality_Shift>{0} меняется: {1}.</Trauma_Personality_Shift>
 
   <!-- Dimensions psychologiques (Module C) : tags + récap compatibilité -->
   <Trauma_Psy_Empathy>Эмпатия</Trauma_Psy_Empathy>
@@ -77,7 +77,7 @@
   <Trauma_Psy_Clash>Конфликтует с {0}</Trauma_Psy_Clash>
 
   <!-- Module D : Mad Scientist surgeon arc -->
-  <Trauma_MadScience_LetterLabel>{0} изменился</Trauma_MadScience_LetterLabel>
+  <Trauma_MadScience_LetterLabel>{0} меняется</Trauma_MadScience_LetterLabel>
   <Trauma_MadScience_LetterText>Операции оставляют свой след на {0}. Руки твёрже, а сердце холоднее.</Trauma_MadScience_LetterText>
   <Trauma_MadScience_BreakReason>{0} на миг срывается.</Trauma_MadScience_BreakReason>
   <Trauma_MadScience_Mastery>Мастерство хирурга</Trauma_MadScience_Mastery>
@@ -88,18 +88,46 @@
 
   <!-- Module D (Slice 2) : conditionnement -->
   <Trauma_Terrorized_LetterLabel>{0} в ужасе</Trauma_Terrorized_LetterLabel>
-  <Trauma_Terrorized_LetterText>{0} был сломлен затяжным ужасом. Теперь покорный, медлительный и будто не вполне здесь.</Trauma_Terrorized_LetterText>
+  <Trauma_Terrorized_LetterText>Затяжной ужас ломает {0}. Теперь остаётся лишь покорность, медлительность и отрешённость.</Trauma_Terrorized_LetterText>
 
   <!-- Psyche (Phase 5) : onglets, alerte Rimpsyche, lecture de personnalite -->
   <Trauma_Tab_Personality>Личность</Trauma_Tab_Personality>
   <Trauma_Tab_Conditions>Состояния</Trauma_Tab_Conditions>
   <Trauma_AlertRimpsyche>Две системы личности</Trauma_AlertRimpsyche>
-  <Trauma_AlertRimpsycheDesc>Rimpsyche работает одновременно со слоем личности Trauma of the Rim. Обе системы формируют ваших колонистов параллельно, из-за чего может возникать дублирование. Чтобы избежать наложения, отключите слой личности Trauma of the Rim в настройках мода.</Trauma_AlertRimpsycheDesc>
+  <Trauma_AlertRimpsycheDesc>Rimpsyche работает одновременно со слоем личности Trauma of the Rim. Обе системы формируют ваших поселенцев параллельно, из-за чего может возникать дублирование. Чтобы избежать наложения, отключите слой личности Trauma of the Rim в настройках мода.</Trauma_AlertRimpsycheDesc>
   <Psyche_UI_NotableTraits>Заметные черты</Psyche_UI_NotableTraits>
   <Psyche_UI_Balanced>уравновешенный</Psyche_UI_Balanced>
   <Psyche_UI_Int_Slight>слегка</Psyche_UI_Int_Slight>
   <Psyche_UI_Int_Moderate>довольно</Psyche_UI_Int_Moderate>
   <Psyche_UI_Int_Marked>очень</Psyche_UI_Int_Marked>
   <Psyche_UI_Int_Extreme>крайне</Psyche_UI_Int_Extreme>
+
+  <!-- completion -->
+  <Trauma_AlertSelfHarmRisk>Колонист на грани срыва</Trauma_AlertSelfHarmRisk>
+  <Trauma_AlertSelfHarmRiskDesc>Колонист в остром психологическом расстройстве и может причинить себе вред. Улучшите его настроение, отведите в безопасное место или готовьтесь вмешаться.</Trauma_AlertSelfHarmRiskDesc>
+  <Trauma_CalmFailed>Нет эффекта</Trauma_CalmFailed>
+  <Trauma_CalmSuccess>Успокоен</Trauma_CalmSuccess>
+  <Trauma_Cause_Mutilation>страдает после намеренного увечья</Trauma_Cause_Mutilation>
+  <Trauma_Cause_NeuralImplant>переживает последствия нейроимплантации</Trauma_Cause_NeuralImplant>
+  <Trauma_Letter_EntrenchedLabel>Психическое состояние: {0}</Trauma_Letter_EntrenchedLabel>
+  <Trauma_Letter_EntrenchedText>У колониста {0} состояние «{1}» стало заметным. Обычная жизнь ещё может с ним справиться, а поддержка или терапия ускорят выздоровление.</Trauma_Letter_EntrenchedText>
+  <Trauma_Letter_SevereLabel>Тяжёлый рецидив: {0}</Trauma_Letter_SevereLabel>
+  <Trauma_Letter_SevereText>Повторяющееся состояние «{1}» у колониста {0} стало тяжёлым. Если оно останется таким же сильным, может оставить стойкую черту. Социальная поддержка, терапия или стабилизация всё ещё могут этому помешать.</Trauma_Letter_SevereText>
+  <Trauma_Settings_EnablePersonality>Включить слой личности (психика меняется с опытом)</Trauma_Settings_EnablePersonality>
+  <Trauma_Settings_EnablePersonalityDesc>У каждого колониста есть личность (грани в духе «Большой пятёрки» плюс измерение психологической раны), которая меняется под влиянием пережитого, влияет на его показатели и настроение и отображается на вкладке «Психика». Если выключить, слой остаётся неактивным.</Trauma_Settings_EnablePersonalityDesc>
+  <Trauma_Settings_EnableSelfHarm>Включить кризисы самоповреждения (взрослый контент, редко)</Trauma_Settings_EnableSelfHarm>
+  <Trauma_Settings_EnableSelfHarmDesc>Если выключить, уровень кризиса самоповреждения нейтрализуется: ни один колонист не причинит себе вред. Остальная система психиатрии продолжает работать.</Trauma_Settings_EnableSelfHarmDesc>
+  <Trauma_Settings_InnateBipolarChance>Врождённая склонность к биполярному расстройству при рождении: {0}</Trauma_Settings_InnateBipolarChance>
+  <Trauma_Settings_NearDeathChance>Травма после близости к смерти: {0}</Trauma_Settings_NearDeathChance>
+  <Trauma_Settings_VirtueChance>Стойкие положительные перемены: {0}</Trauma_Settings_VirtueChance>
+  <Trauma_UI_Cause>Причина: {0}</Trauma_UI_Cause>
+  <Trauma_UI_DetailScarRisk>Это рецидив. Он может оставить стойкую черту ещё через {0} суммарных дн. на тяжёлой стадии.</Trauma_UI_DetailScarRisk>
+  <Trauma_UI_InnateCondition>Врождённая предрасположенность</Trauma_UI_InnateCondition>
+  <Trauma_UI_Recovering>Естественное выздоровление</Trauma_UI_Recovering>
+  <Trauma_UI_ScarRisk>стойкие изменения возможны через {0} тяжёлых дн.</Trauma_UI_ScarRisk>
+  <Trauma_UI_Stabilized>Стабилизировано</Trauma_UI_Stabilized>
+  <Trauma_UI_StableNoConditions>Стабильно
+Нет активных психических состояний.</Trauma_UI_StableNoConditions>
+  <Trauma_UI_SupportedBy>Поддерживается: {0}</Trauma_UI_SupportedBy>
 
 </LanguageData>

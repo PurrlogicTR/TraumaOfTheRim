@@ -4,5 +4,7 @@
   <!-- Trauma_Drug_Tranquil -->
   <Trauma_Drug_Tranquil.label>镇定剂</Trauma_Drug_Tranquil.label>
   <Trauma_Drug_Tranquil.description>一种能稳定心智的镇静药物。可减弱新近创伤的控制力，并降低其扎根的几率。</Trauma_Drug_Tranquil.description>
+  <Trauma_Drug_Tranquil.ingestible.ingestCommandString>服用 {0}</Trauma_Drug_Tranquil.ingestible.ingestCommandString>
+  <Trauma_Drug_Tranquil.ingestible.ingestReportString>正在服用 {0}。</Trauma_Drug_Tranquil.ingestible.ingestReportString>
 
 </LanguageData>

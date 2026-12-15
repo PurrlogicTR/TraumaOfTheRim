@@ -23,11 +23,16 @@ namespace TraumaOfTheRim
         private static readonly Color BarHigh = new Color(0.72f, 0.32f, 0.27f);
         private static readonly Color Helps = new Color(0.55f, 0.82f, 0.45f);
 
+        // Reutilisee a chaque frame (UI mono-thread) : pas de liste allouee par dessin.
+        private static readonly List<Hediff> tmpConditions = new List<Hediff>();
+
         public static void Draw(Rect rect, Pawn pawn, ref Vector2 scrollPos)
         {
-            List<Hediff> conditions = pawn.health.hediffSet.hediffs
-                .Where(h => h.def.HasModExtension<ConditionExtension>())
-                .ToList();
+            List<Hediff> conditions = tmpConditions;
+            conditions.Clear();
+            List<Hediff> hediffs = pawn.health.hediffSet.hediffs;
+            for (int i = 0; i < hediffs.Count; i++)
+                if (hediffs[i].def.HasModExtension<ConditionExtension>()) conditions.Add(hediffs[i]);
 
             if (conditions.Count == 0)
             {
@@ -154,10 +159,19 @@ namespace TraumaOfTheRim
         private static Color StageColor(Hediff hediff) =>
             hediff.CurStageIndex >= 2 ? BarHigh : (hediff.CurStageIndex == 1 ? BarMid : BarLow);
 
+        // Noms des produits par liste de condition : les Defs ne changent pas en partie, la
+        // jointure est faite une fois au lieu d'un LINQ + Join par carte a chaque frame.
+        private static readonly Dictionary<List<ChemicalDef>, string> chemNamesByList =
+            new Dictionary<List<ChemicalDef>, string>();
+
         private static float DrawChemLine(float x, float y, float width, string prefix, List<ChemicalDef> chems, Color color)
         {
             if (chems == null || chems.Count == 0) return y;
-            string names = string.Join(", ", chems.Where(c => c != null).Select(c => c.label).ToArray());
+            if (!chemNamesByList.TryGetValue(chems, out string names))
+            {
+                names = string.Join(", ", chems.Where(c => c != null).Select(c => c.label).ToArray());
+                chemNamesByList[chems] = names;
+            }
             if (names.NullOrEmpty()) return y;
 
             Color old = GUI.color;

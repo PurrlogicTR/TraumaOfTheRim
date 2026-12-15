@@ -3,7 +3,7 @@
 
   <!-- 1. PTSD / Trauma de combat -->
   <Trauma_PTSD.label>боевая травма</Trauma_PTSD.label>
-  <Trauma_PTSD.description>Глубокая и стойкая рана, оставленная выживанием в том, чего пережить было нельзя. Разум по-прежнему настороже перед угрозой, которая давно миновала. Внезапные воспоминания, гипербдительность, тело, которое отказывается сдаться.</Trauma_PTSD.description>
+  <Trauma_PTSD.description>Глубокая и стойкая рана, оставленная выживанием в том, чего пережить было нельзя. Разум по-прежнему настороже перед угрозой, которая давно миновала. Внезапные воспоминания, гипербдительность и тело, которое не может выйти из состояния тревоги.</Trauma_PTSD.description>
   <Trauma_PTSD.stages.0.label>недавняя</Trauma_PTSD.stages.0.label>
   <Trauma_PTSD.stages.1.label>укоренившаяся</Trauma_PTSD.stages.1.label>
   <Trauma_PTSD.stages.2.label>тяжёлая</Trauma_PTSD.stages.2.label>

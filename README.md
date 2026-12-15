@@ -71,7 +71,7 @@ About/         mod metadata
 1.7/Assemblies/  compiled DLL for RimWorld 1.7
 Build/         1.6 project and the 1.7 build script
 Defs/          all XML definitions
-Languages/     English keys + French DefInjected
+Languages/     English keys + DefInjected, 12 languages
 Patches/       Harmony XML patches (PatchOperations)
 Source/        C# source + .csproj
 Tests/         unit tests

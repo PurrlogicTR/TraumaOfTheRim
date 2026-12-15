@@ -5,4 +5,8 @@
   <Trauma_Drug_HerbalCalm.label>ziołowy środek uspokajający</Trauma_Drug_HerbalCalm.label>
   <Trauma_Drug_HerbalCalm.description>Prymitywny ziołowy środek uspokajający. Koi rozdygotane nerwy i tłumi natrętne myśli. Tani i łatwy do przyrządzenia z ziół leczniczych, choć nieco brutalny.</Trauma_Drug_HerbalCalm.description>
 
+  <!-- completion -->
+  <Trauma_Drug_HerbalCalm.ingestible.ingestCommandString>Zażyj: {0}</Trauma_Drug_HerbalCalm.ingestible.ingestCommandString>
+  <Trauma_Drug_HerbalCalm.ingestible.ingestReportString>Zażywa: {0}.</Trauma_Drug_HerbalCalm.ingestible.ingestReportString>
+
 </LanguageData>
