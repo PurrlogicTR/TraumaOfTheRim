@@ -2,14 +2,9 @@
 <Defs>
 
   <!--
-    Phase 3 - largeur comportementale (effets de stat data-driven).
-    Chaque PsycheEffectDef mappe un node (-1..+1) vers un facteur (mode Factor) ou un
-    offset (mode Offset) d'un StatDef vanilla. Le StatPart generique est injecte
-    automatiquement sur le stat cible (PsycheStatBridge) : zero patch XML par stat.
-
-    Convention de tuning : effets MODESTES (la perso colore, ne domine pas). Facteurs
-    ~0.85..1.15, offsets ~0.03..0.05. La courbe est lineaire entre les deux poles ;
-    a node 0 => neutre (facteur 1 / offset 0). StatDef et node verifies existants.
+    Each effect maps a node (-1..+1) to a factor or an offset of a vanilla StatDef,
+    injected on the target stat by PsycheStatBridge. Effects stay modest: factors
+    0.85..1.15, offsets 0.03..0.05. Node 0 is neutral.
   -->
 
   <!-- Travail : l'application paie. -->

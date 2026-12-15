@@ -2,17 +2,9 @@
 <Defs>
 
   <!--
-    Phase 3 - multiplicateur d'humeur thought-par-thought.
-    Chaque PsycheThoughtTagDef tag un ThoughtDef vanilla avec un node + une courbe :
-    le multiplicateur applique au mood de cette pensee, PAR PION, selon la valeur du
-    node. Lu par le Postfix sur ThoughtHandler.MoodOffsetOfGroup.
-
-    La courbe mappe node (-1..+1) -> multiplicateur. Sur une humeur NEGATIVE, mult > 1
-    rend la pensee PLUS douloureuse, mult < 1 l'amortit. A node 0 => 1 (neutre).
-
-    Deuil / horreur -> module par Compassion (le compatissant encaisse, le brutal hausse
-    les epaules). Rejet / insulte -> module par EstimeDeSoi (le brise s'effondre, l'assure
-    relativise). ThoughtDef et node verifies existants dans le Core RimWorld 1.6.
+    Each tag gives a vanilla ThoughtDef a node and a curve (node -1..+1 -> multiplier) that
+    scales that thought's mood per pawn. On a negative mood, a multiplier above 1 hurts more.
+    Node 0 is neutral.
   -->
 
   <!-- Deuil et mort : la compassion amplifie. -->

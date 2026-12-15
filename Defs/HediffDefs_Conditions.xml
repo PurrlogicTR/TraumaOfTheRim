@@ -2,34 +2,18 @@
 <Defs>
 
   <!--
-    Les 12 conditions mentales du systeme de psychiatrie (Module 1, contenu).
-    Chaque condition partage le pattern commun etabli par Trauma_Acute :
-      - hediffClass HediffWithComps, isBad true, 3 stages (fresh / entrenched / severe)
-        cales sur minSeverity 0 / 0.4 / 0.8.
-      - HediffComp_Trauma (recuperation, soutien, recidive, transformation durable).
-      - HediffCompProperties_SeverityPerDay neutralise : la recuperation vit dans le comp.
-      - mentalStateGivers sur les stages hauts (breaks thematiques).
-      - statOffsets MentalBreakThreshold positif modere quand la condition fragilise.
-      - ConditionExtension (modExtensions) : classification, cristallisation, pharmaco.
-    Le malus de MORAL vit dans ThoughtDefs_Conditions.xml (un thought par condition,
-    aligne par index sur les 3 stages).
-    Valeurs = points de depart, a equilibrer en jeu.
-    Mapping cristallisation (cote negatif) :
-      PTSD, CombatShock          -> Trauma_Shellshocked
-      Depression, SurvivorGuilt,
-        Dissociation             -> Trauma_Hollowed
-      Paranoia, Bipolar, Fervor,
-        VoidTerror               -> Trauma_Volatile
-      Anxiety, Panic, Nightmares -> Trauma_Disposition (degree -1)
-    Cote positif : toujours Trauma_Disposition degree +1 ("Steeled").
+    The 12 conditions share one pattern: 3 stages (minSeverity 0 / 0.4 / 0.8), HediffComp_Trauma for
+    recovery, support, recurrence and lasting transformation, and a ConditionExtension. The mood
+    penalty lives in ThoughtDefs_Conditions.xml, one thought per condition, aligned on the 3 stages.
+    Lasting trait on the negative side:
+      PTSD, CombatShock                       -> Trauma_Shellshocked
+      Depression, SurvivorGuilt, Dissociation -> Trauma_Hollowed
+      Paranoia, Bipolar, Fervor, VoidTerror   -> Trauma_Volatile
+      Anxiety, Panic, Nightmares              -> Trauma_Disposition (degree -1)
+    Positive side: always Trauma_Disposition degree +1.
   -->
 
-  <!-- ============================================================= -->
-  <!-- 1. PTSD / Combat trauma                                       -->
-  <!-- Aggravation lente, s'installe. Hypervigilance, flashbacks.    -->
-  <!-- Cristallise en Trauma_Shellshocked.                           -->
-  <!-- Pharmaco : + anxiolytique, + antidepresseur ; - stimulants, - alcool. -->
-  <!-- ============================================================= -->
+  <!-- 1. PTSD / Combat trauma -->
   <HediffDef>
     <defName>Trauma_PTSD</defName>
     <label>combat trauma</label>
@@ -106,12 +90,7 @@
     </stages>
   </HediffDef>
 
-  <!-- ============================================================= -->
-  <!-- 2. Major depression                                           -->
-  <!-- Aggravation moyenne, insidieuse. Le coeur du "pourrit si ignore". -->
-  <!-- Risque suicidaire le plus eleve. Cristallise en Trauma_Hollowed. -->
-  <!-- Pharmaco : + antidepresseur ; - sedatif seul, - drogues dures. -->
-  <!-- ============================================================= -->
+  <!-- 2. Major depression -->
   <HediffDef>
     <defName>Trauma_Depression</defName>
     <label>major depression</label>
@@ -198,12 +177,7 @@
     </stages>
   </HediffDef>
 
-  <!-- ============================================================= -->
-  <!-- 3. Generalized anxiety                                        -->
-  <!-- Aggravation moyenne, fluctuante. Bruit de fond permanent.     -->
-  <!-- Cristallise en Trauma_Disposition degree -1 ("shaken").       -->
-  <!-- Pharmaco : + anxiolytique, + antidepresseur ; - stimulants.   -->
-  <!-- ============================================================= -->
+  <!-- 3. Generalized anxiety -->
   <HediffDef>
     <defName>Trauma_Anxiety</defName>
     <label>generalized anxiety</label>
@@ -280,12 +254,7 @@
     </stages>
   </HediffDef>
 
-  <!-- ============================================================= -->
-  <!-- 4. Panic disorder                                             -->
-  <!-- Aggravation rapide par pics, tres fluctuant. Break = fuite.   -->
-  <!-- Cristallise en Trauma_Disposition degree -1.                  -->
-  <!-- Pharmaco : + anxiolytique ; - stimulants.                     -->
-  <!-- ============================================================= -->
+  <!-- 4. Panic disorder -->
   <HediffDef>
     <defName>Trauma_Panic</defName>
     <label>panic disorder</label>
@@ -359,12 +328,7 @@
     </stages>
   </HediffDef>
 
-  <!-- ============================================================= -->
-  <!-- 5. Paranoia                                                   -->
-  <!-- Aggravation moyenne. Penalite sociale marquee (thought social). -->
-  <!-- Cristallise en Trauma_Volatile.                               -->
-  <!-- Pharmaco : + antipsychotique ; - stimulants/drogues dures, - alcool. -->
-  <!-- ============================================================= -->
+  <!-- 5. Paranoia -->
   <HediffDef>
     <defName>Trauma_Paranoia</defName>
     <label>paranoia</label>
@@ -443,12 +407,7 @@
     </stages>
   </HediffDef>
 
-  <!-- ============================================================= -->
-  <!-- 6. Bipolar disorder (version simplifiee axe depressif)        -->
-  <!-- Pas de cycle C# : axe depressif data-only + breaks de binge   -->
-  <!-- pour evoquer la phase haute impulsive. Cristallise Trauma_Volatile. -->
-  <!-- Pharmaco : + stabilisateur ; - antidepresseur seul, - stimulants. -->
-  <!-- ============================================================= -->
+  <!-- 6. Bipolar disorder (version simplifiee axe depressif) -->
   <HediffDef>
     <defName>Trauma_Bipolar</defName>
     <label>bipolar disorder</label>
@@ -525,11 +484,7 @@
     </stages>
   </HediffDef>
 
-  <!-- ============================================================= -->
-  <!-- 7. Dissociative episodes                                      -->
-  <!-- Aggravation lente. Moral faible direct mais stats reduites.   -->
-  <!-- Peu sensible aux medocs (la therapie est le levier). Cristallise Trauma_Hollowed. -->
-  <!-- ============================================================= -->
+  <!-- 7. Dissociative episodes -->
   <HediffDef>
     <defName>Trauma_Dissociation</defName>
     <label>dissociative episodes</label>
@@ -615,12 +570,7 @@
     </stages>
   </HediffDef>
 
-  <!-- ============================================================= -->
-  <!-- 8. Chronic nightmares                                         -->
-  <!-- Aggravation moyenne, entretenue par le manque de repos.       -->
-  <!-- Boucle sommeil/moral. Cristallise Trauma_Disposition degree -1. -->
-  <!-- Pharmaco : + sedatif, + anxiolytique ; - stimulants.          -->
-  <!-- ============================================================= -->
+  <!-- 8. Chronic nightmares -->
   <HediffDef>
     <defName>Trauma_Nightmares</defName>
     <label>chronic nightmares</label>
@@ -699,12 +649,7 @@
     </stages>
   </HediffDef>
 
-  <!-- ============================================================= -->
-  <!-- 9. Combat shock (aigu, post-bataille)                         -->
-  <!-- DECAY naturel : severityPerDay NEGATIF (guerit seul sauf rechute). -->
-  <!-- Cristallise Trauma_Shellshocked (si repete).                  -->
-  <!-- Pharmaco : + sedatif, + anxiolytique ; - stimulants.          -->
-  <!-- ============================================================= -->
+  <!-- 9. Combat shock (aigu, post-bataille) -->
   <HediffDef>
     <defName>Trauma_CombatShock</defName>
     <label>combat shock</label>
@@ -786,12 +731,7 @@
     </stages>
   </HediffDef>
 
-  <!-- ============================================================= -->
-  <!-- 10. Void terror (fantaisie, flavor Anomaly/espace)            -->
-  <!-- Aggravation rapide sous exposition. Resiste a la pharmaco classique. -->
-  <!-- Cristallise Trauma_Volatile.                                  -->
-  <!-- Pharmaco : + antipsychotique ; - drogues dures.               -->
-  <!-- ============================================================= -->
+  <!-- 10. Void terror (fantaisie, flavor Anomaly/espace) -->
   <HediffDef>
     <defName>Trauma_VoidTerror</defName>
     <label>void terror</label>
@@ -870,12 +810,7 @@
     </stages>
   </HediffDef>
 
-  <!-- ============================================================= -->
-  <!-- 11. Survivor's guilt                                          -->
-  <!-- Aggravation lente, s'allege avec le temps et le lien social.  -->
-  <!-- Proche depression mais ancre dans la culpabilite. Cristallise Trauma_Hollowed. -->
-  <!-- Pharmaco : + antidepresseur ; - sedatif seul.                 -->
-  <!-- ============================================================= -->
+  <!-- 11. Survivor's guilt -->
   <HediffDef>
     <defName>Trauma_SurvivorGuilt</defName>
     <label>survivor's guilt</label>
@@ -955,13 +890,7 @@
     </stages>
   </HediffDef>
 
-  <!-- ============================================================= -->
-  <!-- 12. Destructive fervor (fantaisie, flavor culte/ideologie)    -->
-  <!-- ATYPIQUE : moral faible/positif (thought), breaks agressifs   -->
-  <!-- frequents via mentalStateGivers (independants du moral).      -->
-  <!-- Cristallise Trauma_Volatile.                                  -->
-  <!-- Pharmaco : + antipsychotique, + sedatif ; - stimulants.       -->
-  <!-- ============================================================= -->
+  <!-- 12. Destructive fervor (fantaisie, flavor culte/ideologie) -->
   <HediffDef>
     <defName>Trauma_Fervor</defName>
     <label>destructive fervor</label>

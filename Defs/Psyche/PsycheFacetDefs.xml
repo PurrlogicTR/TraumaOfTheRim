@@ -2,24 +2,12 @@
 <Defs>
 
   <!--
-    Psyche Core - couche 1 : les 18 facettes (unite de stockage atomique, -1..+1)
-    regroupees en 6 dimensions x 3, et les 6 PsycheDimensionDef.
-
-    Schema (cf. Source/Psyche/Defs/PsycheFacetDef.cs / PsycheDimensionDef.cs) :
-      - PsycheFacetDef : defName, label, description, dimension (cross-ref),
-        lowLabel (pole -1), highLabel (pole +1). storageIndex est [Unsaved], NON
-        ecrit en XML : la database l'assigne au chargement par ordre d'enregistrement.
-      - PsycheDimensionDef : defName, label, description, facets (liste de cross-refs),
-        seedSigma (defaut 0.30). La database croise les deux sens : on declare
-        l'appartenance ici (<facets>) ET via <dimension> sur chaque facette.
-
-    Convention defName : Psyche_Facet_<EnglishName>, Psyche_Dimension_<English>.
-    Labels en anglais ; la FR passera par DefInjected en phase ulterieure.
+    The 18 facets (atomic storage unit, -1..+1) grouped in 6 dimensions of 3.
+    A facet names its dimension and the dimension lists its facets; the database
+    assigns storageIndex at load, so it never appears in XML.
   -->
 
-  <!-- ============================================================ -->
-  <!-- DIMENSION 1 : Ouverture / Openness                           -->
-  <!-- ============================================================ -->
+  <!-- DIMENSION 1 : Ouverture / Openness -->
 
   <Psyche.PsycheFacetDef>
     <defName>Psyche_Facet_Imagination</defName>
@@ -60,9 +48,7 @@
     </facets>
   </Psyche.PsycheDimensionDef>
 
-  <!-- ============================================================ -->
-  <!-- DIMENSION 2 : Conscienciosite / Conscientiousness            -->
-  <!-- ============================================================ -->
+  <!-- DIMENSION 2 : Conscienciosite / Conscientiousness -->
 
   <Psyche.PsycheFacetDef>
     <defName>Psyche_Facet_Diligence</defName>
@@ -103,9 +89,7 @@
     </facets>
   </Psyche.PsycheDimensionDef>
 
-  <!-- ============================================================ -->
-  <!-- DIMENSION 3 : Extraversion                                   -->
-  <!-- ============================================================ -->
+  <!-- DIMENSION 3 : Extraversion -->
 
   <Psyche.PsycheFacetDef>
     <defName>Psyche_Facet_Sociability</defName>
@@ -146,9 +130,7 @@
     </facets>
   </Psyche.PsycheDimensionDef>
 
-  <!-- ============================================================ -->
-  <!-- DIMENSION 4 : Agreabilite / Agreeableness                    -->
-  <!-- ============================================================ -->
+  <!-- DIMENSION 4 : Agreabilite / Agreeableness -->
 
   <Psyche.PsycheFacetDef>
     <defName>Psyche_Facet_Compassion</defName>
@@ -189,9 +171,7 @@
     </facets>
   </Psyche.PsycheDimensionDef>
 
-  <!-- ============================================================ -->
-  <!-- DIMENSION 5 : Nevrosisme / Neuroticism                       -->
-  <!-- ============================================================ -->
+  <!-- DIMENSION 5 : Nevrosisme / Neuroticism -->
 
   <Psyche.PsycheFacetDef>
     <defName>Psyche_Facet_Anxiety</defName>
@@ -232,9 +212,7 @@
     </facets>
   </Psyche.PsycheDimensionDef>
 
-  <!-- ============================================================ -->
-  <!-- DIMENSION 6 : Blessure / Wound (NOTRE dimension, l'edge)     -->
-  <!-- ============================================================ -->
+  <!-- DIMENSION 6 : Blessure / Wound (NOTRE dimension, l'edge) -->
 
   <Psyche.PsycheFacetDef>
     <defName>Psyche_Facet_Trust</defName>

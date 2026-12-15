@@ -2,26 +2,9 @@
 <Defs>
 
   <!--
-    Psyche Core - couche 2 : les 35 nodes. Un node = melange pondere de facettes,
-    resolu en -1..+1 par Clamp(somme(facetValue * weight), -1, 1) (cf.
-    PsycheNodeDef.ResolveRaw). C'est la couche que TOUT le contenu lit.
-
-    Schema (Source/Psyche/Defs/PsycheNodeDef.cs + FacetWeight.cs) :
-      <weights> est une List<FacetWeight> ; chaque <li> = <facet> (cross-ref
-      PsycheFacetDef defName) + <weight> (float ; un poids negatif inverse le pole
-      de la facette). storageIndex est [Unsaved], assigne au chargement.
-
-    Convention de tuning : la somme des |poids| d'un node vaut ~1.0 (le Core
-    avertit sinon, non fatal). Facette dominante ~0.4-0.6, le reste partage entre
-    les facettes de soutien. Les poids ci-dessous suivent la colonne "facettes
-    principales" du PLAN section 4.2 (un signe moins => poids negatif).
-
-    Mapping facette PLAN -> defName : Application=Diligence, Assurance=Assertiveness,
-    Entrain=Enthusiasm, Confiance=Trust, EstimeDeSoi=SelfEsteem, Ancrage=Grounding.
-
-    Nodes marques (trauma propres au mod, l'edge) : Distrust, SelfWorth, Detachment,
-    GuiltProneness, ShockVulnerability, ShockResistance, Repression, FightOrFlight,
-    Rumination.
+    The 35 nodes. A node is a weighted mix of facets, resolved to -1..+1 with
+    Clamp(sum(facetValue * weight), -1, 1); a negative weight inverts the facet's pole.
+    The sum of |weights| of a node should be about 1.0 (the core warns otherwise).
   -->
 
   <!-- 1. Bavardage : Sociabilite, Entrain -->
