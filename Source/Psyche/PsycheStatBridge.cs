@@ -34,7 +34,6 @@ namespace Psyche
                 list.Add(e);
             }
 
-            int injected = 0;
             foreach (KeyValuePair<StatDef, List<PsycheEffectDef>> kvp in byStat)
             {
                 StatDef stat = kvp.Key;
@@ -49,9 +48,7 @@ namespace Psyche
                 // present sur le meme stat ne serait plus honoree (finding review, audit).
                 List<StatPart> partsCopy = stat.parts.ToList();
                 stat.parts.SortBy(x => 0f - x.priority, x => partsCopy.IndexOf(x));
-                injected++;
             }
-            if (injected > 0) Log.Message("[Psyche] Injected stat effects into " + injected + " stats.");
         }
 
         private static bool HasPsychePart(StatDef stat)

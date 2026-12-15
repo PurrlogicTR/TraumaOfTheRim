@@ -21,7 +21,6 @@ namespace Psyche
 
         public static void Inject()
         {
-            int injected = 0;
             foreach (ThingDef def in DefDatabase<ThingDef>.AllDefsListForReading)
             {
                 if (def.race == null) continue;
@@ -35,11 +34,6 @@ namespace Psyche
 
                 def.comps.Add(new CompProperties_Psyche());
                 PsycheCache.TrackedRaceHashes.Add(def.shortHash);
-                injected++;
-            }
-            if (injected > 0)
-            {
-                Log.Message("[Psyche] Injected CompPsyche into " + injected + " races.");
             }
         }
 
