@@ -1,24 +1,16 @@
 <?xml version="1.0" encoding="utf-8"?>
 <ModMetaData>
-  <!-- Nom affiche dans la liste des mods -->
   <name>Trauma of the Rim</name>
 
-  <!-- Auteur(s). Plusieurs: separer par des virgules -->
   <author>Fandeline</author>
 
-  <!-- Identifiant unique GLOBAL, en minuscules, format author.modname.
-       Ne jamais changer apres publication: tout le monde reference ce packageId.
-       Doit correspondre a l'id Harmony et au RootNamespace du projet C#. -->
   <packageId>fandeline.traumaoftherim</packageId>
 
-  <!-- Versions majeures du jeu supportees. 1.6 = RimWorld 1.6 / Odyssey, 1.7 = moteur Waylith.
-       Chaque version a sa DLL (cf. LoadFolders.xml). -->
   <supportedVersions>
     <li>1.6</li>
     <li>1.7</li>
   </supportedVersions>
 
-  <!-- Description affichee dans le jeu et sur le Workshop. Le HTML basique passe. -->
   <description>A causal mental-health layer for your colonists, Darkest Dungeon style.
 
 A colonist who lives through something terrible can develop one of 12 mental conditions, each triggered by a coherent cause rather than at random. Most recover naturally as normal life resumes, and a positive interaction with someone close can help. Only a recurrent condition that remains severe for several days can leave a lasting trait, with positive transformations more common than afflictions.
@@ -40,18 +32,8 @@ Built purely on vanilla, fully additive, with broad compatibility with pawn mods
     </li>
   </modDependencies>
 
-  <!-- Ordre de chargement. Harmony doit charger AVANT ton mod. -->
   <loadAfter>
     <li>brrainz.harmony</li>
   </loadAfter>
 
-  <!--
-  <loadBefore>
-    <li>some.other.mod</li>
-  </loadBefore>
-
-  <incompatibleWith>
-    <li>conflicting.mod</li>
-  </incompatibleWith>
-  -->
 </ModMetaData>

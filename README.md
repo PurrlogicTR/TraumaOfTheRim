@@ -26,6 +26,10 @@ it, and build addons on top.
 Everything is available from the start. There is no research tree (this is a
 core/systems mod, not gated content).
 
+## Languages
+
+English, French, German, Spanish, Russian, Italian, Polish, Brazilian Portuguese, Turkish, Chinese, Japanese, Korean.
+
 ## Requirements
 
 - RimWorld 1.6 or 1.7
@@ -54,6 +58,7 @@ Useful to know before patching or writing an addon:
 
 - New operations: define a `RecipeDef` with `ParentName="Trauma_SurgeryBase"`
   and your own worker class, or reuse the existing ones.
+- The personality engine has its own API, see [docs/PSYCHE_API.md](docs/PSYCHE_API.md).
 - New conditions: a `HediffDef` carrying `HediffComp_Trauma` plus a
   `ConditionExtension` describing its cause family, medication affinity, and
   which lasting trait a severe recurrence can become.
@@ -70,12 +75,14 @@ About/         mod metadata
 1.6/Assemblies/  compiled DLL for RimWorld 1.6 (committed so the mod runs without building)
 1.7/Assemblies/  compiled DLL for RimWorld 1.7
 Build/         1.6 project and the 1.7 build script
+docs/          Psyche API for addon authors
 Defs/          all XML definitions
 Languages/     English keys + DefInjected, 12 languages
 Patches/       Harmony XML patches (PatchOperations)
 Source/        C# source + .csproj
 Tests/         unit tests
 Textures/      icons
+Workshop/      Steam Workshop page text and images (not loaded by the game)
 ```
 
 ## Building from source
@@ -97,6 +104,13 @@ dotnet build Build/1.6/TraumaOfTheRim.csproj -c Release
 
 That project references `Krafs.Rimworld.Ref` and `Lib.Harmony` through NuGet.
 Close the game first, it locks the DLL while running.
+
+Tests: `dotnet test Tests/TraumaOfTheRim.Tests.csproj`. They run on net472 against a 1.6 `Managed`
+folder (`-p:RimWorldManaged=...`).
+
+## Publishing
+
+`powershell -File Build/make-release.ps1` copies only what the game loads (About, Defs, Patches, Languages, Textures, both DLL folders, LoadFolders.xml, LICENSE) to `../_release/TraumaOfTheRim`. Upload that folder to the Workshop, not the repository.
 
 ## License
 
