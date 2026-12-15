@@ -1,0 +1,7 @@
+{
+  "bar-details":      { "page": "bar", "query": "word=DETAILS&stamp=RimWorld+1.6+%26+1.7" },
+  "bar-contents":     { "page": "bar", "query": "word=CONTENTS&stamp=8+plates" },
+  "bar-known-issues": { "page": "bar", "query": "word=KNOWN+ISSUES&stamp=GitHub+issues" },
+  "bar-faq":          { "page": "bar", "query": "word=FAQ&stamp=Short+answers" },
+  "bar-credits":      { "page": "bar", "query": "word=CREDITS&stamp=MIT+license" }
+}

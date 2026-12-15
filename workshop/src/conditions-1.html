@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Trauma of the Rim: Conditions 1, shocks</title>
+<link rel="stylesheet" href="style.css">
+<script src="data.js"></script>
+<script src="defs.js"></script>
+<script src="plate.js"></script>
+</head>
+<body>
+<script>
+  // Stages, moods and break chances are read from Defs/HediffDefs_Conditions.xml and Defs/ThoughtDefs_Conditions.xml.
+  // Causes come from Source/HarmonyPatches/TraumaTriggers.cs (15% per downing, setting nearDeathTraumaChance).
+  (async () => {
+    const C = await TTRDefs.conditions();
+    const P = TTRPlate;
+    await P.build({
+      kicker: "Trauma of the Rim · Conditions 1 of 2",
+      title: "Shocks",
+      sub: "Six conditions that come from being downed: a 15% chance per downing (a setting), then one is picked by weight.",
+      stamp: ["Cause:", "being downed"],
+      blocks: [
+        P.cond(C, "Trauma_PTSD", "Trauma_PTSD", "No. 1", "Shock · weight 1.0",
+          "The most common pick."),
+        P.cond(C, "Trauma_CombatShock", "Trauma_CombatShock", "No. 2", "Shock · weight 1.0",
+          "As common as combat trauma. It starts higher, at 25% severity."),
+        P.cond(C, "Trauma_Panic", "Trauma_Panic", "No. 3", "Shock · weight 0.6",
+          null),
+        P.cond(C, "Trauma_Nightmares", "Trauma_Nightmares", "No. 4", "Shock · weight 0.5",
+          "Poor sleep: rest drains faster."),
+        P.cond(C, "Trauma_VoidTerror", "Trauma_VoidTerror", "No. 5", "Shock · weight 0.4",
+          null),
+        P.cond(C, "Trauma_Fervor", "Trauma_Fervor", "No. 6", "Shock · weight 0.15 (rare)",
+          "The only condition that adds mood at its later stages, while the break risks grow."),
+      ],
+      foot: ["Reading the stages.", "Break threshold: where mental breaks begin (+4% = 4 points sooner). “Every ~14 days”: the average time between breaks."],
+    });
+  })().catch(e => { window.__error = String(e); });
+</script>
+</body>
+</html>

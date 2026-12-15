@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Trauma of the Rim: How it works</title>
+<link rel="stylesheet" href="style.css">
+<script src="data.js"></script>
+<script src="defs.js"></script>
+<script src="plate.js"></script>
+</head>
+<body>
+<script>
+  // Figures: Source/Core/TraumaRecoveryPolicy.cs (0.04 a day, 0.15 shock, 0.40 recurrence, 4 days), Source/Core/TraumaScarPolicy.cs (6 days),
+  // Source/Core/TraumaOutcomePolicy.cs (2/3 to 90%), Source/GameComponent_TraumaWatcher.cs (gauges, 8-day immunity, 0.25 factor),
+  // Source/HarmonyPatches/TraumaTriggers.cs (adult, flesh and blood colonists), Source/Comps/HediffComp_Trauma.cs (35% dissociation),
+  // Defs/TraitDefs_Trauma.xml and TraitDefs_Conditions.xml (traits), Source/Settings.cs (15%, 2%).
+  (async () => {
+    const P = TTRPlate;
+    await P.build({
+      kicker: "Trauma of the Rim · The system",
+      title: "How it works",
+      titleSize: 64,
+      sub: "How a condition starts, how it fades, and when it turns into a permanent trait.",
+      blocks: [
+        { type: "section", title: "Four ways in",
+          lead: "A condition has three stages: fresh from 0%, entrenched from 40%, severe from 80% severity. A new one starts at about 15%.",
+          items: [
+            { k: "Shock", v: "Being downed gives a <b>15%</b> chance (a setting) of one shock condition, picked by weight.", glyphs: ["ptsd", "shock", "panic", "nightmares", "void", "fervor"] },
+            { k: "Loss", v: "When someone with a strong bond dies, each bonded colonist has a <b>10%</b> chance of survivor’s guilt.", glyphs: ["guilt"] },
+            { k: "Wear", v: "Three gauges count days of pressure: <b>misery</b> (mood under 30%, 8 days), <b>stress</b> (rest or food under 28%, 6 days), <b>social</b> (two relations at −50 or worse, and more enemies than friends, 12 days).", glyphs: ["depression", "anxiety", "paranoia"] },
+            { k: "Inborn", v: "<b>2%</b> of colonists have bipolar disorder from generation or recruitment (a setting).", glyphs: ["bipolar"] },
+          ] },
+        { type: "section", title: "How it fades",
+          items: [
+            { k: "By itself", v: "<b>0.04</b> severity a day: a fresh condition (15%) is gone in under 4 days, an entrenched one (40%) in 10, a severe one (80%) in 20." },
+            { k: "With help", v: "A friendly talk with someone at opinion +20 or more, if it raises their opinion, doubles recovery for a day (once a day). A therapy session gives 4 days of it." },
+            { k: "Again", v: "A new shock of the same family adds <b>0.15</b> severity (0.075 under tranquil) instead of a second condition." },
+          ] },
+        { type: "section", title: "When it turns permanent",
+          items: [
+            { k: "The rule", v: "A first episode never leaves a trait. A repeat of the same family restarts at <b>40%</b>." },
+            { k: "Six days", v: "<b>6 days</b> at severe in total, with no tranquil active, end the condition and leave a trait: steeled about two times in three (setting: 67% to 90%), otherwise a negative one." },
+            { k: "Spiral", v: "A severe combat trauma, combat shock, nightmares or void terror has a 35% chance to become dissociative episodes instead." },
+          ],
+          table: { cols: "1.15fr 1fr 0.8fr 1.5fr", rows: [
+            ["Trait", "Break threshold", "Social", "Also"],
+            ["<b>Steeled</b>", "−12%", "+5%", "A burst of creativity once"],
+            ["<b>Shaken</b>", "+12%", "−5%", "Psychic sensitivity ×1.05"],
+            ["<b>Shell-shocked</b>", "+10%", "−6%", "Psychic sensitivity ×1.05"],
+            ["<b>Hollowed</b>", "+8%", "–", "Work speed −8%"],
+            ["<b>Volatile</b>", "+15%", "−10%", "Psychic sensitivity ×1.08"],
+          ] } },
+        { type: "section", title: "The limits",
+          items: [
+            { k: "One at a time", v: "A colonist carries one acquired condition. New shocks feed it. An inborn one can sit beside it." },
+            { k: "Rest period", v: "8 days of immunity to a condition after it is healed. While one is active, the gauges fill at a quarter of the speed." },
+            { k: "Who", v: "Adult, flesh-and-blood colonists. Prisoners, children and androids are left out." },
+            { k: "Seen in", v: "The <b>psychic stability</b> need falls as pressure builds. 100% is calm." },
+          ] },
+      ],
+    });
+  })().catch(e => { window.__error = String(e); });
+</script>
+</body>
+</html>
