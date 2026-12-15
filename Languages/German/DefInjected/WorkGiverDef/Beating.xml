@@ -2,5 +2,7 @@
 <LanguageData>
 
   <Trauma_BeatPrisoner.label>Gefangene verprügeln</Trauma_BeatPrisoner.label>
+  <Trauma_BeatPrisoner.verb>verprügeln</Trauma_BeatPrisoner.verb>
+  <Trauma_BeatPrisoner.gerund>verprügelt</Trauma_BeatPrisoner.gerund>
 
 </LanguageData>

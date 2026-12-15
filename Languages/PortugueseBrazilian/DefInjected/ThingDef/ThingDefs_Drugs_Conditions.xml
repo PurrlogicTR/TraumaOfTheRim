@@ -19,4 +19,14 @@
   <Trauma_Drug_Stabilizer.label>estabilizador de humor</Trauma_Drug_Stabilizer.label>
   <Trauma_Drug_Stabilizer.description>Um agente de liberação lenta que aplaina os picos e os vales do transtorno bipolar. A alavanca mais eficaz contra os ciclos de humor. Sua ação se acumula ao longo de vários dias.</Trauma_Drug_Stabilizer.description>
 
+  <!-- completion -->
+  <Trauma_Drug_Antidepressant.ingestible.ingestCommandString>Tomar {0}</Trauma_Drug_Antidepressant.ingestible.ingestCommandString>
+  <Trauma_Drug_Antidepressant.ingestible.ingestReportString>Tomando {0}.</Trauma_Drug_Antidepressant.ingestible.ingestReportString>
+  <Trauma_Drug_Antipsychotic.ingestible.ingestCommandString>Tomar {0}</Trauma_Drug_Antipsychotic.ingestible.ingestCommandString>
+  <Trauma_Drug_Antipsychotic.ingestible.ingestReportString>Tomando {0}.</Trauma_Drug_Antipsychotic.ingestible.ingestReportString>
+  <Trauma_Drug_Anxiolytic.ingestible.ingestCommandString>Tomar {0}</Trauma_Drug_Anxiolytic.ingestible.ingestCommandString>
+  <Trauma_Drug_Anxiolytic.ingestible.ingestReportString>Tomando {0}.</Trauma_Drug_Anxiolytic.ingestible.ingestReportString>
+  <Trauma_Drug_Stabilizer.ingestible.ingestCommandString>Tomar {0}</Trauma_Drug_Stabilizer.ingestible.ingestCommandString>
+  <Trauma_Drug_Stabilizer.ingestible.ingestReportString>Tomando {0}.</Trauma_Drug_Stabilizer.ingestible.ingestReportString>
+
 </LanguageData>

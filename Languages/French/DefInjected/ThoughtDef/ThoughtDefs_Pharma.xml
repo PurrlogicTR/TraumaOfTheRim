@@ -4,7 +4,7 @@
   <Trauma_Thought_Medicated.stages.0.label>calme médicamenteux</Trauma_Thought_Medicated.stages.0.label>
   <Trauma_Thought_Medicated.stages.0.description>La tension est retombée. Un petit calme chimique.</Trauma_Thought_Medicated.stages.0.description>
 
-  <Trauma_Thought_OverMedicated.stages.0.label>sur-médiqué</Trauma_Thought_OverMedicated.stages.0.label>
+  <Trauma_Thought_OverMedicated.stages.0.label>surmédicamenté</Trauma_Thought_OverMedicated.stages.0.label>
   <Trauma_Thought_OverMedicated.stages.0.description>Trop de cachets, trop rapprochés. Brumeux, éteint, amorphe.</Trauma_Thought_OverMedicated.stages.0.description>
 
 </LanguageData>

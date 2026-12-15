@@ -4,5 +4,7 @@
   <!-- Trauma_Drug_HerbalCalm -->
   <Trauma_Drug_HerbalCalm.label>草药镇静剂</Trauma_Drug_HerbalCalm.label>
   <Trauma_Drug_HerbalCalm.description>一种粗糙的草本镇静剂。能安抚紧绷的神经，缓解侵入性的念头。便宜，且易于用药草制备，虽然手段有些粗暴。</Trauma_Drug_HerbalCalm.description>
+  <Trauma_Drug_HerbalCalm.ingestible.ingestCommandString>服用 {0}</Trauma_Drug_HerbalCalm.ingestible.ingestCommandString>
+  <Trauma_Drug_HerbalCalm.ingestible.ingestReportString>正在服用 {0}。</Trauma_Drug_HerbalCalm.ingestible.ingestReportString>
 
 </LanguageData>

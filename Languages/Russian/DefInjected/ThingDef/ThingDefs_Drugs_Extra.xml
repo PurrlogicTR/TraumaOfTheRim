@@ -5,4 +5,8 @@
   <Trauma_Drug_HerbalCalm.label>травяное успокоительное</Trauma_Drug_HerbalCalm.label>
   <Trauma_Drug_HerbalCalm.description>Грубое травяное успокоительное. Успокаивает взвинченные нервы и притупляет навязчивые мысли. Дешёвое и простое в приготовлении из лекарственных растений, пусть и грубоватое.</Trauma_Drug_HerbalCalm.description>
 
+  <!-- completion -->
+  <Trauma_Drug_HerbalCalm.ingestible.ingestCommandString>Принять {0}</Trauma_Drug_HerbalCalm.ingestible.ingestCommandString>
+  <Trauma_Drug_HerbalCalm.ingestible.ingestReportString>Принимает {0}.</Trauma_Drug_HerbalCalm.ingestible.ingestReportString>
+
 </LanguageData>

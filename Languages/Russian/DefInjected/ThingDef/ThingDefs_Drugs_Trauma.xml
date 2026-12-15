@@ -5,4 +5,8 @@
   <Trauma_Drug_Tranquil.label>транквил</Trauma_Drug_Tranquil.label>
   <Trauma_Drug_Tranquil.description>Седативное соединение, что стабилизирует разум. Ослабляет хватку недавней травмы и снижает шансы её закрепления.</Trauma_Drug_Tranquil.description>
 
+  <!-- completion -->
+  <Trauma_Drug_Tranquil.ingestible.ingestCommandString>Принять {0}</Trauma_Drug_Tranquil.ingestible.ingestCommandString>
+  <Trauma_Drug_Tranquil.ingestible.ingestReportString>Принимает {0}.</Trauma_Drug_Tranquil.ingestible.ingestReportString>
+
 </LanguageData>

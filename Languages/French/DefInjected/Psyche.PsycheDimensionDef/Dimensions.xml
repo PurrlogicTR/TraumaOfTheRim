@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Psyche Core - les 6 dimensions (Phase 5 : FR). -->
+
+  <Psyche_Dimension_Openness.label>ouverture</Psyche_Dimension_Openness.label>
+  <Psyche_Dimension_Openness.description>Ouverture à l'expérience : imagination, curiosité, et goût pour la pensée abstraite.</Psyche_Dimension_Openness.description>
+
+  <Psyche_Dimension_Conscientiousness.label>conscienciosité</Psyche_Dimension_Conscientiousness.label>
+  <Psyche_Dimension_Conscientiousness.description>Conscienciosité : application, ordre, et discipline de soi.</Psyche_Dimension_Conscientiousness.description>
+
+  <Psyche_Dimension_Extraversion.label>extraversion</Psyche_Dimension_Extraversion.label>
+  <Psyche_Dimension_Extraversion.description>Extraversion : sociabilité, assurance, et entrain tourné vers les autres.</Psyche_Dimension_Extraversion.description>
+
+  <Psyche_Dimension_Agreeableness.label>agréabilité</Psyche_Dimension_Agreeableness.label>
+  <Psyche_Dimension_Agreeableness.description>Agréabilité : compassion, coopération, et humilité.</Psyche_Dimension_Agreeableness.description>
+
+  <Psyche_Dimension_Neuroticism.label>névrosisme</Psyche_Dimension_Neuroticism.label>
+  <Psyche_Dimension_Neuroticism.description>Névrosisme : anxiété, volatilité, et pessimisme.</Psyche_Dimension_Neuroticism.description>
+
+  <Psyche_Dimension_Wound.label>blessure</Psyche_Dimension_Wound.label>
+  <Psyche_Dimension_Wound.description>La blessure : confiance, estime de soi, et ancrage. La dimension que le moteur de trauma forge et lit.</Psyche_Dimension_Wound.description>
+
+</LanguageData>

@@ -3,4 +3,8 @@
 
   <Trauma_BeatPrisoner.label>bicie więźniów</Trauma_BeatPrisoner.label>
 
+  <!-- completion -->
+  <Trauma_BeatPrisoner.gerund>bicie</Trauma_BeatPrisoner.gerund>
+  <Trauma_BeatPrisoner.verb>bić</Trauma_BeatPrisoner.verb>
+
 </LanguageData>

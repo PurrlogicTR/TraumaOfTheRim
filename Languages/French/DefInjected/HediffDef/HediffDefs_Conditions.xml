@@ -3,7 +3,7 @@
 
   <!-- 1. PTSD / Trauma de combat -->
   <Trauma_PTSD.label>trauma de combat</Trauma_PTSD.label>
-  <Trauma_PTSD.description>Une blessure profonde et durable laissée par avoir survécu à l'insurvivable. L'esprit reste aux aguets face à une menace qui est déjà passée. Souvenirs soudains, hypervigilance, un corps qui refuse de se rendre.</Trauma_PTSD.description>
+  <Trauma_PTSD.description>Une blessure profonde et durable, née d'une épreuve à laquelle on ne devrait pas survivre. L'esprit reste aux aguets face à une menace pourtant passée. Souvenirs soudains, hypervigilance, et un corps qui refuse de baisser la garde.</Trauma_PTSD.description>
   <Trauma_PTSD.stages.0.label>récent</Trauma_PTSD.stages.0.label>
   <Trauma_PTSD.stages.1.label>ancré</Trauma_PTSD.stages.1.label>
   <Trauma_PTSD.stages.2.label>sévère</Trauma_PTSD.stages.2.label>
@@ -46,9 +46,9 @@
   <!-- 7. Épisodes dissociatifs -->
   <Trauma_Dissociation.label>épisodes dissociatifs</Trauma_Dissociation.label>
   <Trauma_Dissociation.description>Le soi se détache du monde. Sons et images paraissent lointains, irréels, comme s'ils arrivaient à quelqu'un d'autre. Le corps continue de bouger pendant que la personne est quelque part très loin.</Trauma_Dissociation.description>
-  <Trauma_Dissociation.stages.0.label>récent</Trauma_Dissociation.stages.0.label>
-  <Trauma_Dissociation.stages.1.label>ancré</Trauma_Dissociation.stages.1.label>
-  <Trauma_Dissociation.stages.2.label>sévère</Trauma_Dissociation.stages.2.label>
+  <Trauma_Dissociation.stages.0.label>récents</Trauma_Dissociation.stages.0.label>
+  <Trauma_Dissociation.stages.1.label>ancrés</Trauma_Dissociation.stages.1.label>
+  <Trauma_Dissociation.stages.2.label>sévères</Trauma_Dissociation.stages.2.label>
 
   <!-- 8. Cauchemars chroniques -->
   <Trauma_Nightmares.label>cauchemars chroniques</Trauma_Nightmares.label>
@@ -67,9 +67,9 @@
   <!-- 10. Terreur du vide -->
   <Trauma_VoidTerror.label>terreur du vide</Trauma_VoidTerror.label>
   <Trauma_VoidTerror.description>Une blessure laissée par l'entrevision de quelque chose que l'esprit n'était jamais censé contenir. La forme en demeure derrière les yeux. La raison n'offre aucun refuge, et la médecine ordinaire y touche à peine.</Trauma_VoidTerror.description>
-  <Trauma_VoidTerror.stages.0.label>hanté</Trauma_VoidTerror.stages.0.label>
+  <Trauma_VoidTerror.stages.0.label>hantée</Trauma_VoidTerror.stages.0.label>
   <Trauma_VoidTerror.stages.1.label>qui se défait</Trauma_VoidTerror.stages.1.label>
-  <Trauma_VoidTerror.stages.2.label>brisé</Trauma_VoidTerror.stages.2.label>
+  <Trauma_VoidTerror.stages.2.label>brisée</Trauma_VoidTerror.stages.2.label>
 
   <!-- 11. Culpabilité du survivant -->
   <Trauma_SurvivorGuilt.label>culpabilité du survivant</Trauma_SurvivorGuilt.label>
@@ -80,9 +80,9 @@
 
   <!-- 12. Ferveur destructrice -->
   <Trauma_Fervor.label>ferveur destructrice</Trauma_Fervor.label>
-  <Trauma_Fervor.description>Une conviction ardente qui a dépassé ses limites. L'esprit se sent lucide, juste et inarrêtable, tandis que les mains atteignent la ruine. Ça ne ressemble pas à de la souffrance de l'intérieur, ce qui le rend dangereux.</Trauma_Fervor.description>
+  <Trauma_Fervor.description>Une conviction ardente qui a dépassé ses limites. L'esprit se sent lucide, juste et inarrêtable, tandis que les mains cherchent la ruine. Cela ne ressemble pas à de la souffrance de l'intérieur, ce qui la rend dangereuse.</Trauma_Fervor.description>
   <Trauma_Fervor.stages.0.label>qui s'enflamme</Trauma_Fervor.stages.0.label>
   <Trauma_Fervor.stages.1.label>en feu</Trauma_Fervor.stages.1.label>
-  <Trauma_Fervor.stages.2.label>embrasé</Trauma_Fervor.stages.2.label>
+  <Trauma_Fervor.stages.2.label>embrasée</Trauma_Fervor.stages.2.label>
 
 </LanguageData>

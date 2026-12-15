@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+
+  <!-- Psyche Core - 6 boyut (Phase 5: TR). -->
+
+  <Psyche_Dimension_Openness.label>açıklık</Psyche_Dimension_Openness.label>
+  <Psyche_Dimension_Openness.description>Deneyime açıklık: hayal gücü, merak ve soyut düşünceye yatkınlık.</Psyche_Dimension_Openness.description>
+
+  <Psyche_Dimension_Conscientiousness.label>özdisiplin</Psyche_Dimension_Conscientiousness.label>
+  <Psyche_Dimension_Conscientiousness.description>Özdisiplin: çalışkanlık, düzen ve öz denetim.</Psyche_Dimension_Conscientiousness.description>
+
+  <Psyche_Dimension_Extraversion.label>dışadönüklük</Psyche_Dimension_Extraversion.label>
+  <Psyche_Dimension_Extraversion.description>Dışadönüklük: sosyallik, öz güven ve başkalarına yönelen coşku.</Psyche_Dimension_Extraversion.description>
+
+  <Psyche_Dimension_Agreeableness.label>uyumluluk</Psyche_Dimension_Agreeableness.label>
+  <Psyche_Dimension_Agreeableness.description>Uyumluluk: şefkat, iş birliği ve alçakgönüllülük.</Psyche_Dimension_Agreeableness.description>
+
+  <Psyche_Dimension_Neuroticism.label>nevrotiklik</Psyche_Dimension_Neuroticism.label>
+  <Psyche_Dimension_Neuroticism.description>Nevrotiklik: kaygı, oynaklık ve karamsarlık.</Psyche_Dimension_Neuroticism.description>
+
+  <Psyche_Dimension_Wound.label>yara</Psyche_Dimension_Wound.label>
+  <Psyche_Dimension_Wound.description>Yara: güven, öz saygı ve tutunma. Travma motorunun işleyip okuduğu boyut.</Psyche_Dimension_Wound.description>
+
+</LanguageData>

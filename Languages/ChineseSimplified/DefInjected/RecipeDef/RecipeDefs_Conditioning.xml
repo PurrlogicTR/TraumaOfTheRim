@@ -6,7 +6,7 @@
   <Trauma_Op_Lobotomy.jobString>正在进行脑叶切除手术。</Trauma_Op_Lobotomy.jobString>
 
   <Trauma_Op_Condition.label>以恐怖施加调教</Trauma_Op_Condition.label>
-  <Trauma_Op_Condition.description>用持续的恐怖摧垮一个人。反复的施加会让他长久地屈服而顺从。</Trauma_Op_Condition.description>
+  <Trauma_Op_Condition.description>用持续的恐怖摧垮一个人。反复的施加会使其长久地屈服而顺从。</Trauma_Op_Condition.description>
   <Trauma_Op_Condition.jobString>正在以恐怖施加调教。</Trauma_Op_Condition.jobString>
 
 </LanguageData>

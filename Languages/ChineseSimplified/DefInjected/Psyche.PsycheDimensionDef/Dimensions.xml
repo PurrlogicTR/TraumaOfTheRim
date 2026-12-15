@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+
+  <!-- Psyche Core - 六大维度 (Phase 5：简体中文)。 -->
+
+  <Psyche_Dimension_Openness.label>开放性</Psyche_Dimension_Openness.label>
+  <Psyche_Dimension_Openness.description>对体验的开放性：想象力、好奇心，以及对抽象思维的偏好。</Psyche_Dimension_Openness.description>
+
+  <Psyche_Dimension_Conscientiousness.label>尽责性</Psyche_Dimension_Conscientiousness.label>
+  <Psyche_Dimension_Conscientiousness.description>尽责性：勤勉、条理，以及自律。</Psyche_Dimension_Conscientiousness.description>
+
+  <Psyche_Dimension_Extraversion.label>外向性</Psyche_Dimension_Extraversion.label>
+  <Psyche_Dimension_Extraversion.description>外向性：社交性、进取心，以及向外流露的热情。</Psyche_Dimension_Extraversion.description>
+
+  <Psyche_Dimension_Agreeableness.label>宜人性</Psyche_Dimension_Agreeableness.label>
+  <Psyche_Dimension_Agreeableness.description>宜人性：同情心、协作，以及谦逊。</Psyche_Dimension_Agreeableness.description>
+
+  <Psyche_Dimension_Neuroticism.label>神经质</Psyche_Dimension_Neuroticism.label>
+  <Psyche_Dimension_Neuroticism.description>神经质：焦虑、情绪波动，以及悲观。</Psyche_Dimension_Neuroticism.description>
+
+  <Psyche_Dimension_Wound.label>创痕</Psyche_Dimension_Wound.label>
+  <Psyche_Dimension_Wound.description>创痕：信任、自我价值感，以及扎根感。这是创伤引擎所塑造并读取的维度。</Psyche_Dimension_Wound.description>
+
+</LanguageData>

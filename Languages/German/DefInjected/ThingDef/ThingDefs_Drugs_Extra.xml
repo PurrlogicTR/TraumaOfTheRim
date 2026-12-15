@@ -4,5 +4,7 @@
   <!-- Trauma_Drug_HerbalCalm -->
   <Trauma_Drug_HerbalCalm.label>pflanzliches Beruhigungsmittel</Trauma_Drug_HerbalCalm.label>
   <Trauma_Drug_HerbalCalm.description>Ein einfaches pflanzliches Sedativum. Beruhigt strapazierte Nerven und dämpft aufdringliche Gedanken. Billig und leicht aus Heilkräutern herzustellen, wenn auch etwas grob.</Trauma_Drug_HerbalCalm.description>
+  <Trauma_Drug_HerbalCalm.ingestible.ingestCommandString>{0} einnehmen</Trauma_Drug_HerbalCalm.ingestible.ingestCommandString>
+  <Trauma_Drug_HerbalCalm.ingestible.ingestReportString>Nimmt {0} ein.</Trauma_Drug_HerbalCalm.ingestible.ingestReportString>
 
 </LanguageData>

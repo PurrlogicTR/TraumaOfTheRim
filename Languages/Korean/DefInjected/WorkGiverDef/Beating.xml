@@ -2,5 +2,7 @@
 <LanguageData>
 
   <Trauma_BeatPrisoner.label>죄수 구타하기</Trauma_BeatPrisoner.label>
+  <Trauma_BeatPrisoner.verb>구타하기</Trauma_BeatPrisoner.verb>
+  <Trauma_BeatPrisoner.gerund>구타하는 중</Trauma_BeatPrisoner.gerund>
 
 </LanguageData>

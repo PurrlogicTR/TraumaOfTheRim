@@ -3,7 +3,7 @@
 
   <!-- 1. PTSD / Trauma da combattimento -->
   <Trauma_PTSD.label>trauma da combattimento</Trauma_PTSD.label>
-  <Trauma_PTSD.description>Una ferita profonda e duratura lasciata dall'essere sopravvissuti all'insopportabile. La mente resta in allerta di fronte a una minaccia già passata. Ricordi improvvisi, ipervigilanza, un corpo che si rifiuta di arrendersi.</Trauma_PTSD.description>
+  <Trauma_PTSD.description>Una ferita profonda e duratura lasciata dall'essere sopravvissuti all'insopportabile. La mente resta in allerta di fronte a una minaccia già passata. Ricordi improvvisi, ipervigilanza, e un corpo che si rifiuta di abbassare la guardia.</Trauma_PTSD.description>
   <Trauma_PTSD.stages.0.label>recente</Trauma_PTSD.stages.0.label>
   <Trauma_PTSD.stages.1.label>radicato</Trauma_PTSD.stages.1.label>
   <Trauma_PTSD.stages.2.label>grave</Trauma_PTSD.stages.2.label>

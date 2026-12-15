@@ -6,26 +6,35 @@
 
   <!-- Pharmacologie : libelles de l'infobulle de stats des medocs psychiatriques. -->
   <Trauma_PsychiatricAction>정신과적 작용</Trauma_PsychiatricAction>
-  <Trauma_PsychiatricActionDesc>이 약물은 정신과적 증상에 작용합니다. 그 효과는 환자가 무엇을 앓고 있는지에 따라 달라집니다. 어떤 증상은 완화시키고 어떤 증상은 악화시킬 수 있습니다. 각 증상마다 어떤 약물이 도움이 되고 해가 되는지 확인하세요.</Trauma_PsychiatricActionDesc>
+  <Trauma_PsychiatricActionDesc>이 약물은 해당하는 정신 증상을 완화할 수 있습니다. 맞지 않는 치료는 정신과적 효과가 없습니다.</Trauma_PsychiatricActionDesc>
 
   <!-- Alerte break imminent + incident crise. Cles consommees par le C# (Alert, IncidentWorker). -->
-  <Trauma_AlertBreakImminent>정신 붕괴 임박</Trauma_AlertBreakImminent>
+  <Trauma_AlertBreakImminent>정신 이상 임박</Trauma_AlertBreakImminent>
   <Trauma_AlertBreakImminentDesc>{0}이(가) 트라우마로 인한 붕괴 직전에 있습니다.</Trauma_AlertBreakImminentDesc>
   <Trauma_CrisisReason>{0}의 트라우마가 격렬하게 되살아납니다.</Trauma_CrisisReason>
-  <Trauma_CalmAttempt>진정시키기 시도</Trauma_CalmAttempt>
+  <Trauma_CalmAttempt>{0} 진정시키기 시도</Trauma_CalmAttempt>
   <Trauma_HadTherapyLabel>상담 치료를 받음</Trauma_HadTherapyLabel>
 
   <!-- Strings UI de l'onglet Psyche (TraumaCardUtility) -->
-  <Trauma_UI_NoConditions>활성화된 정신 증상이 없습니다.</Trauma_UI_NoConditions>
+  <Trauma_UI_NoConditions>진행 중인 정신 증상이 없습니다.</Trauma_UI_NoConditions>
   <Trauma_UI_MoreInfo>자세히</Trauma_UI_MoreInfo>
   <Trauma_UI_Severity>심각도 </Trauma_UI_Severity>
   <Trauma_UI_HardensIn>  -  고착화까지 ~</Trauma_UI_HardensIn>
   <Trauma_UI_Days>일</Trauma_UI_Days>
-  <Trauma_UI_HelpedBy>완화 약물</Trauma_UI_HelpedBy>
-  <Trauma_UI_WorsenedBy>악화 약물</Trauma_UI_WorsenedBy>
+  <Trauma_UI_HelpedBy>완화 요인</Trauma_UI_HelpedBy>
+  <Trauma_UI_WorsenedBy>악화 요인</Trauma_UI_WorsenedBy>
   <Trauma_UI_DetailSeverity>심각도: </Trauma_UI_DetailSeverity>
   <Trauma_UI_DetailHardensIn>치료하지 않으면 약 </Trauma_UI_DetailHardensIn>
   <Trauma_UI_DetailHardensSuffix>일 후 영구적인 특성으로 고착됩니다.</Trauma_UI_DetailHardensSuffix>
+  <Trauma_UI_StableNoConditions>안정
+진행 중인 정신 증상이 없습니다.</Trauma_UI_StableNoConditions>
+  <Trauma_UI_Recovering>자연 회복 중</Trauma_UI_Recovering>
+  <Trauma_UI_InnateCondition>선천적 소인</Trauma_UI_InnateCondition>
+  <Trauma_UI_Stabilized>안정화됨</Trauma_UI_Stabilized>
+  <Trauma_UI_SupportedBy>{0}의 지지를 받는 중</Trauma_UI_SupportedBy>
+  <Trauma_UI_Cause>원인: {0}</Trauma_UI_Cause>
+  <Trauma_UI_ScarRisk>심각한 상태로 {0}일 더 지나면 영구적인 변화 가능</Trauma_UI_ScarRisk>
+  <Trauma_UI_DetailScarRisk>재발입니다. 심각 단계에서 누적 {0}일을 더 보내면 영구적인 특성이 남을 수 있습니다.</Trauma_UI_DetailScarRisk>
 
   <!-- Lettres d'emergence d'une condition (modele causal) -->
   <Trauma_Letter_Label>정신적 트라우마: {0}</Trauma_Letter_Label>
@@ -35,9 +44,15 @@
   <Trauma_Cause_Misery>며칠간의 절망 끝에 가라앉고 있습니다</Trauma_Cause_Misery>
   <Trauma_Cause_Stress>지속되는 압박에 무너지고 있습니다</Trauma_Cause_Stress>
   <Trauma_Cause_Social>불신 속으로 움츠러들고 있습니다</Trauma_Cause_Social>
+  <Trauma_Cause_NeuralImplant>신경 임플란트를 이식당했습니다</Trauma_Cause_NeuralImplant>
+  <Trauma_Cause_Mutilation>고의로 신체를 훼손당했습니다</Trauma_Cause_Mutilation>
+  <Trauma_Letter_EntrenchedLabel>정신 증상: {0}</Trauma_Letter_EntrenchedLabel>
+  <Trauma_Letter_EntrenchedText>{0}의 {1}이(가) 눈에 띄게 되었습니다. 평범한 일상 속에서 아직 저절로 나아질 수 있지만, 지지나 상담 치료가 있으면 회복이 빨라집니다.</Trauma_Letter_EntrenchedText>
+  <Trauma_Letter_SevereLabel>심각한 재발: {0}</Trauma_Letter_SevereLabel>
+  <Trauma_Letter_SevereText>{0}의 재발한 {1}이(가) 심각해졌습니다. 이 강도가 계속되면 영구적인 특성이 남을 수 있습니다. 주변의 지지, 상담 치료, 또는 안정화로 아직 이를 막을 수 있습니다.</Trauma_Letter_SevereText>
 
   <!-- Need de stabilite psychique (onglet Besoins) -->
-  <Trauma_Need_Stability_Breakdown>쌓여가는 압박 - 절망 {0}, 압박 {1}, 불신 {2}</Trauma_Need_Stability_Breakdown>
+  <Trauma_Need_Stability_Breakdown>쌓여가는 압박 - 절망 {0}, 긴장 {1}, 불신 {2}</Trauma_Need_Stability_Breakdown>
 
   <!-- Personnalite (Module B) : axes, poles, bloc de l'onglet Psyche, notification de bascule -->
   <Trauma_Pers_Header>성격</Trauma_Pers_Header>
@@ -101,5 +116,20 @@
   <Psyche_UI_Int_Moderate>제법</Psyche_UI_Int_Moderate>
   <Psyche_UI_Int_Marked>매우</Psyche_UI_Int_Marked>
   <Psyche_UI_Int_Extreme>극도로</Psyche_UI_Int_Extreme>
+
+  <!-- Fenêtre des options du mod (TraumaMod) -->
+  <Trauma_Settings_VirtueChance>영구적인 긍정적 변화: {0}</Trauma_Settings_VirtueChance>
+  <Trauma_Settings_NearDeathChance>죽음을 스친 후의 트라우마: {0}</Trauma_Settings_NearDeathChance>
+  <Trauma_Settings_InnateBipolarChance>출생 시 선천적 양극성 소인: {0}</Trauma_Settings_InnateBipolarChance>
+  <Trauma_Settings_EnablePersonality>성격 계층 활성화 (정신이 경험에 따라 변화함)</Trauma_Settings_EnablePersonality>
+  <Trauma_Settings_EnablePersonalityDesc>각 정착민은 성격(빅 파이브 방식의 측면과 심리적 상처 차원)을 가집니다. 성격은 겪은 일에 따라 변하고, 능력치와 기분에 영향을 주며, 정신 탭에 표시됩니다. 비활성화하면 이 계층은 작동하지 않습니다.</Trauma_Settings_EnablePersonalityDesc>
+  <Trauma_Settings_EnableSelfHarm>자해 위기 활성화 (성인용 콘텐츠, 드묾)</Trauma_Settings_EnableSelfHarm>
+  <Trauma_Settings_EnableSelfHarmDesc>비활성화하면 자해 위기 단계가 무력화되어 어떤 정착민도 스스로를 해치지 않습니다. 정신의학 시스템의 나머지 부분은 그대로 작동합니다.</Trauma_Settings_EnableSelfHarmDesc>
+
+  <!-- Alerte de risque d'automutilation et tentative d'apaisement -->
+  <Trauma_AlertSelfHarmRisk>위기에 처한 정착민</Trauma_AlertSelfHarmRisk>
+  <Trauma_AlertSelfHarmRiskDesc>한 정착민이 극심한 심리적 고통에 빠져 있으며 스스로를 해칠 수 있습니다. 기분을 개선하거나, 안전한 곳으로 데려가거나, 개입할 준비를 하세요.</Trauma_AlertSelfHarmRiskDesc>
+  <Trauma_CalmSuccess>진정됨</Trauma_CalmSuccess>
+  <Trauma_CalmFailed>효과 없음</Trauma_CalmFailed>
 
 </LanguageData>

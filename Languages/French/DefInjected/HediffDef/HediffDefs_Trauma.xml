@@ -9,7 +9,7 @@
   <Trauma_Acute.stages.2.label>sévère</Trauma_Acute.stages.2.label>
 
   <!-- Trauma_Hediff_Tranquil : effet drogue sédatif -->
-  <Trauma_Hediff_Tranquil.label>tranquil</Trauma_Hediff_Tranquil.label>
+  <Trauma_Hediff_Tranquil.label>apaisé</Trauma_Hediff_Tranquil.label>
   <Trauma_Hediff_Tranquil.description>Un léger voile apaisant. L'esprit est plus difficile à ébranler tant que l'effet dure.</Trauma_Hediff_Tranquil.description>
 
   <!-- Trauma_Hediff_AntidepressantActive : effet prolongé antidépresseur -->

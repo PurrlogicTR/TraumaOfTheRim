@@ -4,5 +4,7 @@
   <!-- Trauma_Drug_HerbalCalm -->
   <Trauma_Drug_HerbalCalm.label>薬草の鎮静剤</Trauma_Drug_HerbalCalm.label>
   <Trauma_Drug_HerbalCalm.description>素朴な薬草の鎮静剤。ぴりついた神経を鎮め、侵入してくる思考を和らげる。薬草から手軽に作れて安価だが、いくぶん荒っぽい。</Trauma_Drug_HerbalCalm.description>
+  <Trauma_Drug_HerbalCalm.ingestible.ingestCommandString>{0}を服用する</Trauma_Drug_HerbalCalm.ingestible.ingestCommandString>
+  <Trauma_Drug_HerbalCalm.ingestible.ingestReportString>{0}を服用している。</Trauma_Drug_HerbalCalm.ingestible.ingestReportString>
 
 </LanguageData>

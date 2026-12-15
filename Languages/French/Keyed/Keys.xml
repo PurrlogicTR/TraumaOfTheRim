@@ -4,17 +4,17 @@
   <!-- Onglet Psyche -->
   <Trauma_TabPsyche>Psyché</Trauma_TabPsyche>
   <Trauma_Tab_Personality>Personnalité</Trauma_Tab_Personality>
-  <Trauma_Tab_Conditions>Conditions</Trauma_Tab_Conditions>
+  <Trauma_Tab_Conditions>Troubles</Trauma_Tab_Conditions>
 
   <!-- Pharmacologie -->
   <Trauma_PsychiatricAction>Action psychiatrique</Trauma_PsychiatricAction>
-  <Trauma_PsychiatricActionDesc>Ce médicament peut soulager les conditions psychiatriques adaptées. Un traitement inadapté reste sans effet psychiatrique.</Trauma_PsychiatricActionDesc>
+  <Trauma_PsychiatricActionDesc>Ce médicament peut soulager les troubles psychiatriques adaptés. Un traitement inadapté reste sans effet psychiatrique.</Trauma_PsychiatricActionDesc>
 
   <!-- Alertes et incidents -->
-  <Trauma_AlertBreakImminent>Rupture imminente</Trauma_AlertBreakImminent>
+  <Trauma_AlertBreakImminent>Crise de nerfs imminente</Trauma_AlertBreakImminent>
   <Trauma_AlertBreakImminentDesc>{0} est au bord d'une crise déclenchée par son trauma.</Trauma_AlertBreakImminentDesc>
   <Trauma_CrisisReason>Le trauma de {0} refait surface violemment.</Trauma_CrisisReason>
-  <Trauma_CalmAttempt>Essayer de calmer</Trauma_CalmAttempt>
+  <Trauma_CalmAttempt>Essayer de calmer {0}</Trauma_CalmAttempt>
   <Trauma_HadTherapyLabel>a eu une séance de thérapie</Trauma_HadTherapyLabel>
 
   <!-- Coexistence Rimpsyche : alerte + note dans les options -->
@@ -22,10 +22,10 @@
   <Trauma_AlertRimpsycheDesc>Rimpsyche tourne en même temps que la couche personnalité de Trauma of the Rim. Les deux systèmes façonnent vos colons en parallèle, ce qui peut faire doublon. Pour éviter le chevauchement, désactivez la couche personnalité de Trauma of the Rim dans ses options.</Trauma_AlertRimpsycheDesc>
 
   <!-- Strings UI de l'onglet Psyché (TraumaCardUtility) -->
-  <Trauma_UI_NoConditions>Aucune condition mentale active.</Trauma_UI_NoConditions>
+  <Trauma_UI_NoConditions>Aucun trouble mental actif.</Trauma_UI_NoConditions>
   <Trauma_UI_MoreInfo>Plus d'infos</Trauma_UI_MoreInfo>
   <Trauma_UI_StableNoConditions>Stable
-Aucune condition mentale active.</Trauma_UI_StableNoConditions>
+Aucun trouble mental actif.</Trauma_UI_StableNoConditions>
   <Trauma_UI_Recovering>Récupère naturellement</Trauma_UI_Recovering>
   <Trauma_UI_InnateCondition>Prédisposition innée</Trauma_UI_InnateCondition>
   <Trauma_UI_Stabilized>Stabilisé</Trauma_UI_Stabilized>
@@ -34,12 +34,12 @@ Aucune condition mentale active.</Trauma_UI_StableNoConditions>
   <Trauma_UI_ScarRisk>transformation possible dans {0} jours graves</Trauma_UI_ScarRisk>
   <Trauma_UI_DetailScarRisk>Il s'agit d'une récidive. Elle peut laisser un trait durable après encore {0} jours cumulés au stade grave.</Trauma_UI_DetailScarRisk>
   <Trauma_UI_Severity>Gravité </Trauma_UI_Severity>
-  <Trauma_UI_HardensIn>  -  durcit dans ~</Trauma_UI_HardensIn>
+  <Trauma_UI_HardensIn>  -  se fige dans ~</Trauma_UI_HardensIn>
   <Trauma_UI_Days>j</Trauma_UI_Days>
   <Trauma_UI_HelpedBy>Aidé par</Trauma_UI_HelpedBy>
   <Trauma_UI_WorsenedBy>Aggravé par</Trauma_UI_WorsenedBy>
   <Trauma_UI_DetailSeverity>Gravité : </Trauma_UI_DetailSeverity>
-  <Trauma_UI_DetailHardensIn>Durcit en un trait permanent dans ~</Trauma_UI_DetailHardensIn>
+  <Trauma_UI_DetailHardensIn>Se fige en un trait permanent dans ~</Trauma_UI_DetailHardensIn>
   <Trauma_UI_DetailHardensSuffix> jours sans traitement.</Trauma_UI_DetailHardensSuffix>
 
   <!-- Lettres d'emergence d'une condition (modele causal) -->
@@ -51,10 +51,10 @@ Aucune condition mentale active.</Trauma_UI_StableNoConditions>
   <Trauma_Cause_Stress>craque sous une tension qui dure</Trauma_Cause_Stress>
   <Trauma_Cause_Social>s'enferme dans la défiance</Trauma_Cause_Social>
   <Trauma_Cause_NeuralImplant>a subi un implant neural</Trauma_Cause_NeuralImplant>
-  <Trauma_Cause_Mutilation>a été volontairement mutilé</Trauma_Cause_Mutilation>
+  <Trauma_Cause_Mutilation>a subi une mutilation délibérée</Trauma_Cause_Mutilation>
 
-  <Trauma_Letter_EntrenchedLabel>Condition mentale : {0}</Trauma_Letter_EntrenchedLabel>
-  <Trauma_Letter_EntrenchedText>La condition « {1} » de {0} est devenue visible. La vie normale peut encore la résorber, tandis que le soutien ou la thérapie accéléreront la récupération.</Trauma_Letter_EntrenchedText>
+  <Trauma_Letter_EntrenchedLabel>Trouble mental : {0}</Trauma_Letter_EntrenchedLabel>
+  <Trauma_Letter_EntrenchedText>Le trouble « {1} » de {0} est devenu visible. La vie normale peut encore le résorber, tandis que le soutien ou la thérapie accéléreront la récupération.</Trauma_Letter_EntrenchedText>
   <Trauma_Letter_SevereLabel>Récidive grave : {0}</Trauma_Letter_SevereLabel>
   <Trauma_Letter_SevereText>La récidive « {1} » de {0} est devenue grave. Si elle reste aussi intense, elle peut laisser un trait durable. Le soutien social, la thérapie ou une stabilisation peuvent encore l'éviter.</Trauma_Letter_SevereText>
 
@@ -100,7 +100,7 @@ Aucune condition mentale active.</Trauma_UI_StableNoConditions>
 
   <!-- Module D : arc Mad Scientist (chirurgien) -->
   <Trauma_MadScience_LetterLabel>{0} a changé</Trauma_MadScience_LetterLabel>
-  <Trauma_MadScience_LetterText>Les opérations laissent leur marque sur {0}. Des mains plus sûres, un coeur plus froid.</Trauma_MadScience_LetterText>
+  <Trauma_MadScience_LetterText>Les opérations laissent leur marque sur {0}. Des mains plus sûres, un cœur plus froid.</Trauma_MadScience_LetterText>
   <Trauma_MadScience_BreakReason>{0} décroche un instant.</Trauma_MadScience_BreakReason>
   <Trauma_MadScience_Mastery>Maîtrise du chirurgien</Trauma_MadScience_Mastery>
   <Trauma_MadScience_OpsLine>Opérations : {0}</Trauma_MadScience_OpsLine>
@@ -109,8 +109,8 @@ Aucune condition mentale active.</Trauma_UI_StableNoConditions>
   <Trauma_MadScience_Tier3>Détraqué</Trauma_MadScience_Tier3>
 
   <!-- Module D (Slice 2) : conditionnement -->
-  <Trauma_Terrorized_LetterLabel>{0} est terrorisé</Trauma_Terrorized_LetterLabel>
-  <Trauma_Terrorized_LetterText>{0} a été brisé par une terreur prolongée. Docile désormais, et lent, jamais vraiment présent.</Trauma_Terrorized_LetterText>
+  <Trauma_Terrorized_LetterLabel>{0} vit dans la terreur</Trauma_Terrorized_LetterLabel>
+  <Trauma_Terrorized_LetterText>Une terreur prolongée a brisé {0}. Docilité désormais, gestes lents, et l'esprit jamais tout à fait là.</Trauma_Terrorized_LetterText>
 
   <!-- Carte de personnalité riche (Phase 4) : chrome de l'onglet Psyché. Les libellés de
        pôles des facettes/nodes viennent des Defs (FR via DefInjected en Phase 5). -->
@@ -120,5 +120,20 @@ Aucune condition mentale active.</Trauma_UI_StableNoConditions>
   <Psyche_UI_Int_Moderate>plutôt</Psyche_UI_Int_Moderate>
   <Psyche_UI_Int_Marked>très</Psyche_UI_Int_Marked>
   <Psyche_UI_Int_Extreme>extrêmement</Psyche_UI_Int_Extreme>
+
+  <!-- Fenêtre des options du mod (TraumaMod) -->
+  <Trauma_Settings_VirtueChance>Transformations durables positives : {0}</Trauma_Settings_VirtueChance>
+  <Trauma_Settings_NearDeathChance>Trauma après avoir frôlé la mort : {0}</Trauma_Settings_NearDeathChance>
+  <Trauma_Settings_InnateBipolarChance>Prédisposition bipolaire à la naissance : {0}</Trauma_Settings_InnateBipolarChance>
+  <Trauma_Settings_EnablePersonality>Activer la couche personnalité (la psyché évolue avec le vécu)</Trauma_Settings_EnablePersonality>
+  <Trauma_Settings_EnablePersonalityDesc>Chaque colon a une personnalité (des facettes façon Big Five et une dimension de blessure psychologique) qui évolue avec son vécu, module ses caractéristiques et son humeur, et s'affiche dans l'onglet Psyché. Désactivée, la couche reste inerte.</Trauma_Settings_EnablePersonalityDesc>
+  <Trauma_Settings_EnableSelfHarm>Activer les crises d'automutilation (contenu sensible, rare)</Trauma_Settings_EnableSelfHarm>
+  <Trauma_Settings_EnableSelfHarmDesc>Désactivé, le palier de crise d'automutilation est neutralisé : aucun colon ne se blessera. Le reste du système de psychiatrie reste actif.</Trauma_Settings_EnableSelfHarmDesc>
+
+  <!-- Alerte de risque d'automutilation et tentative d'apaisement -->
+  <Trauma_AlertSelfHarmRisk>Colon au bord de la crise</Trauma_AlertSelfHarmRisk>
+  <Trauma_AlertSelfHarmRiskDesc>Un colon est en détresse psychologique aiguë et risque de se blesser. Améliorez son humeur, sécurisez les lieux ou préparez-vous à intervenir.</Trauma_AlertSelfHarmRiskDesc>
+  <Trauma_CalmSuccess>Apaisement réussi</Trauma_CalmSuccess>
+  <Trauma_CalmFailed>Aucun effet</Trauma_CalmFailed>
 
 </LanguageData>

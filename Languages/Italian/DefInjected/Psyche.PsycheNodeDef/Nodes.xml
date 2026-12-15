@@ -1,0 +1,183 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+
+  <!-- Psyche Core - i 35 nodi (Fase 5: IT). label + poli basso/alto. -->
+
+  <Psyche_Node_Talkativeness.label>loquacità</Psyche_Node_Talkativeness.label>
+  <Psyche_Node_Talkativeness.lowLabel>Taciturno</Psyche_Node_Talkativeness.lowLabel>
+  <Psyche_Node_Talkativeness.highLabel>Loquace</Psyche_Node_Talkativeness.highLabel>
+
+  <Psyche_Node_Tact.label>tatto</Psyche_Node_Tact.label>
+  <Psyche_Node_Tact.lowLabel>Tagliente</Psyche_Node_Tact.lowLabel>
+  <Psyche_Node_Tact.highLabel>Diplomatico</Psyche_Node_Tact.highLabel>
+
+  <Psyche_Node_Presence.label>presenza</Psyche_Node_Presence.label>
+  <Psyche_Node_Presence.lowLabel>Sbiadito</Psyche_Node_Presence.lowLabel>
+  <Psyche_Node_Presence.highLabel>Carismatico</Psyche_Node_Presence.highLabel>
+
+  <Psyche_Node_Dominance.label>dominanza</Psyche_Node_Dominance.label>
+  <Psyche_Node_Dominance.lowLabel>Sottomesso</Psyche_Node_Dominance.lowLabel>
+  <Psyche_Node_Dominance.highLabel>Prevaricatore</Psyche_Node_Dominance.highLabel>
+
+  <Psyche_Node_Warmth.label>calore</Psyche_Node_Warmth.label>
+  <Psyche_Node_Warmth.lowLabel>Distante</Psyche_Node_Warmth.lowLabel>
+  <Psyche_Node_Warmth.highLabel>Caloroso</Psyche_Node_Warmth.highLabel>
+
+  <Psyche_Node_Loyalty.label>lealtà</Psyche_Node_Loyalty.label>
+  <Psyche_Node_Loyalty.lowLabel>Volubile</Psyche_Node_Loyalty.lowLabel>
+  <Psyche_Node_Loyalty.highLabel>Leale</Psyche_Node_Loyalty.highLabel>
+
+  <Psyche_Node_Industriousness.label>operosità</Psyche_Node_Industriousness.label>
+  <Psyche_Node_Industriousness.lowLabel>Indolente</Psyche_Node_Industriousness.lowLabel>
+  <Psyche_Node_Industriousness.highLabel>Instancabile</Psyche_Node_Industriousness.highLabel>
+
+  <Psyche_Node_Organization.label>organizzazione</Psyche_Node_Organization.label>
+  <Psyche_Node_Organization.lowLabel>Caotico</Psyche_Node_Organization.lowLabel>
+  <Psyche_Node_Organization.highLabel>Metodico</Psyche_Node_Organization.highLabel>
+
+  <Psyche_Node_Focus.label>concentrazione</Psyche_Node_Focus.label>
+  <Psyche_Node_Focus.lowLabel>Distratto</Psyche_Node_Focus.lowLabel>
+  <Psyche_Node_Focus.highLabel>Concentrato</Psyche_Node_Focus.highLabel>
+
+  <Psyche_Node_Perseverance.label>perseveranza</Psyche_Node_Perseverance.label>
+  <Psyche_Node_Perseverance.lowLabel>Rinunciatario</Psyche_Node_Perseverance.lowLabel>
+  <Psyche_Node_Perseverance.highLabel>Tenace</Psyche_Node_Perseverance.highLabel>
+
+  <Psyche_Node_Ambition.label>ambizione</Psyche_Node_Ambition.label>
+  <Psyche_Node_Ambition.lowLabel>Indifferente</Psyche_Node_Ambition.lowLabel>
+  <Psyche_Node_Ambition.highLabel>Ambizioso</Psyche_Node_Ambition.highLabel>
+
+  <Psyche_Node_Boldness.label>audacia</Psyche_Node_Boldness.label>
+  <Psyche_Node_Boldness.lowLabel>Prudente</Psyche_Node_Boldness.lowLabel>
+  <Psyche_Node_Boldness.highLabel>Audace</Psyche_Node_Boldness.highLabel>
+
+  <Psyche_Node_Inventiveness.label>inventiva</Psyche_Node_Inventiveness.label>
+  <Psyche_Node_Inventiveness.lowLabel>Pragmatico</Psyche_Node_Inventiveness.lowLabel>
+  <Psyche_Node_Inventiveness.highLabel>Inventivo</Psyche_Node_Inventiveness.highLabel>
+
+  <Psyche_Node_Deliberation.label>riflessione</Psyche_Node_Deliberation.label>
+  <Psyche_Node_Deliberation.lowLabel>Impulsivo</Psyche_Node_Deliberation.lowLabel>
+  <Psyche_Node_Deliberation.highLabel>Riflessivo</Psyche_Node_Deliberation.highLabel>
+
+  <Psyche_Node_Optimism.label>ottimismo</Psyche_Node_Optimism.label>
+  <Psyche_Node_Optimism.lowLabel>Cupo</Psyche_Node_Optimism.lowLabel>
+  <Psyche_Node_Optimism.highLabel>Luminoso</Psyche_Node_Optimism.highLabel>
+
+  <Psyche_Node_Stability.label>stabilità</Psyche_Node_Stability.label>
+  <Psyche_Node_Stability.lowLabel>Instabile</Psyche_Node_Stability.lowLabel>
+  <Psyche_Node_Stability.highLabel>Stabile</Psyche_Node_Stability.highLabel>
+
+  <Psyche_Node_Tension.label>tensione</Psyche_Node_Tension.label>
+  <Psyche_Node_Tension.lowLabel>Rilassato</Psyche_Node_Tension.lowLabel>
+  <Psyche_Node_Tension.highLabel>Teso</Psyche_Node_Tension.highLabel>
+
+  <Psyche_Node_Irritability.label>irritabilità</Psyche_Node_Irritability.label>
+  <Psyche_Node_Irritability.lowLabel>Calmo</Psyche_Node_Irritability.lowLabel>
+  <Psyche_Node_Irritability.highLabel>Collerico</Psyche_Node_Irritability.highLabel>
+
+  <Psyche_Node_Spontaneity.label>spontaneità</Psyche_Node_Spontaneity.label>
+  <Psyche_Node_Spontaneity.lowLabel>Trattenuto</Psyche_Node_Spontaneity.lowLabel>
+  <Psyche_Node_Spontaneity.highLabel>Spontaneo</Psyche_Node_Spontaneity.highLabel>
+
+  <Psyche_Node_Compassion.label>compassione</Psyche_Node_Compassion.label>
+  <Psyche_Node_Compassion.lowLabel>Brutale</Psyche_Node_Compassion.lowLabel>
+  <Psyche_Node_Compassion.highLabel>Compassionevole</Psyche_Node_Compassion.highLabel>
+
+  <Psyche_Node_Morality.label>moralità</Psyche_Node_Morality.label>
+  <Psyche_Node_Morality.lowLabel>Senza scrupoli</Psyche_Node_Morality.lowLabel>
+  <Psyche_Node_Morality.highLabel>Retto</Psyche_Node_Morality.highLabel>
+
+  <Psyche_Node_Honesty.label>onestà</Psyche_Node_Honesty.label>
+  <Psyche_Node_Honesty.lowLabel>Manipolatore</Psyche_Node_Honesty.lowLabel>
+  <Psyche_Node_Honesty.highLabel>Schietto</Psyche_Node_Honesty.highLabel>
+
+  <Psyche_Node_Selfishness.label>egoismo</Psyche_Node_Selfishness.label>
+  <Psyche_Node_Selfishness.lowLabel>Altruista</Psyche_Node_Selfishness.lowLabel>
+  <Psyche_Node_Selfishness.highLabel>Egoista</Psyche_Node_Selfishness.highLabel>
+
+  <Psyche_Node_Bravery.label>coraggio</Psyche_Node_Bravery.label>
+  <Psyche_Node_Bravery.lowLabel>Pauroso</Psyche_Node_Bravery.lowLabel>
+  <Psyche_Node_Bravery.highLabel>Coraggioso</Psyche_Node_Bravery.highLabel>
+
+  <Psyche_Node_Aggression.label>aggressività</Psyche_Node_Aggression.label>
+  <Psyche_Node_Aggression.lowLabel>Pacifico</Psyche_Node_Aggression.lowLabel>
+  <Psyche_Node_Aggression.highLabel>Aggressivo</Psyche_Node_Aggression.highLabel>
+
+  <Psyche_Node_Composure.label>sangue freddo</Psyche_Node_Composure.label>
+  <Psyche_Node_Composure.lowLabel>Preda del panico</Psyche_Node_Composure.lowLabel>
+  <Psyche_Node_Composure.highLabel>Imperturbabile</Psyche_Node_Composure.highLabel>
+
+  <Psyche_Node_Distrust.label>diffidenza</Psyche_Node_Distrust.label>
+  <Psyche_Node_Distrust.lowLabel>Ingenuo</Psyche_Node_Distrust.lowLabel>
+  <Psyche_Node_Distrust.highLabel>Paranoico</Psyche_Node_Distrust.highLabel>
+
+  <Psyche_Node_SelfWorth.label>autostima</Psyche_Node_SelfWorth.label>
+  <Psyche_Node_SelfWorth.lowLabel>Spezzato</Psyche_Node_SelfWorth.lowLabel>
+  <Psyche_Node_SelfWorth.highLabel>Sicuro di sé</Psyche_Node_SelfWorth.highLabel>
+
+  <Psyche_Node_Detachment.label>distacco</Psyche_Node_Detachment.label>
+  <Psyche_Node_Detachment.lowLabel>Presente</Psyche_Node_Detachment.lowLabel>
+  <Psyche_Node_Detachment.highLabel>Dissociato</Psyche_Node_Detachment.highLabel>
+
+  <Psyche_Node_GuiltProneness.label>senso di colpa</Psyche_Node_GuiltProneness.label>
+  <Psyche_Node_GuiltProneness.lowLabel>Impermeabile</Psyche_Node_GuiltProneness.lowLabel>
+  <Psyche_Node_GuiltProneness.highLabel>Divorato</Psyche_Node_GuiltProneness.highLabel>
+
+  <Psyche_Node_ShockVulnerability.label>vulnerabilità allo shock</Psyche_Node_ShockVulnerability.label>
+  <Psyche_Node_ShockVulnerability.lowLabel>Corazzato</Psyche_Node_ShockVulnerability.lowLabel>
+  <Psyche_Node_ShockVulnerability.highLabel>Scoperto</Psyche_Node_ShockVulnerability.highLabel>
+
+  <Psyche_Node_ShockResistance.label>resistenza allo shock</Psyche_Node_ShockResistance.label>
+  <Psyche_Node_ShockResistance.lowLabel>Fragile</Psyche_Node_ShockResistance.lowLabel>
+  <Psyche_Node_ShockResistance.highLabel>Temprato</Psyche_Node_ShockResistance.highLabel>
+
+  <Psyche_Node_Repression.label>rimozione</Psyche_Node_Repression.label>
+  <Psyche_Node_Repression.lowLabel>Espansivo</Psyche_Node_Repression.lowLabel>
+  <Psyche_Node_Repression.highLabel>Represso</Psyche_Node_Repression.highLabel>
+
+  <Psyche_Node_FightOrFlight.label>attacco o fuga</Psyche_Node_FightOrFlight.label>
+  <Psyche_Node_FightOrFlight.lowLabel>Fuga</Psyche_Node_FightOrFlight.lowLabel>
+  <Psyche_Node_FightOrFlight.highLabel>Attacco</Psyche_Node_FightOrFlight.highLabel>
+
+  <Psyche_Node_Rumination.label>ruminazione</Psyche_Node_Rumination.label>
+  <Psyche_Node_Rumination.lowLabel>Proiettato in avanti</Psyche_Node_Rumination.lowLabel>
+  <Psyche_Node_Rumination.highLabel>Rimuginatore</Psyche_Node_Rumination.highLabel>
+
+  <!-- completion -->
+  <Psyche_Node_Aggression.description>Prontezza a scagliarsi contro gli altri e a forzare la situazione, oppure a mantenere la pace.</Psyche_Node_Aggression.description>
+  <Psyche_Node_Ambition.description>Fame di salire e di realizzarsi, oppure appagamento per la propria posizione.</Psyche_Node_Ambition.description>
+  <Psyche_Node_Boldness.description>Gusto del rischio e dell'inedito, oppure un temperamento cauto che si copre le spalle.</Psyche_Node_Boldness.description>
+  <Psyche_Node_Bravery.description>Se il pericolo viene affrontato a testa alta o evitato con la fuga.</Psyche_Node_Bravery.description>
+  <Psyche_Node_Compassion.description>Cura sincera per la sofferenza altrui.</Psyche_Node_Compassion.description>
+  <Psyche_Node_Composure.description>Se questa persona resta salda sotto pressione o crolla.</Psyche_Node_Composure.description>
+  <Psyche_Node_Deliberation.description>Se le scelte sono ponderate e ragionate oppure prese d'impulso.</Psyche_Node_Deliberation.description>
+  <Psyche_Node_Detachment.description>Quanto questa persona si allontana dal momento presente verso la dissociazione.</Psyche_Node_Detachment.description>
+  <Psyche_Node_Distrust.description>Quanto facilmente questa persona sospetta minacce e tradimenti negli altri.</Psyche_Node_Distrust.description>
+  <Psyche_Node_Dominance.description>Spinta a guidare e a imporre la propria volontà, oppure disponibilità a sottomettersi.</Psyche_Node_Dominance.description>
+  <Psyche_Node_FightOrFlight.description>Davanti a una minaccia, se questa persona sceglie di combattere o di fuggire.</Psyche_Node_FightOrFlight.description>
+  <Psyche_Node_Focus.description>Capacità di concentrarsi su un compito, oppure di disperdersi tra le distrazioni.</Psyche_Node_Focus.description>
+  <Psyche_Node_GuiltProneness.description>Quanto facilmente il senso di colpa attecchisce e rode, compreso quello del sopravvissuto.</Psyche_Node_GuiltProneness.description>
+  <Psyche_Node_Honesty.description>Se questa persona dice la verità senza giri di parole o la piega per manipolare.</Psyche_Node_Honesty.description>
+  <Psyche_Node_Industriousness.description>Quanto questa persona si getta nel lavoro, oppure si lascia andare.</Psyche_Node_Industriousness.description>
+  <Psyche_Node_Inventiveness.description>Se la mente cerca idee nuove o resta sui binari pratici.</Psyche_Node_Inventiveness.description>
+  <Psyche_Node_Irritability.description>Quanto è corta la miccia.</Psyche_Node_Irritability.description>
+  <Psyche_Node_Loyalty.description>Costanza verso i legami e le alleanze, oppure una lealtà volubile e mutevole.</Psyche_Node_Loyalty.description>
+  <Psyche_Node_Morality.description>Se questa persona mantiene una linea morale o non ne ha alcuna.</Psyche_Node_Morality.description>
+  <Psyche_Node_Optimism.description>Se il futuro appare luminoso o si profila cupo.</Psyche_Node_Optimism.description>
+  <Psyche_Node_Organization.description>Se la vita è tenuta in ordine impeccabile o lasciata in un allegro caos.</Psyche_Node_Organization.description>
+  <Psyche_Node_Perseverance.description>Se questa persona stringe i denti nelle difficoltà o si arrende quando fa male.</Psyche_Node_Perseverance.description>
+  <Psyche_Node_Presence.description>Quanto questa persona domina una stanza, oppure si confonde con lo sfondo.</Psyche_Node_Presence.description>
+  <Psyche_Node_Repression.description>Se le emozioni vengono lasciate uscire o represse e chiuse a chiave.</Psyche_Node_Repression.description>
+  <Psyche_Node_Rumination.description>Se la mente rimugina sul passato o guarda avanti.</Psyche_Node_Rumination.description>
+  <Psyche_Node_SelfWorth.description>Quanto questa persona si sente intera, o spezzata, nel profondo.</Psyche_Node_SelfWorth.description>
+  <Psyche_Node_Selfishness.description>Se gli altri vengono prima o contano solo i propri interessi.</Psyche_Node_Selfishness.description>
+  <Psyche_Node_ShockResistance.description>Quanto bene questa persona regge un trauma. Letto dalle soglie di accumulo e dall'inclinazione alla virtù.</Psyche_Node_ShockResistance.description>
+  <Psyche_Node_ShockVulnerability.description>Quanto questa persona è esposta all'insorgere di un trauma. Letto dal motore di comparsa.</Psyche_Node_ShockVulnerability.description>
+  <Psyche_Node_Spontaneity.description>Se questa persona agisce d'impulso o tiene tutto sotto controllo.</Psyche_Node_Spontaneity.description>
+  <Psyche_Node_Stability.description>Stabilità emotiva complessiva, letta dalla soglia di crollo mentale.</Psyche_Node_Stability.description>
+  <Psyche_Node_Tact.description>Se le parole arrivano morbide e ben calibrate o colpiscono come uno schiaffo.</Psyche_Node_Tact.description>
+  <Psyche_Node_Talkativeness.description>Quanto questa persona riempie l'aria di parole, oppure sta per conto suo.</Psyche_Node_Talkativeness.description>
+  <Psyche_Node_Tension.description>Quanto questa persona è tesa come una corda, oppure rilassata.</Psyche_Node_Tension.description>
+  <Psyche_Node_Warmth.description>Se questa persona attira gli altri con calore o li tiene a distanza.</Psyche_Node_Warmth.description>
+
+</LanguageData>

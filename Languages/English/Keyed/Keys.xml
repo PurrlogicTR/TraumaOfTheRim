@@ -14,7 +14,7 @@
   <Trauma_AlertBreakImminent>Mental break imminent</Trauma_AlertBreakImminent>
   <Trauma_AlertBreakImminentDesc>{0} is on the verge of a trauma-driven breakdown.</Trauma_AlertBreakImminentDesc>
   <Trauma_CrisisReason>{0}'s trauma resurfaces violently.</Trauma_CrisisReason>
-  <Trauma_CalmAttempt>Try to calm down</Trauma_CalmAttempt>
+  <Trauma_CalmAttempt>Try to calm {0} down</Trauma_CalmAttempt>
   <Trauma_HadTherapyLabel>had a therapy session</Trauma_HadTherapyLabel>
 
   <!-- Coexistence Rimpsyche : alerte + note dans les options (cles consommees par le C#). -->
@@ -119,5 +119,20 @@ No active mental conditions.</Trauma_UI_StableNoConditions>
   <Psyche_UI_Int_Moderate>moderately</Psyche_UI_Int_Moderate>
   <Psyche_UI_Int_Marked>markedly</Psyche_UI_Int_Marked>
   <Psyche_UI_Int_Extreme>extremely</Psyche_UI_Int_Extreme>
+
+  <!-- Mod settings window (TraumaMod) -->
+  <Trauma_Settings_VirtueChance>Lasting positive transformations: {0}</Trauma_Settings_VirtueChance>
+  <Trauma_Settings_NearDeathChance>Trauma after a brush with death: {0}</Trauma_Settings_NearDeathChance>
+  <Trauma_Settings_InnateBipolarChance>Innate bipolar predisposition at birth: {0}</Trauma_Settings_InnateBipolarChance>
+  <Trauma_Settings_EnablePersonality>Enable the personality layer (the psyche evolves with experience)</Trauma_Settings_EnablePersonality>
+  <Trauma_Settings_EnablePersonalityDesc>Each colonist has a personality (Big Five style facets plus a psychological wound dimension) that drifts with what they live through, shapes their stats and mood, and shows in the Psyche tab. When disabled, the layer is inert.</Trauma_Settings_EnablePersonalityDesc>
+  <Trauma_Settings_EnableSelfHarm>Enable self-harm crises (mature content, rare)</Trauma_Settings_EnableSelfHarm>
+  <Trauma_Settings_EnableSelfHarmDesc>When disabled, the self-harm crisis tier is neutralized: no colonist will hurt themselves. The rest of the psychiatry system stays active.</Trauma_Settings_EnableSelfHarmDesc>
+
+  <!-- Self-harm risk alert and calm-down attempt -->
+  <Trauma_AlertSelfHarmRisk>Colonist at risk of crisis</Trauma_AlertSelfHarmRisk>
+  <Trauma_AlertSelfHarmRiskDesc>A colonist is in acute psychological distress and may harm themselves. Improve their mood, get them to a safe place, or prepare to intervene.</Trauma_AlertSelfHarmRiskDesc>
+  <Trauma_CalmSuccess>Calmed down</Trauma_CalmSuccess>
+  <Trauma_CalmFailed>No effect</Trauma_CalmFailed>
 
 </LanguageData>

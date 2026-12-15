@@ -6,7 +6,7 @@
   <Trauma_PTSD_Mood.stages.0.description>Я не могу расслабиться. Часть меня всё ещё там, ждёт, когда это начнётся снова.</Trauma_PTSD_Mood.stages.0.description>
   <Trauma_PTSD_Mood.stages.1.label>преследуемый этим</Trauma_PTSD_Mood.stages.1.label>
   <Trauma_PTSD_Mood.stages.1.description>Воспоминания застают меня врасплох. Звук, запах - и я снова в самом худшем.</Trauma_PTSD_Mood.stages.1.description>
-  <Trauma_PTSD_Mood.stages.2.label>так и не вышел из боя</Trauma_PTSD_Mood.stages.2.label>
+  <Trauma_PTSD_Mood.stages.2.label>всё ещё в том бою</Trauma_PTSD_Mood.stages.2.label>
   <Trauma_PTSD_Mood.stages.2.description>Моё тело так и не сложило оружие. Я измотан, загнан собственным разумом, и выхода нет.</Trauma_PTSD_Mood.stages.2.description>
 
   <!-- 2. Dépression majeure -->
@@ -58,7 +58,7 @@
   <Trauma_Dissociation_Mood.stages.2.description>Я потерял хватку над тем, что реально. Часы исчезают, и я не знаю, где был.</Trauma_Dissociation_Mood.stages.2.description>
 
   <!-- 8. Cauchemars chroniques -->
-  <Trauma_Nightmares_Mood.stages.0.label>плохо спал</Trauma_Nightmares_Mood.stages.0.label>
+  <Trauma_Nightmares_Mood.stages.0.label>плохой сон</Trauma_Nightmares_Mood.stages.0.label>
   <Trauma_Nightmares_Mood.stages.0.description>Сны всё будят меня. Я уже никогда не чувствую себя отдохнувшим.</Trauma_Nightmares_Mood.stages.0.description>
   <Trauma_Nightmares_Mood.stages.1.label>в страхе перед сном</Trauma_Nightmares_Mood.stages.1.label>
   <Trauma_Nightmares_Mood.stages.1.description>Ночь за ночью те же ужасы возвращаются. Я начинаю бояться закрывать глаза.</Trauma_Nightmares_Mood.stages.1.description>
@@ -75,18 +75,18 @@
 
   <!-- 10. Terreur du vide -->
   <Trauma_VoidTerror_Mood.stages.0.label>потрясён этим</Trauma_VoidTerror_Mood.stages.0.label>
-  <Trauma_VoidTerror_Mood.stages.0.description>Я видел там нечто. Я не могу это стереть и не могу объяснить.</Trauma_VoidTerror_Mood.stages.0.description>
+  <Trauma_VoidTerror_Mood.stages.0.description>Мне довелось увидеть там нечто. Я не могу это стереть и не могу объяснить.</Trauma_VoidTerror_Mood.stages.0.description>
   <Trauma_VoidTerror_Mood.stages.1.label>отмеченный бездной</Trauma_VoidTerror_Mood.stages.1.label>
   <Trauma_VoidTerror_Mood.stages.1.description>Его очертания остаются. Другие видят, что во мне что-то надломилось.</Trauma_VoidTerror_Mood.stages.1.description>
   <Trauma_VoidTerror_Mood.stages.2.label>оно взглянуло в ответ</Trauma_VoidTerror_Mood.stages.2.label>
-  <Trauma_VoidTerror_Mood.stages.2.description>Теперь оно меня знает. Рассудок не даёт мне за что ухватиться, и никто не может пойти за мной туда, где я был.</Trauma_VoidTerror_Mood.stages.2.description>
+  <Trauma_VoidTerror_Mood.stages.2.description>Теперь оно меня знает. Рассудок не даёт мне за что ухватиться, и никто не может пойти за мной туда, где мне довелось побывать.</Trauma_VoidTerror_Mood.stages.2.description>
 
   <!-- 11. Culpabilité du survivant -->
-  <Trauma_SurvivorGuilt_Mood.stages.0.label>это не должен был быть я</Trauma_SurvivorGuilt_Mood.stages.0.label>
-  <Trauma_SurvivorGuilt_Mood.stages.0.description>Они ушли, а я всё ещё здесь. Я не понимаю, чем заслужил жизнь.</Trauma_SurvivorGuilt_Mood.stages.0.description>
+  <Trauma_SurvivorGuilt_Mood.stages.0.label>почему именно я</Trauma_SurvivorGuilt_Mood.stages.0.label>
+  <Trauma_SurvivorGuilt_Mood.stages.0.description>Они ушли, а я всё ещё здесь. Непонятно, за что мне досталась жизнь.</Trauma_SurvivorGuilt_Mood.stages.0.description>
   <Trauma_SurvivorGuilt_Mood.stages.1.label>преследуемый ушедшими</Trauma_SurvivorGuilt_Mood.stages.1.label>
-  <Trauma_SurvivorGuilt_Mood.stages.1.description>Я вижу их лица в тишине. Я всё спрашиваю себя, что мог бы сделать иначе.</Trauma_SurvivorGuilt_Mood.stages.1.description>
-  <Trauma_SurvivorGuilt_Mood.stages.2.label>раздавленный тем, что выжил</Trauma_SurvivorGuilt_Mood.stages.2.label>
+  <Trauma_SurvivorGuilt_Mood.stages.1.description>Я вижу их лица в тишине. Я всё спрашиваю себя, что можно было сделать иначе.</Trauma_SurvivorGuilt_Mood.stages.1.description>
+  <Trauma_SurvivorGuilt_Mood.stages.2.label>тяжесть выживания</Trauma_SurvivorGuilt_Mood.stages.2.label>
   <Trauma_SurvivorGuilt_Mood.stages.2.description>Жить - словно долг, который я никогда не смогу вернуть. Их смерти давят на меня каждый час бодрствования.</Trauma_SurvivorGuilt_Mood.stages.2.description>
 
   <!-- 12. Ferveur destructrice (atypique : malus faible puis positif) -->
@@ -95,6 +95,6 @@
   <Trauma_Fervor_Mood.stages.1.label>полный убеждённости</Trauma_Fervor_Mood.stages.1.label>
   <Trauma_Fervor_Mood.stages.1.description>Сомнения исчезли. Я точно знаю, что должно быть сделано, и ничто не встанет на моём пути.</Trauma_Fervor_Mood.stages.1.description>
   <Trauma_Fervor_Mood.stages.2.label>праведный и пылающий</Trauma_Fervor_Mood.stages.2.label>
-  <Trauma_Fervor_Mood.stages.2.description>Я никогда не был так уверен, так жив. Этот огонь - мой, чтобы разносить его, и это великолепно.</Trauma_Fervor_Mood.stages.2.description>
+  <Trauma_Fervor_Mood.stages.2.description>Никогда ещё не было столько уверенности и жизни. Этот огонь - мой, чтобы разносить его, и это великолепно.</Trauma_Fervor_Mood.stages.2.description>
 
 </LanguageData>

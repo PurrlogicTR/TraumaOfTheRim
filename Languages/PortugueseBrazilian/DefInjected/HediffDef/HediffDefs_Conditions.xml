@@ -3,7 +3,7 @@
 
   <!-- 1. PTSD / Trauma de combate -->
   <Trauma_PTSD.label>trauma de combate</Trauma_PTSD.label>
-  <Trauma_PTSD.description>Uma ferida profunda e duradoura deixada por ter sobrevivido ao insobrevivível. A mente permanece em alerta diante de uma ameaça que já passou. Lembranças súbitas, hipervigilância, um corpo que se recusa a render-se.</Trauma_PTSD.description>
+  <Trauma_PTSD.description>Uma ferida profunda e duradoura deixada por sobreviver ao que não se deveria suportar. A mente permanece em alerta diante de uma ameaça que já passou. Lembranças súbitas, hipervigilância e um corpo que se recusa a baixar a guarda.</Trauma_PTSD.description>
   <Trauma_PTSD.stages.0.label>recente</Trauma_PTSD.stages.0.label>
   <Trauma_PTSD.stages.1.label>enraizado</Trauma_PTSD.stages.1.label>
   <Trauma_PTSD.stages.2.label>severo</Trauma_PTSD.stages.2.label>
@@ -68,7 +68,7 @@
   <Trauma_VoidTerror.label>terror do vazio</Trauma_VoidTerror.label>
   <Trauma_VoidTerror.description>Uma ferida deixada por ter vislumbrado algo que a mente jamais deveria conter. A forma permanece atrás dos olhos. A razão não oferece refúgio, e a medicina comum mal a alcança.</Trauma_VoidTerror.description>
   <Trauma_VoidTerror.stages.0.label>assombrado</Trauma_VoidTerror.stages.0.label>
-  <Trauma_VoidTerror.stages.1.label>em desfazimento</Trauma_VoidTerror.stages.1.label>
+  <Trauma_VoidTerror.stages.1.label>se desfazendo</Trauma_VoidTerror.stages.1.label>
   <Trauma_VoidTerror.stages.2.label>quebrado</Trauma_VoidTerror.stages.2.label>
 
   <!-- 11. Culpa do sobrevivente -->
