@@ -22,6 +22,8 @@ namespace TraumaOfTheRim
             // Un animal enrage (manhunter) est aussi "en etat mental" : on ne raisonne
             // qu'un humanlike, sinon un colon sociable apaisait une meute a la parole.
             if (clickedPawn.RaceProps == null || !clickedPawn.RaceProps.Humanlike) return null;
+            // Un raider en berserk n'est pas un colon a apaiser, et un colon incapable de Social ne peut pas parler.
+            if (clickedPawn.HostileTo(psy) || psy.WorkTagIsDisabled(WorkTags.Social)) return null;
 
             string label = "Trauma_CalmAttempt".Translate(clickedPawn.LabelShort);
 
