@@ -3,7 +3,7 @@
 
   <!-- Trauma_Shellshocked : séquelle de PTSD / choc de combat -->
   <Trauma_Shellshocked.degreeDatas.0.label>skontuzjowany wojną</Trauma_Shellshocked.degreeDatas.0.label>
-  <Trauma_Shellshocked.degreeDatas.0.description>[PAWN_nameDef] nosi wojnę ze sobą. Głośne dźwięki i nagłe ruchy wciąż stawiają w pogotowiu, a załamanie przychodzi szybciej niż u większości.</Trauma_Shellshocked.degreeDatas.0.description>
+  <Trauma_Shellshocked.degreeDatas.0.description>[PAWN_nameDef] nosi wojnę ze sobą. Głośne dźwięki i nagłe ruchy wciąż stawiają [PAWN_objective] w pogotowiu, a [PAWN_pronoun] załamuje się nieco szybciej niż większość.</Trauma_Shellshocked.degreeDatas.0.description>
 
   <!-- Trauma_Hollowed : séquelle de dépression / deuil / dissociation -->
   <Trauma_Hollowed.degreeDatas.0.label>wydrążony</Trauma_Hollowed.degreeDatas.0.label>

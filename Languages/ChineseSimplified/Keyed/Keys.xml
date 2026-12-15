@@ -6,7 +6,7 @@
 
   <!-- Pharmacologie : libelles de l'infobulle de stats des medocs psychiatriques. -->
   <Trauma_PsychiatricAction>精神药物作用</Trauma_PsychiatricAction>
-  <Trauma_PsychiatricActionDesc>这种药物作用于精神疾患。其效果取决于患者所患的症状：它能缓解某些症状，也可能加重另一些。请查看每种症状以了解哪些药物对其有益或有害。</Trauma_PsychiatricActionDesc>
+  <Trauma_PsychiatricActionDesc>这种药物能够缓解对应的精神症状。不对症的治疗不会产生精神药理效果。</Trauma_PsychiatricActionDesc>
 
   <!-- Alerte break imminent + incident crise. Cles consommees par le C# (Alert, IncidentWorker). -->
   <Trauma_AlertBreakImminent>精神崩溃迫近</Trauma_AlertBreakImminent>
@@ -16,16 +16,16 @@
   <Trauma_HadTherapyLabel>接受了一次心理治疗</Trauma_HadTherapyLabel>
 
   <!-- Strings UI de l'onglet Psyche (TraumaCardUtility) -->
-  <Trauma_UI_NoConditions>没有活跃的精神症状。</Trauma_UI_NoConditions>
+  <Trauma_UI_NoConditions>当前没有精神症状。</Trauma_UI_NoConditions>
   <Trauma_UI_MoreInfo>更多信息</Trauma_UI_MoreInfo>
   <Trauma_UI_Severity>严重度 </Trauma_UI_Severity>
-  <Trauma_UI_HardensIn>  -  固化于约</Trauma_UI_HardensIn>
+  <Trauma_UI_HardensIn>  -  固化约剩</Trauma_UI_HardensIn>
   <Trauma_UI_Days>天</Trauma_UI_Days>
-  <Trauma_UI_HelpedBy>有益于</Trauma_UI_HelpedBy>
-  <Trauma_UI_WorsenedBy>加重于</Trauma_UI_WorsenedBy>
+  <Trauma_UI_HelpedBy>缓解因素</Trauma_UI_HelpedBy>
+  <Trauma_UI_WorsenedBy>加重因素</Trauma_UI_WorsenedBy>
   <Trauma_UI_DetailSeverity>严重度：</Trauma_UI_DetailSeverity>
   <Trauma_UI_DetailHardensIn>若不治疗，将在约</Trauma_UI_DetailHardensIn>
-  <Trauma_UI_DetailHardensSuffix> 天后固化为永久特性。</Trauma_UI_DetailHardensSuffix>
+  <Trauma_UI_DetailHardensSuffix>天后固化为永久特性。</Trauma_UI_DetailHardensSuffix>
   <Trauma_UI_StableNoConditions>稳定
 没有活跃的精神症状。</Trauma_UI_StableNoConditions>
   <Trauma_UI_Recovering>正在自然恢复</Trauma_UI_Recovering>
@@ -38,7 +38,7 @@
 
   <!-- Lettres d'emergence d'une condition (modele causal) -->
   <Trauma_Letter_Label>精神创伤：{0}</Trauma_Letter_Label>
-  <Trauma_Letter_Text>{0} {1}。{2} 正在生根。</Trauma_Letter_Text>
+  <Trauma_Letter_Text>{0} {1}。{2} 正在扎根。</Trauma_Letter_Text>
   <Trauma_Cause_NearDeath>与死亡擦肩而过</Trauma_Cause_NearDeath>
   <Trauma_Cause_Loss>无法从失去亲近之人的痛苦中走出</Trauma_Cause_Loss>
   <Trauma_Cause_Misery>在连日的绝望后逐渐沉沦</Trauma_Cause_Misery>
@@ -126,7 +126,7 @@
   <Trauma_Settings_EnablePersonality>启用性格层（心理会随经历而演变）</Trauma_Settings_EnablePersonality>
   <Trauma_Settings_EnablePersonalityDesc>每名殖民者都有自己的性格（大五人格式的层面，外加一个心理创痕维度）。性格会随其经历而变化，影响其属性与心情，并显示在“心理”标签页中。禁用后，该层不起任何作用。</Trauma_Settings_EnablePersonalityDesc>
   <Trauma_Settings_EnableSelfHarm>启用自残危机（成人内容，罕见）</Trauma_Settings_EnableSelfHarm>
-  <Trauma_Settings_EnableSelfHarmDesc>禁用后，自残危机阶段将被中和：不会有殖民者伤害自己。精神医疗系统的其余部分仍然生效。</Trauma_Settings_EnableSelfHarmDesc>
+  <Trauma_Settings_EnableSelfHarmDesc>禁用后，自残危机阶段将被关闭：不会有殖民者伤害自己。精神医疗系统的其余部分仍然生效。</Trauma_Settings_EnableSelfHarmDesc>
 
   <!-- Alerte de risque d'automutilation et tentative d'apaisement -->
   <Trauma_AlertSelfHarmRisk>殖民者濒临危机</Trauma_AlertSelfHarmRisk>

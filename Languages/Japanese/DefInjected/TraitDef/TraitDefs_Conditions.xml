@@ -2,7 +2,7 @@
 <LanguageData>
 
   <!-- Trauma_Shellshocked : séquelle de PTSD / choc de combat -->
-  <Trauma_Shellshocked.degreeDatas.0.label>戦闘で打ちのめされた</Trauma_Shellshocked.degreeDatas.0.label>
+  <Trauma_Shellshocked.degreeDatas.0.label>シェルショック</Trauma_Shellshocked.degreeDatas.0.label>
   <Trauma_Shellshocked.degreeDatas.0.description>[PAWN_nameDef]は戦争を引きずって帰ってきた。大きな物音や突然の動きに今も身構え、崩壊は人より早く訪れる。</Trauma_Shellshocked.degreeDatas.0.description>
 
   <!-- Trauma_Hollowed : séquelle de dépression / deuil / dissociation -->

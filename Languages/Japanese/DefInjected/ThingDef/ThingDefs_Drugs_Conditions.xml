@@ -3,7 +3,7 @@
 
   <!-- Trauma_Drug_Antidepressant -->
   <Trauma_Drug_Antidepressant.label>抗うつ薬</Trauma_Drug_Antidepressant.label>
-  <Trauma_Drug_Antidepressant.description>うつや悲嘆の重みを徐々に持ち上げる精神科用化合物。その効果は分単位ではなく日単位で感じられる。双極性の振れに対して単独で用いると、入植者を躁の局面へと突き落としかねない。</Trauma_Drug_Antidepressant.description>
+  <Trauma_Drug_Antidepressant.description>うつや悲嘆の重みを徐々に持ち上げる精神科用化合物。その効果は分単位ではなく日単位で感じられる。双極性の振れに対して単独で用いると、入植者に躁の局面を引き起こしかねない。</Trauma_Drug_Antidepressant.description>
   <Trauma_Drug_Antidepressant.ingestible.ingestCommandString>{0}を服用する</Trauma_Drug_Antidepressant.ingestible.ingestCommandString>
   <Trauma_Drug_Antidepressant.ingestible.ingestReportString>{0}を服用している。</Trauma_Drug_Antidepressant.ingestible.ingestReportString>
 

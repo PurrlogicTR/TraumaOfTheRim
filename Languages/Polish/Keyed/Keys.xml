@@ -6,7 +6,7 @@
 
   <!-- Pharmacologie : libelles de l'infobulle de stats des medocs psychiatriques. -->
   <Trauma_PsychiatricAction>Działanie psychiatryczne</Trauma_PsychiatricAction>
-  <Trauma_PsychiatricActionDesc>Ten lek działa na zaburzenia psychiatryczne. Jego skutek zależy od tego, na co cierpi pacjent: łagodzi jedne dolegliwości, a inne może pogorszyć. Sprawdź każde zaburzenie, by zobaczyć, które leki mu pomagają, a które szkodzą.</Trauma_PsychiatricActionDesc>
+  <Trauma_PsychiatricActionDesc>Ten lek może łagodzić pasujące zaburzenia psychiatryczne. Nieodpowiednie leczenie nie ma żadnego działania psychiatrycznego.</Trauma_PsychiatricActionDesc>
 
   <!-- Alerte break imminent + incident crise. Cles consommees par le C# (Alert, IncidentWorker). -->
   <Trauma_AlertBreakImminent>Załamanie psychiczne nieuchronne</Trauma_AlertBreakImminent>
@@ -37,7 +37,7 @@
   <Trauma_Cause_Social>zamyka się w nieufności</Trauma_Cause_Social>
 
   <!-- Need de stabilite psychique (onglet Besoins) -->
-  <Trauma_Need_Stability_Breakdown>Narastające napięcie - rozpacz {0}, napięcie {1}, nieufność {2}</Trauma_Need_Stability_Breakdown>
+  <Trauma_Need_Stability_Breakdown>Narastająca presja - rozpacz {0}, napięcie {1}, nieufność {2}</Trauma_Need_Stability_Breakdown>
 
   <!-- Personnalite (Module B) : axes, poles, bloc de l'onglet Psyche, notification de bascule -->
   <Trauma_Pers_Header>Osobowość</Trauma_Pers_Header>
@@ -87,14 +87,14 @@
   <Trauma_MadScience_Tier3>Niezrównoważony</Trauma_MadScience_Tier3>
 
   <!-- Module D (Slice 2) : conditionnement -->
-  <Trauma_Terrorized_LetterLabel>{0} jest steroryzowany(a)</Trauma_Terrorized_LetterLabel>
-  <Trauma_Terrorized_LetterText>{0} został(a) złamany(a) przez nieustanny terror. Teraz uległy, powolny i nigdy do końca obecny.</Trauma_Terrorized_LetterText>
+  <Trauma_Terrorized_LetterLabel>{0} jest sterroryzowany(a)</Trauma_Terrorized_LetterLabel>
+  <Trauma_Terrorized_LetterText>Nieustanny terror złamał {0}. Teraz panuje tu już tylko uległość, powolność i nieobecność.</Trauma_Terrorized_LetterText>
 
   <!-- Psyche (warstwa osobowości): zakładki i UI odczytu -->
   <Trauma_Tab_Personality>Osobowość</Trauma_Tab_Personality>
   <Trauma_Tab_Conditions>Zaburzenia</Trauma_Tab_Conditions>
   <Trauma_AlertRimpsyche>Dwa systemy osobowości</Trauma_AlertRimpsyche>
-  <Trauma_AlertRimpsycheDesc>Rimpsyche działa równolegle z warstwą osobowości z Trauma of the Rim. Oba systemy kształtują twoich osadników jednocześnie, co może się dublować. Aby uniknąć nakładania się, wyłącz warstwę osobowości Trauma of the Rim w ustawieniach moda.</Trauma_AlertRimpsycheDesc>
+  <Trauma_AlertRimpsycheDesc>Rimpsyche działa równolegle z warstwą osobowości z Trauma of the Rim. Oba systemy kształtują twoich kolonistów jednocześnie, co może się dublować. Aby uniknąć nakładania się, wyłącz warstwę osobowości Trauma of the Rim w ustawieniach moda.</Trauma_AlertRimpsycheDesc>
   <Psyche_UI_NotableTraits>Wyraziste cechy</Psyche_UI_NotableTraits>
   <Psyche_UI_Balanced>zrównoważony</Psyche_UI_Balanced>
   <Psyche_UI_Int_Slight>lekko</Psyche_UI_Int_Slight>
@@ -107,8 +107,8 @@
   <Trauma_AlertSelfHarmRiskDesc>Kolonista jest w ostrym cierpieniu psychicznym i może zrobić sobie krzywdę. Popraw jego nastrój, zaprowadź go w bezpieczne miejsce lub przygotuj się do interwencji.</Trauma_AlertSelfHarmRiskDesc>
   <Trauma_CalmFailed>Bez efektu</Trauma_CalmFailed>
   <Trauma_CalmSuccess>Uspokojony</Trauma_CalmSuccess>
-  <Trauma_Cause_Mutilation>został celowo okaleczony</Trauma_Cause_Mutilation>
-  <Trauma_Cause_NeuralImplant>został poddany implantowi neuronowemu</Trauma_Cause_NeuralImplant>
+  <Trauma_Cause_Mutilation>cierpi po celowym okaleczeniu</Trauma_Cause_Mutilation>
+  <Trauma_Cause_NeuralImplant>cierpi po wszczepieniu implantu neuronowego</Trauma_Cause_NeuralImplant>
   <Trauma_Letter_EntrenchedLabel>Stan psychiczny: {0}</Trauma_Letter_EntrenchedLabel>
   <Trauma_Letter_EntrenchedText>U {0} wyraźnie zaczyna się dawać we znaki: {1}. Zwykłe życie wciąż może to rozwiązać, a wsparcie lub terapia przyspieszą powrót do zdrowia.</Trauma_Letter_EntrenchedText>
   <Trauma_Letter_SevereLabel>Poważny nawrót: {0}</Trauma_Letter_SevereLabel>

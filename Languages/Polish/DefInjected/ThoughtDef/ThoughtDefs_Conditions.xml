@@ -6,7 +6,7 @@
   <Trauma_PTSD_Mood.stages.0.description>Nie potrafię się rozluźnić. Część mnie wciąż jest tam, czeka, aż zacznie się od nowa.</Trauma_PTSD_Mood.stages.0.description>
   <Trauma_PTSD_Mood.stages.1.label>nawiedzony tym</Trauma_PTSD_Mood.stages.1.label>
   <Trauma_PTSD_Mood.stages.1.description>Wspomnienia zaskakują mnie znienacka. Dźwięk, zapach, i wracam do najgorszego.</Trauma_PTSD_Mood.stages.1.description>
-  <Trauma_PTSD_Mood.stages.2.label>nigdy nie wyszedł z walki</Trauma_PTSD_Mood.stages.2.label>
+  <Trauma_PTSD_Mood.stages.2.label>ciągle na polu walki</Trauma_PTSD_Mood.stages.2.label>
   <Trauma_PTSD_Mood.stages.2.description>Moje ciało nigdy nie złożyło broni. Jestem wyczerpany, ścigany przez własny umysł, bez wyjścia.</Trauma_PTSD_Mood.stages.2.description>
 
   <!-- 2. Dépression majeure -->
@@ -58,7 +58,7 @@
   <Trauma_Dissociation_Mood.stages.2.description>Straciłem uchwyt na tym, co rzeczywiste. Godziny znikają, a ja nie wiem, gdzie się podziałem.</Trauma_Dissociation_Mood.stages.2.description>
 
   <!-- 8. Cauchemars chroniques -->
-  <Trauma_Nightmares_Mood.stages.0.label>źle spał</Trauma_Nightmares_Mood.stages.0.label>
+  <Trauma_Nightmares_Mood.stages.0.label>zły sen</Trauma_Nightmares_Mood.stages.0.label>
   <Trauma_Nightmares_Mood.stages.0.description>Sny wciąż mnie budzą. Nigdy już nie czuję się wypoczęty.</Trauma_Nightmares_Mood.stages.0.description>
   <Trauma_Nightmares_Mood.stages.1.label>w obawie przed snem</Trauma_Nightmares_Mood.stages.1.label>
   <Trauma_Nightmares_Mood.stages.1.description>Noc po nocy wracają te same okropności. Zaczynam bać się zamykać oczy.</Trauma_Nightmares_Mood.stages.1.description>
@@ -86,7 +86,7 @@
   <Trauma_SurvivorGuilt_Mood.stages.0.description>Oni odeszli, a ja wciąż tu jestem. Nie rozumiem, czym zasłużyłem na to, by żyć.</Trauma_SurvivorGuilt_Mood.stages.0.description>
   <Trauma_SurvivorGuilt_Mood.stages.1.label>nawiedzony przez zmarłych</Trauma_SurvivorGuilt_Mood.stages.1.label>
   <Trauma_SurvivorGuilt_Mood.stages.1.description>Widzę ich twarze w ciszy. Wciąż zadaję sobie pytanie, co mogłem zrobić inaczej.</Trauma_SurvivorGuilt_Mood.stages.1.description>
-  <Trauma_SurvivorGuilt_Mood.stages.2.label>przygnieciony tym, że przeżył</Trauma_SurvivorGuilt_Mood.stages.2.label>
+  <Trauma_SurvivorGuilt_Mood.stages.2.label>ciężar przetrwania</Trauma_SurvivorGuilt_Mood.stages.2.label>
   <Trauma_SurvivorGuilt_Mood.stages.2.description>Życie przypomina dług, którego nigdy nie spłacę. Ich śmierci ciążą mi w każdej godzinie czuwania.</Trauma_SurvivorGuilt_Mood.stages.2.description>
 
   <!-- 12. Ferveur destructrice (atypique : malus faible puis positif) -->

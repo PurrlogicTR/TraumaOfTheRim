@@ -4,9 +4,9 @@
   <!-- Trauma_Disposition : vertu (degree +1) et affliction (degree -1) -->
   <!-- degreeDatas.0 = premier dans le XML = degree +1 "steeled" -->
   <Trauma_Disposition.degreeDatas.0.label>aguerri</Trauma_Disposition.degreeDatas.0.label>
-  <Trauma_Disposition.degreeDatas.0.description>[PAWN_nameDef] a traversé quelque chose qui aurait dû briser n'importe qui. Cette épreuve a forgé une résistance intérieure que peu connaissent.</Trauma_Disposition.degreeDatas.0.description>
+  <Trauma_Disposition.degreeDatas.0.description>[PAWN_nameDef] a traversé une épreuve qui aurait dû l'abattre. Depuis, [PAWN_pronoun] est bien plus difficile à ébranler.</Trauma_Disposition.degreeDatas.0.description>
   <!-- degreeDatas.1 = second dans le XML = degree -1 "shaken" -->
   <Trauma_Disposition.degreeDatas.1.label>ébranlé</Trauma_Disposition.degreeDatas.1.label>
-  <Trauma_Disposition.degreeDatas.1.description>[PAWN_nameDef] n'a jamais vraiment digéré ce qui s'est passé. Une fragilité nouvelle a pris la place de la certitude d'avant.</Trauma_Disposition.degreeDatas.1.description>
+  <Trauma_Disposition.degreeDatas.1.description>[PAWN_nameDef] n'a jamais vraiment surmonté ce qui s'est passé. [PAWN_pronoun] craque un peu plus vite qu'avant.</Trauma_Disposition.degreeDatas.1.description>
 
 </LanguageData>

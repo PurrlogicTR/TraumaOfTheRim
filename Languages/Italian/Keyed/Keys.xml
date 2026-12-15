@@ -6,10 +6,10 @@
 
   <!-- Farmacologia: etichette del tooltip statistiche dei farmaci psichiatrici. -->
   <Trauma_PsychiatricAction>Azione psichiatrica</Trauma_PsychiatricAction>
-  <Trauma_PsychiatricActionDesc>Questo farmaco agisce sui disturbi psichiatrici. Il suo effetto dipende da ciò di cui soffre il paziente: allevia alcune condizioni e può aggravarne altre. Consulta ogni condizione per sapere quali farmaci aiutano o nuocciono.</Trauma_PsychiatricActionDesc>
+  <Trauma_PsychiatricActionDesc>Questo farmaco può alleviare i disturbi psichiatrici appropriati. Un trattamento inadatto non ha alcun effetto psichiatrico.</Trauma_PsychiatricActionDesc>
 
   <!-- Allarme crisi imminente + incidente crisi. Chiavi consumate dal C# (Alert, IncidentWorker). -->
-  <Trauma_AlertBreakImminent>Crisi mentale imminente</Trauma_AlertBreakImminent>
+  <Trauma_AlertBreakImminent>Crollo mentale imminente</Trauma_AlertBreakImminent>
   <Trauma_AlertBreakImminentDesc>{0} è sull'orlo di un crollo causato dal trauma.</Trauma_AlertBreakImminentDesc>
   <Trauma_CrisisReason>Il trauma di {0} riemerge violentemente.</Trauma_CrisisReason>
   <Trauma_CalmAttempt>Prova a calmare {0}</Trauma_CalmAttempt>
@@ -60,7 +60,7 @@
   <Trauma_Pers_Optimism_Neg>Pessimista</Trauma_Pers_Optimism_Neg>
   <Trauma_Pers_Optimism_Pos>Ottimista</Trauma_Pers_Optimism_Pos>
 
-  <Trauma_Personality_Shift>{0} è cambiato: {1}.</Trauma_Personality_Shift>
+  <Trauma_Personality_Shift>La personalità di {0} è cambiata: {1}.</Trauma_Personality_Shift>
 
   <!-- Dimensioni psicologiche (Modulo C): tag + riepilogo compatibilità -->
   <Trauma_Psy_Empathy>Empatia</Trauma_Psy_Empathy>
@@ -77,7 +77,7 @@
   <Trauma_Psy_Clash>In contrasto con {0}</Trauma_Psy_Clash>
 
   <!-- Modulo D: arco dello scienziato pazzo (chirurgo) -->
-  <Trauma_MadScience_LetterLabel>{0} è cambiato</Trauma_MadScience_LetterLabel>
+  <Trauma_MadScience_LetterLabel>Qualcosa è cambiato in {0}</Trauma_MadScience_LetterLabel>
   <Trauma_MadScience_LetterText>Le operazioni lasciano il segno su {0}. Mani più ferme, e un cuore più freddo.</Trauma_MadScience_LetterText>
   <Trauma_MadScience_BreakReason>{0} si lascia andare per un istante.</Trauma_MadScience_BreakReason>
   <Trauma_MadScience_Mastery>Maestria del chirurgo</Trauma_MadScience_Mastery>
@@ -87,14 +87,14 @@
   <Trauma_MadScience_Tier3>Squilibrato</Trauma_MadScience_Tier3>
 
   <!-- Modulo D (Slice 2): condizionamento -->
-  <Trauma_Terrorized_LetterLabel>{0} è terrorizzato</Trauma_Terrorized_LetterLabel>
-  <Trauma_Terrorized_LetterText>{0} è stato spezzato da un terrore prolungato. Ora docile, e lento, mai del tutto presente.</Trauma_Terrorized_LetterText>
+  <Trauma_Terrorized_LetterLabel>{0} vive nel terrore</Trauma_Terrorized_LetterLabel>
+  <Trauma_Terrorized_LetterText>Un terrore prolungato ha spezzato {0}. Ora docilità, lentezza, e la mente mai del tutto presente.</Trauma_Terrorized_LetterText>
 
   <!-- Strato personalità Psiche: schede, allarme Rimpsyche, lettura tratti UI -->
   <Trauma_Tab_Personality>Personalità</Trauma_Tab_Personality>
   <Trauma_Tab_Conditions>Condizioni</Trauma_Tab_Conditions>
   <Trauma_AlertRimpsyche>Due sistemi di personalità</Trauma_AlertRimpsyche>
-  <Trauma_AlertRimpsycheDesc>Rimpsyche è attivo insieme allo strato di personalità di Trauma of the Rim. Entrambi i sistemi plasmano i tuoi coloni in parallelo, cosa che può risultare ridondante. Per evitare la sovrapposizione, disattiva lo strato di personalità di Trauma of the Rim nelle sue opzioni del mod.</Trauma_AlertRimpsycheDesc>
+  <Trauma_AlertRimpsycheDesc>Rimpsyche è attivo insieme al livello di personalità di Trauma of the Rim. Entrambi i sistemi plasmano i tuoi coloni in parallelo, cosa che può risultare ridondante. Per evitare la sovrapposizione, disattiva il livello di personalità di Trauma of the Rim nelle sue opzioni del mod.</Trauma_AlertRimpsycheDesc>
   <Psyche_UI_NotableTraits>Tratti salienti</Psyche_UI_NotableTraits>
   <Psyche_UI_Balanced>equilibrato</Psyche_UI_Balanced>
   <Psyche_UI_Int_Slight>un po'</Psyche_UI_Int_Slight>
@@ -107,10 +107,10 @@
   <Trauma_AlertSelfHarmRiskDesc>Un colono è in forte angoscia psicologica e potrebbe farsi del male. Migliora il suo umore, portalo in un luogo sicuro o preparati a intervenire.</Trauma_AlertSelfHarmRiskDesc>
   <Trauma_CalmFailed>Nessun effetto</Trauma_CalmFailed>
   <Trauma_CalmSuccess>Calmato</Trauma_CalmSuccess>
-  <Trauma_Cause_Mutilation>è stato mutilato deliberatamente</Trauma_Cause_Mutilation>
-  <Trauma_Cause_NeuralImplant>è stato sottoposto a un impianto neurale</Trauma_Cause_NeuralImplant>
+  <Trauma_Cause_Mutilation>ha subito una mutilazione deliberata</Trauma_Cause_Mutilation>
+  <Trauma_Cause_NeuralImplant>ha subito un impianto neurale</Trauma_Cause_NeuralImplant>
   <Trauma_Letter_EntrenchedLabel>Condizione mentale: {0}</Trauma_Letter_EntrenchedLabel>
-  <Trauma_Letter_EntrenchedText>{1} di {0} ha iniziato a farsi notare. La vita normale può ancora risolverla, mentre il sostegno o la terapia ne accelereranno la guarigione.</Trauma_Letter_EntrenchedText>
+  <Trauma_Letter_EntrenchedText>La condizione «{1}» di {0} ha iniziato a farsi notare. La vita normale può ancora risolverla, mentre il sostegno o la terapia ne accelereranno la guarigione.</Trauma_Letter_EntrenchedText>
   <Trauma_Letter_SevereLabel>Ricaduta grave: {0}</Trauma_Letter_SevereLabel>
   <Trauma_Letter_SevereText>La ricaduta di {1} di {0} si è aggravata. Se resta così intensa, potrebbe lasciare un tratto permanente. Il sostegno sociale, la terapia o la stabilizzazione possono ancora evitarlo.</Trauma_Letter_SevereText>
   <Trauma_Settings_EnablePersonality>Attiva il livello di personalità (la psiche evolve con l'esperienza)</Trauma_Settings_EnablePersonality>

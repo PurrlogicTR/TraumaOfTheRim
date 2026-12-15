@@ -11,7 +11,7 @@
 
   <!-- Trauma_Drug_Anxiolytic -->
   <Trauma_Drug_Anxiolytic.label>ansiolítico</Trauma_Drug_Anxiolytic.label>
-  <Trauma_Drug_Anxiolytic.description>Un calmante de acción rápida. Corta la ansiedad y el pánico en el momento y atenúa la hipervigilancia del trauma de combate. De poca utilidad contra la depresión simple, que puede agravar en silencio.</Trauma_Drug_Anxiolytic.description>
+  <Trauma_Drug_Anxiolytic.description>Un calmante de acción rápida. Corta la ansiedad y el pánico en el momento y atenúa la hipervigilancia del trauma de combate. De poca utilidad contra la depresión aislada, que puede agravar en silencio.</Trauma_Drug_Anxiolytic.description>
   <Trauma_Drug_Anxiolytic.ingestible.ingestCommandString>Tomar {0}</Trauma_Drug_Anxiolytic.ingestible.ingestCommandString>
   <Trauma_Drug_Anxiolytic.ingestible.ingestReportString>Tomando {0}.</Trauma_Drug_Anxiolytic.ingestible.ingestReportString>
 

@@ -141,7 +141,7 @@
 
   <Psyche_Node_Rumination.label>ruminazione</Psyche_Node_Rumination.label>
   <Psyche_Node_Rumination.lowLabel>Proiettato in avanti</Psyche_Node_Rumination.lowLabel>
-  <Psyche_Node_Rumination.highLabel>Ruminante</Psyche_Node_Rumination.highLabel>
+  <Psyche_Node_Rumination.highLabel>Rimuginatore</Psyche_Node_Rumination.highLabel>
 
   <!-- completion -->
   <Psyche_Node_Aggression.description>Prontezza a scagliarsi contro gli altri e a forzare la situazione, oppure a mantenere la pace.</Psyche_Node_Aggression.description>
@@ -170,7 +170,7 @@
   <Psyche_Node_Repression.description>Se le emozioni vengono lasciate uscire o represse e chiuse a chiave.</Psyche_Node_Repression.description>
   <Psyche_Node_Rumination.description>Se la mente rimugina sul passato o guarda avanti.</Psyche_Node_Rumination.description>
   <Psyche_Node_SelfWorth.description>Quanto questa persona si sente intera, o spezzata, nel profondo.</Psyche_Node_SelfWorth.description>
-  <Psyche_Node_Selfishness.description>Se gli altri vengono prima o conta solo se stessi.</Psyche_Node_Selfishness.description>
+  <Psyche_Node_Selfishness.description>Se gli altri vengono prima o contano solo i propri interessi.</Psyche_Node_Selfishness.description>
   <Psyche_Node_ShockResistance.description>Quanto bene questa persona regge un trauma. Letto dalle soglie di accumulo e dall'inclinazione alla virtù.</Psyche_Node_ShockResistance.description>
   <Psyche_Node_ShockVulnerability.description>Quanto questa persona è esposta all'insorgere di un trauma. Letto dal motore di comparsa.</Psyche_Node_ShockVulnerability.description>
   <Psyche_Node_Spontaneity.description>Se questa persona agisce d'impulso o tiene tutto sotto controllo.</Psyche_Node_Spontaneity.description>

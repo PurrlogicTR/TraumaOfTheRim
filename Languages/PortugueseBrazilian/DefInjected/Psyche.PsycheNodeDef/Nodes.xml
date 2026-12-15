@@ -141,7 +141,7 @@
 
   <Psyche_Node_Rumination.label>ruminação</Psyche_Node_Rumination.label>
   <Psyche_Node_Rumination.lowLabel>Voltado para frente</Psyche_Node_Rumination.lowLabel>
-  <Psyche_Node_Rumination.highLabel>Ruminante</Psyche_Node_Rumination.highLabel>
+  <Psyche_Node_Rumination.highLabel>Obsessivo</Psyche_Node_Rumination.highLabel>
 
   <!-- completion -->
   <Psyche_Node_Aggression.description>Prontidão para atacar e forçar a situação, ou para manter a paz.</Psyche_Node_Aggression.description>

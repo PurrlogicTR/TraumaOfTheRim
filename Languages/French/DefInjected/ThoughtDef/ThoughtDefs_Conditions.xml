@@ -7,7 +7,7 @@
   <Trauma_PTSD_Mood.stages.1.label>hanté par ça</Trauma_PTSD_Mood.stages.1.label>
   <Trauma_PTSD_Mood.stages.1.description>Les souvenirs me prennent par surprise. Un bruit, une odeur, et je suis de retour dans le pire.</Trauma_PTSD_Mood.stages.1.description>
   <Trauma_PTSD_Mood.stages.2.label>jamais sorti du combat</Trauma_PTSD_Mood.stages.2.label>
-  <Trauma_PTSD_Mood.stages.2.description>Mon corps n'a jamais rendu les armes. Je suis épuisé, chassé par mon propre esprit, sans issue.</Trauma_PTSD_Mood.stages.2.description>
+  <Trauma_PTSD_Mood.stages.2.description>Mon corps n'a jamais baissé la garde. Je suis épuisé, chassé par mon propre esprit, sans issue.</Trauma_PTSD_Mood.stages.2.description>
 
   <!-- 2. Dépression majeure -->
   <Trauma_Depression_Mood.stages.0.label>alourdi</Trauma_Depression_Mood.stages.0.label>
@@ -78,7 +78,7 @@
   <Trauma_VoidTerror_Mood.stages.0.description>J'ai vu quelque chose là-bas. Je ne peux pas l'effacer, et je ne peux pas l'expliquer.</Trauma_VoidTerror_Mood.stages.0.description>
   <Trauma_VoidTerror_Mood.stages.1.label>marqué par le vide</Trauma_VoidTerror_Mood.stages.1.label>
   <Trauma_VoidTerror_Mood.stages.1.description>La forme en demeure. Les autres peuvent voir que quelque chose est revenu cassé en moi.</Trauma_VoidTerror_Mood.stages.1.description>
-  <Trauma_VoidTerror_Mood.stages.2.label>ça a regardé en retour</Trauma_VoidTerror_Mood.stages.2.label>
+  <Trauma_VoidTerror_Mood.stages.2.label>il m'a rendu mon regard</Trauma_VoidTerror_Mood.stages.2.label>
   <Trauma_VoidTerror_Mood.stages.2.description>Ça me connaît maintenant. La raison ne me donne rien à tenir, et personne ne peut me suivre là où j'ai été.</Trauma_VoidTerror_Mood.stages.2.description>
 
   <!-- 11. Culpabilité du survivant -->

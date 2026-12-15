@@ -7,6 +7,6 @@
 
   <Trauma_Op_Condition.label>恐怖で条件付けする</Trauma_Op_Condition.label>
   <Trauma_Op_Condition.description>長く続く恐怖によって誰かを壊す。繰り返される処置は、その者を末永く服従的で従順にする。</Trauma_Op_Condition.description>
-  <Trauma_Op_Condition.jobString>恐怖による条件付け。</Trauma_Op_Condition.jobString>
+  <Trauma_Op_Condition.jobString>恐怖による条件付けを実施中。</Trauma_Op_Condition.jobString>
 
 </LanguageData>

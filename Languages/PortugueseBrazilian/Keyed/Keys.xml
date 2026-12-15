@@ -6,7 +6,7 @@
 
   <!-- Farmacologia: rotulos da dica de stats dos remedios psiquiatricos. -->
   <Trauma_PsychiatricAction>Ação psiquiátrica</Trauma_PsychiatricAction>
-  <Trauma_PsychiatricActionDesc>Este medicamento atua sobre transtornos psiquiátricos. Seu efeito depende do que o paciente sofre: alivia algumas condições e pode agravar outras. Consulte cada condição para saber quais remédios ajudam ou prejudicam.</Trauma_PsychiatricActionDesc>
+  <Trauma_PsychiatricActionDesc>Este medicamento pode aliviar as condições psiquiátricas adequadas. Um tratamento inadequado não tem efeito psiquiátrico.</Trauma_PsychiatricActionDesc>
 
   <!-- Alerta de surto iminente + incidente de crise. Chaves consumidas pelo C# (Alert, IncidentWorker). -->
   <Trauma_AlertBreakImminent>Surto mental iminente</Trauma_AlertBreakImminent>
@@ -30,7 +30,7 @@
   <!-- Cartas de emergencia de uma condicao (modelo causal) -->
   <Trauma_Letter_Label>Trauma psíquico: {0}</Trauma_Letter_Label>
   <Trauma_Letter_Text>{0} {1}. {2} está criando raízes.</Trauma_Letter_Text>
-  <Trauma_Cause_NearDeath>roçou a morte</Trauma_Cause_NearDeath>
+  <Trauma_Cause_NearDeath>escapou por pouco da morte</Trauma_Cause_NearDeath>
   <Trauma_Cause_Loss>não consegue superar a perda de alguém próximo</Trauma_Cause_Loss>
   <Trauma_Cause_Misery>afunda após dias de desespero</Trauma_Cause_Misery>
   <Trauma_Cause_Stress>desmorona sob uma tensão que não cessa</Trauma_Cause_Stress>
@@ -87,8 +87,8 @@
   <Trauma_MadScience_Tier3>Desequilibrado</Trauma_MadScience_Tier3>
 
   <!-- Modulo D (Slice 2): condicionamento -->
-  <Trauma_Terrorized_LetterLabel>{0} está aterrorizado</Trauma_Terrorized_LetterLabel>
-  <Trauma_Terrorized_LetterText>{0} foi quebrado por um terror prolongado. Submisso agora, e lento, e nunca de todo presente.</Trauma_Terrorized_LetterText>
+  <Trauma_Terrorized_LetterLabel>{0} vive sob terror</Trauma_Terrorized_LetterLabel>
+  <Trauma_Terrorized_LetterText>Um terror prolongado quebrou {0}. Agora só resta submissão, lentidão e uma mente nunca de todo presente.</Trauma_Terrorized_LetterText>
 
   <!-- Camada de personalidade (Psique): abas, alerta de sobreposicao com o Rimpsyche, strings de UI -->
   <Trauma_Tab_Personality>Personalidade</Trauma_Tab_Personality>
@@ -107,10 +107,10 @@
   <Trauma_AlertSelfHarmRiskDesc>Um colono está em intenso sofrimento psicológico e pode se machucar. Melhore o humor dele, leve-o a um lugar seguro ou prepare-se para intervir.</Trauma_AlertSelfHarmRiskDesc>
   <Trauma_CalmFailed>Sem efeito</Trauma_CalmFailed>
   <Trauma_CalmSuccess>Acalmado</Trauma_CalmSuccess>
-  <Trauma_Cause_Mutilation>foi mutilado de propósito</Trauma_Cause_Mutilation>
-  <Trauma_Cause_NeuralImplant>foi submetido a um implante neural</Trauma_Cause_NeuralImplant>
+  <Trauma_Cause_Mutilation>sofreu uma mutilação deliberada</Trauma_Cause_Mutilation>
+  <Trauma_Cause_NeuralImplant>passou por um implante neural</Trauma_Cause_NeuralImplant>
   <Trauma_Letter_EntrenchedLabel>Condição mental: {0}</Trauma_Letter_EntrenchedLabel>
-  <Trauma_Letter_EntrenchedText>{1} de {0} começou a ficar evidente. A vida normal ainda pode resolvê-la, enquanto apoio ou terapia aceleram a recuperação.</Trauma_Letter_EntrenchedText>
+  <Trauma_Letter_EntrenchedText>A condição "{1}" de {0} começou a ficar evidente. A vida normal ainda pode resolvê-la, enquanto apoio ou terapia aceleram a recuperação.</Trauma_Letter_EntrenchedText>
   <Trauma_Letter_SevereLabel>Recaída grave: {0}</Trauma_Letter_SevereLabel>
   <Trauma_Letter_SevereText>A recaída de {1} de {0} ficou grave. Se continuar tão intensa, pode deixar um traço permanente. Apoio social, terapia ou estabilização ainda podem evitar isso.</Trauma_Letter_SevereText>
   <Trauma_Settings_EnablePersonality>Ativar a camada de personalidade (a psique evolui com a experiência)</Trauma_Settings_EnablePersonality>

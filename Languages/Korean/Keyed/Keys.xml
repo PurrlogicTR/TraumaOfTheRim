@@ -6,23 +6,23 @@
 
   <!-- Pharmacologie : libelles de l'infobulle de stats des medocs psychiatriques. -->
   <Trauma_PsychiatricAction>정신과적 작용</Trauma_PsychiatricAction>
-  <Trauma_PsychiatricActionDesc>이 약물은 정신과적 증상에 작용합니다. 그 효과는 환자가 무엇을 앓고 있는지에 따라 달라집니다. 어떤 증상은 완화시키고 어떤 증상은 악화시킬 수 있습니다. 각 증상마다 어떤 약물이 도움이 되고 해가 되는지 확인하세요.</Trauma_PsychiatricActionDesc>
+  <Trauma_PsychiatricActionDesc>이 약물은 해당하는 정신 증상을 완화할 수 있습니다. 맞지 않는 치료는 정신과적 효과가 없습니다.</Trauma_PsychiatricActionDesc>
 
   <!-- Alerte break imminent + incident crise. Cles consommees par le C# (Alert, IncidentWorker). -->
-  <Trauma_AlertBreakImminent>정신 붕괴 임박</Trauma_AlertBreakImminent>
+  <Trauma_AlertBreakImminent>정신 이상 임박</Trauma_AlertBreakImminent>
   <Trauma_AlertBreakImminentDesc>{0}이(가) 트라우마로 인한 붕괴 직전에 있습니다.</Trauma_AlertBreakImminentDesc>
   <Trauma_CrisisReason>{0}의 트라우마가 격렬하게 되살아납니다.</Trauma_CrisisReason>
   <Trauma_CalmAttempt>{0} 진정시키기 시도</Trauma_CalmAttempt>
   <Trauma_HadTherapyLabel>상담 치료를 받음</Trauma_HadTherapyLabel>
 
   <!-- Strings UI de l'onglet Psyche (TraumaCardUtility) -->
-  <Trauma_UI_NoConditions>활성화된 정신 증상이 없습니다.</Trauma_UI_NoConditions>
+  <Trauma_UI_NoConditions>진행 중인 정신 증상이 없습니다.</Trauma_UI_NoConditions>
   <Trauma_UI_MoreInfo>자세히</Trauma_UI_MoreInfo>
   <Trauma_UI_Severity>심각도 </Trauma_UI_Severity>
   <Trauma_UI_HardensIn>  -  고착화까지 ~</Trauma_UI_HardensIn>
   <Trauma_UI_Days>일</Trauma_UI_Days>
-  <Trauma_UI_HelpedBy>완화 약물</Trauma_UI_HelpedBy>
-  <Trauma_UI_WorsenedBy>악화 약물</Trauma_UI_WorsenedBy>
+  <Trauma_UI_HelpedBy>완화 요인</Trauma_UI_HelpedBy>
+  <Trauma_UI_WorsenedBy>악화 요인</Trauma_UI_WorsenedBy>
   <Trauma_UI_DetailSeverity>심각도: </Trauma_UI_DetailSeverity>
   <Trauma_UI_DetailHardensIn>치료하지 않으면 약 </Trauma_UI_DetailHardensIn>
   <Trauma_UI_DetailHardensSuffix>일 후 영구적인 특성으로 고착됩니다.</Trauma_UI_DetailHardensSuffix>
@@ -52,7 +52,7 @@
   <Trauma_Letter_SevereText>{0}의 재발한 {1}이(가) 심각해졌습니다. 이 강도가 계속되면 영구적인 특성이 남을 수 있습니다. 주변의 지지, 상담 치료, 또는 안정화로 아직 이를 막을 수 있습니다.</Trauma_Letter_SevereText>
 
   <!-- Need de stabilite psychique (onglet Besoins) -->
-  <Trauma_Need_Stability_Breakdown>쌓여가는 압박 - 절망 {0}, 압박 {1}, 불신 {2}</Trauma_Need_Stability_Breakdown>
+  <Trauma_Need_Stability_Breakdown>쌓여가는 압박 - 절망 {0}, 긴장 {1}, 불신 {2}</Trauma_Need_Stability_Breakdown>
 
   <!-- Personnalite (Module B) : axes, poles, bloc de l'onglet Psyche, notification de bascule -->
   <Trauma_Pers_Header>성격</Trauma_Pers_Header>

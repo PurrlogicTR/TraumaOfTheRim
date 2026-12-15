@@ -3,7 +3,7 @@
 
   <!-- Trauma_Drug_Antidepressant -->
   <Trauma_Drug_Antidepressant.label>Antidepressivum</Trauma_Drug_Antidepressant.label>
-  <Trauma_Drug_Antidepressant.description>Eine psychiatrische Verbindung, die das Gewicht von Depression und Trauer allmählich hebt. Ihre Wirkung zeigt sich über Tage, nicht Minuten. Allein gegen bipolare Schwankungen eingesetzt, kann sie einen Siedler in eine manische Phase stürzen.</Trauma_Drug_Antidepressant.description>
+  <Trauma_Drug_Antidepressant.description>Eine psychiatrische Verbindung, die das Gewicht von Depression und Trauer allmählich hebt. Ihre Wirkung zeigt sich über Tage, nicht Minuten. Allein gegen bipolare Schwankungen eingesetzt, kann sie einen Kolonisten in eine manische Phase stürzen.</Trauma_Drug_Antidepressant.description>
   <Trauma_Drug_Antidepressant.ingestible.ingestCommandString>{0} einnehmen</Trauma_Drug_Antidepressant.ingestible.ingestCommandString>
   <Trauma_Drug_Antidepressant.ingestible.ingestReportString>Nimmt {0} ein.</Trauma_Drug_Antidepressant.ingestible.ingestReportString>
 
@@ -17,7 +17,7 @@
 
   <!-- Trauma_Drug_Antipsychotic -->
   <Trauma_Drug_Antipsychotic.label>Antipsychotikum</Trauma_Drug_Antipsychotic.label>
-  <Trauma_Drug_Antipsychotic.description>Eine Verbindung, die einen zerbrochenen Geist wieder in der Wirklichkeit verankert. Es dämpft Paranoia, den Schrecken der Leere und den zerstörerischen Eifer. Gegen bloße Traurigkeit richtet es wenig aus.</Trauma_Drug_Antipsychotic.description>
+  <Trauma_Drug_Antipsychotic.description>Eine Verbindung, die einen zerbrochenen Geist wieder in der Wirklichkeit verankert. Sie dämpft Paranoia, den Schrecken der Leere und den zerstörerischen Eifer. Gegen bloße Traurigkeit richtet sie wenig aus.</Trauma_Drug_Antipsychotic.description>
   <Trauma_Drug_Antipsychotic.ingestible.ingestCommandString>{0} einnehmen</Trauma_Drug_Antipsychotic.ingestible.ingestCommandString>
   <Trauma_Drug_Antipsychotic.ingestible.ingestReportString>Nimmt {0} ein.</Trauma_Drug_Antipsychotic.ingestible.ingestReportString>
 

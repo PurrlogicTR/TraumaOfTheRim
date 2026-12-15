@@ -2,7 +2,7 @@
 <LanguageData>
 
   <!-- Trauma_Drug_Tranquil -->
-  <Trauma_Drug_Tranquil.label>tranquil</Trauma_Drug_Tranquil.label>
+  <Trauma_Drug_Tranquil.label>tranquillisant</Trauma_Drug_Tranquil.label>
   <Trauma_Drug_Tranquil.description>Un composé sédatif qui stabilise l'esprit. Atténue l'emprise d'un trauma récent et réduit les chances qu'il s'installe.</Trauma_Drug_Tranquil.description>
   <Trauma_Drug_Tranquil.ingestible.ingestCommandString>Prendre du {0}</Trauma_Drug_Tranquil.ingestible.ingestCommandString>
   <Trauma_Drug_Tranquil.ingestible.ingestReportString>Prend du {0}.</Trauma_Drug_Tranquil.ingestible.ingestReportString>

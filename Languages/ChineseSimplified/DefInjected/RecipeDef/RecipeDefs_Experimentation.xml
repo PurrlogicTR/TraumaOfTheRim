@@ -2,7 +2,7 @@
 <LanguageData>
 
   <Trauma_Op_Vivisect.label>实施活体解剖</Trauma_Op_Vivisect.label>
-  <Trauma_Op_Vivisect.description>剖开一名活着的对象以采集可用的材料。会致残或致死，并产出复合胺与化合燃料。这项工作能学到极多东西。</Trauma_Op_Vivisect.description>
+  <Trauma_Op_Vivisect.description>剖开一名活着的对象以采集可用的材料。会致残或致死，并产出中性胺与化合燃料。这项工作能学到极多东西。</Trauma_Op_Vivisect.description>
   <Trauma_Op_Vivisect.jobString>正在进行活体解剖。</Trauma_Op_Vivisect.jobString>
 
   <Trauma_Op_Experiment.label>医学实验</Trauma_Op_Experiment.label>

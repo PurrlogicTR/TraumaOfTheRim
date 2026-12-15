@@ -6,10 +6,10 @@
 
   <!-- Pharmacologie : libelles de l'infobulle de stats des medocs psychiatriques. -->
   <Trauma_PsychiatricAction>Psikiyatrik etki</Trauma_PsychiatricAction>
-  <Trauma_PsychiatricActionDesc>Bu ilaç psikiyatrik rahatsızlıklara etki eder. Etkisi hastanın neyden mustarip olduğuna bağlıdır: bazı durumları hafifletir, bazılarını ise kötüleştirebilir. Hangi ilacın hangi rahatsızlığa yararı ya da zararı olduğunu görmek için her duruma bakın.</Trauma_PsychiatricActionDesc>
+  <Trauma_PsychiatricActionDesc>Bu ilaç uyumlu psikiyatrik rahatsızlıkları hafifletebilir. Uygun olmayan bir tedavinin psikiyatrik bir etkisi yoktur.</Trauma_PsychiatricActionDesc>
 
   <!-- Alerte break imminent + incident crise. Cles consommees par le C# (Alert, IncidentWorker). -->
-  <Trauma_AlertBreakImminent>Ruhsal çöküş yaklaşıyor</Trauma_AlertBreakImminent>
+  <Trauma_AlertBreakImminent>Zihinsel çöküş yaklaşıyor</Trauma_AlertBreakImminent>
   <Trauma_AlertBreakImminentDesc>{0} travma kaynaklı bir çöküşün eşiğinde.</Trauma_AlertBreakImminentDesc>
   <Trauma_CrisisReason>{0} adlı kişinin travması şiddetle yeniden su yüzüne çıkıyor.</Trauma_CrisisReason>
   <Trauma_CalmAttempt>Sakinleştirmeyi dene: {0}</Trauma_CalmAttempt>
@@ -94,7 +94,7 @@
   <Trauma_Tab_Personality>Kişilik</Trauma_Tab_Personality>
   <Trauma_Tab_Conditions>Rahatsızlıklar</Trauma_Tab_Conditions>
   <Trauma_AlertRimpsyche>İki kişilik sistemi</Trauma_AlertRimpsyche>
-  <Trauma_AlertRimpsycheDesc>Rimpsyche, Trauma of the Rim'in kişilik katmanıyla aynı anda çalışıyor. İki sistem de kolonicilerinizi eşzamanlı olarak şekillendiriyor; bu da tekrara yol açabilir. Bu çakışmayı önlemek için Trauma of the Rim'in kişilik katmanını mod ayarlarından kapatın.</Trauma_AlertRimpsycheDesc>
+  <Trauma_AlertRimpsycheDesc>Rimpsyche, Trauma of the Rim'in kişilik katmanıyla aynı anda çalışıyor. İki sistem de kolonistlerinizi eşzamanlı olarak şekillendiriyor; bu da tekrara yol açabilir. Bu çakışmayı önlemek için Trauma of the Rim'in kişilik katmanını mod ayarlarından kapatın.</Trauma_AlertRimpsycheDesc>
   <Psyche_UI_NotableTraits>Belirgin özellikler</Psyche_UI_NotableTraits>
   <Psyche_UI_Balanced>dengeli</Psyche_UI_Balanced>
   <Psyche_UI_Int_Slight>hafifçe</Psyche_UI_Int_Slight>

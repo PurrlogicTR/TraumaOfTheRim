@@ -3,7 +3,7 @@
 
   <!-- Trauma_Drug_Antidepressant -->
   <Trauma_Drug_Antidepressant.label>антидепрессант</Trauma_Drug_Antidepressant.label>
-  <Trauma_Drug_Antidepressant.description>Психиатрическое соединение, что постепенно снимает груз депрессии и горя. Его эффект ощущается днями, а не минутами. Применённый в одиночку против биполярных колебаний, он может ввергнуть колониста в маниакальную фазу.</Trauma_Drug_Antidepressant.description>
+  <Trauma_Drug_Antidepressant.description>Психиатрическое соединение, что постепенно снимает груз депрессии и горя. Его эффект ощущается днями, а не минутами. Применённый в одиночку против биполярных колебаний, он может ввергнуть поселенца в маниакальную фазу.</Trauma_Drug_Antidepressant.description>
 
   <!-- Trauma_Hediff_AntidepressantActive : déjà dans HediffDefs_Trauma.xml -->
 

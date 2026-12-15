@@ -3,7 +3,7 @@
 
   <!-- 1. PTSD / Trauma de combat -->
   <Trauma_PTSD.label>savaş travması</Trauma_PTSD.label>
-  <Trauma_PTSD.description>Hayatta kalınamayacak olandan sağ çıkmanın bıraktığı derin ve kalıcı bir yara. Zihin, çoktan geçmiş bir tehdide karşı tetikte kalır. Ani anılar, aşırı tetikte olma hali, teslim olmayı reddeden bir beden.</Trauma_PTSD.description>
+  <Trauma_PTSD.description>Hayatta kalınamayacak olandan sağ çıkmanın bıraktığı derin ve kalıcı bir yara. Zihin, çoktan geçmiş bir tehdide karşı tetikte kalır. Ani anılar, aşırı tetikte olma hali ve alarm halinden çıkamayan bir beden.</Trauma_PTSD.description>
   <Trauma_PTSD.stages.0.label>yeni</Trauma_PTSD.stages.0.label>
   <Trauma_PTSD.stages.1.label>yerleşmiş</Trauma_PTSD.stages.1.label>
   <Trauma_PTSD.stages.2.label>şiddetli</Trauma_PTSD.stages.2.label>
@@ -67,7 +67,7 @@
   <!-- 10. Terreur du vide -->
   <Trauma_VoidTerror.label>boşluk dehşeti</Trauma_VoidTerror.label>
   <Trauma_VoidTerror.description>Zihnin asla içinde tutmaması gereken bir şeyi görmenin bıraktığı bir yara. Onun biçimi gözlerin ardında kalır. Akıl hiçbir sığınak sunmaz ve sıradan tıp ona ancak ucundan dokunur.</Trauma_VoidTerror.description>
-  <Trauma_VoidTerror.stages.0.label>musallat olunmuş</Trauma_VoidTerror.stages.0.label>
+  <Trauma_VoidTerror.stages.0.label>etkisi altında</Trauma_VoidTerror.stages.0.label>
   <Trauma_VoidTerror.stages.1.label>dağılmakta</Trauma_VoidTerror.stages.1.label>
   <Trauma_VoidTerror.stages.2.label>kırılmış</Trauma_VoidTerror.stages.2.label>
 

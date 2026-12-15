@@ -6,7 +6,7 @@
 
   <!-- Pharmacologie : libelles de l'infobulle de stats des medocs psychiatriques. -->
   <Trauma_PsychiatricAction>Psychiatrische Wirkung</Trauma_PsychiatricAction>
-  <Trauma_PsychiatricActionDesc>Dieses Medikament wirkt auf psychiatrische Leiden. Seine Wirkung hängt davon ab, woran der Patient leidet: Es lindert manche Zustände und kann andere verschlimmern. Sieh bei jedem Zustand nach, welche Mittel ihm helfen oder schaden.</Trauma_PsychiatricActionDesc>
+  <Trauma_PsychiatricActionDesc>Dieses Medikament kann passende psychische Zustände lindern. Eine ungeeignete Behandlung hat keine psychiatrische Wirkung.</Trauma_PsychiatricActionDesc>
 
   <!-- Alerte break imminent + incident crise. Cles consommees par le C# (Alert, IncidentWorker). -->
   <Trauma_AlertBreakImminent>Nervenzusammenbruch droht</Trauma_AlertBreakImminent>
@@ -57,7 +57,7 @@ Keine aktiven psychischen Zustände.</Trauma_UI_StableNoConditions>
   <!-- Personnalite (Module B) : axes, poles, bloc de l'onglet Psyche, notification de bascule -->
   <Trauma_Pers_Header>Persönlichkeit</Trauma_Pers_Header>
   <Trauma_Pers_Balanced>ausgeglichen</Trauma_Pers_Balanced>
-  <Trauma_Pers_Pending>Persönlichkeit wird gelesen...</Trauma_Pers_Pending>
+  <Trauma_Pers_Pending>Persönlichkeit wird ermittelt...</Trauma_Pers_Pending>
 
   <Trauma_Pers_Resilience>Widerstandskraft</Trauma_Pers_Resilience>
   <Trauma_Pers_Resilience_Neg>Zerbrechlich</Trauma_Pers_Resilience_Neg>
@@ -99,7 +99,7 @@ Keine aktiven psychischen Zustände.</Trauma_UI_StableNoConditions>
   <Trauma_MadScience_OpsLine>Operationen: {0}</Trauma_MadScience_OpsLine>
   <Trauma_MadScience_Tier1>Klinisch</Trauma_MadScience_Tier1>
   <Trauma_MadScience_Tier2>Kaltblütig</Trauma_MadScience_Tier2>
-  <Trauma_MadScience_Tier3>Zerrüttet</Trauma_MadScience_Tier3>
+  <Trauma_MadScience_Tier3>Durchgedreht</Trauma_MadScience_Tier3>
 
   <!-- Module D (Slice 2) : conditionnement -->
   <Trauma_Terrorized_LetterLabel>{0} ist von Angst zerfressen</Trauma_Terrorized_LetterLabel>

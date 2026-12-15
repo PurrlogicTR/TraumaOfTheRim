@@ -6,7 +6,7 @@
 
   <!-- Pharmacologie : libelles de l'infobulle de stats des medocs psychiatriques. -->
   <Trauma_PsychiatricAction>精神科的作用</Trauma_PsychiatricAction>
-  <Trauma_PsychiatricActionDesc>この薬は精神的な症状に作用する。その効果は患者が何を患っているかによって変わる。ある症状を和らげる一方で、別の症状を悪化させることもある。どの薬がどの症状に効くか、あるいは害になるかは各症状を参照すること。</Trauma_PsychiatricActionDesc>
+  <Trauma_PsychiatricActionDesc>この薬は適合する精神症状を和らげる。適合しない治療には精神科的な効果はない。</Trauma_PsychiatricActionDesc>
 
   <!-- Alerte break imminent + incident crise. Cles consommees par le C# (Alert, IncidentWorker). -->
   <Trauma_AlertBreakImminent>精神崩壊が間近</Trauma_AlertBreakImminent>
@@ -16,14 +16,14 @@
   <Trauma_HadTherapyLabel>セラピーを受けた</Trauma_HadTherapyLabel>
 
   <!-- Strings UI de l'onglet Psyche (TraumaCardUtility) -->
-  <Trauma_UI_NoConditions>活動中の精神状態はない。</Trauma_UI_NoConditions>
+  <Trauma_UI_NoConditions>発症中の精神症状はない。</Trauma_UI_NoConditions>
   <Trauma_UI_MoreInfo>詳細</Trauma_UI_MoreInfo>
   <Trauma_UI_Severity>重症度 </Trauma_UI_Severity>
   <Trauma_UI_HardensIn>  -  固着まで残り約</Trauma_UI_HardensIn>
   <Trauma_UI_Days>日</Trauma_UI_Days>
   <Trauma_UI_HelpedBy>効くもの</Trauma_UI_HelpedBy>
   <Trauma_UI_WorsenedBy>悪化させるもの</Trauma_UI_WorsenedBy>
-  <Trauma_UI_DetailSeverity>重症度： </Trauma_UI_DetailSeverity>
+  <Trauma_UI_DetailSeverity>重症度：</Trauma_UI_DetailSeverity>
   <Trauma_UI_DetailHardensIn>治療しなければ永続的な特性へと固着するまで約</Trauma_UI_DetailHardensIn>
   <Trauma_UI_DetailHardensSuffix>日。</Trauma_UI_DetailHardensSuffix>
   <Trauma_UI_StableNoConditions>安定

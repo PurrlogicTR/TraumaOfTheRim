@@ -3,7 +3,7 @@
 
   <!-- 1. PTSD / Trauma de combat -->
   <Trauma_PTSD.label>trauma de combate</Trauma_PTSD.label>
-  <Trauma_PTSD.description>Una herida profunda y duradera dejada por sobrevivir a lo insobrevivible. La mente sigue en alerta ante una amenaza que ya ha pasado. Recuerdos repentinos, hipervigilancia, un cuerpo que se niega a rendirse.</Trauma_PTSD.description>
+  <Trauma_PTSD.description>Una herida profunda y duradera por haber sobrevivido a algo imposible de soportar. La mente sigue en alerta ante una amenaza que ya pasó. Recuerdos repentinos, hipervigilancia y un cuerpo que se niega a bajar la guardia.</Trauma_PTSD.description>
   <Trauma_PTSD.stages.0.label>reciente</Trauma_PTSD.stages.0.label>
   <Trauma_PTSD.stages.1.label>arraigado</Trauma_PTSD.stages.1.label>
   <Trauma_PTSD.stages.2.label>grave</Trauma_PTSD.stages.2.label>
@@ -60,7 +60,7 @@
   <!-- 9. Choc de combat -->
   <Trauma_CombatShock.label>shock de combate</Trauma_CombatShock.label>
   <Trauma_CombatShock.description>Las secuelas en carne viva de la violencia que aún recorren el cuerpo. Las manos tiemblan, los oídos pitan, la mente sigue luchando en una batalla que ya terminó. Se desvanece con el descanso y la seguridad, salvo que los combates vuelvan a empezar.</Trauma_CombatShock.description>
-  <Trauma_CombatShock.stages.0.label>bajando la guardia</Trauma_CombatShock.stages.0.label>
+  <Trauma_CombatShock.stages.0.label>remitiendo</Trauma_CombatShock.stages.0.label>
   <Trauma_CombatShock.stages.1.label>conmocionado</Trauma_CombatShock.stages.1.label>
   <Trauma_CombatShock.stages.2.label>tembloroso</Trauma_CombatShock.stages.2.label>
 
@@ -80,7 +80,7 @@
 
   <!-- 12. Ferveur destructrice -->
   <Trauma_Fervor.label>fervor destructivo</Trauma_Fervor.label>
-  <Trauma_Fervor.description>Una convicción ardiente que ha rebasado sus límites. La mente se siente lúcida, justa e imparable, mientras las manos alcanzan la ruina. Por dentro no se siente como sufrimiento, y eso lo hace peligroso.</Trauma_Fervor.description>
+  <Trauma_Fervor.description>Una convicción ardiente que ha rebasado sus límites. La mente se siente lúcida, justa e imparable, mientras las manos buscan la ruina. Por dentro no se siente como sufrimiento, y eso lo hace peligroso.</Trauma_Fervor.description>
   <Trauma_Fervor.stages.0.label>prendiéndose</Trauma_Fervor.stages.0.label>
   <Trauma_Fervor.stages.1.label>ardiendo</Trauma_Fervor.stages.1.label>
   <Trauma_Fervor.stages.2.label>en llamas</Trauma_Fervor.stages.2.label>

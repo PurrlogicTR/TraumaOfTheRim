@@ -175,7 +175,7 @@
 
   <Psyche_Node_Rumination.label>rumiación</Psyche_Node_Rumination.label>
   <Psyche_Node_Rumination.lowLabel>Mirando adelante</Psyche_Node_Rumination.lowLabel>
-  <Psyche_Node_Rumination.highLabel>Rumiante</Psyche_Node_Rumination.highLabel>
+  <Psyche_Node_Rumination.highLabel>Obsesivo</Psyche_Node_Rumination.highLabel>
   <Psyche_Node_Rumination.description>Si la mente le da vueltas al pasado o mira hacia delante.</Psyche_Node_Rumination.description>
 
 </LanguageData>

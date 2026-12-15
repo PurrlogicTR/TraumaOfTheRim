@@ -104,7 +104,7 @@
   <Psyche_Node_Compassion.description>Souci brut de la souffrance des autres.</Psyche_Node_Compassion.description>
 
   <Psyche_Node_Morality.label>moralité</Psyche_Node_Morality.label>
-  <Psyche_Node_Morality.lowLabel>Sans foi</Psyche_Node_Morality.lowLabel>
+  <Psyche_Node_Morality.lowLabel>Sans scrupules</Psyche_Node_Morality.lowLabel>
   <Psyche_Node_Morality.highLabel>Intègre</Psyche_Node_Morality.highLabel>
   <Psyche_Node_Morality.description>Tenir une ligne morale, ou n'en avoir aucune.</Psyche_Node_Morality.description>
 
@@ -175,7 +175,7 @@
 
   <Psyche_Node_Rumination.label>rumination</Psyche_Node_Rumination.label>
   <Psyche_Node_Rumination.lowLabel>Tourné vers l'avant</Psyche_Node_Rumination.lowLabel>
-  <Psyche_Node_Rumination.highLabel>Ruminant</Psyche_Node_Rumination.highLabel>
+  <Psyche_Node_Rumination.highLabel>Ressasseur</Psyche_Node_Rumination.highLabel>
   <Psyche_Node_Rumination.description>Un esprit qui ressasse le passé, ou qui regarde devant.</Psyche_Node_Rumination.description>
 
 </LanguageData>

@@ -4,7 +4,7 @@
   <!-- 1. PTSD -->
   <Trauma_PTSD_Mood.stages.0.label>tetikte</Trauma_PTSD_Mood.stages.0.label>
   <Trauma_PTSD_Mood.stages.0.description>Bir türlü gevşeyemiyorum. Bir parçam hâlâ orada, her şeyin yeniden başlamasını bekliyor.</Trauma_PTSD_Mood.stages.0.description>
-  <Trauma_PTSD_Mood.stages.1.label>onunla musallat olunmuş</Trauma_PTSD_Mood.stages.1.label>
+  <Trauma_PTSD_Mood.stages.1.label>anılar peşinde</Trauma_PTSD_Mood.stages.1.label>
   <Trauma_PTSD_Mood.stages.1.description>Anılar beni gafil avlıyor. Bir ses, bir koku ve yeniden o en kötü anın içindeyim.</Trauma_PTSD_Mood.stages.1.description>
   <Trauma_PTSD_Mood.stages.2.label>savaştan hiç çıkmamış</Trauma_PTSD_Mood.stages.2.label>
   <Trauma_PTSD_Mood.stages.2.description>Bedenim asla silahları bırakmadı. Bitkinim, kendi zihnim tarafından kovalanıyorum ve çıkış yok.</Trauma_PTSD_Mood.stages.2.description>
@@ -63,7 +63,7 @@
   <Trauma_Nightmares_Mood.stages.1.label>uykudan korkan</Trauma_Nightmares_Mood.stages.1.label>
   <Trauma_Nightmares_Mood.stages.1.description>Gece be gece aynı dehşetler geri dönüyor. Gözlerimi kapatmaktan korkmaya başlıyorum.</Trauma_Nightmares_Mood.stages.1.description>
   <Trauma_Nightmares_Mood.stages.2.label>boşa dönen</Trauma_Nightmares_Mood.stages.2.label>
-  <Trauma_Nightmares_Mood.stages.2.description>Gerçek dinlenme yok oldu. Günleri boş ve yıpranmış sürükleniyorum.</Trauma_Nightmares_Mood.stages.2.description>
+  <Trauma_Nightmares_Mood.stages.2.description>Gerçek dinlenme yok oldu. Günlerin içinden boş ve yıpranmış bir halde sürükleniyorum.</Trauma_Nightmares_Mood.stages.2.description>
 
   <!-- 9. Choc de combat -->
   <Trauma_CombatShock_Mood.stages.0.label>yatışmakta</Trauma_CombatShock_Mood.stages.0.label>
@@ -84,13 +84,13 @@
   <!-- 11. Culpabilité du survivant -->
   <Trauma_SurvivorGuilt_Mood.stages.0.label>ben olmamalıydım</Trauma_SurvivorGuilt_Mood.stages.0.label>
   <Trauma_SurvivorGuilt_Mood.stages.0.description>Onlar gitti, ben hâlâ buradayım. Yaşamayı neden hak ettiğimi anlamıyorum.</Trauma_SurvivorGuilt_Mood.stages.0.description>
-  <Trauma_SurvivorGuilt_Mood.stages.1.label>gidenlerle musallat olunmuş</Trauma_SurvivorGuilt_Mood.stages.1.label>
+  <Trauma_SurvivorGuilt_Mood.stages.1.label>gidenlerin gölgesinde</Trauma_SurvivorGuilt_Mood.stages.1.label>
   <Trauma_SurvivorGuilt_Mood.stages.1.description>Sessizlikte yüzlerini görüyorum. Neyi farklı yapabileceğimi kendime sorup duruyorum.</Trauma_SurvivorGuilt_Mood.stages.1.description>
   <Trauma_SurvivorGuilt_Mood.stages.2.label>hayatta kalmanın ağırlığı altında ezilmiş</Trauma_SurvivorGuilt_Mood.stages.2.label>
   <Trauma_SurvivorGuilt_Mood.stages.2.description>Yaşamak asla ödeyemeyeceğim bir borç gibi. Onların ölümü her uyanık saatimde üstüme çöküyor.</Trauma_SurvivorGuilt_Mood.stages.2.description>
 
   <!-- 12. Ferveur destructrice (atypique : malus faible puis positif) -->
-  <Trauma_Fervor_Mood.stages.0.label>tedirgin</Trauma_Fervor_Mood.stages.0.label>
+  <Trauma_Fervor_Mood.stages.0.label>harlanmış</Trauma_Fervor_Mood.stages.0.label>
   <Trauma_Fervor_Mood.stages.0.description>İçimde bir şey yanıyor. İyi bir şey mi emin değilim ama bir amaç gibi hissettiriyor.</Trauma_Fervor_Mood.stages.0.description>
   <Trauma_Fervor_Mood.stages.1.label>inançla dolu</Trauma_Fervor_Mood.stages.1.label>
   <Trauma_Fervor_Mood.stages.1.description>Şüphe yok oldu. Ne yapılması gerektiğini tam olarak biliyorum ve hiçbir şey yoluma çıkmayacak.</Trauma_Fervor_Mood.stages.1.description>

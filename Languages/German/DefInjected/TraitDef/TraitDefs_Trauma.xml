@@ -4,9 +4,9 @@
   <!-- Trauma_Disposition : vertu (degree +1) et affliction (degree -1) -->
   <!-- degreeDatas.0 = premier dans le XML = degree +1 "steeled" -->
   <Trauma_Disposition.degreeDatas.0.label>gestählt</Trauma_Disposition.degreeDatas.0.label>
-  <Trauma_Disposition.degreeDatas.0.description>[PAWN_nameDef] hat etwas durchgestanden, das jeden hätte brechen müssen. Diese Prüfung hat eine innere Widerstandskraft geschmiedet, die nur wenige kennen.</Trauma_Disposition.degreeDatas.0.description>
+  <Trauma_Disposition.degreeDatas.0.description>[PAWN_nameDef] hat etwas durchgestanden, das [PAWN_objective] hätte brechen müssen. Seitdem ist [PAWN_pronoun] schwerer aus der Fassung zu bringen.</Trauma_Disposition.degreeDatas.0.description>
   <!-- degreeDatas.1 = second dans le XML = degree -1 "shaken" -->
   <Trauma_Disposition.degreeDatas.1.label>erschüttert</Trauma_Disposition.degreeDatas.1.label>
-  <Trauma_Disposition.degreeDatas.1.description>[PAWN_nameDef] hat nie wirklich verkraftet, was geschehen ist. Eine neue Zerbrechlichkeit ist an die Stelle der früheren Gewissheit getreten.</Trauma_Disposition.degreeDatas.1.description>
+  <Trauma_Disposition.degreeDatas.1.description>[PAWN_nameDef] hat nie ganz abgeschüttelt, was geschehen ist. [PAWN_pronoun] zerbricht nun etwas schneller als früher.</Trauma_Disposition.degreeDatas.1.description>
 
 </LanguageData>

@@ -2,7 +2,7 @@
 <LanguageData>
 
   <Trauma_Op_Vivisect.label>pratiquer une vivisection</Trauma_Op_Vivisect.label>
-  <Trauma_Op_Vivisect.description>Ouvrir un sujet vivant pour en récolter de la matière utilisable. Mutile ou tue, et fournit de la neutroamine et du chemfuel. Le travail apprend énormément.</Trauma_Op_Vivisect.description>
+  <Trauma_Op_Vivisect.description>Ouvrir un sujet vivant pour en récolter de la matière utilisable. Mutile ou tue, et fournit de la neutroamine et du carburant chimique. Le travail apprend énormément.</Trauma_Op_Vivisect.description>
   <Trauma_Op_Vivisect.jobString>Vivisection en cours.</Trauma_Op_Vivisect.jobString>
 
   <Trauma_Op_Experiment.label>expérimentation médicale</Trauma_Op_Experiment.label>
