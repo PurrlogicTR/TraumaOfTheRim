@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Trauma Workshop Mockup</title>
+<style>
+  :root { --bg: #1b2838; --panel: #16202d; --text: #acb2b8; --bright: #ffffff; --link: #66c0f4; --accent: #b3261e; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text); font: 14px/1.5 Arial, Helvetica, sans-serif; }
+  .page { max-width: 948px; margin: 0 auto; padding: 24px 16px 64px; }
+  .variants { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-bottom: 28px; }
+  .variants figure { margin: 0; }
+  .variants img { display: block; width: 100%; height: auto; border-radius: 2px; }
+  .variants figcaption { margin-top: 6px; font-size: 13px; color: var(--bright); }
+  .variants figcaption span { color: #8f98a0; }
+  .head { display: flex; gap: 20px; align-items: flex-start; margin-bottom: 18px; }
+  .head img { width: 315px; max-width: 45%; height: auto; border-radius: 2px; }
+  .head h1 { color: var(--bright); font-size: 26px; font-weight: normal; margin: 0 0 6px; }
+  .head .meta { font-size: 12px; color: #8f98a0; }
+  .head .btn { display: inline-block; margin-top: 14px; padding: 6px 16px; background: linear-gradient(#75b022, #588a1b); color: #d2efa9; border-radius: 2px; font-size: 15px; }
+  .desc { background: var(--panel); padding: 16px; width: 100%; max-width: 832px; }
+  .desc img { display: block; max-width: 100%; height: auto; margin: 0 0 12px; }
+  .desc img.banner { margin-top: 22px; }
+  .desc img.banner:first-child { margin-top: 0; }
+  .desc p { margin: 0 0 12px; }
+  .desc b { color: var(--bright); }
+  .desc ul { margin: 0 0 12px; padding-left: 0; list-style: none; }
+  .desc li { margin: 0 0 6px; }
+  .desc a { color: var(--link); text-decoration: none; }
+  @media (max-width: 600px) { .variants { grid-template-columns: 1fr; } .head { flex-direction: column; } .head img { max-width: 100%; width: 100%; } }
+</style>
+</head>
+<body>
+<div class="page">
+  <div class="variants">
+    <figure><img src="../images/thumbnail_A_630x330.png" alt="Thumbnail variant A"><figcaption>A <span>series capsule, cropped</span></figcaption></figure>
+    <figure><img src="../images/thumbnail_C_630x330.png" alt="Thumbnail variant C"><figcaption>C <span>the series cast, real game sprites</span></figcaption></figure>
+  </div>
+  <div class="head">
+    <img src="../images/thumbnail_C_630x330.png" alt="Trauma of the Rim thumbnail">
+    <div>
+      <h1>Trauma of the Rim</h1>
+      <div class="meta">Mod, 1.6, 1.7 &middot; Created by Fandeline</div>
+      <span class="btn">+ Subscribe</span>
+    </div>
+  </div>
+  <div class="desc">
+    <img class="banner" src="../images/banner_details.png" alt="banner_details">
+    <p>Trauma of the Rim gives your colonists 12 mental conditions. Each one has a cause: a near-death blow, the death of someone close, long misery, or an inborn predisposition. Most of them fade as normal life resumes. There is no new need bar to manage.</p>
+    <p><b>Safe to add mid-save? Yes. Safe to remove mid-save? No, the mod is not built for that.</b></p>
+    <p><b>Requires:</b> Harmony. No DLC needed. RimWorld 1.6 and 1.7.</p>
+    <img class="banner" src="../images/banner_contents.png" alt="banner_contents">
+    <ul>
+      <li>- 12 conditions, each with its own cause: combat trauma, survivor's guilt, major depression, panic disorder, paranoia and others.</li>
+      <li>- Recovery is automatic: a condition loses 0.04 severity per day, and a good talk with someone close doubles that.</li>
+      <li>- A lasting trait is rare. A condition has to come back and stay at its worst stage for 6 days in total. The first episode of a condition never leaves a trait. Good outcomes are more common than bad ones.</li>
+      <li>- Optional care: a therapy desk, colonists who try to calm a friend in crisis, and 6 drugs (antidepressant, anxiolytic, antipsychotic, mood stabilizer, herbal calm, tranquil).</li>
+      <li>- A hidden personality for every colonist, built on 24 facets. It changes how colonists get along. The Psyche tab shows it.</li>
+      <li>- Everything is available from the start. No research.</li>
+    </ul>
+    <img src="../images/showcase_conditions.png" alt="showcase_conditions">
+    <img src="../images/showcase_care.png" alt="showcase_care">
+    <img class="banner" src="../images/banner_dark_side.png" alt="banner_dark_side">
+    <p><b>Content warning: violence, torture and mutilation.</b> Nothing in this part happens unless you order it.</p>
+    <ul>
+      <li>- Beat a prisoner to break their resistance.</li>
+      <li>- Surgery: lobotomy, terror conditioning, vivisection for materials, medical experiments for XP, crude mutilation.</li>
+      <li>- The victim hates whoever did it. A surgeon who keeps operating slowly becomes a Mad Scientist.</li>
+    </ul>
+    <img src="../images/showcase_dark_side.png" alt="showcase_dark_side">
+    <img src="../images/showcase_psyche_tab.png" alt="showcase_psyche_tab">
+    <img src="../screenshots/psyche-personality.png" alt="psyche-personality">
+    <p>Both are the Psyche tab of a colonist: conditions on the left, personality on the right.</p>
+    <img class="banner" src="../images/banner_compatibility.png" alt="banner_compatibility">
+    <ul>
+      <li>- Load order: after Harmony. Nothing else is required.</li>
+      <li>- The mod only adds content and observes game events (Harmony postfixes). It replaces nothing from the base game.</li>
+      <li>- Pawn mods: modded races work if they are flesh-and-blood humanlikes. Androids and mechanoids are left out on purpose. Surgeries use the human body, so a race with a different body needs a small patch (Patches/Patch_RecipeUsers.xml on GitHub).</li>
+      <li>- Performance: the mod reacts to events and checks colonists once per in-game hour.</li>
+    </ul>
+    <img class="banner" src="../images/banner_known_issues.png" alt="banner_known_issues">
+    <ul>
+      <li>- Not tested with Combat Extended. The mod does not touch damage or armor, but nobody has checked it yet.</li>
+      <li>- Dark surgeries never fail, and beaten prisoners cannot get a trauma. This is how it is built for now.</li>
+      <li>- Only adult colonists get conditions. Children are left out.</li>
+    </ul>
+    <p>Found something else? Please report it as an issue on GitHub, with your Player.log if you can: <a href="https://github.com/PurrlogicTR/TraumaOfTheRim/issues">github.com/PurrlogicTR/TraumaOfTheRim/issues</a>. Bug reports in the comments are easy to miss.</p>
+    <img class="banner" src="../images/banner_faq.png" alt="banner_faq">
+    <p><b>Is it compatible with Combat Extended?</b></p>
+    <p>Probably, but untested. See Known issues.</p>
+    <p><b>Can I add it to an existing save?</b></p>
+    <p>Yes. Each colonist gets a personality the first time the game needs it. Do not remove it from a running save.</p>
+    <p><b>Do I have to use the dark side?</b></p>
+    <p>No.</p>
+    <p><b>Which languages?</b></p>
+    <p>English, French, German, Spanish, Italian, Polish, Brazilian Portuguese, Russian, Turkish, Japanese, Korean and Simplified Chinese are all fully translated (machine translation, not proofread by native speakers). Corrections are welcome on GitHub.</p>
+    <p><b>Does it need an internet connection or send data anywhere?</b></p>
+    <p>No.</p>
+    <img class="banner" src="../images/banner_credits.png" alt="banner_credits">
+    <p>Made by Fandeline. Source code on GitHub, MIT license: <a href="https://github.com/PurrlogicTR/TraumaOfTheRim">github.com/PurrlogicTR/TraumaOfTheRim</a></p>
+    <p>RimWorld is owned by Ludeon Studios.</p>
+  </div>
+</div>
+</body>
+</html>
