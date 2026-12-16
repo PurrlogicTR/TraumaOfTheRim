@@ -13,7 +13,6 @@ HERE = ROOT / "Workshop" / "mockup"
 OUT = ROOT / "Workshop" / "images"
 TEX = ROOT / "Textures"
 SCENE_C = HERE / "src" / "vignette-c.png"
-BASE_CAPSULE = ROOT / "About" / "Preview.png"  # series capsule, 1280x720
 SHOT = ROOT / "Workshop" / "screenshots" / "psyche-conditions.png"
 
 TITLE_FONT = HERE / "fonts" / "RussoOne-Regular.ttf"
@@ -228,9 +227,7 @@ def save(img, name):
 
 def main():
     OUT.mkdir(parents=True, exist_ok=True)
-    base = Image.open(BASE_CAPSULE).convert("RGB")
-    save(base.crop((0, 35, 1280, 705)).resize((630, 330), Image.LANCZOS), "thumbnail_A_630x330.png")
-    save(base.resize((640, 360), Image.LANCZOS), "Preview_A_640x360.png")
+    # Thumbnail A (series capsule) is cropped and rendered by T:/Dev/_tools/vignette-cadrage.
     art = Image.open(SCENE_C).convert("RGB")
     save(vignette(630, 330, art), "thumbnail_C_630x330.png")
     save(vignette(640, 360, art), "Preview_C_640x360.png")
