@@ -4,9 +4,13 @@ Usage: python Workshop/mockup/build.py   (from the repository root)
 Writes Workshop/images/*.png. Text comes from Defs/ and Workshop/description.bbcode.
 The thumbnail art is src/vignette-c.png, built from game textures by make_scene_c.py.
 """
+import sys
 from pathlib import Path
 
-from PIL import Image, ImageDraw, ImageFilter, ImageFont
+from PIL import Image, ImageDraw, ImageFilter, ImageFont, ImageOps
+
+sys.path.insert(0, "D:/Dev/Jarvis/teams/_archive/bob-renderer/thumbs")
+import rimtex  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[2]
 HERE = ROOT / "Workshop" / "mockup"
@@ -85,30 +89,43 @@ def vignette(w, h, art):
     return img.resize((w, h), Image.LANCZOS).convert("RGB")
 
 
+def with_alpha(im, k):
+    im = im.copy()
+    im.putalpha(im.getchannel("A").point(lambda v: int(v * k)))
+    return im
+
+
 def banner_strip():
-    """Background strip shared by every section banner: a band of the in-game map."""
-    shot = Image.open(SHOT).convert("RGB")
-    band = shot.crop((640, 330, 1600, 378))
-    band = band.resize((800, 40), Image.LANCZOS).filter(ImageFilter.GaussianBlur(1.2))
-    dark = Image.new("RGB", band.size, (10, 10, 16))
-    band = Image.blend(band, dark, 0.35).convert("RGBA")
+    """Background strip shared by every section banner: the game's concrete, dark, with two of its ground cracks."""
+    conc = rimtex.load("Terrain/Surfaces/Concrete").convert("L").resize((800, 800), Image.LANCZOS)
+    band = ImageOps.colorize(ImageOps.autocontrast(conc.crop((0, 380, 800, 420)), cutoff=1),
+                             (24, 24, 28), (86, 86, 92)).convert("RGBA")
+    for name, size, rot, pos, k in [("GroundCrackA", 170, 0, (470, -65), 0.55), ("GroundCrackC", 130, 80, (600, -45), 0.5)]:
+        crack = rimtex.load(f"Things/Mote/GroundCracks/{name}").rotate(rot).resize((size, size), Image.LANCZOS)
+        band.alpha_composite(with_alpha(crack, k), pos)
     fade = Image.new("L", band.size, 0)
     fd = ImageDraw.Draw(fade)
     for x in range(800):
-        fd.line([(x, 0), (x, 40)], fill=int(230 * max(0, 1 - x / 360)))
-    band.paste((10, 10, 16, 255), (0, 0), fade)
+        fd.line([(x, 0), (x, 40)], fill=int(230 * max(0, 1 - x / 380)))
+    band.paste((12, 10, 14, 255), (0, 0), fade)
     return band
 
 
 def banner(label, strip, icon):
+    """Section banner: title, a discreet blood spatter from the game's filth, the trauma medallion, a red rule."""
     img = strip.copy()
+    blood = (120, 10, 8)
+    spat = tint(rimtex.load("Things/Filth/Spatter/SpatterB"), blood).resize((46, 46), Image.LANCZOS)
+    img.alpha_composite(with_alpha(spat, 0.85), (700, -4))
+    drop = tint(rimtex.load("Things/Filth/Spatter/SpatterC"), blood).resize((22, 22), Image.LANCZOS)
+    img.alpha_composite(with_alpha(drop, 0.8), (676, 16))
     d = ImageDraw.Draw(img)
+    d.rectangle([0, 38, 800, 40], fill=RED)
     d.text((14, 20), label, font=font(TITLE_FONT, 22), fill=(245, 245, 245), anchor="lm",
            stroke_width=2, stroke_fill=(8, 8, 10))
     d.ellipse([761, 1, 799, 39], fill=(30, 22, 26), outline=RED, width=2)
     ic = icon.resize((28, 28), Image.LANCZOS)
     img.alpha_composite(ic, (766, 6))
-    d.rectangle([0, 38, 800, 40], fill=RED)
     return img.convert("RGB")
 
 
